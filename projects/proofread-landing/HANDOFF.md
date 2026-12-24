@@ -110,6 +110,7 @@ On purpose different from the system:
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
 | Language switch in the header | Left out | There is one language. Add it with the first translation |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
+| Small blue text and Apply buttons | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. The two main buttons keep the brand colors, the one exception the design system allows |
 | HeroUpload | Not used | It is the orange CV Elevator zone and would push the demo down |
 
 ## Buttons
@@ -130,6 +131,13 @@ On purpose different from the system:
 - After launch: add the URL to the sitemap and link to it from the home page and `/ai-resume-translator`. No `hreflang` until the page is translated.
 - `updated` in the JSON is the date on the page. Change it only when the content changes.
 
+## Before going live
+
+- Copy `assets/og/resumedone/ai-resume-proofreader.jpg` to `https://resumedone.co/og/ai-resume-proofreader.jpg`. The share tags point there and it returned a 404 on 25 Dec 2026.
+- The preview server sends `noindex` (`vercel.json`). The live page must not.
+- The favicon comes from the site itself, the page does not set one.
+- All links of the page were checked on 25 Dec 2026 and answer with 200.
+
 ## Confirm before launch
 
 | Point | Used on the page | Why |
@@ -144,4 +152,4 @@ On purpose different from the system:
 
 **Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
 
-Other brands, translations, a keyboard and screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.
+Other brands, translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.

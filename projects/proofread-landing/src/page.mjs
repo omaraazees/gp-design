@@ -168,7 +168,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
       <dl>${c.answer.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
     </section>
 
-    <section class="pr-sec pr-vs" aria-labelledby="pr-compare">
+    <section class="pr-sec pr-vs">
       <div class="pr-head"><h2 id="pr-compare">${esc(c.compare.h2)}</h2><p class="pr-text">${esc(c.compare.intro)}</p></div>
       <div class="pr-scroll" tabindex="0" role="region" aria-labelledby="pr-compare"><table>
         <thead><tr><td></td>${c.compare.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead>
