@@ -11,6 +11,7 @@ const fill = (s, v) => s.replace(/\{(\w+)\}/g, (all, k) => v[k] ?? all);
 const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
 const I = {
   upload: "M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-42.34-77.66a8,8,0,0,1-11.32,11.32L136,139.31V184a8,8,0,0,1-16,0V139.31l-10.34,10.35a8,8,0,0,1-11.32-11.32l24-24a8,8,0,0,1,11.32,0Z",
+  create: "M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-40-64a8,8,0,0,1-8,8H136v16a8,8,0,0,1-16,0V160H104a8,8,0,0,1,0-16h16V128a8,8,0,0,1,16,0v16h16A8,8,0,0,1,160,152Z",
   check: "M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z",
   undo: "M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z",
   caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
@@ -90,7 +91,7 @@ const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
 
 export function render(id, brand) {
   const c = JSON.parse(fs.readFileSync(new URL(`${brand.slug}.json`, import.meta.url), "utf8")), t = c.ui, SITE = brand.site, url = SITE + ROUTE;
-  const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${esc(c.ctaCreate)}</a></div>`;
+  const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${icon(I.create, 22)}${esc(c.ctaCreate)}</a></div>`;
   const image = `${SITE}/og/ai-resume-proofreader.jpg`;
   const steps = shots(c);
 

@@ -83,9 +83,10 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
 .pr-btn:active, .apply:active, .apply.is-pressed, .quiet:active { scale: 0.97; }
 .pr-start { min-height: 44px; padding: 0 20px; border-radius: 8px; background: var(--bg-primary); box-shadow: var(--shadow-md); color: var(--wordmark); font-weight: 600; font-size: 16px; }
 .pr-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
-.pr-cta, .pr-cta-2 { min-height: 56px; border-radius: 12px; font-size: 18px; font-weight: 700; }
-.pr-cta { padding: 0 28px 0 22px; background: var(--button-primary-bg); color: var(--button-primary-fg); }
-.pr-cta-2 { padding: 0 24px; color: var(--wordmark); box-shadow: inset 0 0 0 1.5px rgb(29 44 67 / 0.2); }
+/* The CtaButtons pair of the design system, in the brand slots: upload in the second color, create in the main one (coral on Resumedone). */
+.pr-cta, .pr-cta-2 { min-height: var(--landing-cta-height); padding-block: 0; padding-inline: 22px 28px; border-radius: var(--cta-radius); font-size: 18px; font-weight: 600; }
+.pr-cta { background: var(--cta-2-bg); color: var(--cta-2-text); box-shadow: inset 0 0 0 2px var(--cta-2-ring); }
+.pr-cta-2 { background: var(--cta-bg); color: var(--cta-text); }
 .pr-lead { font-size: 20px; line-height: 1.5; color: var(--link-muted); text-wrap: pretty; }
 .pr-text { font-size: 18px; line-height: 1.56; color: var(--link-muted); }
 .pr-eyebrow { font-size: 14px; line-height: 20px; font-weight: 700; color: var(--link-hover); }
@@ -96,8 +97,9 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
 .apply { min-width: 104px; background: var(--button-primary-bg); color: var(--button-primary-fg); }
 .quiet { padding: 0 12px; background: none; color: var(--link-muted); }
 @media (hover: hover) and (pointer: fine) {
-  .pr-cta:hover, .apply:hover { background: var(--button-primary-bg_hover); }
-  .pr-cta-2:hover { background: rgb(29 44 67 / 0.05); }
+  .pr-cta:hover { background: var(--cta-2-bg-hover); }
+  .apply:hover { background: var(--button-primary-bg_hover); }
+  .pr-cta-2:hover { background: color-mix(in oklch, var(--cta-bg) 92%, black); }
   .quiet:hover { color: var(--wordmark); }
 }
 
@@ -281,7 +283,7 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
   .ed-app { --from: 40px; animation-duration: 800ms; animation-delay: 140ms; }
   @keyframes rise { from { opacity: 0; translate: 0 var(--from, 14px); } }
 
-  .pr-cta svg { transition: translate 200ms var(--ease-out); }
+  .pr-ctas svg { transition: translate 200ms var(--ease-out); }
   .ed-list li { transition: background-color 200ms ease-out, box-shadow 200ms ease-out; }
 
   /* Examples: the mark is drawn over the mistake, the note opens, the old text is struck, the new one appears. */
@@ -332,7 +334,7 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
   }
 }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  .pr-cta:hover svg { translate: 0 -2px; }
+  .pr-ctas .pr-btn:hover svg { translate: 0 -2px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ed-pan, .ed-bar i, summary svg { transition: none; }

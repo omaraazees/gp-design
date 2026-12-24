@@ -85,7 +85,7 @@ Every section has one, and each shows something about the feature. Titles and pa
 
 ## Buttons
 
-Upload is the only filled button in the hero, because the page is for people who already have a resume. Create new resume is outlined. `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`.
+The pair is **CtaButtons** from the design system, through the brand slots: upload in blue, create in coral, both with an icon. Upload comes first, because the page is for people who already have a resume. The design system puts create first. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site. `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`.
 
 ## SEO and GEO
 
