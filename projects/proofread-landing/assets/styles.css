@@ -321,9 +321,11 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-ctas svg { transition: translate 200ms var(--ease-out); }
   .ed-list li { transition: background-color 200ms ease-out, box-shadow 200ms ease-out; }
 
-  /* Examples: the mark is drawn over the mistake, the note opens, the old text is struck, the new one appears. */
+  /* Examples: the mark is drawn over the mistake, the note opens, the old text is struck, the new one appears. Then the resume itself is corrected. */
   .crop .mk { background: linear-gradient(var(--banner-error-border), var(--banner-error-border)) 0 0 / 100% 100% no-repeat; transition: background-size 450ms cubic-bezier(0.645, 0.045, 0.355, 1) 150ms; }
   [dir="rtl"] .crop .mk { background-position: 100% 0; }
+  .crop .mk.is-fixed { background-image: linear-gradient(var(--banner-success-border), var(--banner-success-border)); animation: fixed 450ms cubic-bezier(0.645, 0.045, 0.355, 1); }
+  @keyframes fixed { from { background-size: 0 100%; } }
   .ed-note { transform-origin: 30% 0; transition: opacity 250ms ease-out 550ms, translate 400ms var(--ease-out) 550ms, scale 400ms var(--ease-out) 550ms; }
   .ed-note del { transition: text-decoration-color 200ms ease-out 900ms; }
   .ed-note ins { transition: opacity 250ms ease-out 1100ms; }

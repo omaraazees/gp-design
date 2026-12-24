@@ -74,7 +74,7 @@ Every section has one, and each shows something about the feature. Titles and pa
 | Section | What moves |
 | --- | --- |
 | Hero | Lead, buttons and demo rise once. The H1 does not wait, it counts for the loading speed |
-| What it catches | The mistake is marked, the note opens, the old text is struck, the new text appears |
+| What it catches | The mistake is marked, the note opens, the old text is struck, the new text appears, then the word in the resume is corrected. Starts when 60% of the picture is in view |
 | Steps | The four pictures arrive in reading order |
 | Facts, own checks, questions | The items arrive one by one, 45 ms apart |
 | Table | The checks in our column appear row by row |
