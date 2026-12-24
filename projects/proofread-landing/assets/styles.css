@@ -227,6 +227,9 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
 .ed-note .ed-diff { margin: 10px 0 0; }
 
 @media (max-width: 1099.98px) {
+  /* Both buttons are as wide as the longer one. */
+  .pr-ctas { width: max-content; max-width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pr-band .pr-ctas { grid-template-columns: minmax(0, 1fr); }
   .ed-hero h1 { font-size: 52px; }
   .ed-app { grid-template-columns: 360px minmax(0, 1fr); }
   .ed-pan .bp { zoom: 0.7; }
@@ -242,7 +245,7 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
   .pr-header { padding-block: 14px; }
   .pr-lead { font-size: 17px; }
   .pr-text { font-size: 16px; }
-  .pr-ctas, .pr-ctas .pr-btn { width: 100%; }
+  .pr-ctas { width: 100%; grid-template-columns: minmax(0, 1fr); }
   .pr-head { margin-bottom: 32px; }
   .ed-hero { padding: 32px var(--gutter) 64px; }
   .ed-hero h1 { font-size: 42px; }
