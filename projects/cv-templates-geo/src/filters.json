@@ -1,770 +1,940 @@
 {
-  "ats": {
-    "label": "ATS",
-    "icon": "filterAts",
-    "grid": [
-      "ATS CV templates",
-      "ATS CV templates",
-      "ATS resume templates"
+ "ats": {
+  "label": "ATS",
+  "icon": "filterAts",
+  "grid": [
+   "ATS CV templates",
+   "ATS CV templates",
+   "ATS resume templates",
+   "ATS resume templates"
+  ],
+  "uk": {
+   "card": [
+    "Applying through a job portal?",
+    "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings that applicant tracking systems look for."
+   ],
+   "title": "ATS CV Templates UK: 5 Layouts in PDF and Word",
+   "description": "5 CV templates built for applicant tracking systems, with standard headings and a clear reading order. Four of them have one column.",
+   "h1a": "ATS CV Templates",
+   "h1b": "for UK Jobs",
+   "lead": "Many UK employers collect applications in an applicant tracking system (ATS). These five layouts keep every detail as text, and use standard headings.",
+   "hint": "Tokyo has no photo slot. In the other four, skip the photo for a UK job.",
+   "guideH": "How to make a CV an ATS can read",
+   "guide": [
+    [
+     "Use the headings it expects",
+     "Work experience, education and skills. An ATS sorts your CV by its headings, so a creative title can send a section to the wrong place.",
+     "read"
     ],
-    "uk": {
-      "card": [
-        "Applying through a job portal?",
-        "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings that applicant tracking systems can read."
-      ],
-      "title": "ATS CV Templates UK: 5 Layouts in PDF and Word",
-      "description": "5 CV templates built for applicant tracking systems, with standard headings and a clear reading order. You can leave the photo off in all five.",
-      "h1a": "ATS CV Templates",
-      "h1b": "for UK Jobs",
-      "lead": "Many UK employers collect applications in an applicant tracking system (ATS). These five layouts keep every detail as text, so the software can read your CV.",
-      "hint": "Tokyo is shown without a photo, but you can leave it off in all five.",
-      "guideH": "How to make a CV an ATS can read",
-      "guide": [
-        [
-          "Use the headings it expects",
-          "Work experience, education and skills. An ATS sorts your CV by its headings, so a creative title can send a section to the wrong place.",
-          "read"
-        ],
-        [
-          "Repeat the words in the job ad",
-          "If the ad says stakeholder management and you have done it, write stakeholder management. Leave out skills you do not have.",
-          "chat"
-        ],
-        [
-          "Send the file they ask for",
-          "If the portal names a format, use that one. Tokyo and Budapest download as Word and PDF. Oslo, Gibraltar and Napoli are PDF only.",
-          "file"
-        ]
-      ],
-      "faq": [
-        [
-          "What is an ATS CV?",
-          "A CV that an applicant tracking system can read. It has standard headings, a clear reading order and all key details as text instead of images."
-        ],
-        [
-          "Which ATS template is best for UK jobs?",
-          "Tokyo. It has one column, works without a photo and downloads as both PDF and Word."
-        ],
-        [
-          "Can a two-column CV pass an ATS?",
-          "It can, if the reading order is clear. Budapest has two columns and is built for applicant tracking systems. If you are unsure, pick one of the four layouts with a single column."
-        ],
-        [
-          "Will an ATS template get me an interview?",
-          "No template can promise that. It makes sure the software can read your CV. What you write in it still decides the rest."
-        ]
-      ]
-    },
-    "ae": {
-      "card": [
-        "Applying on a job portal?",
-        "Tokyo, Budapest, Oslo, Gibraltar and Napoli are built for applicant tracking systems and have room for a photo."
-      ],
-      "title": "ATS CV Templates for UAE Jobs: 5 with Room for a Photo",
-      "description": "5 CV templates built for applicant tracking systems, all with room for a photo. Add your nationality and visa status as text and download a PDF.",
-      "h1a": "ATS CV Templates",
-      "h1b": "for UAE Jobs",
-      "lead": "Apply through a UAE job portal without giving up the photo. These layouts keep every detail as text, and all five have room for one.",
-      "hint": "Tokyo is shown without a photo, but it has room for one too.",
-      "guideH": "How to make a UAE CV an ATS can read",
-      "guide": [
-        [
-          "Write your visa status as text",
-          "Put your nationality, visa status and notice period on their own lines under your contact details. Do not place them inside an image.",
-          "stamp"
-        ],
-        [
-          "Keep the photo separate",
-          "The photo sits beside your name and holds no information. Your name, number and email stay as text next to it.",
-          "id"
-        ],
-        [
-          "Repeat the words in the job ad",
-          "Use the job title and skills from the ad when they are true for you. Recruiters search the system with those words.",
-          "chat"
-        ]
-      ],
-      "faq": [
-        [
-          "Can an ATS read a CV with a photo?",
-          "Yes, as long as your details are text. The software skips the picture and reads the words around it."
-        ],
-        [
-          "Which ATS template is best for the UAE?",
-          "Tokyo, Oslo, Gibraltar and Napoli have one column and room for a photo. If you also need a Word file, pick Tokyo or Budapest."
-        ],
-        [
-          "Where do I put my visa status on an ATS CV?",
-          "On one line under your contact details, written out in words. Add your notice period on the next line."
-        ],
-        [
-          "What if the job ad asks for no photo?",
-          "Leave it off. All five layouts close the gap, so no empty frame is left."
-        ]
-      ]
-    },
-    "us": {
-      "card": [
-        "Applying through a job portal?",
-        "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings that applicant tracking systems can read."
-      ],
-      "title": "ATS Resume Templates: 5 Layouts in PDF and Word",
-      "description": "5 resume templates built for applicant tracking systems, with standard headings and a clear reading order. Start with Tokyo for a one-column resume.",
-      "h1a": "ATS Resume Templates",
-      "h1b": "for US Jobs",
-      "lead": "Many US employers collect applications in an applicant tracking system (ATS). These five layouts keep every detail as text, so the software can read your resume.",
-      "hint": "Tokyo is shown without a photo, but you can leave it off in all five.",
-      "guideH": "How to make a resume an ATS can read",
-      "guide": [
-        [
-          "Use the headings it expects",
-          "Experience, education and skills. An ATS sorts your resume by its headings, so a creative title can send a section to the wrong place.",
-          "read"
-        ],
-        [
-          "Match the job posting",
-          "Write the job title and skills the way the posting does, as long as they are true for you. Recruiters search the system with those words.",
-          "chat"
-        ],
-        [
-          "Send the file they ask for",
-          "If the posting names a format, use that one. Tokyo and Budapest download as Word and PDF. Oslo, Gibraltar and Napoli are PDF only.",
-          "file"
-        ]
-      ],
-      "faq": [
-        [
-          "What is an ATS-friendly resume?",
-          "A resume that an applicant tracking system can read. It has standard headings, a clear reading order and all key details as text instead of images."
-        ],
-        [
-          "Which ATS resume template should I use?",
-          "Tokyo. It has one column, works without a photo and downloads as both PDF and Word."
-        ],
-        [
-          "Can a two-column resume pass an ATS?",
-          "It can, if the reading order is clear. Budapest has two columns and is built for applicant tracking systems. If you are unsure, pick one of the four layouts with a single column."
-        ],
-        [
-          "Which keywords should I use on my resume?",
-          "The ones in the job posting that describe work you have done. Put them in your experience lines and in your skills section."
-        ]
-      ]
-    }
+    [
+     "Repeat the words in the job ad",
+     "If the ad says stakeholder management and you have done it, write stakeholder management. Leave out skills you do not have.",
+     "chat"
+    ],
+    [
+     "Send the file they ask for",
+     "If the portal names a format, use that one. Tokyo and Budapest download as Word and PDF. Oslo, Gibraltar and Napoli are PDF only.",
+     "file"
+    ]
+   ],
+   "faq": [
+    [
+     "What is an ATS CV?",
+     "A CV that an applicant tracking system can read. It has standard headings, a clear reading order and all key details as text instead of images."
+    ],
+    [
+     "Which ATS template is best for UK jobs?",
+     "Tokyo. It has one column and no photo slot, and downloads as both PDF and Word."
+    ],
+    [
+     "Can a two-column CV pass an ATS?",
+     "It depends on the software. Budapest has two columns and standard headings. If you are unsure, pick one of the four layouts with a single column."
+    ],
+    [
+     "Will an ATS template get me an interview?",
+     "No template can promise that. It keeps your details as text under standard headings. What you write in it still decides the rest."
+    ]
+   ],
+   "tip": "Large employers often ask you to fill in a form as well. Check that dates and job titles match your CV.",
+   "chooseH": "Which ATS template should you choose?",
+   "answer": "Start with Tokyo. It has one column and no photo, and it downloads as PDF and Word."
   },
-  "simple": {
-    "label": "Simple",
-    "icon": "filterSimple",
-    "brands": [
-      "resumedone"
+  "ae": {
+   "card": [
+    "Applying on a job portal?",
+    "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings. All except Tokyo have a photo slot."
+   ],
+   "title": "ATS CV Templates for UAE Jobs: 5 Layouts",
+   "description": "5 CV templates for UAE job portals, four with a photo slot. Add your visa status as text and download a PDF.",
+   "h1a": "ATS CV Templates",
+   "h1b": "for UAE Jobs",
+   "lead": "Apply through a UAE job portal without giving up the photo. These layouts keep every detail as text, and four of the five have a photo slot.",
+   "hint": "Tokyo has no photo slot. In the other four the photo is your choice.",
+   "guideH": "How to make a UAE CV an ATS can read",
+   "guide": [
+    [
+     "Write your visa status as text",
+     "Put your visa status and the date you can start on their own lines under your contact details. Do not place them inside an image.",
+     "stamp"
     ],
-    "grid": [
-      "simple CV templates",
-      "simple CV templates",
-      "simple resume templates"
+    [
+     "Keep the photo separate",
+     "The photo sits beside your name and holds no information. Your name, number and email stay as text next to it.",
+     "id"
     ],
-    "uk": {
-      "card": [
-        "Finance, law or the public sector?",
-        "Eight plain layouts on a white page, with little or no colour."
-      ],
-      "title": "Simple CV Templates UK: 8 Plain Layouts",
-      "description": "8 simple CV templates for UK jobs, on a white page with clear headings and little or no colour. Download as a PDF, or as Word from four of them.",
-      "h1a": "Simple CV Templates",
-      "h1b": "for UK Jobs",
-      "lead": "Eight plain layouts for a UK CV. The page stays white and the headings stay clear, so the reader sees your experience first.",
-      "hint": "Some previews show a photo. You can leave it off in all eight.",
-      "guideH": "How to keep a UK CV simple",
-      "guide": [
-        [
-          "Stop at two pages",
-          "Cut the oldest jobs down to one line each. A recruiter for a senior role does not need your first summer job.",
-          "pages"
-        ],
-        [
-          "Write two or three lines per job",
-          "Say what you did and what changed because of it. Save the full story for the interview.",
-          "write"
-        ],
-        [
-          "Leave out what nobody asked for",
-          "Date of birth, marital status and nationality do not belong on a UK CV. Neither does a photo, for most jobs.",
-          "erase"
-        ]
-      ],
-      "faq": [
-        [
-          "What is a simple CV template?",
-          "A plain layout with clear headings and little decoration. The eight here have a white or light grey page and little or no colour."
-        ],
-        [
-          "Which simple template should I start with?",
-          "Tokyo, if you want one column and no photo. Prague suits finance, law and the public sector because it puts the text first."
-        ],
-        [
-          "Is a simple CV too plain for a creative job?",
-          "Usually not. Keep the CV easy to read and show your style in a portfolio link."
-        ],
-        [
-          "Which simple templates download as Word?",
-          "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
-        ]
-      ]
-    },
-    "ae": {
-      "card": [
-        "Want a plain layout?",
-        "Eight templates on a white page with little or no colour. Seven have room for a photo."
-      ],
-      "title": "Simple CV Templates for UAE Jobs: 8 Plain Layouts",
-      "description": "8 simple CV templates for jobs in Dubai and Abu Dhabi, 7 of them with room for a photo. Add your visa status and download a PDF or Word file.",
-      "h1a": "Simple CV Templates",
-      "h1b": "for UAE Jobs",
-      "lead": "Eight plain layouts for a UAE CV. The page stays white and the headings stay clear, and seven of them have room for your photo.",
-      "hint": "Tokyo and Chicago are shown without a photo, but have room for one. Prague does not.",
-      "guideH": "How to keep a UAE CV simple",
-      "guide": [
-        [
-          "Put the practical facts first",
-          "City, nationality, visa status and notice period go right under your name. An employer needs them to know when you can start.",
-          "id"
-        ],
-        [
-          "Stay within two pages",
-          "One page is enough for up to five years of experience. Use the second page only for jobs that matter to this one.",
-          "pages"
-        ],
-        [
-          "Leave out ID numbers",
-          "Your Emirates ID and passport numbers do not belong on a CV. An employer can ask for them after an offer.",
-          "erase"
-        ]
-      ],
-      "faq": [
-        [
-          "Which simple templates have room for a photo?",
-          "All of them except Prague. Tokyo, Gibraltar and Napoli are also built for applicant tracking systems."
-        ],
-        [
-          "Is a simple CV good for jobs in Dubai?",
-          "Yes. A plain layout puts your experience, visa status and notice period where a recruiter can find them."
-        ],
-        [
-          "Which simple templates download as Word?",
-          "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
-        ],
-        [
-          "What should I leave off a simple UAE CV?",
-          "Your Emirates ID number, your passport number and jobs that have nothing to do with the role."
-        ]
-      ]
-    },
-    "us": {
-      "card": [
-        "Want a plain resume?",
-        "Eight layouts on a white page, with little or no color."
-      ],
-      "title": "Simple Resume Templates: 8 Plain Layouts",
-      "description": "8 simple resume templates for US jobs, on a white page with clear headings and little or no color. Download as a PDF, or as Word from four of them.",
-      "h1a": "Simple Resume Templates",
-      "h1b": "for US Jobs",
-      "lead": "Eight plain layouts for a one-page US resume. The page stays white and the headings stay clear, so the reader sees your experience first.",
-      "hint": "Some previews show a photo. You can leave it off in all eight.",
-      "guideH": "How to keep a resume to one page",
-      "guide": [
-        [
-          "Cut jobs older than ten years",
-          "Keep one only if it proves something this posting asks for. Your last two or three jobs need the most space.",
-          "trim"
-        ],
-        [
-          "One result per bullet",
-          "Start with a verb and add a number where you have one. Prepared 200 print files a year says more than responsible for print files.",
-          "result"
-        ],
-        [
-          "Skip the references line",
-          "Employers ask for references when they need them. Use the space for your experience.",
-          "erase"
-        ]
-      ],
-      "faq": [
-        [
-          "What is a simple resume template?",
-          "A plain layout with clear headings and little decoration. The eight here have a white or light gray page and little or no color."
-        ],
-        [
-          "Which simple resume template should I start with?",
-          "Tokyo, if you want one column. Chicago, if you want two columns without a photo."
-        ],
-        [
-          "Is a simple resume too plain for a creative job?",
-          "Usually not. Keep the resume easy to read and show your style in a portfolio link."
-        ],
-        [
-          "Which simple templates download as Word?",
-          "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
-        ]
-      ]
-    }
+    [
+     "Repeat the words in the job ad",
+     "Use the job title and skills from the ad when they are true for you. Recruiters search the system with those words.",
+     "chat"
+    ]
+   ],
+   "faq": [
+    [
+     "Can an ATS read a CV with a photo?",
+     "Yes, as long as your details are text. The software skips the picture and reads the words around it."
+    ],
+    [
+     "Which ATS template is best for the UAE?",
+     "Tokyo if you do not need a photo. Oslo, Gibraltar and Napoli have one column and a photo slot. If you need a Word file, pick Tokyo or Budapest."
+    ],
+    [
+     "Where do I put my visa status on an ATS CV?",
+     "On one line under your contact details, written out in words. Add the date you can start on the next line."
+    ],
+    [
+     "What if the job ad asks for no photo?",
+     "Leave it off, or start with Tokyo, which has no photo slot."
+    ]
+   ],
+   "tip": "Write your visa status as text in the body of the CV, not inside an image or icon.",
+   "chooseH": "Which ATS template should you choose?",
+   "answer": "Start with Tokyo if you apply online. Pick Gibraltar if you also want a photo."
   },
-  "modern": {
-    "label": "Modern",
-    "icon": "filterModern",
-    "grid": [
-      "modern CV templates",
-      "modern CV templates",
-      "modern resume templates"
+  "us": {
+   "card": [
+    "Applying through a job portal?",
+    "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings that applicant tracking systems look for."
+   ],
+   "title": "ATS Resume Templates (PDF & Word)",
+   "description": "Five ATS-friendly resume templates with standard headings and a clear reading order, for online job portals and application forms.",
+   "h1a": "ATS",
+   "h1b": "resume templates",
+   "lead": "Layouts that applicant tracking systems can read from top to bottom. Standard headings, clear sections, and nothing hidden in graphics.",
+   "hint": "Tokyo is our dedicated ATS template and the only one of the five without a photo slot.",
+   "guideH": "How to make a resume an ATS can read",
+   "guide": [
+    [
+     "Use the headings it expects",
+     "Experience, education and skills. An ATS sorts your resume by its headings, so a creative title can send a section to the wrong place.",
+     "read"
     ],
-    "uk": {
-      "card": [
-        "Want some colour on the page?",
-        "Ten layouts with a bold header or side column, such as Budapest, Vienna and Oslo."
-      ],
-      "title": "Modern CV Templates UK: 10 Designs with Colour",
-      "description": "10 modern CV templates for UK jobs, with a bold header or side column. Change the colour, leave the photo off and download your CV as a PDF.",
-      "h1a": "Modern CV Templates",
-      "h1b": "for UK Jobs",
-      "lead": "Ten layouts with a bold header or side column. The colour frames your name and contact details, and your experience stays on white.",
-      "hint": "The previews show a photo. You can leave it off in all ten, and the layout closes the gap.",
-      "guideH": "How to use colour on a UK CV",
-      "guide": [
-        [
-          "Stay with one colour",
-          "Pick it once in the builder and it carries through the whole page. A second colour gives the reader nothing new.",
-          "drop"
-        ],
-        [
-          "Print one page before you apply",
-          "Some interviewers print your CV in black and white. Check that light text on a dark column is still easy to read.",
-          "print"
-        ],
-        [
-          "Take the photo out",
-          "Most UK employers do not expect one. When you remove it, your name or contact details move into the space.",
-          "nophoto"
-        ]
-      ],
-      "faq": [
-        [
-          "What is a modern CV template?",
-          "A layout that uses a block of colour to separate your name and contact details from your experience. The ten here do that with a header or a side column."
-        ],
-        [
-          "Can I change the colour?",
-          "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colours. San Francisco comes in one."
-        ],
-        [
-          "Which modern template works with an ATS?",
-          "Budapest and Oslo are built for applicant tracking systems. Budapest has two columns, Oslo has one."
-        ],
-        [
-          "Which modern templates download as Word?",
-          "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
-        ]
-      ]
-    },
-    "ae": {
-      "card": [
-        "Want some colour on the page?",
-        "Ten layouts with a bold header or side column, all with room for your photo."
-      ],
-      "title": "Modern CV Templates for UAE Jobs: 10 Designs",
-      "description": "10 modern CV templates for jobs in Dubai and Abu Dhabi, all with room for a photo. Change the colour, add your visa status and download a PDF.",
-      "h1a": "Modern CV Templates",
-      "h1b": "for UAE Jobs",
-      "lead": "Ten layouts with a bold header or side column. All of them have room for your photo, and your visa status fits beside your contact details.",
-      "hint": "Budapest and Oslo are also built for applicant tracking systems.",
-      "guideH": "How to use colour on a UAE CV",
-      "guide": [
-        [
-          "Match the photo to the page",
-          "A plain, light background works with every colour here. A busy background competes with your name.",
-          "photo"
-        ],
-        [
-          "Keep the visa line easy to find",
-          "Put your nationality, visa status and notice period with your contact details, in the coloured header or side column.",
-          "stamp"
-        ],
-        [
-          "Stay with one colour",
-          "Pick it once in the builder and it carries through the whole page. A second colour gives the reader nothing new.",
-          "drop"
-        ]
-      ],
-      "faq": [
-        [
-          "Do modern templates have room for a photo?",
-          "Yes, all ten. If the job ad asks for a CV without one, leave it off and the layout closes the gap."
-        ],
-        [
-          "Can I change the colour?",
-          "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colours. San Francisco comes in one."
-        ],
-        [
-          "Which modern template works with a job portal?",
-          "Budapest and Oslo are built for applicant tracking systems. Budapest has two columns, Oslo has one."
-        ],
-        [
-          "Which modern templates download as Word?",
-          "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
-        ]
-      ]
-    },
-    "us": {
-      "card": [
-        "Want some color on the page?",
-        "Ten layouts with a bold header or side column, such as Budapest, Vienna and Oslo."
-      ],
-      "title": "Modern Resume Templates: 10 Designs with Color",
-      "description": "10 modern resume templates for US jobs, with a bold header or side column. Change the color, leave the photo off and download your resume as a PDF.",
-      "h1a": "Modern Resume Templates",
-      "h1b": "for US Jobs",
-      "lead": "Ten layouts with a bold header or side column. The color frames your name and contact details, and your experience stays on white.",
-      "hint": "The previews show a photo. You can leave it off in all ten, and the layout closes the gap.",
-      "guideH": "How to use color on a resume",
-      "guide": [
-        [
-          "Stay with one color",
-          "Pick it once in the builder and it carries through the whole page. A second color gives the reader nothing new.",
-          "drop"
-        ],
-        [
-          "Print one page before you apply",
-          "Some interviewers print your resume in black and white. Check that light text on a dark column is still easy to read.",
-          "print"
-        ],
-        [
-          "Take the photo out",
-          "US recruiters do not expect one. When you remove it, your name or contact details move into the space.",
-          "nophoto"
-        ]
-      ],
-      "faq": [
-        [
-          "What is a modern resume template?",
-          "A layout that uses a block of color to separate your name and contact details from your experience. The ten here do that with a header or a side column."
-        ],
-        [
-          "Can I change the color?",
-          "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colors. San Francisco comes in one."
-        ],
-        [
-          "Which modern template works with an ATS?",
-          "Budapest and Oslo are built for applicant tracking systems. Budapest has two columns, Oslo has one."
-        ],
-        [
-          "Which modern templates download as Word?",
-          "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
-        ]
-      ]
-    }
+    [
+     "Match the job posting",
+     "Write the job title and skills the way the posting does, as long as they are true for you. Recruiters search the system with those words.",
+     "chat"
+    ],
+    [
+     "Send the file they ask for",
+     "If the posting names a format, use that one. Tokyo and Budapest download as Word and PDF. Oslo, Gibraltar and Napoli are PDF only.",
+     "file"
+    ]
+   ],
+   "faq": [
+    [
+     "What is an ATS-friendly resume?",
+     "A resume that an applicant tracking system can read. It has standard headings, a clear reading order and all key details as text instead of images."
+    ],
+    [
+     "Which ATS resume template should I use?",
+     "Tokyo. It has one column and no photo slot, and downloads as both PDF and Word."
+    ],
+    [
+     "Can a two-column resume pass an ATS?",
+     "It depends on the software. Budapest has two columns and standard headings. If you are unsure, pick one of the four layouts with a single column."
+    ],
+    [
+     "Which keywords should I use on my resume?",
+     "The ones in the job posting that describe work you have done. Put them in your experience lines and in your skills section."
+    ]
+   ],
+   "tip": "Use the exact job title from the ad if it matches your real role.",
+   "chooseH": "Which ATS template should you choose?",
+   "answer": "Start with Tokyo. It has one column and no photo, and it downloads as PDF and Word."
   },
-  "creative": {
-    "label": "Creative",
-    "icon": "filterCreative",
-    "grid": [
-      "creative CV templates",
-      "creative CV templates",
-      "creative resume templates"
+  "geos": [
+   "uk",
+   "ae",
+   "us",
+   "au"
+  ],
+  "rows": [
+   [
+    "Tokyo",
+    "You want the plainest option, or need Word"
+   ],
+   [
+    "Gibraltar",
+    "You want your name first and a quiet page"
+   ],
+   [
+    "Napoli",
+    "You want a classic, centered look"
+   ],
+   [
+    "Oslo",
+    "You want one column with a strong header"
+   ]
+  ],
+  "au": {
+   "tip": "Government jobs often ask for a separate answer to the selection criteria. Use the same job titles and dates in both documents.",
+   "chooseH": "Which ATS template should you choose?",
+   "answer": "Start with Tokyo. It has one column and no photo, and it downloads as PDF and Word.",
+   "card": [
+    "Applying through a job board?",
+    "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings that applicant tracking systems look for."
+   ],
+   "title": "ATS Resume Templates Australia: 5 Layouts",
+   "description": "5 resume templates for Australian job boards and online forms, with standard headings and details kept as text. Start with Tokyo for one column.",
+   "h1a": "ATS Resume Templates",
+   "h1b": "for Australia",
+   "lead": "Many Australian employers collect applications in an applicant tracking system (ATS). These five layouts use standard headings and keep your details as text.",
+   "hint": "Tokyo has one column and no photo slot. Budapest is the only one of the five with two columns.",
+   "guideH": "How to make a resume an ATS can read",
+   "guide": [
+    [
+     "Use plain headings",
+     "Career summary, work experience, education, skills and referees. A creative title can send a section to the wrong place.",
+     "read"
     ],
-    "uk": {
-      "card": [
-        "Is the work itself visual?",
-        "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
-      ],
-      "title": "Creative CV Templates UK: 6 Unusual Layouts",
-      "description": "6 creative CV templates for UK jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
-      "h1a": "Creative CV Templates",
-      "h1b": "for UK Jobs",
-      "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft colour, and Vladivostok gives your photo a tall dark column.",
-      "hint": "Kiev, Perth, Vladivostok, Shanghai and Brunei show a photo here. You can leave it off.",
-      "guideH": "When to send a creative CV",
-      "guide": [
-        [
-          "Send it to a person",
-          "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
-          "send"
-        ],
-        [
-          "Put your portfolio link at the top",
-          "For visual work the link matters more than the layout. Place it next to your email address.",
-          "link"
-        ],
-        [
-          "Let the work do the talking",
-          "The template already has a strong shape. Skip extra icons, borders and a second colour.",
-          "image"
-        ]
-      ],
-      "faq": [
-        [
-          "Which jobs suit a creative CV?",
-          "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
-        ],
-        [
-          "Can an ATS read a creative CV template?",
-          "These six are not part of our ATS set. If the ad sends you to an online portal, use Tokyo or Budapest instead."
-        ],
-        [
-          "Do creative templates download as Word?",
-          "Yes, all six download as an editable Word file and as a PDF."
-        ],
-        [
-          "Can I change the colours?",
-          "Kiev, Brunei, Shanghai and Vladivostok have at least five colours each. Sydney and Perth come in one."
-        ]
-      ]
-    },
-    "ae": {
-      "card": [
-        "Is the work itself visual?",
-        "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
-      ],
-      "title": "Creative CV Templates for UAE Jobs: 6 Layouts",
-      "description": "6 creative CV templates for UAE jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
-      "h1a": "Creative CV Templates",
-      "h1b": "for UAE Jobs",
-      "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft colour, and Vladivostok gives your photo a tall dark column.",
-      "hint": "Every template except Sydney has room for a photo.",
-      "guideH": "When to send a creative CV",
-      "guide": [
-        [
-          "Send it to a person",
-          "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
-          "send"
-        ],
-        [
-          "Put your portfolio link at the top",
-          "For visual work the link matters more than the layout. Place it next to your email address.",
-          "link"
-        ],
-        [
-          "Let the work do the talking",
-          "The template already has a strong shape. Skip extra icons, borders and a second colour.",
-          "image"
-        ]
-      ],
-      "faq": [
-        [
-          "Which jobs suit a creative CV?",
-          "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
-        ],
-        [
-          "Can an ATS read a creative CV template?",
-          "These six are not part of our ATS set. If the ad sends you to an online portal, use Tokyo or Budapest instead."
-        ],
-        [
-          "Do creative templates download as Word?",
-          "Yes, all six download as an editable Word file and as a PDF."
-        ],
-        [
-          "Can I change the colours?",
-          "Kiev, Brunei, Shanghai and Vladivostok have at least five colours each. Sydney and Perth come in one."
-        ]
-      ]
-    },
-    "us": {
-      "card": [
-        "Is the work itself visual?",
-        "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
-      ],
-      "title": "Creative Resume Templates: 6 Unusual Layouts",
-      "description": "6 creative resume templates for US jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
-      "h1a": "Creative Resume Templates",
-      "h1b": "for US Jobs",
-      "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft color, and Vladivostok sets your name in a tall dark column.",
-      "hint": "Kiev, Perth, Vladivostok, Shanghai and Brunei show a photo here. You can leave it off.",
-      "guideH": "When to send a creative resume",
-      "guide": [
-        [
-          "Send it to a person",
-          "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
-          "send"
-        ],
-        [
-          "Put your portfolio link at the top",
-          "For visual work the link matters more than the layout. Place it next to your email address.",
-          "link"
-        ],
-        [
-          "Let the work do the talking",
-          "The template already has a strong shape. Skip extra icons, borders and a second color.",
-          "image"
-        ]
-      ],
-      "faq": [
-        [
-          "Which jobs suit a creative resume?",
-          "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
-        ],
-        [
-          "Can an ATS read a creative resume template?",
-          "These six are not part of our ATS set. If the posting sends you to an online portal, use Tokyo or Budapest instead."
-        ],
-        [
-          "Do creative templates download as Word?",
-          "Yes, all six download as an editable Word file and as a PDF."
-        ],
-        [
-          "Can I change the colors?",
-          "Kiev, Brunei, Shanghai and Vladivostok have at least five colors each. Sydney and Perth come in one."
-        ]
-      ]
-    }
-  },
-  "word": {
-    "label": "Word",
-    "icon": "filterWord",
-    "grid": [
-      "Word CV templates",
-      "Word CV templates",
-      "Word resume templates"
+    [
+     "Repeat the words in the ad",
+     "If the ad asks for a white card or a blue card and you have one, write the same name on your resume.",
+     "tag"
     ],
-    "uk": {
-      "card": [
-        "Asked for a Word file?",
-        "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
-      ],
-      "title": "Word CV Templates UK: 16 Editable DOCX Designs",
-      "description": "16 CV templates that download as an editable Word file and as a PDF. You can leave the photo off in every one, which suits UK jobs.",
-      "h1a": "Word CV Templates",
-      "h1b": "for UK Jobs",
-      "lead": "Some UK recruiters and agencies ask for a CV they can open in Word. These 16 templates download as a DOCX file and as a PDF.",
-      "hint": "The first four are shown without a photo, because UK employers do not expect one.",
-      "guideH": "When to send a Word CV",
-      "guide": [
-        [
-          "Send Word when the ad asks for it",
-          "Recruitment agencies often do, so they can add their own cover page. If the ad says nothing, send the PDF.",
-          "file"
-        ],
-        [
-          "Check it before you send it",
-          "Open the DOCX once and look at every page. Word can move a line when the reader does not have the same font.",
-          "read"
-        ],
-        [
-          "Name the file after yourself",
-          "Grace-Whitmore-CV.docx is easier to find in a full inbox than CV-final-2.docx.",
-          "tag"
-        ]
-      ],
-      "faq": [
-        [
-          "Which CV templates download as Word?",
-          "16 of our 24: Tokyo, Chicago, Sydney, Prague, Budapest, Riga, Lima, Cali, Kiev, Monte Carlo, Perth, San Francisco, Brunei, Vladivostok, Shanghai and Rotterdam."
-        ],
-        [
-          "Is the Word download free?",
-          "No. Word and PDF downloads need a subscription, and the price is shown before you pay. In the UK, the plain text (TXT) download is free."
-        ],
-        [
-          "Should I send a PDF or a Word file?",
-          "A PDF, unless the job ad asks for Word. A PDF looks the same on every screen."
-        ],
-        [
-          "Which Word template is best for an online portal?",
-          "Tokyo or Budapest. They are the two Word templates built for applicant tracking systems."
-        ]
-      ]
-    },
-    "ae": {
-      "card": [
-        "Asked for a Word file?",
-        "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
-      ],
-      "title": "Word CV Templates for UAE Jobs: 16 DOCX Designs",
-      "description": "16 CV templates that download as an editable Word file and as a PDF, 14 of them with room for a photo. Add your visa status and send it to UAE employers.",
-      "h1a": "Word CV Templates",
-      "h1b": "for UAE Jobs",
-      "lead": "Recruiters in the UAE sometimes ask for a CV in Word. These 16 templates download as a DOCX file and as a PDF, and 14 of them have room for a photo.",
-      "hint": "Every template except Sydney and Prague has room for a photo.",
-      "guideH": "When to send a Word CV in the UAE",
-      "guide": [
-        [
-          "Send Word when the ad asks for it",
-          "Recruitment agencies often do, so they can add their own cover page. If the ad says nothing, send the PDF.",
-          "file"
-        ],
-        [
-          "Update your visa line each time",
-          "A visit visa has an end date. Check that date and your notice period before you send the file again.",
-          "stamp"
-        ],
-        [
-          "Check the photo in the DOCX",
-          "Open the file once and look at the first page. The photo should still sit next to your name.",
-          "photo"
-        ]
-      ],
-      "faq": [
-        [
-          "Which Word templates have room for a photo?",
-          "All 16 except Sydney and Prague."
-        ],
-        [
-          "Is the Word download free?",
-          "No. Word and PDF downloads need a subscription, and the price is shown before you pay. You can start a draft for free."
-        ],
-        [
-          "Should I send a PDF or a Word file?",
-          "A PDF, unless the job ad asks for Word. A PDF looks the same on every screen."
-        ],
-        [
-          "Which Word template is best for a job portal?",
-          "Tokyo or Budapest. They are the two Word templates built for applicant tracking systems, and both have room for a photo."
-        ]
-      ]
-    },
-    "us": {
-      "card": [
-        "Asked for a Word file?",
-        "16 templates download as both Word and PDF, so you can send the format the job posting asks for."
-      ],
-      "title": "Word Resume Templates: 16 Editable DOCX Designs",
-      "description": "16 resume templates that download as an editable Word file and as a PDF. You can leave the photo off in every one, which suits US jobs.",
-      "h1a": "Word Resume Templates",
-      "h1b": "for US Jobs",
-      "lead": "Some US employers and staffing agencies ask for a resume they can open in Word. These 16 templates download as a DOCX file and as a PDF.",
-      "hint": "The first four are shown without a photo, because US recruiters do not expect one.",
-      "guideH": "When to send a Word resume",
-      "guide": [
-        [
-          "Send Word when the posting asks for it",
-          "Staffing agencies often do, so they can add their own header. If the posting says nothing, send the PDF.",
-          "file"
-        ],
-        [
-          "Check that it still fits on one page",
-          "Open the DOCX once before you send it. Word can move a line when the reader does not have the same font, and one line is enough to start a second page.",
-          "read"
-        ],
-        [
-          "Name the file after yourself",
-          "Natalie-Ortiz-Resume.docx is easier to find in a full inbox than resume-final-2.docx.",
-          "tag"
-        ]
-      ],
-      "faq": [
-        [
-          "Which resume templates download as Word?",
-          "16 of our 24: Tokyo, Chicago, Prague, Sydney, Budapest, Riga, Lima, Cali, Kiev, Monte Carlo, Perth, San Francisco, Brunei, Vladivostok, Shanghai and Rotterdam."
-        ],
-        [
-          "Is the Word download free?",
-          "No. Word and PDF downloads need a subscription, and the price is shown before you pay. You can start a draft for free."
-        ],
-        [
-          "Should I send a PDF or a Word file?",
-          "A PDF, unless the job posting asks for Word. A PDF looks the same on every screen."
-        ],
-        [
-          "Are Word resumes ATS-friendly?",
-          "The file type is rarely the problem, the layout is. Tokyo and Budapest are the two Word templates built for applicant tracking systems."
-        ]
-      ]
-    }
+    [
+     "Send the format they ask for",
+     "Some government sites accept only certain file types. Tokyo and Budapest download as Word and PDF, the other three as PDF.",
+     "file"
+    ]
+   ],
+   "faq": [
+    [
+     "Which ATS template is best for Australian jobs?",
+     "Tokyo. It has one column, no photo slot and downloads as both PDF and Word."
+    ],
+    [
+     "Do referees confuse an ATS?",
+     "No, as long as they sit under their own heading at the end. Keep their phone numbers in the referees section, so the software does not mix them up with yours."
+    ],
+    [
+     "Is a three-page resume a problem for an ATS?",
+     "No. The software reads every page. The limit comes from the person who reads it next."
+    ],
+    [
+     "Can I use a two-column layout?",
+     "It depends on the software. Budapest is the only two-column layout here. If you are unsure, use one of the four with a single column."
+    ]
+   ]
   }
+ },
+ "simple": {
+  "label": "Simple",
+  "icon": "filterSimple",
+  "brands": [
+   "resumedone"
+  ],
+  "grid": [
+   "simple CV templates",
+   "simple CV templates",
+   "simple resume templates",
+   "simple resume templates"
+  ],
+  "uk": {
+   "card": [
+    "Finance, law or the public sector?",
+    "Eight plain layouts on a white page, with little or no colour."
+   ],
+   "title": "Simple CV Templates UK: 8 Plain Layouts",
+   "description": "8 simple CV templates for UK jobs, on a white page with clear headings and little or no colour. Download as a PDF, or as Word from four of them.",
+   "h1a": "Simple CV Templates",
+   "h1b": "for UK Jobs",
+   "lead": "Eight plain layouts for a UK CV. The page stays white and the headings stay clear, so the reader sees your experience first.",
+   "hint": "Tokyo, Prague and Chicago have no photo slot. In the other five the photo is optional.",
+   "guideH": "How to keep a UK CV simple",
+   "guide": [
+    [
+     "Stop at two pages",
+     "Cut the oldest jobs down to one line each. A recruiter for a senior role does not need your first summer job.",
+     "pages"
+    ],
+    [
+     "Write two or three lines per job",
+     "Say what you did and what changed because of it. Save the full story for the interview.",
+     "write"
+    ],
+    [
+     "Leave out what nobody asked for",
+     "Date of birth, marital status and nationality do not belong on a UK CV. Neither does a photo, for most jobs.",
+     "erase"
+    ]
+   ],
+   "faq": [
+    [
+     "What is a simple CV template?",
+     "A plain layout with clear headings and little decoration. The eight here have a white or light grey page and little or no colour."
+    ],
+    [
+     "Which simple template should I start with?",
+     "Tokyo, if you want one column and no photo. Prague suits finance, law and the public sector because it puts the text first."
+    ],
+    [
+     "Is a simple CV too plain for a creative job?",
+     "Usually not. Keep the CV easy to read and show your style in a portfolio link."
+    ],
+    [
+     "Which simple templates download as Word?",
+     "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
+    ]
+   ]
+  },
+  "ae": {
+   "card": [
+    "Want a plain layout?",
+    "Eight templates on a white page with little or no colour. Five have a photo slot."
+   ],
+   "title": "Simple CV Templates for UAE Jobs: 8 Plain Layouts",
+   "description": "8 simple CV templates for jobs in Dubai and Abu Dhabi, 5 of them with a photo slot. Add your visa status and download a PDF or Word file.",
+   "h1a": "Simple CV Templates",
+   "h1b": "for UAE Jobs",
+   "lead": "Eight plain layouts for a UAE CV. The page stays white and the headings stay clear, and five of them have a slot for your photo.",
+   "hint": "Tokyo, Prague and Chicago have no photo slot.",
+   "guideH": "How to keep a UAE CV simple",
+   "guide": [
+    [
+     "Put the practical facts first",
+     "Your city, visa status and the date you can start go right under your name. Many recruiters look for them first.",
+     "id"
+    ],
+    [
+     "Stay within two pages",
+     "One page is enough for up to five years of experience. Use the second page only for jobs that matter to this one.",
+     "pages"
+    ],
+    [
+     "Leave out ID numbers",
+     "Your Emirates ID and passport numbers do not belong on a CV. An employer can ask for them after an offer.",
+     "erase"
+    ]
+   ],
+   "faq": [
+    [
+     "Which simple templates have room for a photo?",
+     "Boston, Cannes, Gibraltar, Monte Carlo and Napoli. Tokyo, Prague and Chicago do not have a photo slot."
+    ],
+    [
+     "Is a simple CV good for jobs in Dubai?",
+     "Yes. A plain layout puts your experience, visa status and start date where a recruiter can find them."
+    ],
+    [
+     "Which simple templates download as Word?",
+     "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
+    ],
+    [
+     "What should I leave off a simple UAE CV?",
+     "Your Emirates ID number, your passport number and jobs that have nothing to do with the role."
+    ]
+   ]
+  },
+  "us": {
+   "card": [
+    "Want a plain resume?",
+    "Eight layouts on a white page, with little or no color."
+   ],
+   "title": "Simple Resume Templates: 8 Plain Layouts",
+   "description": "8 simple resume templates, on a white page with clear headings and little or no color. Download as a PDF, or as Word from four of them.",
+   "h1a": "Simple",
+   "h1b": "Resume Templates",
+   "lead": "Eight plain layouts for a one-page resume. The page stays white and the headings stay clear, so the reader sees your experience first.",
+   "hint": "Tokyo, Prague and Chicago have no photo slot. The other five do.",
+   "guideH": "How to keep a resume to one page",
+   "guide": [
+    [
+     "Cut jobs older than ten years",
+     "Keep one only if it proves something this posting asks for. Your last two or three jobs need the most space.",
+     "trim"
+    ],
+    [
+     "One result per bullet",
+     "Start with a verb and add a number where you have one. Prepared 200 print files a year says more than responsible for print files.",
+     "result"
+    ],
+    [
+     "Skip the references line",
+     "Employers ask for references when they need them. Use the space for your experience.",
+     "erase"
+    ]
+   ],
+   "faq": [
+    [
+     "What is a simple resume template?",
+     "A plain layout with clear headings and little decoration. The eight here have a white or light gray page and little or no color."
+    ],
+    [
+     "Which simple resume template should I start with?",
+     "Tokyo, if you want one column. Chicago, if you want two columns without a photo."
+    ],
+    [
+     "Is a simple resume too plain for a creative job?",
+     "Usually not. Keep the resume easy to read and show your style in a portfolio link."
+    ],
+    [
+     "Which simple templates download as Word?",
+     "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
+    ]
+   ]
+  },
+  "geos": [
+   "uk",
+   "ae",
+   "us"
+  ],
+  "au": {
+   "card": [
+    "Government, law or finance?",
+    "Eight plain layouts on a white page, with little or no colour."
+   ]
+  }
+ },
+ "modern": {
+  "label": "Modern",
+  "icon": "filterModern",
+  "grid": [
+   "modern CV templates",
+   "modern CV templates",
+   "modern resume templates",
+   "modern resume templates"
+  ],
+  "uk": {
+   "card": [
+    "Want some colour on the page?",
+    "Ten layouts with a bold header or side column, such as Budapest, Vienna and Oslo."
+   ],
+   "title": "Modern CV Templates UK: 10 Designs with Colour",
+   "description": "10 modern CV templates for UK jobs, with a bold header or side column. Change the colour and download your CV as a PDF.",
+   "h1a": "Modern CV Templates",
+   "h1b": "for UK Jobs",
+   "lead": "Ten layouts with a bold header or side column. The colour frames your name and contact details, and your experience stays on white.",
+   "hint": "All ten have a photo slot. For a UK job, skip the photo step.",
+   "guideH": "How to use colour on a UK CV",
+   "guide": [
+    [
+     "Stay with one colour",
+     "Pick it once in the builder and it carries through the whole page. A second colour gives the reader nothing new.",
+     "drop"
+    ],
+    [
+     "Print one page before you apply",
+     "Some interviewers print your CV in black and white. Check that light text on a dark column is still easy to read.",
+     "print"
+    ],
+    [
+     "Take the photo out",
+     "Most UK employers do not expect one. Skip the photo step in the builder and check the page before you download.",
+     "nophoto"
+    ]
+   ],
+   "faq": [
+    [
+     "What is a modern CV template?",
+     "A layout that uses a block of colour to separate your name and contact details from your experience. The ten here do that with a header or a side column."
+    ],
+    [
+     "Can I change the colour?",
+     "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colours. San Francisco comes in one."
+    ],
+    [
+     "Which modern template works with an ATS?",
+     "Oslo has one column and standard headings, which makes it the safer choice. Budapest has two columns."
+    ],
+    [
+     "Which modern templates download as Word?",
+     "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
+    ]
+   ]
+  },
+  "ae": {
+   "card": [
+    "Want some colour on the page?",
+    "Ten layouts with a bold header or side column, all with room for your photo."
+   ],
+   "title": "Modern CV Templates for UAE Jobs: 10 Designs",
+   "description": "10 modern CV templates for jobs in Dubai and Abu Dhabi, all with room for a photo. Change the colour, add your visa status and download a PDF.",
+   "h1a": "Modern CV Templates",
+   "h1b": "for UAE Jobs",
+   "lead": "Ten layouts with a bold header or side column. All of them have room for your photo, and your visa status fits beside your contact details.",
+   "hint": "Oslo is the only one of the ten with a single column.",
+   "guideH": "How to use colour on a UAE CV",
+   "guide": [
+    [
+     "Match the photo to the page",
+     "A plain, light background works with every colour here. A busy background competes with your name.",
+     "photo"
+    ],
+    [
+     "Keep the visa line easy to find",
+     "Put your visa status and the date you can start with your contact details, in the coloured header or side column.",
+     "stamp"
+    ],
+    [
+     "Stay with one colour",
+     "Pick it once in the builder and it carries through the whole page. A second colour gives the reader nothing new.",
+     "drop"
+    ]
+   ],
+   "faq": [
+    [
+     "Do modern templates have room for a photo?",
+     "Yes, all ten. If the job ad asks for a CV without one, skip the photo step."
+    ],
+    [
+     "Can I change the colour?",
+     "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colours. San Francisco comes in one."
+    ],
+    [
+     "Which modern template works with a job portal?",
+     "Oslo has one column and standard headings, which makes it the safer choice. Budapest has two columns."
+    ],
+    [
+     "Which modern templates download as Word?",
+     "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
+    ]
+   ]
+  },
+  "us": {
+   "card": [
+    "Want some color on the page?",
+    "Ten layouts with a bold header or side column, such as Budapest, Vienna and Oslo."
+   ],
+   "title": "Modern Resume Templates: 10 Designs with Color",
+   "description": "10 modern resume templates, with a bold header or side column. Change the color and download your resume as a PDF.",
+   "h1a": "Modern",
+   "h1b": "Resume Templates",
+   "lead": "Ten layouts with a bold header or side column. The color frames your name and contact details, and your experience stays on white.",
+   "hint": "All ten have a photo slot. For a US job, skip the photo step.",
+   "guideH": "How to use color on a resume",
+   "guide": [
+    [
+     "Stay with one color",
+     "Pick it once in the builder and it carries through the whole page. A second color gives the reader nothing new.",
+     "drop"
+    ],
+    [
+     "Print one page before you apply",
+     "Some interviewers print your resume in black and white. Check that light text on a dark column is still easy to read.",
+     "print"
+    ],
+    [
+     "Take the photo out",
+     "US and UK recruiters do not expect one. Skip the photo step in the builder and check the page before you download.",
+     "nophoto"
+    ]
+   ],
+   "faq": [
+    [
+     "What is a modern resume template?",
+     "A layout that uses a block of color to separate your name and contact details from your experience. The ten here do that with a header or a side column."
+    ],
+    [
+     "Can I change the color?",
+     "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colors. San Francisco comes in one."
+    ],
+    [
+     "Which modern template works with an ATS?",
+     "Oslo has one column and standard headings, which makes it the safer choice. Budapest has two columns."
+    ],
+    [
+     "Which modern templates download as Word?",
+     "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
+    ]
+   ]
+  },
+  "geos": [
+   "uk",
+   "ae",
+   "us"
+  ],
+  "brands": [
+   "resumedone",
+   "cv-lite"
+  ],
+  "au": {
+   "card": [
+    "Want some colour on the page?",
+    "Ten layouts with a bold header or side column, such as Budapest, Vienna and Oslo."
+   ]
+  }
+ },
+ "creative": {
+  "label": "Creative",
+  "icon": "filterCreative",
+  "grid": [
+   "creative CV templates",
+   "creative CV templates",
+   "creative resume templates",
+   "creative resume templates"
+  ],
+  "uk": {
+   "card": [
+    "Is the work itself visual?",
+    "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
+   ],
+   "title": "Creative CV Templates UK: 6 Unusual Layouts",
+   "description": "6 creative CV templates for UK jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
+   "h1a": "Creative CV Templates",
+   "h1b": "for UK Jobs",
+   "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft colour, and Vladivostok has a tall dark column.",
+   "hint": "All of them except Sydney have a photo slot. The photo is optional.",
+   "guideH": "When to send a creative CV",
+   "guide": [
+    [
+     "Send it to a person",
+     "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
+     "send"
+    ],
+    [
+     "Put your portfolio link at the top",
+     "For visual work the link matters more than the layout. Place it next to your email address.",
+     "link"
+    ],
+    [
+     "Let the work do the talking",
+     "The template already has a strong shape. Skip extra icons, borders and a second colour.",
+     "image"
+    ]
+   ],
+   "faq": [
+    [
+     "Which jobs suit a creative CV?",
+     "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
+    ],
+    [
+     "Can an ATS read a creative CV template?",
+     "These six are not part of our ATS set. If the ad sends you to an online portal, use Tokyo instead."
+    ],
+    [
+     "Do creative templates download as Word?",
+     "Yes, all six download as an editable Word file and as a PDF."
+    ],
+    [
+     "Can I change the colours?",
+     "Kiev, Brunei, Shanghai and Vladivostok have at least five colours each. Sydney and Perth come in one."
+    ]
+   ]
+  },
+  "ae": {
+   "card": [
+    "Is the work itself visual?",
+    "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
+   ],
+   "title": "Creative CV Templates for UAE Jobs: 6 Layouts",
+   "description": "6 creative CV templates for UAE jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
+   "h1a": "Creative CV Templates",
+   "h1b": "for UAE Jobs",
+   "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft colour, and Vladivostok has a tall dark column.",
+   "hint": "All six except Sydney have a photo slot.",
+   "guideH": "When to send a creative CV",
+   "guide": [
+    [
+     "Send it to a person",
+     "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
+     "send"
+    ],
+    [
+     "Put your portfolio link at the top",
+     "For visual work the link matters more than the layout. Place it next to your email address.",
+     "link"
+    ],
+    [
+     "Let the work do the talking",
+     "The template already has a strong shape. Skip extra icons, borders and a second colour.",
+     "image"
+    ]
+   ],
+   "faq": [
+    [
+     "Which jobs suit a creative CV?",
+     "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
+    ],
+    [
+     "Can an ATS read a creative CV template?",
+     "These six are not part of our ATS set. If the ad sends you to an online portal, use Tokyo instead."
+    ],
+    [
+     "Do creative templates download as Word?",
+     "Yes, all six download as an editable Word file and as a PDF."
+    ],
+    [
+     "Can I change the colours?",
+     "Kiev, Brunei, Shanghai and Vladivostok have at least five colours each. Sydney and Perth come in one."
+    ]
+   ]
+  },
+  "us": {
+   "card": [
+    "Is the work itself visual?",
+    "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
+   ],
+   "title": "Creative Resume Templates: 6 Unusual Layouts",
+   "description": "6 creative resume templates in design, media and fashion. All of them download as an editable Word file and as a PDF.",
+   "h1a": "Creative",
+   "h1b": "Resume Templates",
+   "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft color, and Vladivostok sets your name in a tall dark column.",
+   "hint": "All of them except Sydney have a photo slot.",
+   "guideH": "When to send a creative resume",
+   "guide": [
+    [
+     "Send it to a person",
+     "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
+     "send"
+    ],
+    [
+     "Put your portfolio link at the top",
+     "For visual work the link matters more than the layout. Place it next to your email address.",
+     "link"
+    ],
+    [
+     "Let the work do the talking",
+     "The template already has a strong shape. Skip extra icons, borders and a second color.",
+     "image"
+    ]
+   ],
+   "faq": [
+    [
+     "Which jobs suit a creative resume?",
+     "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
+    ],
+    [
+     "Can an ATS read a creative resume template?",
+     "These six are not part of our ATS set. If the posting sends you to an online portal, use Tokyo instead."
+    ],
+    [
+     "Do creative templates download as Word?",
+     "Yes, all six download as an editable Word file and as a PDF."
+    ],
+    [
+     "Can I change the colors?",
+     "Kiev, Brunei, Shanghai and Vladivostok have at least five colors each. Sydney and Perth come in one."
+    ]
+   ]
+  },
+  "geos": [
+   "uk",
+   "ae",
+   "us"
+  ],
+  "brands": [
+   "resumedone",
+   "cv-lite"
+  ],
+  "au": {
+   "card": [
+    "Is the work itself visual?",
+    "Six layouts with an unusual shape, such as Sydney, Kiev and Vladivostok."
+   ]
+  }
+ },
+ "word": {
+  "label": "Word",
+  "icon": "filterWord",
+  "grid": [
+   "Word CV templates",
+   "Word CV templates",
+   "Word resume templates",
+   "Word resume templates"
+  ],
+  "uk": {
+   "card": [
+    "Asked for a Word file?",
+    "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+   ],
+   "title": "Word CV Templates UK: 16 Editable DOCX Designs",
+   "description": "16 CV templates that download as an editable Word file and as a PDF. The photo is optional, and most UK employers do not expect one.",
+   "h1a": "Word CV Templates",
+   "h1b": "for UK Jobs",
+   "lead": "Some UK recruiters and agencies ask for a CV they can open in Word. These 16 templates download as a DOCX file and as a PDF.",
+   "hint": "The first four have no photo slot.",
+   "guideH": "When to send a Word CV",
+   "guide": [
+    [
+     "Send Word when the ad asks for it",
+     "Recruitment agencies often do, so they can add their own cover page. If the ad says nothing, send the PDF.",
+     "file"
+    ],
+    [
+     "Check it before you send it",
+     "Open the DOCX once and look at every page. Word can move a line when the reader does not have the same font.",
+     "read"
+    ],
+    [
+     "Name the file after yourself",
+     "Grace-Whitmore-CV.docx is easier to find in a full inbox than CV-final-2.docx.",
+     "tag"
+    ]
+   ],
+   "faq": [
+    [
+     "Which CV templates download as Word?",
+     "16 of our 24: Tokyo, Chicago, Sydney, Prague, Budapest, Riga, Lima, Cali, Kiev, Monte Carlo, Perth, San Francisco, Brunei, Vladivostok, Shanghai and Rotterdam."
+    ],
+    [
+     "What does the Word download cost?",
+     "Word and PDF downloads need a subscription. The price is shown before you pay."
+    ],
+    [
+     "Should I send a PDF or a Word file?",
+     "A PDF, unless the job ad asks for Word. A PDF looks the same on every screen."
+    ],
+    [
+     "Which Word template is best for an online portal?",
+     "Tokyo. It has one column and standard headings, which is the simplest layout for the software to read."
+    ]
+   ]
+  },
+  "ae": {
+   "card": [
+    "Asked for a Word file?",
+    "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+   ],
+   "title": "Word CV Templates for UAE Jobs: 16 DOCX Designs",
+   "description": "16 CV templates that download as an editable Word file and as a PDF, 12 of them with a photo slot. Add your visa status and send it to UAE employers.",
+   "h1a": "Word CV Templates",
+   "h1b": "for UAE Jobs",
+   "lead": "Recruiters in the UAE sometimes ask for a CV in Word. These 16 templates download as a DOCX file and as a PDF, and 12 of them have a photo slot.",
+   "hint": "Twelve of the sixteen have a photo slot. Tokyo, Sydney, Prague and Chicago do not.",
+   "guideH": "When to send a Word CV in the UAE",
+   "guide": [
+    [
+     "Send Word when the ad asks for it",
+     "Recruitment agencies often do, so they can add their own cover page. If the ad says nothing, send the PDF.",
+     "file"
+    ],
+    [
+     "Update your visa line each time",
+     "A visit visa has an end date. Check that date and your start date before you send the file again.",
+     "stamp"
+    ],
+    [
+     "Check the photo in the DOCX",
+     "Open the file once and look at the first page. The photo should still sit next to your name.",
+     "photo"
+    ]
+   ],
+   "faq": [
+    [
+     "Which Word templates have room for a photo?",
+     "All 16 except Tokyo, Sydney, Prague and Chicago."
+    ],
+    [
+     "What does the Word download cost?",
+     "Word and PDF downloads need a subscription. The price is shown before you pay."
+    ],
+    [
+     "Should I send a PDF or a Word file?",
+     "A PDF, unless the job ad asks for Word. A PDF looks the same on every screen."
+    ],
+    [
+     "Which Word template is best for a job portal?",
+     "Tokyo. It has one column and standard headings, which is the simplest layout for the software to read."
+    ]
+   ]
+  },
+  "us": {
+   "card": [
+    "Asked for a Word file?",
+    "16 templates download as both Word and PDF, so you can send the format the job posting asks for."
+   ],
+   "title": "Word Resume Templates (.docx & PDF)",
+   "description": "Sixteen resume templates you can download as an editable Word file or a PDF. Build your resume online, then pick the format you need.",
+   "h1a": "Word",
+   "h1b": "resume templates",
+   "lead": "Build your resume here, then download it as an editable Word file. Sixteen templates support Word as well as PDF.",
+   "hint": "Tokyo is the only one of the sixteen with a single column.",
+   "guideH": "When to send a Word resume",
+   "guide": [
+    [
+     "Send Word when the posting asks for it",
+     "Staffing agencies often do, so they can add their own header. If the posting says nothing, send the PDF.",
+     "file"
+    ],
+    [
+     "Check that it still fits on one page",
+     "Open the DOCX once before you send it. Word can move a line when the reader does not have the same font, and one line is enough to start a second page.",
+     "read"
+    ],
+    [
+     "Name the file after yourself",
+     "Natalie-Ortiz-Resume.docx is easier to find in a full inbox than resume-final-2.docx.",
+     "tag"
+    ]
+   ],
+   "faq": [
+    [
+     "Which resume templates download as Word?",
+     "16 of our 24: Tokyo, Chicago, Prague, Sydney, Budapest, Riga, Lima, Cali, Kiev, Monte Carlo, Perth, San Francisco, Brunei, Vladivostok, Shanghai and Rotterdam."
+    ],
+    [
+     "What does the Word download cost?",
+     "Word and PDF downloads need a subscription. The price is shown before you pay."
+    ],
+    [
+     "Should I send a PDF or a Word file?",
+     "A PDF, unless the job posting asks for Word. A PDF looks the same on every screen."
+    ],
+    [
+     "Are Word resumes ATS-friendly?",
+     "The file type is rarely the problem, the layout is. Tokyo has one column and saves as Word."
+    ]
+   ]
+  },
+  "geos": [
+   "uk",
+   "ae",
+   "us"
+  ],
+  "brands": [
+   "resumedone",
+   "cv-lite"
+  ],
+  "au": {
+   "card": [
+    "Asked for a Word file?",
+    "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+   ]
+  }
+ },
+ "with-photo": {
+  "label": "With photo",
+  "icon": "filterAll",
+  "chip": false,
+  "geos": [
+   "us"
+  ],
+  "brands": [
+   "resumedone"
+  ],
+  "grid": [
+   "",
+   "",
+   "resume templates with photo",
+   ""
+  ],
+  "us": {
+   "title": "Resume Templates with Photo (PDF & Word)",
+   "description": "Twenty resume templates with a photo slot. Add a professional headshot, fill in your details, and download your resume in minutes.",
+   "h1a": "Resume templates",
+   "h1b": "with photo",
+   "lead": "Add a professional photo to put a face to your experience. Twenty layouts built around a photo, ready to fill in and download.",
+   "hint": "The photo is a separate step in the builder. You can add it later."
+  }
+ }
 }

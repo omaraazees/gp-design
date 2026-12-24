@@ -114,6 +114,13 @@
   --cvelevator-accent: #f17634; /* CV Elevator: headline highlight word and main CTA. */
   --cvelevator-mark-orange: #ffa41c; /* CV Elevator mark. */
   --cvelevator-cta: #ffa41c; /* CV Elevator onboarding: Smart Choice chip, Use this template / Add Photo buttons, Skip for now text, completed picker step. White text on it is 1.99:1, and as text on white it is 1.99:1 too: both fail AA. Kept as the CV Elevator brand colour (cvelevator.app). */
+  --cvelevator-ink: #b84a14; /* CV Elevator: the accent for text, links and buttons with white text, 5.3:1. */
+  --cvelevator-ink-hover: #9a3c0e; /* CV Elevator: hover of that button. */
+  --cvelevator-canvas: #f4f9ff; /* CV Elevator: tinted sections, panels and format tags. Pale blue, as on the live site. */
+  --cvelevator-sky: #edf4ff; /* CV Elevator: top of the hero gradient (fades to white) and the picked row or column of a table. */
+  --cvelevator-blue: #1688fe; /* CV Elevator: the second colour, next to orange. Icon tiles, check marks, picture panels and line drawings. White on it is 3.5:1: icons and large text only. */
+  --cvelevator-blue-deep: #0f73db; /* CV Elevator: blue areas that carry small white text, such as the closing band. 4.7:1. */
+  --cvelevator-text-muted: #4d515d; /* CV Elevator landing: supporting text, captions and small icons, as on the live site. 8:1 on white. */
   --cvelevator-cta-tint: rgba(255, 164, 28, 0.1); /* CV Elevator Smart Choice modal: left pane fill. */
   --picker-step-idle: #c4c4c7; /* CV Elevator / Elegant CV picker stepper: upcoming step circle (32px, white number). */
   --link-muted: #575e6f; /* Secondary text link under a primary CTA (Browse other templates). */
@@ -121,6 +128,10 @@
   --elegantcv-primary: #0099da; /* Elegant CV: headline colour and primary button. */
   --elegantcv-accent: #f37112; /* Elegant CV: highlight word, subheading and AI CTA. */
   --elegantcv-link: #2274b0; /* Elegant CV: header links. */
+  --elegantcv-link-hover: #1b5c8c; /* Elegant CV: hover of the button and links. */
+  --elegantcv-wordmark: #3596d5; /* Elegant CV: name next to the mark. */
+  --elegantcv-accent-ink: #c4560a; /* Elegant CV: the accent for text on white, 4.5:1. */
+  --elegantcv-canvas: #eef6fb; /* Elegant CV: tinted sections and panels. */
   --elegantcv-mark: #438ec0; /* Elegant CV mark. */
   --upgrade-from: #fec344; /* Upgrade to Pro gradient start. */
   --upgrade-to: #fe9e44; /* Upgrade to Pro gradient end (at 50%). */

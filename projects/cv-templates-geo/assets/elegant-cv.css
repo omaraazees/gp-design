@@ -1,0 +1,187 @@
+/* Elegant CV only, loaded after styles.css and motion.css. Thin lines, SemiBold titles, and a hero where the sheets hang side by side. */
+.rd-header {
+  padding-block: 14px;
+  background: var(--bg-primary);
+}
+.rd-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+body {
+  --link-hover: var(--elegantcv-link);
+  --text-brand-primary: var(--elegantcv-link);
+  --bg-brand-solid: var(--elegantcv-link);
+  --border-brand: var(--elegantcv-link);
+}
+.rd-tint {
+  background: var(--elegantcv-canvas);
+}
+.rd-logo,
+.rd-logo:hover {
+  color: var(--elegantcv-wordmark);
+}
+.rd-account {
+  gap: 24px;
+}
+.rd-login {
+  padding: 12px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--elegantcv-link);
+  text-decoration: none;
+}
+h1,
+h2,
+.rd-band-title {
+  font-weight: 600;
+}
+h1 {
+  color: var(--elegantcv-link);
+}
+h1 em {
+  font-style: normal;
+  color: var(--elegantcv-accent-ink);
+}
+.rd-hero {
+  background: linear-gradient(var(--bg-primary) 45%, var(--elegantcv-canvas));
+}
+.rd-hero-art {
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--elegantcv-canvas);
+  box-shadow: inset 0 0 0 1px rgb(29 44 67 / 0.08);
+}
+.rd-hero-art .rd-tbx {
+  padding-block: 40px 28px;
+}
+.rd-tabs,
+.rd-tab,
+.rd-pill {
+  border-radius: 4px;
+}
+.rd-tabs {
+  border-radius: 5px;
+}
+/* --o: 0 is the sheet in front, 1 hangs right of it, -1 left, 2 is out of sight behind it. */
+.rd-sheet {
+  --far: max(var(--o), calc(var(--o) * -1));
+  visibility: visible;
+  z-index: calc(3 - var(--far));
+  border-radius: 4px;
+  opacity: calc(2 - var(--far));
+  transform: translateX(calc(var(--o) * 38%)) scale(calc(1 - var(--far) * 0.16));
+  transition:
+    transform 820ms var(--spring-soft),
+    opacity 260ms ease-out;
+}
+.rd-sheet::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--elegantcv-canvas);
+  opacity: 0.45;
+  transition: opacity 320ms ease-out;
+}
+.rd-sheet.is-on::after {
+  opacity: 0;
+}
+.rd-steps li,
+.rd-order li,
+.rd-place,
+.rd-edit,
+.rd-answer-stage,
+.rd-table,
+.rd-tip,
+.rd-takeaways,
+.rd-band,
+.rd-prev,
+.rd-pick-stage {
+  border-radius: 5px;
+}
+.rd-edit s {
+  padding: 0;
+  margin: 0;
+  background: linear-gradient(var(--elegantcv-link) 0 0) 0 54% / 100% 1.5px no-repeat;
+}
+.rd-edit.rd-wait s {
+  background-size: 0 1.5px;
+}
+
+/* Categories: the first template in front, the others beside it */
+.el-hang {
+  position: absolute;
+  inset: 0;
+}
+.el-hang img {
+  position: absolute;
+  z-index: 1;
+  top: 26px;
+  left: 50%;
+  width: 180px;
+  height: auto;
+  margin-left: -90px;
+  border-radius: 3px;
+  box-shadow:
+    0 0 0 1px rgb(29 44 67 / 0.07),
+    0 14px 28px -14px rgb(29 44 67 / 0.45);
+  transition: transform 620ms var(--spring-soft);
+}
+.el-hang img + img {
+  z-index: 0;
+  opacity: 0.6;
+  transform: translate(62%, 14px) scale(0.86);
+}
+.el-hang img + img + img {
+  transform: translate(-62%, 14px) scale(0.86);
+}
+.el-hang b {
+  position: absolute;
+  z-index: 2;
+  top: 84px;
+  left: calc(50% + 62px);
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: var(--elegantcv-link);
+  color: var(--text-white);
+  font-size: 14px;
+  line-height: 20px;
+}
+.el-hang b + b {
+  top: 126px;
+  left: calc(50% - 118px);
+  background: var(--bg-primary);
+  color: var(--elegantcv-link);
+  box-shadow: 0 0 0 1px var(--elegantcv-link);
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .rd-kind:hover .el-hang img + img {
+    transform: translate(76%, 8px) scale(0.86);
+  }
+  .rd-kind:hover .el-hang img + img + img {
+    transform: translate(-76%, 8px) scale(0.86);
+  }
+}
+.rd-si {
+  stroke: var(--elegantcv-link);
+  stroke-width: 10;
+}
+@media (max-width: 767.98px) {
+  .rd-lang {
+    display: none;
+  }
+  .rd-hero-art .rd-tabs {
+    width: calc(100% - 24px);
+  }
+  .rd-hero-art .rd-tab {
+    height: 40px;
+    padding: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-sheet {
+    transition: opacity 180ms ease-out;
+  }
+}

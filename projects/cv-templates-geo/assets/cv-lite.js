@@ -17,7 +17,7 @@
       art.style.setProperty("--tone", dot.style.getPropertyValue("--c"));
       art.classList.toggle("is-pale", "pale" in rails[current].dataset);
     };
-    const load = (dot) => { const img = new Image(720, 1018); img.src = dot.dataset.src; return img.decode().then(() => img, () => null); };
+    const load = (dot) => { const img = new Image(); img.src = dot.dataset.src; return img.decode().then(() => img, () => null); };
     const warm = (rail) => $$("[data-src]", rail).forEach((dot) => { new Image().src = dot.dataset.src; });
 
     // Ink runs from the swatch over the paper. Both pictures have the same text in the same place, so only the colored parts change.
@@ -136,6 +136,13 @@
       return {
         rest: () => el.classList.remove("is-top"),
         async play(wait) { await wait(2800); el.classList.add("is-top"); await wait(3800); el.classList.remove("is-top"); await wait(1000); },
+      };
+    },
+    // Simple: the color leaves the page, the text stays.
+    plain(el) {
+      return {
+        rest: () => el.classList.remove("is-inked"),
+        async play(wait) { await wait(2400); el.classList.add("is-inked"); await wait(2600); el.classList.remove("is-inked"); await wait(1200); },
       };
     },
     // Word: somebody opens the file and changes one word.

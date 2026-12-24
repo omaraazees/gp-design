@@ -9,6 +9,7 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 - Start from the shared components. Only the mark, the accent tokens and marketing-page colours change; the builder keeps brand blue `bg-brand-solid` on every brand.
 - Brand-only components live in a `Brand - <name>` card group (for example **CveHeader** and **HeroUpload** under *Brand - CV Elevator*).
 - A page that ships on several brands is one master with a brand switch, laid out one canvas page per brand (as in the AI Resume Translator project), each with its own OG image.
+- Text and icons on a coloured CTA follow the lightness of the fill. Light fills (OKLCH L above 0.6, such as amber) take dark text, `wordmark`; dark fills take `text-white`. Aim for 4.5:1, keep the brand colour and change the text. Main CTAs that copy a live site keep its white text: Resumedone coral and brand blue, CV Elevator orange. A white or outlined button takes the brand colour for its text. Decided 24 Dec 2026.
 - Check every brand accent for contrast before using it as a button fill: several brand oranges fail 3:1 with white text.
 
 ## Projects using this system

@@ -8,16 +8,20 @@ const ORG = {
   ae: { design: ["Saffron Studio", "Dune & Palm", "Corniche Print House"], arch: ["Saffron Architects", "Dune & Palm Design", "Corniche Planning"], tech: ["Falconbridge Digital", "Marsa Software", "Oryx Labs"], corp: ["Al Rimal Group", "Pearl Coast Foods", "Safa Retail"],
         media: ["Qamar Communications", "Gulf Bridge PR", "City Post Media"], fashion: ["Maison Layan", "Thread & Dune", "Nakhla Clothing"], school: ["Palm Grove School", "Al Noor Academy", "Little Pearls Nursery"], care: ["Al Waha Hospital", "Marina Family Clinic", "Creek Medical Centre"] },
   us: { design: ["Northgate Studio", "Fold & Ember", "Lakeside Print Co."], arch: ["Northgate Architects", "Fielding Row", "Lakeside Planning"], tech: ["Larkfield Digital", "Tidewell Software", "Copperline Apps"], corp: ["Ashdown Group", "Merrow Foods", "Wexcombe Retail"],
-        media: ["Calder Communications", "Brightwater PR", "The Daily Courier"], fashion: ["Maison Arden", "Thread & Loom", "Elmside Apparel"], school: ["Maple Grove Elementary", "Oakfield Academy", "Riverside Preschool"], care: ["St. Brannock Hospital", "Alderley Clinic", "Westbrook Care Center"] }
+        media: ["Calder Communications", "Brightwater PR", "The Daily Courier"], fashion: ["Maison Arden", "Thread & Loom", "Elmside Apparel"], school: ["Maple Grove Elementary", "Oakfield Academy", "Riverside Preschool"], care: ["St. Brannock Hospital", "Alderley Clinic", "Westbrook Care Center"] },
+  au: { design: ["Banksia Studio", "Fold & Ember", "Wattle Street Print"], arch: ["Banksia Architects", "Fielding Row", "Wattle Street Planning"], tech: ["Kookaburra Digital", "Tidewell Software", "Copperline Apps"], corp: ["Ashdown Group", "Merrow Foods", "Wexcombe Retail"],
+        media: ["Calder Communications", "Brightwater PR", "The Harbour Post"], fashion: ["Maison Arden", "Thread & Loom", "Elmside Clothing"], school: ["Redgum Primary School", "Oakfield College", "Riverside Kindergarten"], care: ["Alderley Hospital", "Redgum Clinic", "Westbrook Aged Care"] }
 };
 // uni: [creative, general]
-const UNI = { uk: [["University of the Arts London", "London"], ["University of Leeds", "Leeds"]], ae: [["American University in Dubai", "Dubai"], ["University of Sharjah", "Sharjah"]], us: [["Parsons School of Design", "New York, NY"], ["University of Texas", "Austin, TX"]] };
-const CITY = { uk: ["Manchester", "Leeds", "Bristol", "London", "Edinburgh"], ae: ["Dubai", "Dubai", "Abu Dhabi", "Sharjah", "Dubai"], us: ["Austin, TX", "Chicago, IL", "Seattle, WA", "Denver, CO", "Boston, MA"] };
+const UNI = { uk: [["University of the Arts London", "London"], ["University of Leeds", "Leeds"]], ae: [["American University in Dubai", "Dubai"], ["University of Sharjah", "Sharjah"]], us: [["Parsons School of Design", "New York, NY"], ["University of Texas", "Austin, TX"]], au: [["RMIT University", "Melbourne VIC"], ["University of Queensland", "Brisbane QLD"]] };
+const CITY = { uk: ["Manchester", "Leeds", "Bristol", "London", "Edinburgh"], ae: ["Dubai", "Dubai", "Abu Dhabi", "Sharjah", "Dubai"], us: ["Austin, TX", "Chicago, IL", "Seattle, WA", "Denver, CO", "Boston, MA"], au: ["Sydney NSW", "Melbourne VIC", "Brisbane QLD", "Perth WA", "Adelaide SA"] };
 const AREA = { "Austin, TX": "512", "Chicago, IL": "312", "Seattle, WA": "206", "Denver, CO": "303", "Boston, MA": "617" };
-const REFS = { uk: [["Daniel Morris", "daniel.morris"], ["Sarah Collins", "sarah.collins"]], ae: [["Ahmed Al Mazrouei", "ahmed.mazrouei"], ["Hannah Joseph", "hannah.joseph"]], us: [["Michael Turner", "michael.turner"], ["Lisa Grant", "lisa.grant"]] };
-const LANG = { uk: [["English", "Native", 100], ["French", "Advanced", 80], ["Spanish", "Basic", 45]], ae: [["English", "Fluent", 100], ["Arabic", "Native", 100], ["French", "Basic", 45]], us: [["English", "Native", 100], ["Spanish", "Advanced", 80], ["French", "Basic", 45]] };
+const REFS = { uk: [["Daniel Morris", "daniel.morris"], ["Sarah Collins", "sarah.collins"]], ae: [["Ahmed Al Mazrouei", "ahmed.mazrouei"], ["Hannah Joseph", "hannah.joseph"]], us: [["Michael Turner", "michael.turner"], ["Lisa Grant", "lisa.grant"]], au: [["Andrew Keating", "andrew.keating"], ["Mei Tanaka", "mei.tanaka"]] };
+const AU_PHONE = ["006", "156", "157", "158", "159", "110", "313", "737"]; // numbers kept free for fiction by the Australian regulator
+const LANG = { uk: [["English", "Native", 100], ["French", "Advanced", 80], ["Spanish", "Basic", 45]], ae: [["English", "Fluent", 100], ["Arabic", "Native", 100], ["French", "Basic", 45]], us: [["English", "Native", 100], ["Spanish", "Advanced", 80], ["French", "Basic", 45]], au: [["English", "Native", 100], ["Italian", "Advanced", 80], ["Mandarin", "Basic", 45]] };
 // Personas whose Arabic is not a first language
 const LANG_AE = { Indian: "Hindi", Filipino: "Filipino", Pakistani: "Urdu" };
+const NO_NAT = ["Tokyo", "Prague", "Sydney", "Chicago", "Cali", "Rotterdam", "Boston", "San Francisco", "Shanghai"]; // UAE people who leave their nationality out
 const NAT = { Vienna: "Emirati", Riga: "Lebanese", Sydney: "Indian", Lima: "Jordanian", Tokyo: "Lebanese", Cali: "Egyptian", Prague: "Emirati", Cannes: "Filipino", Madrid: "Indian", Kiev: "Syrian", "Monte Carlo": "Indian", Oslo: "Egyptian", Chicago: "Lebanese", Perth: "Emirati", "San Francisco": "Jordanian", Brunei: "Emirati", Vladivostok: "Emirati", Shanghai: "Pakistani", Rotterdam: "Emirati", Gibraltar: "Pakistani", Napoli: "Lebanese", Berlin: "Filipino", Boston: "Emirati", Budapest: "Lebanese" };
 
 // r: role, o: employer group, j: three jobs [title, bullets], e: two degrees, u: which university, s: eight skills
@@ -116,7 +120,7 @@ const US = [[/^Primary School Teacher/, "Elementary School Teacher"], [/^Primary
 const amer = (s) => US.reduce((a, [x, y]) => a.replace(x, y), s);
 const brit = (s) => BRIT.reduce((a, [x, y]) => a.replace(x, y), s);
 const pad = (n, l) => String(n).padStart(l, "0");
-const phone = (g, i, c) => g === "uk" ? "+44 7700 900" + pad((137 * i + 211) % 1000, 3) : g === "ae" ? "+971 50 000 " + pad((4827 * (i + 3)) % 10000, 4) : "(" + (AREA[c] || "512") + ") 555-01" + pad((17 * i + 23) % 100, 2);
+const phone = (g, i, c) => g === "au" ? "0491 570 " + AU_PHONE[i % 8] : g === "uk" ? "+44 7700 900" + pad((137 * i + 211) % 1000, 3) : g === "ae" ? "+971 50 000 " + pad((4827 * (i + 3)) % 10000, 4) : "(" + (AREA[c] || "512") + ") 555-01" + pad((17 * i + 23) % 100, 2);
 const slug = (s) => s.toLowerCase().replace(/[ ']/g, "");
 
 function person(geo, t, name) {
@@ -128,12 +132,14 @@ function person(geo, t, name) {
   const g0 = years[2][0], Y1 = geo === "us" ? 2 : 1, Y0 = geo === "us" ? 4 : 3; // length of a master's and a bachelor's degree
   const edu = R.e.map((x, k) => ({ t: sp(x[0]), o: k ? uni2[0] : uni[0], c: k ? uni2[1] : uni[1], a: k ? g0 - Y1 - Y0 : g0 - Y1, z: k ? g0 - Y1 : g0, b: [x[1], X.e[k]].filter(Boolean).map(sp), ...(x[2] ? { o: x[2].o || (k ? uni2[0] : uni[0]), a: g0 + (x[2].y[0] === -3 ? -Y0 : x[2].y[0]), z: g0 + x[2].y[1] } : {}) }));
   if (geo === "us") edu.forEach((e) => { e.t = e.t.replace(/^MSc/, "MS").replace(/^BSc/, "BS"); });
+  // The British way to write a degree and its grade.
+  if (geo === "uk") edu.forEach((e) => { e.t = e.t.replace(/^(BA|BSc) (?!\()/, "$1 (Hons) "); e.b = e.b.map((x) => (x === "Graduated with honours." ? "Grade: 2:1." : x)); });
   const h = slug(F) + slug(L), nat = geo === "uk" ? "British" : geo === "us" ? "American" : NAT[t];
   const lang = LANG[geo].map((x) => x.slice());
   if (geo === "ae" && LANG_AE[nat]) { lang[1] = [LANG_AE[nat], "Native", 100]; lang[2] = ["Arabic", "Basic", 45]; }
-  // Personal details follow the country rules on the landing: UAE adds nationality, visa and notice period; UK and US leave them out.
-  const pd = geo === "ae" ? [["Nationality", nat], ["Visa status", nat === "Emirati" ? "UAE national" : "Employment visa"], ["Notice period", "30 days"], ["Driving license", "UAE, light vehicle"]]
-    : [["Availability", geo === "uk" ? "1 month notice" : "2 weeks notice"], ["Work setup", "Office or hybrid"], [geo === "uk" ? "Driving license" : "Driver's license", geo === "uk" ? "Full UK" : "Class D"], ["Relocation", "Open to offers"]];
+  // Personal details follow the country rules on the landing: UAE adds visa status and the start date, and some people add their nationality. The other countries leave them out.
+  const pd = geo === "ae" ? [...(NO_NAT.includes(t) ? [] : [["Nationality", nat]]), ["Visa status", nat === "Emirati" ? "UAE national" : "Employment visa"], ["Available from", "March 2027"], ["Driving license", "UAE, light vehicle"]]
+    : [["Available from", "March 2027"], ["Work setup", "Office or hybrid"], [geo !== "us" ? "Driving license" : "Driver's license", geo === "au" ? "Full" : geo === "uk" ? "Full UK" : "Class D"], ["Relocation", "Open to offers"]];
   const ref = REFS[geo].map((x, k) => ({ n: x[0], r: "Director, " + jobs[k].o, p: phone(geo, i + 40 + 30 * k, c[(i + k) % 5]), e: x[1] + "@gmail.com" }));
   return { geo, t, F, L, N: F + " " + L, I: F[0] + L[0], role: sp(R.r), phone: phone(geo, i, city), email: slug(F) + "." + slug(L) + "@gmail.com", loc: geo === "uk" ? city + ", UK" : geo === "ae" ? city + ", UAE" : city,
     li: "linkedin.com/in/" + h, web: h + ".com", l3: /design|arch|fashion/.test(R.o) || /Design|Photo/.test(R.r) ? ["Behance", "behance.net/" + h] : /Developer|Data/.test(R.r) ? ["GitHub", "github.com/" + h] : ["X", "x.com/" + h], sum: sp(R.x.replace(/with \d+ years of experience/, "with 10 years of experience") + (X.x ? " " + X.x : M[0])), jobs, edu, skills: R.s.map((x, k) => [sp(x), [95, 90, 85, 90, 80, 75, 85, 70][k]]), langs: lang, pd: pd.map((x) => [geo === "us" ? x[0] : x[0].replace("license", "licence"), x[1]]), pub: PUB[t] && [...PUB[t], jobs[0].a + 1], awards: (AWARD[t] || []).map((x, k) => [...x, jobs[k].a + 1]), refs: ref, hobbies: geo === "us" ? ["Travel", "Reading", "Hiking", "Music", "Film"] : ["Travel", "Reading", "Walking", "Music", "Film"] };

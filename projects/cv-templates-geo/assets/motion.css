@@ -192,6 +192,55 @@
   }
 }
 
+/* Country guide: the lines of the drawn page come in from the left, the pen strikes the weak lines one after another. Once, when they come into view. */
+.rd-plan-bars i {
+  transform-origin: left;
+  transition: transform 520ms var(--ease-out);
+}
+.rd-plan-bars i:nth-child(2) {
+  transition-delay: 60ms;
+}
+.rd-plan-bars i:nth-child(n + 3) {
+  transition-delay: 120ms;
+}
+.rd-plan.rd-wait .rd-plan-bars i {
+  transform: scaleX(0);
+}
+.rd-edit s {
+  transition: background-size 420ms var(--ease-in-out) calc(var(--i) * 260ms + 160ms);
+}
+.rd-edit.rd-wait s {
+  background-size: 0 100%;
+}
+/* Waiting is instant, only the way in is drawn */
+.rd-plan.rd-wait .rd-plan-bars i,
+.rd-edit.rd-wait s,
+.rd-edit.rd-wait mark {
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-plan-bars i,
+  .rd-edit s,
+  .rd-edit mark {
+    transition: none;
+  }
+}
+
+/* Which template: the picked page comes up over the first one. */
+.rd-answer-stage img {
+  transition: transform 620ms var(--spring-soft);
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-answer-stage img {
+    opacity: 0;
+    transform: translate(-50%, 0);
+    transition: opacity 180ms ease-out;
+  }
+  .rd-answer-stage img.is-on {
+    opacity: 1;
+  }
+}
+
 /* Categories: the arrow points on, the picture gives under a press. */
 .rd-kind-go svg {
   transition: translate 260ms var(--ease-out);

@@ -1,0 +1,1650 @@
+{
+ "resumedone": {
+  "main": {
+   "takeaways": [
+    "Choose a template based on how your resume will be read.",
+    "Tokyo is the safest choice for online job portals.",
+    "Budapest is our most popular layout and works for most roles.",
+    "Add a photo only where it is expected.",
+    "Send a PDF unless Word is requested."
+   ],
+   "blocks": [
+    [
+     "p",
+     "The right template does the formatting for you, so the first thing a recruiter notices is your experience, not the layout."
+    ],
+    [
+     "p",
+     "Resumedone has 24 templates, from simple one-column designs to two-column layouts with a photo. Pick the one that fits your situation, add your details, and download a finished resume."
+    ],
+    [
+     "h2",
+     "How to choose a resume template"
+    ],
+    [
+     "p",
+     "Start with three questions:"
+    ],
+    [
+     "ol",
+     [
+      "How will it be read? If you apply through online job portals, start with an ATS template like Tokyo.",
+      "Is a photo expected? In much of Europe, Asia, and the Middle East it often is. In the US, UK, and Canada it usually is not.",
+      "Do you need an editable file? If an employer or recruiter asks for Word, pick one of the 16 templates that support it."
+     ]
+    ],
+    [
+     "h2",
+     "Compare all templates"
+    ],
+    [
+     "p",
+     "A quick overview of what each template offers."
+    ],
+    [
+     "table",
+     [
+      [
+       "Template",
+       "Photo",
+       "Columns",
+       "Download"
+      ],
+      [
+       "Budapest",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Vienna",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Riga",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Sydney",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Lima",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Tokyo",
+       "No",
+       "1",
+       "PDF, Word"
+      ],
+      [
+       "Cali",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Prague",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Cannes",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Madrid",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Kiev",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Monte Carlo",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Oslo",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Chicago",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Perth",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "San Francisco",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Brunei",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Vladivostok",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Shanghai",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Rotterdam",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Gibraltar",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Napoli",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Berlin",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Boston",
+       "Yes",
+       "2",
+       "PDF"
+      ]
+     ]
+    ],
+    [
+     "h2",
+     "One column or two columns?"
+    ],
+    [
+     "p",
+     "A one-column layout reads top to bottom, which makes it easy for tracking systems and fast for recruiters. A two-column layout fits more on one page and gives skills, languages, and links their own space."
+    ],
+    [
+     "p",
+     "If you are unsure, start with Tokyo for online applications and Budapest for everything else."
+    ],
+    [
+     "h2",
+     "Should your resume have a photo?"
+    ],
+    [
+     "p",
+     "Add a photo when the job post asks for one, when it is the norm in the country you apply to, or when the role is client-facing. 20 of our templates have a photo slot. Tokyo, Sydney, Prague, and Chicago do not."
+    ],
+    [
+     "h2",
+     "PDF or Word?"
+    ],
+    [
+     "p",
+     "Send a PDF by default, because it looks the same on every screen. Use Word when an employer or recruiter asks for an editable file. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."
+    ]
+   ],
+   "faq": [
+    [
+     "Which resume template should I choose?",
+     "If you apply through online job portals, start with Tokyo, our ATS template. For most other roles, Budapest is a safe choice and our most popular layout. Add a photo with Vienna, Riga, or Cali if it is common in your country or field."
+    ],
+    [
+     "Are the templates ATS-friendly?",
+     "Tokyo is built for applicant tracking systems, and Budapest is also optimized for them. Every template keeps your details as real text, so most systems can read them."
+    ],
+    [
+     "Can I download my resume as a Word file?",
+     "Yes, with 16 templates, including Budapest, Riga, Kiev, and Rotterdam. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston download as PDF only."
+    ],
+    [
+     "Can I use a template with a photo?",
+     "Yes. 20 of our 24 templates have a photo slot next to your name, including Budapest, Vienna, Kiev, and Berlin."
+    ],
+    [
+     "Can I change the colors of a template?",
+     "Yes. Most templates come with up to six colors. Pick one under the preview and your resume updates right away."
+    ],
+    [
+     "Can I upload the resume I already have?",
+     "Yes. Upload your current resume and your details are filled in for you, so you can pick a new template without retyping."
+    ],
+    [
+     "How many templates does Resumedone have?",
+     "There are 24 templates, from Budapest and Vienna to Kiev, Shanghai, and Berlin."
+    ]
+   ]
+  },
+  "ats": {
+   "takeaways": [
+    "Many applications are screened by software before a recruiter sees them.",
+    "Use standard headings and keep all key details as text.",
+    "Tokyo is the safest choice for online portals. Oslo, Gibraltar, Napoli, and Budapest also work well with an ATS.",
+    "Follow the file format the job post asks for."
+   ],
+   "blocks": [
+    [
+     "p",
+     "Many companies run every application through an applicant tracking system before a person reads it. These templates are built so that system can read your resume correctly."
+    ],
+    [
+     "p",
+     "Tokyo is our dedicated ATS template. Oslo, Gibraltar, and Napoli also use one column with standard headings, and Budapest, our most popular layout, is optimized for ATS too."
+    ],
+    [
+     "h2",
+     "What is an ATS-friendly resume?"
+    ],
+    [
+     "p",
+     "An ATS-friendly resume is one that tracking software can turn into clean text: your name, contact details, job titles, dates, and skills all land in the right fields."
+    ],
+    [
+     "p",
+     "If the software misreads your resume, a recruiter searching for your skills may never see it, even when you are a good fit."
+    ],
+    [
+     "h2",
+     "How applicant tracking systems read your resume"
+    ],
+    [
+     "p",
+     "Most systems read a resume roughly the way you would read plain text, from top to bottom. They look for:"
+    ],
+    [
+     "ul",
+     [
+      "Section headings: Standard names like Experience, Education, and Skills.",
+      "Job titles and dates: To build your work history and count your years of experience.",
+      "Keywords: Skills and tools that match the job post.",
+      "Contact details: Written as text, not inside an image."
+     ]
+    ],
+    [
+     "h2",
+     "What makes a template ATS-friendly?"
+    ],
+    [
+     "ol",
+     [
+      "Standard section headings that the software recognizes.",
+      "A clear reading order, so sections are not mixed up.",
+      "All key information written as text, never inside an image or icon.",
+      "Common fonts and simple formatting without text boxes."
+     ]
+    ],
+    [
+     "h2",
+     "Do columns and design hurt your chances?"
+    ],
+    [
+     "p",
+     "Not always. A two-column layout can still be read well when every part of it is real text. Images and icons are skipped by the software, so nothing important should live inside them."
+    ],
+    [
+     "p",
+     "If you apply mostly through online portals and want the safest option, use Tokyo: one column and standard headings."
+    ],
+    [
+     "h2",
+     "Compare the ATS templates"
+    ],
+    [
+     "p",
+     "All five keep your details as real text with standard headings. Tokyo is the only one without a photo slot, and Tokyo and Budapest are the two you can also download as Word."
+    ],
+    [
+     "table",
+     [
+      [
+       "Template",
+       "Photo",
+       "Columns",
+       "Download"
+      ],
+      [
+       "Tokyo",
+       "No",
+       "1",
+       "PDF, Word"
+      ],
+      [
+       "Budapest",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Oslo",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Gibraltar",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Napoli",
+       "Yes",
+       "1",
+       "PDF"
+      ]
+     ]
+    ],
+    [
+     "h2",
+     "PDF or Word for an ATS?"
+    ],
+    [
+     "p",
+     "Most modern systems read both formats. Send what the job post asks for. When it does not say, a PDF keeps your layout exactly as you designed it. Tokyo and Budapest download as PDF and Word. Oslo, Gibraltar, and Napoli download as PDF."
+    ]
+   ],
+   "faq": [
+    [
+     "What is an ATS-friendly resume?",
+     "A resume that tracking software can turn into clean text, with your name, job titles, dates, and skills landing in the right fields."
+    ],
+    [
+     "Which Resumedone templates are ATS-friendly?",
+     "Tokyo is our dedicated ATS template. Oslo, Gibraltar, Napoli, and Budapest are also optimized for ATS."
+    ],
+    [
+     "Can a two-column resume pass an ATS?",
+     "Usually, yes, as long as every part is real text. For the safest option on online portals, use Tokyo."
+    ],
+    [
+     "Which keywords should I use on my resume?",
+     "Use the skills, tools, and job titles from the job post, written the same way, wherever they truly describe your experience."
+    ],
+    [
+     "Should I send a PDF or Word file?",
+     "Send what the job post asks for. When it does not say, a PDF keeps your layout exactly as you designed it."
+    ],
+    [
+     "Can I change the colors of an ATS template?",
+     "Yes. Tokyo, Budapest, Oslo, and Gibraltar each come in six colors. Color does not affect how tracking systems read your resume."
+    ],
+    [
+     "Can I upload the resume I already have?",
+     "Yes. Upload your current resume and your details are filled in for you, so you can pick a new template without retyping."
+    ]
+   ]
+  },
+  "word": {
+   "takeaways": [
+    "Sixteen Resumedone templates support Word and PDF.",
+    "Send a PDF by default, and a Word file when it is requested.",
+    "Open the Word file once before sending to check the layout."
+   ],
+   "blocks": [
+    [
+     "p",
+     "Word resume templates give you a file you can open and edit in Microsoft Word, alongside the usual PDF."
+    ],
+    [
+     "p",
+     "Sixteen Resumedone templates support Word, including Budapest, Riga, Tokyo, Kiev, and Chicago. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are available as PDF only."
+    ],
+    [
+     "h2",
+     "When do you need a Word resume?"
+    ],
+    [
+     "p",
+     "For most applications a PDF is the better choice, because it looks the same on every screen. A Word file is useful when:"
+    ],
+    [
+     "ul",
+     [
+      "The employer asks for one: Some job posts and recruiters request a .docx file.",
+      "A recruiter edits it: Agencies sometimes add their logo or remove your contact details.",
+      "You edit offline: You want to make quick changes without opening the builder."
+     ]
+    ],
+    [
+     "h2",
+     "PDF or Word: which should you send?"
+    ],
+    [
+     "table",
+     [
+      [
+       "",
+       "PDF",
+       "Word"
+      ],
+      [
+       "Layout",
+       "Stays exactly as designed",
+       "Can shift on other computers"
+      ],
+      [
+       "Editing",
+       "Not editable",
+       "Easy to edit"
+      ],
+      [
+       "Best for",
+       "Most online applications",
+       "Requests for an editable file"
+      ],
+      [
+       "ATS",
+       "Read by most systems",
+       "Read by most systems"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "When the job post does not say, send a PDF. Keep the Word file for when someone asks for it."
+    ],
+    [
+     "h2",
+     "How to get your resume as a Word file"
+    ],
+    [
+     "ol",
+     [
+      "Pick one of the 16 Word templates on this page.",
+      "Fill in your details in the builder.",
+      "Choose Word when you download your resume."
+     ]
+    ],
+    [
+     "h2",
+     "Tips for a clean Word resume"
+    ],
+    [
+     "ul",
+     [
+      "Check it after downloading: Open the file once to make sure nothing moved.",
+      "Keep fonts standard: If you edit in Word, avoid swapping in unusual fonts.",
+      "Name the file clearly: For example, firstname-lastname-resume.docx.",
+      "Send the format they ask for: Do not convert a PDF request into Word, or the other way around."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Which templates can I download as Word?",
+     "Sixteen of our 24 templates, including Budapest, Tokyo, Kiev, and Chicago. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."
+    ],
+    [
+     "Should I send a PDF or a Word file?",
+     "Send a PDF unless the job post asks for Word. A PDF looks the same on every screen."
+    ],
+    [
+     "Will my layout change when I open the Word file?",
+     "It can shift slightly if the computer is missing a font. Open the file once before you send it to check that everything is in place."
+    ],
+    [
+     "Can I edit my resume after downloading it?",
+     "Yes. Your resume stays in your account, so you can change it and download a new file at any time."
+    ],
+    [
+     "Are Word resumes ATS-friendly?",
+     "Yes. Most applicant tracking systems read Word files as well as PDFs, as long as your details are written as text."
+    ],
+    [
+     "Can I change the colors of a template?",
+     "Yes. Most templates come with up to six colors. Pick one under the preview and your resume updates right away."
+    ],
+    [
+     "Can I upload the resume I already have?",
+     "Yes. Upload your current resume and your details are filled in for you, so you can pick a new template without retyping."
+    ]
+   ]
+  },
+  "with-photo": {
+   "takeaways": [
+    "Add a photo only when the employer asks, the country expects it, or the role depends on your appearance.",
+    "In the US and other English-speaking countries, leave it off and use LinkedIn for your headshot.",
+    "Photos are common in much of Europe, the Middle East, Latin America, and Asia.",
+    "When you add one, keep it small, place it near your name, and keep a version without a photo.",
+    "Applicant tracking systems skip images, so all key details must stay in text."
+   ],
+   "blocks": [
+    [
+     "p",
+     "Resumedone photo templates reserve a fixed spot for your headshot at the top of the page, right next to your name and contact details."
+    ],
+    [
+     "p",
+     "Before you build a resume with a photo, check whether the employer and the country you are applying to actually expect one."
+    ],
+    [
+     "h2",
+     "Is it appropriate to put a photo on your resume?"
+    ],
+    [
+     "p",
+     "A resume photo makes sense only when the employer asks for it, the country you apply in expects it, or the role depends on how you present yourself."
+    ],
+    [
+     "p",
+     "For most jobs in the US and other English-speaking markets, a photo is not needed. It is not unprofessional, but recruiters rarely expect one, and it takes space away from your skills and experience."
+    ],
+    [
+     "p",
+     "Add a photo if you can answer yes to any of these questions. Leave it off if all three answers are no:"
+    ],
+    [
+     "ol",
+     [
+      "Does the job post ask for a photo?",
+      "Are you applying in a country where resume photos are standard?",
+      "Does the role depend on your appearance, such as acting, modeling, or presenting on camera?"
+     ]
+    ],
+    [
+     "p",
+     "A photo also shows details like age, race, and sex. In the US, employers are not allowed to use these in hiring decisions, so many prefer resumes without a photo."
+    ],
+    [
+     "p",
+     "If you want recruiters to see your face, your LinkedIn profile or online portfolio is a better place for it."
+    ],
+    [
+     "h2",
+     "Which countries expect a photo on a resume?"
+    ],
+    [
+     "p",
+     "Expectations depend on where you apply. In the US, UK, Canada, Australia, and Ireland, leave the photo off unless the role needs one. In much of continental Europe, the Middle East, Latin America, and Asia, a professional headshot is common and sometimes expected."
+    ],
+    [
+     "table",
+     [
+      [
+       "Region",
+       "Photo expected?",
+       "Examples"
+      ],
+      [
+       "English-speaking countries",
+       "Usually no",
+       "US, UK, Canada, Australia, Ireland"
+      ],
+      [
+       "German-speaking Europe",
+       "Common",
+       "Germany, Austria, Switzerland"
+      ],
+      [
+       "Southern and Western Europe",
+       "Common, often optional",
+       "France, Spain, Italy, Belgium"
+      ],
+      [
+       "Middle East",
+       "Common",
+       "United Arab Emirates, Saudi Arabia, Qatar"
+      ],
+      [
+       "East Asia",
+       "Often expected",
+       "Japan, China, South Korea (private sector)"
+      ],
+      [
+       "Southeast Asia",
+       "Common",
+       "Indonesia, Malaysia, Philippines, Thailand"
+      ],
+      [
+       "Latin America",
+       "Common",
+       "Brazil, Mexico, Argentina"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Norms are changing in some countries. In Germany, a photo has been optional since the 2006 equal treatment law, even though many applicants still add one. South Korea uses blind hiring for public sector jobs, so no photo is asked there."
+    ],
+    [
+     "p",
+     "Before you apply, read the job post, see how people at the company present themselves on LinkedIn, and follow any instructions in the application."
+    ],
+    [
+     "h2",
+     "What if a US job post asks for a photo?"
+    ],
+    [
+     "p",
+     "If a US employer asks for a photo, include one if you want to be considered, and make sure it is a professional headshot."
+    ],
+    [
+     "p",
+     "These requests are most common for acting, modeling, and on-camera roles, and sometimes appear for hospitality and customer-facing jobs."
+    ],
+    [
+     "ul",
+     [
+      "Follow the instructions: Use the size and format the employer asks for, and send it the way they request.",
+      "Keep it professional: Plain background, good light, and the clothes you would wear to the interview.",
+      "Keep other versions photo-free: Use a version without a photo for every other application.",
+      "Ask when it seems unrelated: If a photo has nothing to do with the job, it is fair to ask the employer why they need it."
+     ]
+    ],
+    [
+     "h2",
+     "Pros and cons of a resume with a photo"
+    ],
+    [
+     "p",
+     "A photo can help in creative fields and in countries where it is the norm. In English-speaking markets, the downsides usually outweigh the benefits."
+    ],
+    [
+     "h3",
+     "Pros"
+    ],
+    [
+     "ul",
+     [
+      "More memorable: Recruiters put a face to your name.",
+      "Fits client-facing work: A photo supports roles where your personal presence matters.",
+      "Matches local norms: Where photos are standard, leaving one off can look incomplete."
+     ]
+    ],
+    [
+     "h3",
+     "Cons"
+    ],
+    [
+     "ul",
+     [
+      "Can invite bias: A photo shows details that have nothing to do with your ability to do the job.",
+      "Unusual in some markets: In the US, UK, Canada, and Australia, a photo can look out of place.",
+      "Takes up space: The room could hold another achievement or a relevant skill.",
+      "Not read by ATS: Applicant tracking systems skip images, so keep every key detail as text."
+     ]
+    ],
+    [
+     "h2",
+     "How to add a photo to your resume"
+    ],
+    [
+     "p",
+     "Place your photo in the top corner, next to your name and contact details, at about passport-photo size. Keep all important information as text, never inside the image."
+    ],
+    [
+     "ul",
+     [
+      "Pick a template with a photo slot: 20 of our templates reserve space for it, from Budapest and Vienna to Kiev and Berlin.",
+      "Keep it near your name: Top left or top right, beside your contact details.",
+      "Keep it small: Your name, summary, and experience should still lead the page.",
+      "Use a sharp file: A clear JPG or PNG that still looks good when printed.",
+      "Download as PDF: A PDF keeps the photo and layout in place.",
+      "Keep a version without a photo: For US jobs and online portals, use Tokyo, Sydney, Prague, or Chicago, or leave the photo out of any other template."
+     ]
+    ],
+    [
+     "h2",
+     "How to choose a photo for your resume"
+    ],
+    [
+     "p",
+     "Use a recent, professional headshot with good light, a plain background, and your full face visible. Use the same photo on your resume, LinkedIn, and portfolio."
+    ],
+    [
+     "ul",
+     [
+      "Head and shoulders: Frame from the chest up and face the camera.",
+      "High quality: Use a sharp, high-resolution image.",
+      "Simple: Crop tightly, with no props or busy background.",
+      "Current: Use a photo that looks like you today.",
+      "Consistent: Match the photo on your LinkedIn profile.",
+      "Dressed for your field: Formal for corporate roles, smart casual for creative ones.",
+      "Natural: A relaxed smile reads as confident and approachable."
+     ]
+    ],
+    [
+     "p",
+     "Avoid selfies, group shots, full-body photos, sunglasses or hats, heavy filters, and anything taken at a party or on holiday."
+    ],
+    [
+     "h2",
+     "Photo templates for different roles"
+    ],
+    [
+     "p",
+     "Where a photo is welcome, these templates include it without crowding the rest of the page."
+    ],
+    [
+     "h3",
+     "Vienna template"
+    ],
+    [
+     "p",
+     "Suits creative and client-facing roles, where a strong visual first impression helps. PDF only."
+    ],
+    [
+     "h3",
+     "Madrid template"
+    ],
+    [
+     "p",
+     "Works for roles like real estate or sales, where personal trust with clients matters. PDF only."
+    ],
+    [
+     "h3",
+     "Riga template"
+    ],
+    [
+     "p",
+     "A good fit for marketing and management roles, with a bold header that puts your name and title first."
+    ]
+   ],
+   "faq": [
+    [
+     "Should I put a photo on my resume?",
+     "Add one when the job post asks for it, when photos are standard in the country you apply to, or when the role is client-facing. Otherwise, leave it off."
+    ],
+    [
+     "Which templates have a photo?",
+     "20 templates, including Budapest, Vienna, Kiev, Rotterdam, and Berlin."
+    ],
+    [
+     "Is a resume with a photo ATS-friendly?",
+     "Tracking systems skip the photo itself and read the rest. Keep every key detail as text and your resume will be read correctly."
+    ],
+    [
+     "What kind of photo should I use?",
+     "A recent head-and-shoulders photo with a plain background, soft light, and the clothes you would wear to the interview."
+    ],
+    [
+     "Can I change the colors of a template?",
+     "Yes. Most templates come with up to six colors. Pick one under the preview and your resume updates right away."
+    ],
+    [
+     "Can I download my resume as a Word file?",
+     "Yes, with 16 templates, including Budapest, Riga, Kiev, and Rotterdam. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston download as PDF only."
+    ],
+    [
+     "Can I upload the resume I already have?",
+     "Yes. Upload your current resume and your details are filled in for you, so you can pick a new template without retyping."
+    ]
+   ]
+  }
+ },
+ "cv-elevator": {
+  "main": {
+   "takeaways": [
+    "Pick the layout for where you apply, then let AI sharpen the content.",
+    "For online portals, Tokyo gives tracking software the least to get wrong.",
+    "Budapest is the layout most CV Elevator users start with.",
+    "Include a headshot only when the country or employer expects one.",
+    "Default to PDF and switch to Word when a recruiter asks."
+   ],
+   "blocks": [
+    [
+     "p",
+     "A strong layout gets you read, and strong wording gets you shortlisted. Each template pairs with the AI writer, which suggests bullet points for your role."
+    ],
+    [
+     "p",
+     "CV Elevator has 24 templates, from simple one-column designs to two-column layouts with a photo. Pick the one that fits your situation, add your details, and download a finished CV."
+    ],
+    [
+     "h2",
+     "How to pick a CV template that gets you shortlisted"
+    ],
+    [
+     "p",
+     "Answer three questions before you start writing:"
+    ],
+    [
+     "ol",
+     [
+      "Where will you apply? For online portals, start with Tokyo and let the AI writer match keywords from the job post.",
+      "Will a headshot help or hurt? Expected in much of Europe and Asia, usually left off in the US, UK, and Canada.",
+      "Will a recruiter edit it? Pick one of the 16 templates that export to Word."
+     ]
+    ],
+    [
+     "h2",
+     "Compare all templates"
+    ],
+    [
+     "p",
+     "Formats, photo support, and colors at a glance."
+    ],
+    [
+     "table",
+     [
+      [
+       "Template",
+       "Photo",
+       "Columns",
+       "Download"
+      ],
+      [
+       "Budapest",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Vienna",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Riga",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Sydney",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Lima",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Tokyo",
+       "No",
+       "1",
+       "PDF, Word"
+      ],
+      [
+       "Cali",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Prague",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Cannes",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Madrid",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Kiev",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Monte Carlo",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Oslo",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Chicago",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Perth",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "San Francisco",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Brunei",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Vladivostok",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Shanghai",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Rotterdam",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Gibraltar",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Napoli",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Berlin",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Boston",
+       "Yes",
+       "2",
+       "PDF"
+      ]
+     ]
+    ],
+    [
+     "h2",
+     "Which layout do recruiters skim faster?"
+    ],
+    [
+     "p",
+     "Recruiters skim a one-column CV top to bottom in seconds, and tracking systems parse it cleanly. Two columns fit more on one page, which helps when you have many skills, languages, or links."
+    ],
+    [
+     "p",
+     "Not sure? Use Tokyo for portals and Budapest for direct applications."
+    ],
+    [
+     "h2",
+     "Will a photo help your application?"
+    ],
+    [
+     "p",
+     "Only when it is asked for, expected locally, or useful in a client-facing role. 20 templates include a photo slot, and Tokyo, Sydney, Prague, and Chicago leave it out."
+    ],
+    [
+     "h2",
+     "PDF or Word?"
+    ],
+    [
+     "p",
+     "PDF is the default because it never shifts. Export Word when a recruiter wants to edit. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."
+    ]
+   ],
+   "faq": [
+    [
+     "Which CV template gives me the best chance?",
+     "Tokyo for online portals, Budapest for most direct applications, and Vienna, Riga, or Cali when a photo is expected. The AI writer works the same way in all of them."
+    ],
+    [
+     "Will my CV get past an ATS?",
+     "Every template keeps your details as real text. Tokyo is built for tracking systems and Budapest is optimized for them; the AI writer helps you use the job post’s keywords."
+    ],
+    [
+     "Can I download my CV as a Word file?",
+     "Sixteen templates export to Word, such as Budapest, Riga, Kiev, and Rotterdam. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."
+    ],
+    [
+     "Can I use a template with a photo?",
+     "Yes. 20 of 24 templates have a headshot slot, for example Budapest, Vienna, Kiev, and Berlin."
+    ],
+    [
+     "Can I change the colors of a template?",
+     "Yes. Pick one of up to six colors under the preview and the template changes on the spot."
+    ],
+    [
+     "Can I upload the CV I already have?",
+     "Yes. Upload it, your details are imported, and the AI writer can then suggest stronger wording."
+    ],
+    [
+     "How many templates does CV Elevator have?",
+     "24 in total, from Budapest and Vienna to Kiev, Shanghai, and Berlin."
+    ]
+   ]
+  },
+  "ats": {
+   "takeaways": [
+    "Software often screens your CV before any person does.",
+    "Standard headings and text-only details get parsed correctly.",
+    "Tokyo is safest for portals; Oslo, Gibraltar, Napoli, and Budapest also parse well.",
+    "Use the keywords and file format the job post asks for."
+   ],
+   "blocks": [
+    [
+     "p",
+     "An applicant tracking system often decides whether a recruiter ever opens your CV. These layouts are parsed cleanly, and the AI writer helps you mirror the language of the job post."
+    ],
+    [
+     "p",
+     "Tokyo is built for tracking systems. Oslo, Gibraltar, and Napoli use one column with standard headings, and Budapest, the most-used layout on CV Elevator, is optimized for ATS too."
+    ],
+    [
+     "h2",
+     "What does ATS-friendly actually mean?"
+    ],
+    [
+     "p",
+     "It means tracking software can convert your CV into clean data, with name, contact details, job titles, dates, and skills each landing in the right field."
+    ],
+    [
+     "p",
+     "A misread CV can be invisible to recruiters searching the system, even when you match the role."
+    ],
+    [
+     "h2",
+     "How an ATS scans and ranks your CV"
+    ],
+    [
+     "p",
+     "Most systems read your CV as plain text, top to bottom, and match it against the job. They look for:"
+    ],
+    [
+     "ul",
+     [
+      "Section headings: Familiar labels like Experience, Education, and Skills.",
+      "Job titles and dates: Used to calculate experience and rank candidates.",
+      "Keywords: Matches to the job post, which the AI writer helps you include naturally.",
+      "Contact details: As text the system can extract."
+     ]
+    ],
+    [
+     "h2",
+     "What separates an ATS-friendly template from the rest?"
+    ],
+    [
+     "ol",
+     [
+      "Recognizable section headings.",
+      "A reading order that keeps sections intact.",
+      "Every key detail as text, not in images or icons.",
+      "Standard fonts and no text boxes."
+     ]
+    ],
+    [
+     "h2",
+     "Do two columns lower your ATS score?"
+    ],
+    [
+     "p",
+     "Not when every part is real text. The software skips images and icons, so keep nothing important inside them."
+    ],
+    [
+     "p",
+     "Applying mostly through portals? Tokyo is the safest bet."
+    ],
+    [
+     "h2",
+     "Compare the ATS templates"
+    ],
+    [
+     "p",
+     "All five store your details as text under standard headings. Only Tokyo has no photo slot, and only Tokyo and Budapest export to Word."
+    ],
+    [
+     "table",
+     [
+      [
+       "Template",
+       "Photo",
+       "Columns",
+       "Download"
+      ],
+      [
+       "Budapest",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Tokyo",
+       "No",
+       "1",
+       "PDF, Word"
+      ],
+      [
+       "Oslo",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Gibraltar",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Napoli",
+       "Yes",
+       "1",
+       "PDF"
+      ]
+     ]
+    ],
+    [
+     "h2",
+     "PDF or Word for an ATS?"
+    ],
+    [
+     "p",
+     "Modern systems handle both. Follow the job post; if it is silent, send PDF. Tokyo and Budapest offer PDF and Word, while Oslo, Gibraltar, and Napoli are PDF."
+    ]
+   ],
+   "faq": [
+    [
+     "What does ATS-friendly actually mean?",
+     "One the software can turn into clean text, with your name, titles, dates, and skills in the right fields."
+    ],
+    [
+     "Which CV Elevator templates are ATS-friendly?",
+     "Tokyo is the dedicated ATS template, and Oslo, Gibraltar, Napoli, and Budapest are optimized for ATS too."
+    ],
+    [
+     "Will a two-column CV get rejected by an ATS?",
+     "Usually not, as long as every part is real text. For portals, Tokyo is the safest choice."
+    ],
+    [
+     "Can AI help me add the right keywords?",
+     "Yes. The AI writer suggests wording based on the role, and you should mirror the job post’s skills and titles wherever they truly fit your experience."
+    ],
+    [
+     "Do ATS systems prefer PDF or Word?",
+     "Most read both. Follow the job post, and default to PDF when it says nothing."
+    ],
+    [
+     "Do colors affect my ATS score?",
+     "No. Systems ignore color. Tokyo, Budapest, Oslo, and Gibraltar each offer six."
+    ],
+    [
+     "Can I upload the CV I already have?",
+     "Yes. Upload it, your details are imported, and the AI writer can then suggest stronger wording."
+    ]
+   ]
+  }
+ },
+ "elegant-cv": {
+  "main": {
+   "takeaways": [
+    "An elegant CV is one that reads easily first and looks good second.",
+    "Tokyo is the cleanest pick when you apply through online portals.",
+    "Budapest pairs a dark sidebar with a calm main column and suits most roles.",
+    "Use a portrait only in markets where it is the norm.",
+    "PDF keeps the typography exact; send Word only on request."
+   ],
+   "blocks": [
+    [
+     "p",
+     "Good design stays in the background. These templates use restrained color, generous margins, and clear type so your experience is what stands out."
+    ],
+    [
+     "p",
+     "Elegant CV has 24 templates, from simple one-column designs to two-column layouts with a photo. Pick the one that fits your situation, add your details, and download a finished CV."
+    ],
+    [
+     "h2",
+     "How to choose an elegant CV template"
+    ],
+    [
+     "p",
+     "Balance looks and readability with three checks:"
+    ],
+    [
+     "ol",
+     [
+      "Who reads it first? If software screens it through an online portal, choose a simple, elegant layout such as Tokyo or Gibraltar.",
+      "Does the market expect a portrait? Often yes in Europe, Asia, and the Middle East; usually no in the US, UK, and Canada.",
+      "Will someone edit it? Sixteen templates also export to Word without losing their clean structure."
+     ]
+    ],
+    [
+     "h2",
+     "Compare all templates"
+    ],
+    [
+     "p",
+     "Photo slot, file formats, and accent colors for every design."
+    ],
+    [
+     "table",
+     [
+      [
+       "Template",
+       "Photo",
+       "Columns",
+       "Download"
+      ],
+      [
+       "Budapest",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Vienna",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Riga",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Sydney",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Lima",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Tokyo",
+       "No",
+       "1",
+       "PDF, Word"
+      ],
+      [
+       "Cali",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Prague",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Cannes",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Madrid",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Kiev",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Monte Carlo",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Oslo",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Chicago",
+       "No",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Perth",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "San Francisco",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Brunei",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Vladivostok",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Shanghai",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Rotterdam",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Gibraltar",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Napoli",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Berlin",
+       "Yes",
+       "2",
+       "PDF"
+      ],
+      [
+       "Boston",
+       "Yes",
+       "2",
+       "PDF"
+      ]
+     ]
+    ],
+    [
+     "h2",
+     "Is a one-column CV less elegant?"
+    ],
+    [
+     "p",
+     "Not at all. A single column with good type and white space often looks the most refined, and tracking systems read it easily. Two columns suit you when skills, languages, and links need their own space."
+    ],
+    [
+     "p",
+     "For a minimal look, try Gibraltar or Napoli; for a classic two-column design, Budapest."
+    ],
+    [
+     "h2",
+     "Does a photo make a CV look more elegant?"
+    ],
+    [
+     "p",
+     "A well-framed portrait can add polish, but only where employers expect it: when the job post asks, when it is the local norm, or for client-facing roles. 20 templates have a photo slot; Tokyo, Sydney, Prague, and Chicago do not."
+    ],
+    [
+     "h2",
+     "PDF or Word?"
+    ],
+    [
+     "p",
+     "A PDF keeps fonts, spacing, and colors exactly as designed, so it is the safer default. Send Word only when asked. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."
+    ]
+   ],
+   "faq": [
+    [
+     "Which elegant CV template should I choose?",
+     "For a minimal, refined look that also works on job portals, choose Tokyo, Gibraltar, or Napoli. For a classic design with a portrait, Vienna, Riga, or Cali. Budapest suits most roles."
+    ],
+    [
+     "Can an elegant CV template still be ATS-friendly?",
+     "Yes. Every design keeps your details as real text. Tokyo is built for tracking systems, and Budapest, Oslo, Gibraltar, and Napoli are optimized for them too."
+    ],
+    [
+     "Can I download my CV as a Word file?",
+     "Yes. Sixteen designs export to Word, including Budapest, Riga, Kiev, and Rotterdam. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."
+    ],
+    [
+     "Can I use a template with a photo?",
+     "Yes. 20 of the 24 designs reserve a portrait slot beside your name, including Budapest, Vienna, Kiev, and Berlin."
+    ],
+    [
+     "Can I change the colors of a template?",
+     "Yes. Most designs offer up to six accent colors, from charcoal to muted pastels, and the preview switches instantly."
+    ],
+    [
+     "Can I upload the CV I already have?",
+     "Yes. Upload it and your details move into the new design, so you only choose the look."
+    ],
+    [
+     "How many templates does Elegant CV have?",
+     "24 designs, from Budapest and Vienna to Kiev, Shanghai, and Berlin."
+    ]
+   ]
+  },
+  "ats": {
+   "takeaways": [
+    "Good looks and ATS-friendly are not opposites.",
+    "Keep design in color and type, and content in plain text.",
+    "Gibraltar and Napoli are the most elegant ATS picks; Tokyo is the safest.",
+    "Send the file type the posting requests."
+   ],
+   "blocks": [
+    [
+     "p",
+     "You do not have to choose between a CV that looks refined and one that tracking software can read. These five templates keep the design in color, type, and spacing, and every word as real text."
+    ],
+    [
+     "p",
+     "Gibraltar and Napoli are minimal one-column designs with refined typography. Tokyo is the plainest and safest, Oslo adds a subtle accent, and Budapest keeps a two-column look that still parses well."
+    ],
+    [
+     "h2",
+     "Can an elegant CV be ATS-friendly?"
+    ],
+    [
+     "p",
+     "Yes. ATS-friendly only means the software can extract clean text: name, contact details, titles, dates, and skills in the right fields. Elegance comes from type, spacing, and color, which the software ignores."
+    ],
+    [
+     "p",
+     "What breaks parsing is text inside images, icons, or text boxes, not a well-designed page."
+    ],
+    [
+     "h2",
+     "What the software sees in an elegant CV"
+    ],
+    [
+     "p",
+     "The ATS strips away the design and reads plain text from top to bottom. It looks for:"
+    ],
+    [
+     "ul",
+     [
+      "Section headings: Experience, Education, Skills, in plain words.",
+      "Job titles and dates: Used to rebuild your career history.",
+      "Keywords: Terms that match the job description.",
+      "Contact details: Typed out, never part of a graphic."
+     ]
+    ],
+    [
+     "h2",
+     "Four rules every elegant ATS template follows"
+    ],
+    [
+     "ol",
+     [
+      "Headings the software recognizes, styled with care.",
+      "A logical reading order, even in two columns.",
+      "Design in color and type, never in images that hold text.",
+      "Well-supported fonts and no text boxes."
+     ]
+    ],
+    [
+     "h2",
+     "Will a stylish design hurt your chances?"
+    ],
+    [
+     "p",
+     "Not when the style lives in type, color, and spacing. Two columns parse well as long as every part is real text; only details placed inside images or icons get lost."
+    ],
+    [
+     "p",
+     "For the most elegant result that is still very safe, choose Gibraltar or Napoli."
+    ],
+    [
+     "h2",
+     "Compare the ATS templates"
+    ],
+    [
+     "p",
+     "Each keeps your details as real text under standard headings. Tokyo has no photo slot; Tokyo and Budapest also export to Word."
+    ],
+    [
+     "table",
+     [
+      [
+       "Template",
+       "Photo",
+       "Columns",
+       "Download"
+      ],
+      [
+       "Budapest",
+       "Yes",
+       "2",
+       "PDF, Word"
+      ],
+      [
+       "Tokyo",
+       "No",
+       "1",
+       "PDF, Word"
+      ],
+      [
+       "Oslo",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Gibraltar",
+       "Yes",
+       "1",
+       "PDF"
+      ],
+      [
+       "Napoli",
+       "Yes",
+       "1",
+       "PDF"
+      ]
+     ]
+    ],
+    [
+     "h2",
+     "PDF or Word for an ATS?"
+    ],
+    [
+     "p",
+     "Modern systems read both. PDF preserves your design exactly, so send it unless Word is requested. Tokyo and Budapest offer both; Oslo, Gibraltar, and Napoli are PDF."
+    ]
+   ],
+   "faq": [
+    [
+     "Can an elegant CV be ATS-friendly?",
+     "Yes. An ATS reads the text, not the styling, so a refined design with standard headings and real text passes cleanly."
+    ],
+    [
+     "Which Elegant CV templates are ATS-friendly?",
+     "Gibraltar and Napoli for a minimal, elegant look; Tokyo for maximum safety; Oslo and Budapest for a touch of color."
+    ],
+    [
+     "Can a two-column elegant CV pass an ATS?",
+     "Usually yes, when every part is real text. Budapest is the elegant two-column option that is optimized for ATS."
+    ],
+    [
+     "Which keywords should an ATS-friendly CV include?",
+     "The skills, tools, and titles from the job post, spelled the same way, wherever they honestly describe you."
+    ],
+    [
+     "Which file format keeps an elegant CV ATS-friendly?",
+     "Both work; PDF also keeps your design exact. Follow the job post when it specifies."
+    ],
+    [
+     "Will accent colors affect ATS parsing?",
+     "No. Color is ignored by the software. Tokyo, Budapest, Oslo, and Gibraltar each come in six accents."
+    ],
+    [
+     "Can I upload the CV I already have?",
+     "Yes. Upload it and your details move into the new design, so you only choose the look."
+    ]
+   ]
+  }
+ }
+}

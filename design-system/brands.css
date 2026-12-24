@@ -23,3 +23,31 @@
   --badge-bg: var(--chip-active);
   --badge-text: var(--link-hover);
 }
+/* CV Elevator: headline in the live orange. The two CTAs copy the live hero: orange with white text, white with orange text and a 2px orange line. Both are 2.85:1. Text links use the darker shade. */
+[data-brand="cv-elevator"] {
+  --cta-radius: 4px;
+  --headline-accent: var(--cvelevator-accent);
+  --cta-bg: var(--cvelevator-accent);
+  --cta-text: var(--text-white);
+  --cta-2-bg: var(--bg-primary);
+  --cta-2-bg-hover: var(--cvelevator-canvas);
+  --cta-2-text: var(--cvelevator-accent);
+  --cta-2-ring: var(--cvelevator-accent);
+  --badge-bg: var(--cvelevator-canvas);
+  --badge-text: var(--cvelevator-ink-hover);
+  --text-secondary: var(--cvelevator-text-muted);
+  --ink-muted: var(--cvelevator-text-muted);
+  --link-muted: var(--cvelevator-text-muted);
+}
+/* Elegant CV: blue actions, one orange word in the headline. */
+[data-brand="elegant-cv"] {
+  --cta-radius: 5px;
+  --headline-accent: var(--elegantcv-link);
+  --cta-bg: var(--elegantcv-link);
+  --cta-2-bg: var(--bg-primary);
+  --cta-2-bg-hover: var(--elegantcv-canvas);
+  --cta-2-text: var(--elegantcv-link);
+  --cta-2-ring: var(--elegantcv-link);
+  --badge-bg: var(--elegantcv-canvas);
+  --badge-text: var(--elegantcv-link-hover);
+}

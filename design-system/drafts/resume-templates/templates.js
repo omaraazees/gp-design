@@ -126,12 +126,36 @@ function fit(page) {
   // text that leaves its box or wraps inside a single word group
   page.dataset.out = [...page.querySelectorAll("b,span,h1,h2,h3,h4,li,p")].filter((e) => { const r = e.getBoundingClientRect(); return r.right > pr.right + 1 || (e.dataset.fit !== undefined && e.scrollWidth > e.clientWidth + 1); }).length;
 }
+// What the sample shows follows the advice for its country (see the landing pages).
+// Every sample has a photo when the template has a slot; `nophoto` draws it without one. us: no skill bars and Letter paper. ae: visa status, start date and language levels. References only in au.
+const title = (s) => (s.querySelector("h3") || s).textContent.trim();
+function local(el, d, opt) {
+  const sections = [...el.querySelectorAll(".s")], find = (re) => sections.find((s) => re.test(title(s)));
+  if (opt.nophoto) { el.classList.add("np"); el.querySelectorAll(".ph,.phw").forEach((x) => x.remove()); }
+  sections.filter((s) => /^References?$/i.test(title(s))).forEach((s) => { if (d.geo === "au") s.querySelector("h3 span").textContent = "Referees"; else s.remove(); });
+  const lang = find(/^Languages?$/i), level = (n) => (d.langs.find((x) => n.startsWith(x[0])) || [])[1];
+  if (d.geo === "uk") { const about = find(/^About( me)?$/); if (about) about.querySelector("h3 span").textContent = "Profile"; }
+  if (d.geo !== "uk" && lang && !lang.querySelector(".dt,li em")) lang.querySelectorAll("li,.br span").forEach((x) => { const l = level(x.textContent); if (l) x.textContent += ` (${l.toLowerCase()})`; });
+  if (d.geo === "us" || d.geo === "au") {
+    el.classList.add("nb");
+    el.querySelectorAll(".br em,.dt em").forEach((x) => x.remove());
+    el.querySelectorAll(".s:not(:has(.lb)) .dt small").forEach((x) => { if (!level(x.previousSibling.textContent)) x.remove(); });
+  }
+  if (d.geo === "us") el.classList.add("letter");
+  if (d.geo === "ae" && !el.querySelector(".pd")) {
+    const rows = d.pd.filter((x) => !/^Driv/.test(x[0]));
+    if (!lang) rows.push(["Languages", d.langs.slice(0, 2).map((x) => `${x[0]} (${x[1].toLowerCase()})`).join(", ")]);
+    const side = el.querySelector(".side,.a .col"), line = el.querySelector(".cl,.top p,header p");
+    if (side) { const first = side.querySelector(".s"), box = document.createElement("div"); box.innerHTML = S("Personal details", rows.map((x) => `<div class="lk"><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")); first.after(box.firstChild); }
+    else if (line) { const p = line.cloneNode(), one = rows.map((x) => `${x[0]}: ${x[1]}`); p.classList.add("det"); p.innerHTML = el.matches(".rt-tokyo,.rt-oslo") ? one.map((x) => `<span>${x}</span>`).join("") : one.join(el.matches(".rt-napoli") ? " &bull; " : " | "); line.after(p); }
+  }
+}
 const cls = (t) => "rt-" + t.toLowerCase().replace(/ /g, "-");
 function render(geo, t, opt) {
-  const d = RT.person(geo, t, RT.PEOPLE[geo][t]), el = document.createElement("article");
-  el.className = "rt " + cls(t); el.dataset.t = t; el.lang = { uk: "en-GB", ae: "en-AE", us: "en-US" }[geo]; el.style.setProperty("--k", (opt && opt.k) || K);
+  opt = opt || {}; const d = RT.person(geo, t, opt.name || RT.PEOPLE[geo][t]), el = document.createElement("article");
+  el.className = "rt " + cls(t); el.dataset.t = t; el.lang = { uk: "en-GB", ae: "en-AE", us: "en-US", au: "en-AU" }[geo]; el.style.setProperty("--k", (opt && opt.k) || K);
   if (opt && opt.photo) el.style.setProperty("--ph", `url("${opt.photo}")`);
-  el.innerHTML = T[t](d); return el;
+  el.innerHTML = T[t](d); local(el, d, { nophoto: opt.nophoto }); return el;
 }
 Object.assign(RT, { T, K, fit, render, cls });
 })(typeof window === "undefined" ? globalThis : window);

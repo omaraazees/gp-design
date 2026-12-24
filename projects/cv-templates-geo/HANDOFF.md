@@ -1,6 +1,6 @@
 # Handoff - CV templates by country
 
-Three countries. Each has one main page and one page per filter. Same HTML at every width; CSS does the rest.
+Four brands, four countries. Each country has one main page and one page per filter. Same HTML at every width; CSS does the rest.
 
 ## Get this project
 
@@ -13,27 +13,31 @@ git sparse-checkout set projects/cv-templates-geo shared design-system preview
 node serve.mjs   # http://localhost:4810/preview/cv-templates-geo
 ```
 
-| Country | Page |
-| --- | --- |
-| United Kingdom | `cv-templates-uk` |
-| United Arab Emirates | `cv-templates-uae` |
-| United States | `resume-templates` |
+| Country | Resumedone, CV Lite | CV Elevator, Elegant CV |
+| --- | --- | --- |
+| United Kingdom | `cv-templates-uk` | same |
+| United Arab Emirates | `cv-templates-uae` | same |
+| Australia | `resume-templates-australia` | same |
+| Every country, with a section for the US | `resume-templates` | `cv-templates` |
+
+The last row is the page that is live today. It keeps its live text and adds "Applying in the US?".
 
 Every filter is a page under its country, for example `cv-templates-uk/ats`:
 
-| Filter | Path | Templates | Brands |
+| Filter | Path | Templates | Brands and countries |
 | --- | --- | --- | --- |
-| ATS | `/ats` | 5 | both |
-| Simple | `/simple` | 8, white page, little or no color | Resumedone. The main CV Lite pages already target "simple" |
-| Modern | `/modern` | 10, bold header or side column | both |
-| Creative | `/creative` | 6, unusual layout | both |
-| Word | `/word` | 16 | both |
+| ATS | `/ats` | 5 | all brands, all countries |
+| Simple | `/simple` | 8, white page, little or no color | Resumedone, not Australia |
+| Modern | `/modern` | 10, bold header or side column | Resumedone and CV Lite, not Australia |
+| Creative | `/creative` | 6, unusual layout | Resumedone and CV Lite, not Australia |
+| Word | `/word` | 16 | Resumedone and CV Lite, not Australia |
+| With photo | `/with-photo` | 20 | Resumedone, global page only. It has no chip in the filter bar |
+
+The filter bar and the categories are the same on every brand and country: ATS, Simple, Modern, Creative, Word. Where a filter has a page (table above) they link to it. Where it has none, the main page sorts its templates in place: the link is `#simple`, `main.js` hides the other cards and the address keeps the hash, so it can be shared and the back button works. That adds no page for search engines. To give such a filter its own page later, add the brand to `brands` or the country to `geos` in `filters.json` and write its copy. The live `/cv-templates/word` and `/cv-templates/with-photo` pages of CV Elevator and Elegant CV stay as they are and are linked under the FAQ.
 
 Simple, Modern and Creative come from `style` in `content.json`. Each template has exactly one style.
 
-There is no photo filter, because 22 of the 24 templates can show a photo. Keep the live `/resume-templates/with-photo` page as it is. The US page links to it.
-
-**Section order**, main page: hero, filter bar, templates, three steps, categories, country guide, closing band, FAQ. Filter page: short hero, filter bar, templates, advice, other categories, closing band, FAQ.
+**Sections** of a main page: hero, filter bar, templates, which template to choose, three steps, categories, country advice (good and weak first lines, five cards), moving from abroad, countries compared, closing band, FAQ. Every brand has the same sections, in the same order and built the same way: `ORDER` in `page.mjs`. A brand changes the copy, the look and the pictures. ATS pages have the live guide or a short one, the table and one tip.
 
 Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sits at the root, for example `resumedone.co/cv-templates-uk`. `/uk/` is the Ukrainian locale on resumedone.co, so the UK page needs a flat route.
 
@@ -43,51 +47,81 @@ Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sit
 | --- | --- |
 | Resumedone | Final design |
 | CV Lite | Design ready, open points below |
+| CV Elevator | Ready for review |
+| Elegant CV | Ready for review |
 
-Both brands use the same page: the same sections in the same order, from `page.mjs`, `styles.css` and `motion.css`. CV Lite adds `cv-lite.css` for the look and `cv-lite.js` for the colors:
+All brands use the same sections from `page.mjs`, `styles.css` and `motion.css`. CV Lite adds `cv-lite.css` for the look and `cv-lite.js` for the colors:
 
 | | Resumedone | CV Lite |
 | --- | --- | --- |
+| Header | Near white, blue button | White, blue button |
 | Background | White, tinted bands | Pale blue canvas, white bands |
 | Corners | 20 to 24px, round chips and tabs | 4 to 8px, square chips and tabs |
 | Buttons | Coral, then blue | Blue, then white with a blue outline |
 | Headline | First line in blue | One dark color |
 | Hero preview | Drawing grid and crop marks | Color swatches on the edge of the page, the panel takes a tint of the color |
 | Steps | Drawn mockups | Pictures of real templates in color |
-| Categories | Cards with a drawing on top | Cards with the text first and a scene that acts out the answer |
+| Categories | Cards with a drawing on top | Cards with a scene on top that acts out the answer |
 | Share image | One template with pieces lifted off | One template in three colors |
 | Template and category cards | Picture with the text under it | One white card around both |
 | FAQ | Lines | White boxes |
 | Closing band | Light | Deep blue |
 
+**CV Elevator** (`cv-elevator.css`, `cv-elevator.js`): orange and amber for actions, blue for icon tiles, drawings, pale backgrounds and the closing band, as on cvelevator.app, corners of 4 to 8px. The colour rules are in `design-system/brands.md`. Template cards show the whole page, top choices have a label under the name. Two ideas come back everywhere. Things go up, like the arrow in the mark: the hero sheets ride up (`data-hero-tabs="lift"` in `main.js`), and so do the scenes of the steps, the ATS card and the closing band. And the AI writer marks its words in amber: `[brackets]` in `heroLines` and `draft` in `cv-elevator.json` become `<mark>`. The good lines of the hero are printed on the samples. The scenes `rewrite`, `floors`, `draft`, `lift` and `portal` are in `cv-elevator.js`; with reduced motion they show their finished state. White on the button orange is 2.85:1, as on the live site. The header copies the live one, including white on `#FFA41C`, which is about 2:1 and fails contrast. The buttons on the page use the darker `--cvelevator-ink` (5.2:1).
+
+**Elegant CV** (`elegant-cv.css`): SemiBold titles, thin lines, pale blue sections, corners of 5px. In the hero the sheets hang side by side and slide to the front, `data-hero-tabs="row"` in `main.js`. The tabs are the same as on the other brands.
+
+"English" in both headers is a label here. Connect the live language list.
+
 **Colors in the CV Lite hero**
 
 - A swatch recolors the template with the accent colors of the live builder. Ink runs from the swatch over the page in 1350ms, `cubic-bezier(0.38, 0.3, 0.3, 1)`. Both pictures have the same text in the same place, so only the colored parts change.
 - On its own the hero shows two colors, then the next template. It stops for good after a click on a swatch or a tab, and pauses under a mouse or with the focus inside.
-- Riga and Napoli show no swatches. Napoli has one color, and the two of Riga look almost the same.
+- Riga shows no swatches. Its two colors look almost the same.
 - The swatches do not change the "Create new" link. It could carry the color, like the gallery links do, if product wants that.
 - With reduced motion the color fades in 180ms and the step scenes stand still.
-- Lists, start colors and order are in `src/colors.json`. `tools/colors.py` draws the pictures again, it needs the portrait photos, which are not in this repo.
+- Lists, start colors and order are in `src/colors.json`. `tools/samples.py` draws the pictures again, it needs the portrait photos, which are not in this repo.
 - Tried and rejected: notes on a dimmed page (the template got too dark) and a before and after slider (the category cards looked alike).
 
 **Category cards of CV Lite**
 
-- Each card shows what its question is about. ATS: a line reads the page and the fields come out. Modern: the color moves from the side to the top. Creative: a portrait and a name, still. Word: somebody changes one word in the file.
-- The scenes are `read`, `turn` and `retype` in `cv-lite.js`. They run only on screen, go back to the finished picture when they leave it, and stand still with reduced motion.
-- The names and photos follow the country (`NAMES` and `CAST` in `page.mjs`). Change them together with the template pictures.
-- From 1280px the text sits beside the scene, below that above it. Filter pages have three cards: three columns, rows on a tablet.
+- Each card shows what its question is about. ATS: a line reads the page and the fields come out. Simple: the color leaves the page. Modern: the color moves from the side to the top. Creative: a portrait and a name, still. Word: somebody changes one word in the file.
+- The scenes are `read`, `plain`, `turn` and `retype` in `cv-lite.js`. They run only on screen, go back to the finished picture when they leave it, and stand still with reduced motion.
+- The names follow the sample: `src/tokyo.json` is written by `tools/samples.py`, `CAST` is in `page.mjs`. The name on the creative card is the person on the Vladivostok sample.
+- The scene is above the text: three cards and then two wide ones, rows on a tablet. Filter pages have four cards in one row.
 - Tried and rejected: fanned pages, three pages side by side, a close-up of one page, a list with one large preview, panels that slide open, and big category words.
 
-CV Lite has its own text on all 15 pages, main and filter: title, description, intro, template lines, steps, country guide and FAQ. It lives in `src/cv-lite.json` and replaces the shared text. The facts are the same, the wording is not, so the two domains do not compete with the same page. Open points before CV Lite can go live:
+Every brand has its own text on every page: title, description, intro, template lines, steps, advice, tables and FAQ. The facts are the same, the wording is not, so the domains do not compete with the same page. Three sentences are the same on purpose: "If the job ad asks for something different, follow the ad.", the note about visa rules and the Greenhouse note.
+
+## Samples
+
+- Every country: a photo where the template has a place for it. UK, US and Australia: no date of birth. UAE: nationality, visa status and "Available from".
+- This differs from the brief, which asks for UK and US samples without a photo. The advice on the pages did not change: leave the photo out for a job in the UK, the US or Australia. To go back, pass `nophoto` for a country in `tools/samples.py` and draw the pictures again.
+- The global page uses US Letter samples (720 x 931), the others A4 (720 x 1018).
+- Australia shows two referees.
+- Every brand has other people on its first templates, listed in `src/samples.json`. All people and employers are made up.
+
+## Check with the product first
+
+These points change what the page may promise:
+
+1. **Photo**: 20 templates have a photo slot. Does each layout close the gap when there is no photo? The samples assume it does.
+2. **ATS**: we read the text order of PDFs made from the design system HTML, not from the product. Tokyo, Oslo and Gibraltar came out in order, Napoli almost. **Budapest did not: its two columns were mixed.** It is in the ATS list because the live page has it. Test the product PDF, and take Budapest out if it fails there as well. The pages do not say "tested" anywhere.
+3. **US Letter**: the pages say "Choose your page size in the builder". Check that the builder has this choice.
+4. **Photo prompt**: cards on the UAE and global pages open the builder with `uploadPhotoConfirmation=addPhotoNow`, like the live cards. UK and Australian cards use `skipForNow`, because the advice there is to leave the photo out.
+
+Open points before CV Lite can go live:
 
 - **Free downloads and prices**: the "Are the templates free?" answer follows the llms.txt of each site. Confirm it with product.
 - **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import.
-- **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
+- **Header**: this is the Resumedone version with the brand name swapped in. Footer links and prices follow the live site of each brand. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
 
 ## Files
 
 - `src/content.json`: country copy and template data
-- `src/cv-lite.json`: the CV Lite text
+- `src/cv-lite.json`, `src/cv-elevator.json`, `src/elegant-cv.json`: the text of the other brands
+- `src/live.json`: articles and FAQ copied from the live global and ATS pages
+- `src/samples.json`: hero templates, recommended templates per country, people per brand and country
 - `src/filters.json`: filter pages: label, category card, title, intro, advice and FAQ per country
 - `src/locales.json`: languages of the live `/resume-templates` pages, for hreflang
 - `src/page.mjs`: the markup, metadata and structured data
@@ -97,8 +131,8 @@ CV Lite has its own text on all 15 pages, main and filter: title, description, i
 - `assets/styles.css`: layout and components
 - `assets/motion.css`: everything that moves, with the two springs at the top
 - `assets/main.js`: "See all", hero pile, step scenes, sticky bar
-- `../../shared/tokens.css`: Great Ponton design system tokens
-- `../../shared/brands.css`: CTA, headline and badge colors per brand
+- `../../design-system/tokens.css`: Great Ponton design system tokens
+- `../../design-system/brands.css`: CTA, headline and badge colors per brand
 - `../../shared/brands/`: name, domain and mark per brand
 
 Run `node build.mjs` in the repo root for plain HTML in `dist/`.
@@ -115,12 +149,18 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 ## Behavior
 
 - **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. The header has "Create new CV". The US page says resume. Template cards keep "Use template".
-- **Hero templates**: the most used ones, `HERO` in `page.mjs`. UK and UAE: Budapest, Riga, Vienna, Tokyo. US: the four one-column templates and Budapest. They are shown with the photo of the template library. Tokyo has none.
-- **Filter bar**: links, not buttons. It stays 12px from the top while the templates scroll and leaves with the last one. On a phone it scrolls to the active filter.
+- **Hero templates**: the popular ones, chosen by the client: Budapest, Riga, Vienna, Tokyo. Same order for every brand and country, `hero` in `src/samples.json`.
+- **Table links**: a template name goes to its card. If that card is still folded away, the list opens first. "See all templates" opens the whole list.
+- **Copy buttons** in "from abroad": the icon turns into a check for 1.5 seconds.
+- **Tables**: real `table` elements. On a phone the first column stays and the rest scrolls sideways.
+- **Filter bar**: links, not buttons. The ones with `data-filter` sort the page in place. It stays 12px from the top while the templates scroll and leaves with the last one. On a phone it scrolls to the active filter.
 - **Between filter pages**: a cross-document view transition (`@view-transition` in `motion.css`). The dark pill slides and templates on both pages move to their new place in 380ms. It needs a full page load on the same domain. If the product uses client-side routing, use `document.startViewTransition` with the same names. A browser without support just opens the page.
 - **Gallery**: every template of the page is in the HTML. Longer lists show "See all" and "Show fewer", new cards fade in 30ms apart. Without JavaScript all cards show.
 - **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.
-- **Categories**: each card opens a filter page. In the pictures, the scan ticks each row as it passes, the page writes itself, the two files fan out once.
+- **What a UK CV looks like**: the paragraph plus a drawing in HTML of the page: length, order of the parts, photo or not. It follows the country and the wording of the brand: `PLAN`, `PLAN_SIZE` and `PLAN_PHOTO` in `page.mjs`. Change it together with the paragraph.
+- **The top of your CV**: line by line, the weak one struck out and the better one next to it. Both are text in the HTML, read out as "Weak start" and "Good start". `good` and `weak` need the same number of lines. CV Elevator uses its marker instead of the pen: words in [brackets]. The strokes draw once when the block comes into view.
+- **Which template**: one answer with its page, then the table. The first row is the template that the answer names first. Pointing at a row shows its page, a click or keyboard focus keeps it and changes the button. The name links to the card. It stays a real `<table>` with every column; on a phone the first column stays and the rest scrolls sideways. Without JavaScript the first template and all rows are there.
+- **Categories**: each card opens a filter page, or goes up to the templates and sorts them. In the pictures, the scan ticks each row as it passes, the page writes itself, the two files fan out once.
 - **Button icons**: on hover the upload arrow travels up through the file and the plus makes a quarter turn, both on the same spring. Leaving early turns the movement around.
 - **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`. The advice on filter pages uses the same icons and timing.
 - **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
@@ -138,18 +178,18 @@ Layout, copy, template order per country, breakpoints and motion.
 
 Google's own guide treats AI search as normal SEO: no llms.txt, special markup or text rewrites needed. So the work is in the page itself.
 
-- **One query per page**: cv templates uk, cv template uae, resume templates, and the ATS, simple, modern, creative and Word version of each. CV Lite uses other queries: simple cv templates uk, simple uae cv templates and simple resume templates on the main pages, "ats-friendly" on ATS, "professional, modern" on modern, "for designers" on creative and "editable" on Word.
+- **One query per page**: cv templates uk, cv template uae, resume templates australia and the live query of each global page, plus the filter version of each. The other brands take a longer form of it, see `title` in their files.
 - **Render on the server**: head tags, JSON-LD, all cards and all FAQ answers must be in the first HTML response.
 - **JSON-LD** is built from the visible text. Change the text and the markup follows. The Organization and WebSite `@id` values match the live site. FAQ markup no longer gives a rich result in Google; it is kept because it costs nothing.
-- **hreflang** only works when pages link back to each other. Add `en-GB`, `en-AE` and `en-US` to the live `/resume-templates` page and to each of its language versions, in the same release as the new pages.
-- **US pages** replace the content of the live `/resume-templates`, `/ats` and `/word` on resumedone.co. The template lists are the same, but the live pages have more text: a comparison table on the main page and longer guides on the other two. Compare Search Console data before replacing them.
-- **Sources**: UK advice follows the National Careers Service, US photo advice follows the EEOC. The UAE page has no official source, so its photo advice says "often", not "always".
+- **hreflang** only works when pages link back to each other. Add `en-GB`, `en-AE` and `en-AU` to the live `/resume-templates` page and to each of its language versions, in the same release as the new pages.
+- **Global pages** keep the live article, the table of all templates (folded, but in the HTML) and the live FAQ, with corrections where the live text did not match the templates. Compare Search Console data before replacing them.
+- **Sources**: linked next to the advice, list in `SRC` in `page.mjs`. No page says a format is official. GulfTalent, Bayt, UC Davis and Oregon State block automated requests, so check those four links by hand.
 - **After launch**: add the new URLs to the sitemap, link to them from `/resume-templates`, and request indexing in Search Console.
 - **Update date**: `UPDATED` in `page.mjs`. Change it only when the content changes.
 
 ## Links
 
-All links point to live pages, checked on 24 Dec 2026, except the new pages: UK, UAE, `/simple`, `/modern` and `/creative`, and every filter page on CV Lite. Those return a 404 until launch. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
+All links point to live pages, checked on 24 Dec 2026, except the new pages: UK, UAE, Australia, `/simple`, `/modern` and `/creative`, and every filter page on CV Lite. Those return a 404 until launch. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
 
 ## Placeholder or to connect
 

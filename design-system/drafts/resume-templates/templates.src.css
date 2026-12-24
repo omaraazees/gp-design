@@ -328,3 +328,17 @@
 .rt-boston.rt{--lh:14.4px;--lm:14.6px;--lg:6px;--g:17px;grid-template-columns:206px 1fr}.rt-boston.rt .side{padding:16px 18px 40px 24px}.rt-boston.rt .main{padding:16px 24px 40px 18px}.rt-boston.rt .side .ph{width:90px}.rt-boston.rt h1{line-height:33px}.rt-boston.rt .cts{gap:6px}.rt-boston.rt .ct i{width:8px;height:12px}.rt-boston.rt .ct i svg{width:100%;height:100%}.rt-boston.rt h3{line-height:14px;padding-bottom:4px}.rt-boston.rt .sb{padding-top:9px}.rt-boston.rt .en ul{margin-top:0}.rt-boston.rt .br em{height:3px;margin-top:3px}.rt-boston.rt .bars{gap:8px 66px}.rt-boston.rt .side .bars{gap:7px}
 .rt-kiev.rt .card.a ul{gap:13px}.rt-perth.rt .rg li::before{top:3.5px}.rt-brunei.rt .row li::before{top:6.2px!important}.rt-vladivostok.rt .kc{margin-top:-12px}
 .rt-shanghai.rt .lk2 b{display:inline;float:none}.rt-shanghai.rt .lk2{display:block;line-height:18px}.rt-shanghai.rt .en{position:relative}.rt-shanghai.rt .en::before{content:"";position:absolute;left:-14px;top:5px;width:5px;height:5px;border-radius:50%;background:#414042}
+
+/* Country rules, set by local() in templates.js. np = no photo, nb = no skill bars, letter = US paper (8.5 x 11 in at the same width). */
+.rt.letter{height:771px}
+.rt.nb .bars{gap:3px 24px!important}.rt.nb .br{display:block!important}
+.rt-madrid.np.rt header,.rt-oslo.np.rt .top,.rt-berlin.np.rt .top,.rt-gibraltar.np.rt header,.rt-perth.np.rt header{grid-template-columns:1fr}
+.rt-monte-carlo.np.rt header{grid-template-columns:1fr}.rt-monte-carlo.np.rt .nm{border:0;padding:26px 0;text-align:center}
+.rt-san-francisco.np.rt{grid:118px 1fr/183px 1fr}.rt-san-francisco.np.rt .side{padding-top:37px}
+.rt-brunei.np.rt{grid:32px 104px 1fr/240px 1fr}
+.rt-vladivostok.np.rt{grid:1fr/211px 1fr;background:linear-gradient(90deg,#1b1b1b 211px,#fff 0)}.rt-vladivostok.np.rt .side{padding-top:44px}
+.rt .det{margin-top:3px}
+
+.rt-san-francisco.np.rt :is(.side,.main){grid-row:2}
+.rt-brunei.np.rt .band{padding:0 31px 0 40px}.rt-brunei.np.rt .side{grid-area:3/1}.rt-brunei.np.rt .main{grid-area:3/2}
+.rt-vladivostok.np.rt{background:#fff}.rt-vladivostok.np.rt :is(.side,.main){grid-row:1}

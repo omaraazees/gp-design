@@ -11,6 +11,7 @@
 
   // Gallery: every card is in the HTML. "See all" shows the ones past the first rows, each a little after the one before.
   const more = $("[data-gallery-more]");
+  let picked = "", pick = () => {};
   if (more) {
     const cards = $$("#rd-gal-list > li"), button = $("button", more);
     const PER_VIEW = cards.filter((li) => !li.hidden).length;
@@ -29,10 +30,98 @@
     });
   }
 
+  // A link to a card that is still folded away opens the list first.
+  const reveal = (hash) => { const card = hash.startsWith("#t-") ? $(hash) : null; if (card?.hidden && picked) pick(""); if (card?.hidden) $("[data-gallery-more] button").click(); return card; };
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href^="#t-"], [data-gallery-all]');
+    if (!link) return;
+    if ("galleryAll" in link.dataset) { if (picked) pick(""); const button = $("[data-gallery-more] [aria-expanded=false]"); if (button) button.click(); } else reveal(link.hash);
+  });
+  if (location.hash) reveal(location.hash)?.scrollIntoView();
+
+  // Which template: the table picks the page on the left. Pointing at a row shows it, a click or the keyboard keeps it.
+  $$("[data-answer]").forEach((box) => {
+    const rows = $$("tbody tr", box), sheets = $$(".rd-answer-stage img", box), use = $(".rd-cta", box);
+    let kept = 0, front = 0, z = 0;
+    // The first sheet always lies at the bottom, the others come up over it and go down again.
+    const show = (i) => {
+      if (i && i !== front) sheets[i].style.zIndex = ++z;
+      front = i;
+      sheets.forEach((img, j) => img.classList.toggle("is-on", !j || j === i));
+    };
+    const keep = (i) => {
+      kept = i;
+      show(i);
+      rows.forEach((row, j) => row.classList.toggle("is-on", j === i));
+      use.href = rows[i].dataset.use;
+      $("[data-answer-name]", use).textContent = $(".rd-pickname", rows[i]).textContent;
+    };
+    rows.forEach((row, i) => {
+      row.addEventListener("click", () => keep(i));
+      row.addEventListener("focusin", (e) => { if (e.target.matches(":focus-visible")) keep(i); });
+      row.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") show(i); });
+      row.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") show(kept); });
+    });
+  });
+
+  // Filters without a page of their own sort the cards right here. It looks like going to a filter page, see "Between filter pages" in motion.css.
+  const chips = $$('.rd-chip[data-filter]');
+  if (chips.length > 1) {
+    const section = $("#templates"), cards = $$("#rd-gal-list > li"), title = $("#rd-gal"), hint = $(".rd-hint", section);
+    const text = [title.textContent, hint.textContent], pill = $(".rd-chip-on", section);
+    const names = cards.map((li) => li.style.viewTransitionName);
+    let open = null; // the cards that were visible under "All templates"
+    const show = (key) => {
+      const chip = chips.find((c) => c.dataset.filter === key);
+      open ||= cards.map((li) => !li.hidden);
+      cards.forEach((li, i) => { li.hidden = key ? !li.dataset.kinds.split(" ").includes(key) : !open[i]; });
+      if (!key) open = null;
+      picked = key;
+      more.hidden = Boolean(key);
+      [title.textContent, hint.textContent] = key ? [chip.dataset.title, chip.dataset.hint] : text;
+      chips.forEach((c) => (c === chip ? c.setAttribute("aria-current", "page") : c.removeAttribute("aria-current")));
+      chip.prepend(pill);
+      const strip = $(".rd-filters ul");
+      strip.scrollLeft = chip.offsetLeft - (strip.clientWidth - chip.offsetWidth) / 2;
+    };
+    pick = (key, jump = false) => {
+      if (key === picked) { if (jump) section.scrollIntoView({ behavior: "instant" }); return; }
+      const update = () => { show(key); if (jump || section.getBoundingClientRect().top < 0) section.scrollIntoView({ behavior: "instant" }); };
+      if (!document.startViewTransition || still.matches) return update();
+      const seen = (li) => { const box = li.getBoundingClientRect(); return box.bottom > 0 && box.top < innerHeight; };
+      // Cards off screen stay out of it, otherwise they would fly in from far away.
+      const name = () => cards.forEach((li, i) => { li.style.viewTransitionName = seen(li) ? names[i] : "none"; });
+      name();
+      const run = document.startViewTransition(() => { update(); name(); });
+      run.ready.catch(() => {});
+      run.finished.finally(() => cards.forEach((li, i) => { li.style.viewTransitionName = names[i]; }));
+    };
+    const keys = chips.map((c) => c.dataset.filter), fromHash = () => (keys.includes(location.hash.slice(1)) ? location.hash.slice(1) : "");
+    document.addEventListener("click", (e) => {
+      const link = e.target.closest("a[data-filter]");
+      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const key = link.dataset.filter;
+      if (key !== picked) history.pushState(null, "", key ? `#${key}` : location.pathname + location.search);
+      pick(key, link.classList.contains("rd-kind"));
+      chips.find((c) => c.dataset.filter === key).focus({ preventScroll: true });
+    });
+    addEventListener("popstate", () => { if (!location.hash.startsWith("#t-")) pick(fromHash()); });
+    if (fromHash()) { show(fromHash()); section.scrollIntoView({ behavior: "instant" }); }
+  }
+
+  // Copy a line of the "from abroad" cards. The check stays for a moment.
+  $$("[data-copy]").forEach((button) => button.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(button.dataset.copy); } catch { return; }
+    button.classList.add("is-done");
+    clearTimeout(button.timer);
+    button.timer = setTimeout(() => button.classList.remove("is-done"), 1500);
+  }));
+
   // Filters: each one is a page. The browser moves the cards both pages share, see "Between filter pages" in motion.css.
   // Cards that are off screen stay out of it, otherwise they would fly in from far away.
-  const strip = $(".rd-filters ul"), here = $("[aria-current]", strip);
-  strip.scrollLeft = here.offsetLeft - (strip.clientWidth - here.offsetWidth) / 2;
+  const strip = $(".rd-filters ul"), here = $("[aria-current]", strip); // "With photo" has no chip
+  if (here) strip.scrollLeft = here.offsetLeft - (strip.clientWidth - here.offsetWidth) / 2;
   addEventListener("pageswap", (e) => {
     if (!e.viewTransition) return;
     $$("#rd-gal-list > li").forEach((li) => {
@@ -57,10 +146,24 @@
     function deal(next, side) {
       if (next === current) return;
       const under = sheets[current], sheet = sheets[next];
+      if (hero.dataset.heroTabs === "row") {
+        // Elegant CV: the sheets hang in a row and CSS moves them. The row has no end, so the last one is also left of the first.
+        const n = sheets.length;
+        sheets.forEach((el, i) => { const o = (i - next + n) % n; el.style.setProperty("--o", o > n / 2 ? o - n : o); el.classList.toggle("is-on", i === next); });
+        current = next;
+        tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", i === next));
+        hero.style.setProperty("--picked", next);
+        return;
+      }
       current = next;
       tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", i === next));
       hero.style.setProperty("--picked", next);
       hero.dispatchEvent(new CustomEvent("rd:sheet", { detail: next }));
+      if (hero.dataset.heroTabs === "lift") {
+        // CV Elevator: one sheet leaves at the top while the next one comes up from below. CSS moves them.
+        sheets.forEach((el) => { el.classList.toggle("is-on", el === sheet); el.classList.toggle("is-under", el === under); });
+        return;
+      }
       under.classList.add("is-under");
       sheets.forEach((el) => el.classList.toggle("is-on", el === sheet));
       sheet.style.zIndex = ++top;
@@ -80,6 +183,7 @@
         top = 1;
       }, () => {});
     }
+    if (sheets.length < 2) auto = false;
     tabs.forEach((tab, i) => tab.addEventListener("click", () => { auto = false; deal(i, Math.sign(i - current)); }));
 
     hero.addEventListener("rd:hold", () => { auto = false; });

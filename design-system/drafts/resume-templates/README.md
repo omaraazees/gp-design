@@ -4,7 +4,8 @@ All 24 Resumedone resume templates as flowing HTML with real text, including Ber
 
 - **Matches the product:** each layout follows the official preview in `assets/Template previews` (sections and their order, titles, columns, fonts, colours, bars, dots, icons). Open `audit.html` to see both side by side.
 - **Type sizes of the product:** `calibrate.py` measures the same text in the official preview and in the HTML, and stores the sizes in `sizes.json`. Type never grows to fill a page; `fit()` only drops the least important lines if a column is full.
-- **Content:** `data.js` holds one person per template for UK, UAE and US. People and employers are fictional, universities are real. No placeholder text.
+- **Country rules:** `local()` in `templates.js`. Photos in every country where the template has a slot (`nophoto` draws a sample without one), US Letter for the US, referees in Australia, visa status and "Available from" in the UAE.
+- **Content:** `data.js` holds one person per template for UK, UAE, US and Australia. People and employers are fictional, universities are real. No placeholder text.
 
 | File | What it does |
 | --- | --- |
@@ -16,7 +17,7 @@ All 24 Resumedone resume templates as flowing HTML with real text, including Ber
 | `build.py report` | checks every page for text that does not fit |
 | `save_ds.py uk` | writes `drafts/components/Template<Name>/preview.html` |
 
-Landing images: run `tools/resumes.py` in `resumedone-geo-landing`.
+Landing images: run `tools/samples.py` in `projects/cv-templates-geo`.
 
 ## How to edit
 
@@ -34,8 +35,8 @@ Then run, from this folder:
 
 ```bash
 /usr/bin/python3 build.py report                      # no line may end in BAD or OUT
-for g in uk ae us; do /usr/bin/python3 save_ds.py $g; done
-/usr/bin/python3 ../../../resumedone-geo-landing/tools/resumes.py
+for g in uk ae us au; do /usr/bin/python3 save_ds.py $g; done
+/usr/bin/python3 ../../../projects/cv-templates-geo/tools/samples.py <folder with portraits>
 ```
 
 ## Differences from the official previews
@@ -43,6 +44,6 @@ for g in uk ae us; do /usr/bin/python3 save_ds.py $g; done
 - Job texts are shorter than the sample text in some previews, so a few pages end higher. Skills show up to 8 items, not 10.
 - Content is local and fictional. Tokyo shows three link chips, not five. Links sections show up to three links.
 - Monte Carlo: the small "1989 - 2018 / From United States" badge next to the photo is left out, because it shows a birth year. The live HTML version has no badge either.
-- Madrid and Rotterdam: birth date and marital status are replaced by work details (notice period, driving licence).
+- Madrid and Rotterdam: birth date and marital status are replaced by work details (available from, driving licence).
 - Shanghai uses Rajdhani and Rotterdam uses Playfair Display, because the licensed Kelson Sans and Butler are not in the design system.
 - Skill, hobby and contact icons come from Phosphor, close to the originals but not identical.

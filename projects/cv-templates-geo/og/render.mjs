@@ -5,7 +5,7 @@ import os from "node:os";
 import path from "node:path";
 
 const here = import.meta.dirname, out = process.argv[2] || path.join(here, "../assets/og");
-const NAMES = { uk: "cv-templates-uk", ae: "cv-templates-uae", us: "resume-templates-us" };
+const NAMES = { uk: "cv-templates-uk", ae: "cv-templates-uae", us: "resume-templates-us", au: "resume-templates-australia" };
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), "og-"));
 const chrome = spawn(CHROME, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
@@ -17,7 +17,7 @@ ws.onmessage = ({ data }) => { const m = JSON.parse(data); if (m.id) waiting.get
 const send = (method, params = {}) => new Promise((ok) => { waiting.set(++id, ok); ws.send(JSON.stringify({ id, method, params })); });
 await send("Page.enable");
 await send("Emulation.setDeviceMetricsOverride", { width: 1200, height: 630, deviceScaleFactor: 4, mobile: false });
-for (const brand of ["resumedone", "cv-lite"]) for (const [page, name] of Object.entries(NAMES)) {
+for (const brand of ["resumedone", "cv-lite", "cv-elevator", "elegant-cv"]) for (const [page, name] of Object.entries(NAMES)) {
   const done = new Promise((ok) => (loaded = ok));
   await send("Page.navigate", { url: `file://${encodeURI(path.join(here, "og.html"))}?page=${page}&brand=${brand}` });
   await done;

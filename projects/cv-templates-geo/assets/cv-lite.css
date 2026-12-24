@@ -6,18 +6,31 @@
 body {
   background: var(--dashboard-bg);
 }
-.rd-tint,
-.rd-steps {
-  background: var(--bg-primary);
-}
-.rd-steps,
-.rd-pick,
-.rd-pick.rd-pick-page,
-.rd-section:has(.rd-band) {
+.rd-section {
+  --panel: var(--bg-primary);
   padding-block: var(--sec-md);
 }
-.rd-pick.rd-pick-page {
-  padding-bottom: 0;
+.rd-section.rd-tint {
+  --panel: var(--dashboard-bg);
+  background: var(--bg-primary);
+}
+.rd-gallery {
+  padding-top: 0;
+}
+.rd-place,
+.rd-table,
+.rd-tip,
+.rd-takeaways {
+  border-radius: var(--radius-md);
+}
+
+.rd-answer-stage {
+  border-radius: var(--radius-md);
+}
+
+.rd-edit {
+  --pen: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 24' preserveAspectRatio='none'%3E%3Cpath d='M2 14C60 7 120 17 180 11S270 9 298 13' fill='none' stroke='rgb(21 112 239)' stroke-width='2.2' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
+  border-radius: var(--radius-md);
 }
 
 /* Header and hero */
@@ -41,7 +54,6 @@ body {
 .rd-crumb,
 .rd-gallery .rd-hint,
 .rd-more-row,
-.rd-facts dt,
 .rd-eg span {
   color: var(--link-muted);
 }
@@ -53,6 +65,10 @@ body {
   border-radius: var(--radius-md);
   background: color-mix(in oklab, var(--tone) 16%, var(--bg-primary));
   transition: background-color 900ms var(--ease-in-out);
+}
+/* The colors of Tokyo are pale already. */
+.rd-hero-art:has(.lt-rail.is-on[data-pale]) {
+  background: var(--tone);
 }
 .rd-hero-art.is-pale {
   background: color-mix(in oklab, var(--tone) 86%, var(--link-muted));
@@ -145,7 +161,6 @@ body {
 /* Steps, facts and sections */
 .rd-steps li {
   border-radius: var(--radius-md);
-  background: var(--dashboard-bg);
 }
 .rd-steps li > p {
   color: var(--link-muted);
@@ -159,10 +174,9 @@ body {
 .rd-mock {
   border-radius: var(--radius-md);
 }
-.rd-facts dl,
 .rd-order li {
   border-radius: var(--radius-md);
-  background: var(--dashboard-bg);
+  background: var(--panel);
   box-shadow: none;
 }
 .rd-si {
@@ -289,7 +303,7 @@ body {
   position: relative;
   isolation: isolate;
   width: 150px;
-  aspect-ratio: 720 / 1018;
+  aspect-ratio: var(--sheet);
   margin-top: 40px;
 }
 .lt-fan img {
@@ -463,16 +477,15 @@ body {
   }
 }
 
-/* Categories: the text and a small scene that shows the answer */
-.rd-kinds {
+/* Categories: a small scene that shows the answer */
+.rd-kinds:nth-child(n) {
   gap: 20px;
 }
 .rd-kind {
   gap: 0;
 }
 .rd-kind .rd-pick-copy {
-  order: -1;
-  padding: 26px 20px 24px 26px;
+  padding: 24px;
 }
 .rd-pick-copy h3 {
   font-size: 22px;
@@ -480,7 +493,6 @@ body {
 }
 .rd-kind-go {
   padding-top: 12px;
-  white-space: nowrap;
 }
 .rd-pick-stage {
   display: block;
@@ -490,29 +502,8 @@ body {
   line-height: 18px;
   color: var(--text-primary);
 }
-.rd-kinds-4 {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-@media (max-width: 767.98px) {
-  .rd-kinds-4 {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-/* Text beside the scene needs room for "See 10 modern resume templates" on one line. */
-@media (min-width: 1280px) {
-  .rd-kinds-4 .rd-kind {
-    display: grid;
-    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
-  }
-  .rd-kinds-4 .rd-pick-stage {
-    height: 300px;
-  }
-  .rd-kinds-4 .lt-photo img {
-    margin-top: 0;
-  }
-}
 @media (min-width: 768px) and (max-width: 1099.98px) {
-  .rd-kinds-3 .rd-kind {
+  :is(.rd-kinds-3, .rd-kinds-5) .rd-kind {
     grid-template-columns: minmax(0, 1fr) 320px;
     align-items: stretch;
     gap: 0;
@@ -694,6 +685,34 @@ body {
   transform: translate(-40px, 82px);
 }
 
+/* Simple */
+.lt-plain {
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  width: 240px;
+  margin-left: -120px;
+}
+.lt-plain img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow:
+    0 0 0 1px rgb(29 44 67 / 0.07),
+    0 14px 28px -12px rgb(29 44 67 / 0.45);
+}
+.lt-plain img + img {
+  position: absolute;
+  inset: 0;
+  box-shadow: none;
+  clip-path: inset(0 0 100%);
+  transition: clip-path 900ms var(--ease-in-out);
+}
+.is-inked .lt-plain img + img {
+  clip-path: inset(0);
+}
+
 /* Creative */
 .rd-pick-stage[data-kind="creative"] {
   background: var(--tone);
@@ -724,12 +743,22 @@ body {
   );
 }
 /* On a wide card the portrait keeps its size and fades into the dark on the left. */
-@media (min-width: 900px) and (max-width: 1279.98px) {
+@media (min-width: 900px) and (max-width: 1099.98px) {
   .rd-kinds-4 .lt-photo {
     left: auto;
     width: 340px;
   }
   .rd-kinds-4 .lt-photo::after {
+    inset: 0;
+    background: linear-gradient(to right, var(--tone), transparent 45%);
+  }
+}
+@media (min-width: 1100px) {
+  .rd-kinds-5 .lt-photo {
+    left: auto;
+    width: 360px;
+  }
+  .rd-kinds-5 .lt-photo::after {
     inset: 0;
     background: linear-gradient(to right, var(--tone), transparent 45%);
   }

@@ -9,7 +9,7 @@
     "Napoli": [["000000", "Black"]]
   },
   "pale": ["Tokyo"],
-  "start": { "Budapest": 3, "Oslo": 3 },
-  "auto": { "Budapest": [4, 0], "Vienna": [3, 4], "Tokyo": [3, 5], "Oslo": [4, 2], "Gibraltar": [2, 3] },
-  "stages": { "layout": "d8e2dc", "type": "f0dde3", "save": "fff1e6", "modern": "2e3d4f", "creative": "161616" }
+  "start": { "Budapest": 3, "Oslo": 3, "Tokyo": 2, "Gibraltar": 1 },
+  "auto": { "Budapest": [4, 0], "Vienna": [3, 4], "Tokyo": [5, 3], "Oslo": [4, 2], "Gibraltar": [2, 3] },
+  "stages": { "layout": "d8e2dc", "type": "f0dde3", "save": "fff1e6", "simple": "dfe6ee", "modern": "2e3d4f", "creative": "161616" }
 }

@@ -293,5 +293,6 @@
    "Kelsey",
    "Duncan"
   ]
- }
+ },
+ "au": {"Budapest": ["Ella", "Hartley"], "Vienna": ["Mia", "Donovan"], "Riga": ["Chloe", "Papadakis"], "Sydney": ["Priya", "Raman"], "Lima": ["Isabel", "Rossi"], "Tokyo": ["Matilda", "Greene"], "Cali": ["Tahlia", "Brennan"], "Prague": ["Audrey", "Whitlock"], "Cannes": ["Sophie", "Nguyen"], "Madrid": ["Zoe", "Karalis"], "Kiev": ["Harriet", "Lowe"], "Monte Carlo": ["Jessica", "Tran"], "Oslo": ["Emily", "Sutherland"], "Chicago": ["Georgia", "Ashby"], "Perth": ["Ruby", "McAllister"], "San Francisco": ["Kate", "Morrow"], "Brunei": ["Leilani", "Faleolo"], "Vladivostok": ["Anika", "Sharma"], "Shanghai": ["Grace", "Liang"], "Rotterdam": ["Imogen", "Byrne"], "Gibraltar": ["Lucy", "Fairfax"], "Napoli": ["Bianca", "Moretti"], "Berlin": ["Hayley", "Drummond"], "Boston": ["Olivia", "Petrov"]}
 },NOPHOTO:["Chicago", "Prague", "Sydney", "Tokyo"]})})(typeof window==="undefined"?globalThis:window);

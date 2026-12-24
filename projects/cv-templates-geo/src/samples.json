@@ -1,0 +1,34 @@
+{
+  "hero": ["Budapest", "Riga", "Vienna", "Tokyo"],
+  "choose": {
+    "uk": ["Tokyo", "Prague", "Chicago", "Sydney"],
+    "ae": ["Gibraltar", "Oslo", "Lima", "Tokyo"],
+    "us": ["Tokyo", "Prague", "Chicago", "Sydney"],
+    "au": ["Tokyo", "Prague", "Sydney", "Chicago"]
+  },
+  "people": {
+    "cv-lite": {
+      "uk": {"Tokyo": "Beth Langley", "Prague": "Nadia Hussain", "Chicago": "Erin Maddox", "Sydney": "Kirsty Boyd", "Budapest": "Tara Winslow", "Vienna": "Joanna Peel", "Oslo": "Leah Sinclair", "Riga": "Abigail Crane"},
+      "ae": {"Tokyo": "Maya Sfeir", "Gibraltar": "Zoya Malik", "Oslo": "Dina Mostafa", "Lima": "Rana Odeh", "Budapest": "Nour Abboud", "Vienna": "Moza Al Ketbi", "Riga": "Joumana Rizk"},
+      "us": {"Tokyo": "Hannah Whitlow", "Prague": "Monica Reyes", "Chicago": "Leigh Barrett", "Sydney": "Grace Park", "Budapest": "Danielle Foster", "Vienna": "Sierra Watts", "Oslo": "Bianca Torres", "Gibraltar": "Molly Hensley", "Riga": "Gabriela Fuentes"},
+      "au": {"Tokyo": "Erin Gallagher", "Prague": "Nina Vukovic", "Chicago": "Sarah Lim", "Sydney": "Jade Whitby", "Budapest": "Molly Hargrave", "Vienna": "Elena Costa", "Oslo": "Kirra Dalton", "Riga": "Tara Milosevic"}
+    },
+    "cv-elevator": {
+      "uk": {"Tokyo": "Alice Thornbury", "Prague": "Meera Joshi", "Chicago": "Fiona Radcliffe", "Sydney": "Jess Orton", "Berlin": "Claire Ridley", "Madrid": "Tamsin Webb", "Budapest": "Laura Pennington"},
+      "ae": {"Tokyo": "Joelle Karam", "Gibraltar": "Hira Baig", "Oslo": "Salma Hegazy", "Lima": "Dalia Masri", "Madrid": "Kavya Iyer", "Budapest": "Mirna Saad"},
+      "us": {"Tokyo": "Lauren Pike", "Prague": "Denise Okoro", "Chicago": "Shelby Quinn", "Sydney": "Amy Zhang", "Berlin": "Kristen Lowell", "Oslo": "Valeria Soto", "Napoli": "Holly Jennings", "Budapest": "Nicole Harmon", "Gibraltar": "Rebecca Lund"},
+      "au": {"Tokyo": "Phoebe Lawton", "Prague": "Rosa Marchetti", "Chicago": "Tess Holloway", "Sydney": "Amelia Kwan", "Berlin": "Bridget Nolan", "Oslo": "Sienna Farrell", "Budapest": "Caitlin Moss"}
+    },
+    "elegant-cv": {
+      "uk": {"Tokyo": "Olivia Carew", "Prague": "Helena Frost", "Chicago": "Cecily Hart", "Sydney": "Anya Kapoor", "Vienna": "Beatrice Lane", "Napoli": "Rosalind Pryce", "Budapest": "Clara Whitcombe", "Riga": "Rosamund Ellery"},
+      "ae": {"Tokyo": "Carla Nassif", "Gibraltar": "Mahnoor Sheikh", "Oslo": "Farida Ezzat", "Lima": "Haya Zoubi", "Vienna": "Latifa Al Mansoori", "Napoli": "Yara Daher", "Budapest": "Ghada Tannous", "Riga": "Nayla Frem"},
+      "us": {"Tokyo": "Caroline Reeve", "Prague": "Julia Bennet", "Chicago": "Vivian Marsh", "Sydney": "Elise Tan", "Vienna": "Audrey Collins", "Napoli": "Margaret Lowe", "Budapest": "Vanessa Rowe", "Riga": "Celeste Harding", "Gibraltar": "Elena Marquez"},
+      "au": {"Tokyo": "Claudia Renn", "Prague": "Eleanor Voss", "Chicago": "Harriet Doyle", "Sydney": "Mina Okada", "Vienna": "Isabelle Tate", "Napoli": "Lucia Ferraro", "Budapest": "Genevieve Hall", "Riga": "Annika Berg"}
+    }
+  },
+  "portraits": {
+    "cv-lite": {"Gibraltar": "shanghai", "Oslo": "cali", "Lima": "kiev", "Budapest": "napoli", "Vienna": "perth", "Riga": "boston"},
+    "cv-elevator": {"Gibraltar": "budapest", "Oslo": "san-francisco", "Lima": "cannes", "Madrid": "monte-carlo", "Budapest": "gibraltar"},
+    "elegant-cv": {"Gibraltar": "riga", "Oslo": "vienna", "Lima": "rotterdam", "Vienna": "san-francisco", "Napoli": "kiev", "Budapest": "boston", "Riga": "gibraltar"}
+  }
+}

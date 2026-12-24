@@ -1,0 +1,753 @@
+/* CV Elevator only, loaded after styles.css and motion.css. Orange actions on white and pale blue, blue accents, square corners, as on the live site. Pictures go up like the arrow in the mark, and the lines of the AI writer are marked in amber. */
+.rd-header {
+  padding-block: 14px;
+  background: var(--bg-primary);
+}
+.rd-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+body {
+  --link-hover: var(--cvelevator-ink);
+  --text-brand-primary: var(--cvelevator-ink);
+  --bg-brand-solid: var(--cvelevator-ink);
+  --border-brand: var(--cvelevator-ink);
+  --tint-blue: var(--cvelevator-canvas);
+  --chip-active: var(--cvelevator-canvas);
+  --lift: 900ms var(--spring-soft);
+}
+.rd-tag {
+  background: var(--cvelevator-canvas);
+}
+.rd-pill {
+  box-shadow: 0 2px 6px -2px rgb(184 74 20 / 0.35);
+}
+.rd-section:not(.rd-tint) {
+  --panel: var(--cvelevator-canvas);
+}
+mark {
+  /* A marker line that is drawn from the left. */
+  padding: 1px 3px;
+  margin-inline: -3px;
+  border-radius: 2px;
+  background: linear-gradient(color-mix(in oklab, var(--cvelevator-mark-orange) 48%, transparent) 0 0) 0 / 100% 100% no-repeat;
+  color: inherit;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 620ms var(--ease-out) 260ms;
+}
+.rd-tint {
+  --chip-active: var(--cvelevator-sky);
+}
+.rd-tint {
+  background: var(--cvelevator-canvas);
+}
+.rd-account {
+  gap: 12px;
+}
+.rd-contact {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--link-muted);
+  text-decoration: none;
+}
+/* The live navbar, kept as it is: white on this orange is below 4.5:1. */
+.rd-login,
+.rd-start {
+  min-height: 44px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px var(--cvelevator-cta);
+  font-size: 15px;
+  font-weight: 600;
+}
+.rd-login,
+.rd-login:hover {
+  color: var(--cvelevator-cta);
+}
+.rd-start,
+.rd-start:hover {
+  background: var(--cvelevator-cta);
+  color: var(--text-white);
+}
+.rd-lang {
+  margin-inline-start: 12px;
+}
+.rd-hero {
+  background: linear-gradient(var(--cvelevator-sky), var(--bg-primary));
+}
+.rd-proof svg {
+  color: var(--cvelevator-blue);
+}
+.rd-plan {
+  --plan-line: var(--cvelevator-blue);
+}
+.rd-hero-art {
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--cvelevator-mark-orange);
+}
+.rd-hero-art .rd-tbx {
+  padding-block: 40px 28px;
+}
+.rd-steps li,
+.rd-order li,
+.rd-place,
+.rd-table,
+.rd-tip,
+.rd-takeaways,
+.rd-band,
+.rd-prev,
+.rd-pick-stage {
+  border-radius: 8px;
+}
+/* Icons sit on a blue tile, like the tiles on the live site. */
+.rd-si {
+  --nudge: 0px;
+  box-sizing: border-box;
+  width: 56px;
+  height: 56px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--cvelevator-blue);
+  stroke: var(--text-white);
+  stroke-width: 16;
+}
+.rd-si .tint {
+  fill: rgb(255 255 255 / 0.3);
+}
+@media (max-width: 1099.98px) {
+  .rd-guide li {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+}
+/* The live hero draws the second CTA with a 2px line. */
+.rd-cta-2,
+.rd-cta-2:hover {
+  box-shadow: inset 0 0 0 2px var(--cta-2-ring);
+}
+.rd-tabs,
+.rd-tab,
+.rd-pill {
+  border-radius: 4px;
+}
+.rd-tabs {
+  border-radius: 8px;
+}
+/* The card lies over the lower part of the sheet. Every pair sits in one place, so nothing around it moves. */
+.ce-card {
+  position: absolute;
+  z-index: 3;
+  right: -68px;
+  bottom: 28px;
+  left: -68px;
+  display: grid;
+  padding: 18px 24px;
+  border-radius: 8px;
+  background: var(--bg-primary);
+  box-shadow: 0 20px 40px -16px rgb(29 44 67 / 0.5);
+  font-size: 17px;
+  line-height: 25px;
+  font-weight: 600;
+}
+.ce-pair {
+  grid-area: 1 / 1;
+  display: grid;
+}
+.ce-pair:not(.is-on) {
+  visibility: hidden;
+}
+.ce-line {
+  grid-area: 1 / 1;
+  transition:
+    opacity 180ms ease-out,
+    transform 520ms var(--spring-soft);
+}
+.ce-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+}
+.ce-good .ce-tag {
+  color: var(--success-text-strong);
+}
+.ce-weak,
+.ce-weak .ce-tag {
+  color: var(--link-muted);
+}
+.ce-weak s {
+  text-decoration-color: transparent;
+  transition: text-decoration-color 200ms ease-out;
+}
+.is-struck .ce-weak s {
+  text-decoration-color: currentColor;
+}
+.ce-card:not(.is-weak) .ce-weak {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+.ce-card.is-weak .ce-good {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.ce-card.is-weak mark {
+  background-size: 0 100%;
+  transition: none;
+}
+/* The arrow of the mark rises behind the sheet. */
+.ce-rise {
+  position: absolute;
+  z-index: 0;
+  bottom: -100px;
+  left: 50%;
+  width: calc(var(--cw) * 1.9);
+  translate: -56% 0;
+  fill: var(--cvelevator-accent);
+}
+.rd-tabs {
+  z-index: 4;
+}
+.rd-pill {
+  background: var(--cvelevator-cta);
+}
+.rd-tab[aria-pressed="true"] {
+  color: var(--wordmark);
+}
+/* The sheets ride up: in from below, out at the top. */
+.rd-sheet {
+  border-radius: 4px;
+  transform: translateY(125%);
+}
+.rd-sheet.is-on {
+  transform: none;
+  transition: transform var(--lift);
+}
+.rd-sheet.is-under {
+  transform: translateY(-125%);
+  transition: transform var(--lift);
+}
+
+/* Filters */
+.rd-filters {
+  border-radius: 8px;
+}
+.rd-chip {
+  border-radius: 4px;
+}
+.rd-chip-on {
+  background: var(--cvelevator-cta);
+}
+.rd-chip[aria-current],
+.rd-chip[aria-current] .rd-tnum {
+  color: var(--wordmark);
+}
+
+/* Templates: the whole page is the card, as on the live site */
+.rd-prev {
+  aspect-ratio: var(--sheet);
+  border-radius: 6px;
+  background: var(--bg-primary);
+  box-shadow:
+    0 0 0 1px rgb(29 44 67 / 0.12),
+    0 12px 24px -16px rgb(29 44 67 / 0.4);
+}
+.rd-prev img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+}
+.rd-use {
+  border-radius: 4px;
+  background: var(--cvelevator-accent);
+  color: var(--text-white);
+  box-shadow: 0 8px 20px -8px rgb(29 44 67 / 0.6);
+}
+.rd-tag {
+  border-radius: 4px;
+}
+.rd-tag-badge {
+  background: var(--cvelevator-cta-tint);
+}
+
+/* Tables */
+.rd-answer {
+  --stage: var(--cvelevator-mark-orange);
+}
+.rd-answer-stage {
+  border-radius: 8px;
+}
+.rd-table-pick tbody tr.is-on {
+  --row: var(--cvelevator-sky);
+}
+.rd-table thead tr > :is(th, td):nth-child(n) {
+  background: var(--wordmark);
+  color: var(--text-white);
+}
+.rd-table-compare tbody td:nth-child(2) {
+  background: var(--cvelevator-sky);
+}
+
+/* Steps */
+.rd-step-head span {
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: var(--cvelevator-cta);
+  color: var(--wordmark);
+}
+.rd-steps .rd-step-art {
+  position: relative;
+  box-sizing: border-box;
+  height: 268px;
+  margin: auto -12px -16px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--cvelevator-blue);
+}
+.rd-steps li > p {
+  margin-bottom: 14px;
+}
+.rd-steps li:nth-child(2) .rd-step-art {
+  background: var(--wordmark);
+}
+.rd-steps li:nth-child(3) .rd-step-art {
+  background: var(--cvelevator-accent);
+}
+.ce-floors,
+.ce-out {
+  position: absolute;
+  inset: 0;
+}
+.ce-floors img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;
+  height: auto;
+  border-radius: 3px;
+  transform: translate(-50%, calc(-50% + (var(--n) - var(--at, 1)) * 112%));
+  transition: transform 720ms var(--spring-soft);
+}
+.is-down .ce-floors img {
+  transition: transform 1500ms var(--ease-in-out);
+}
+.ce-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 140px;
+  aspect-ratio: var(--sheet);
+  translate: -50% -50%;
+  border-radius: 3px;
+  outline: 4px solid var(--wordmark);
+  outline-offset: 3px;
+}
+.ce-frame svg {
+  position: absolute;
+  right: -20px;
+  bottom: -20px;
+  box-sizing: border-box;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  border-radius: 6px;
+  background: var(--wordmark);
+  color: var(--text-white);
+}
+.ce-draft {
+  box-sizing: border-box;
+  display: grid;
+  gap: 12px;
+  width: calc(100% - 40px);
+  max-width: 320px;
+  padding: 18px;
+  border-radius: 6px;
+  background: var(--bg-primary);
+  color: var(--wordmark);
+  font-size: 18px;
+  line-height: 26px;
+}
+.ce-draft-label {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--link-muted);
+}
+.ce-draft-text {
+  display: grid;
+  min-height: 78px;
+}
+.ce-draft-text > * {
+  grid-area: 1 / 1;
+  transition:
+    opacity 180ms ease-out,
+    transform 520ms var(--spring-soft);
+}
+.ce-note {
+  color: var(--link-muted);
+}
+.ce-draft-go {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px 8px 10px;
+  border-radius: 4px;
+  background: var(--cvelevator-cta);
+  color: var(--wordmark);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  transition: scale 160ms ease-out;
+}
+.ce-up {
+  rotate: -90deg;
+}
+.is-press .ce-draft-go {
+  scale: 0.95;
+}
+.rd-step-art:not(.is-note) .ce-note {
+  opacity: 0;
+  transform: translateY(-12px);
+}
+.is-note .ce-full {
+  opacity: 0;
+  transform: translateY(16px);
+}
+.is-note .ce-full,
+.is-note .ce-note {
+  transition: none;
+}
+.is-note mark {
+  background-size: 0 100%;
+  transition: none;
+}
+.ce-caret {
+  display: none;
+  width: 2px;
+  height: 20px;
+  margin-inline-start: 1px;
+  vertical-align: -4px;
+  background: var(--cvelevator-accent);
+}
+.is-note .ce-caret {
+  display: inline-block;
+}
+.ce-out-sheet {
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  width: 170px;
+  margin-left: -85px;
+  transition: transform 860ms var(--spring-soft);
+}
+.is-in .ce-out-sheet {
+  transform: translateY(190px);
+  transition: transform 480ms var(--ease-in-out);
+}
+.ce-out-sheet img,
+.ce-portal-sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+  box-shadow: 0 14px 28px -12px rgb(29 44 67 / 0.6);
+}
+.ce-tray {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  padding-inline: 20px 16px;
+  background: var(--wordmark);
+  color: var(--text-white);
+  font-size: 18px;
+  line-height: 26px;
+}
+.ce-names {
+  display: grid;
+}
+.ce-names b {
+  grid-area: 1 / 1;
+  transition:
+    opacity 160ms ease-out,
+    transform 460ms var(--spring-soft);
+}
+.rd-step-art:not(.is-doc) .ce-names b:last-child {
+  opacity: 0;
+  transform: translateY(14px);
+}
+.is-doc .ce-names b:first-child {
+  opacity: 0;
+  transform: translateY(-14px);
+}
+.ce-tray-go {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: var(--cvelevator-cta);
+  color: var(--wordmark);
+}
+
+/* ATS: the form of a job portal */
+.rd-pick-stage {
+  height: 260px;
+  background: var(--wordmark);
+}
+.rd-pick-stage:is([data-kind="simple"], [data-kind="word"]) {
+  background: var(--cvelevator-mark-orange);
+}
+.rd-pick-stage[data-kind="modern"] {
+  background: var(--cvelevator-blue);
+}
+.rd-pick-stage[data-kind="creative"] {
+  background: var(--cvelevator-accent);
+}
+/* The other categories: one page at a time */
+.ce-ride img {
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  width: 240px;
+  height: auto;
+  margin-left: -120px;
+  border-radius: 3px;
+  box-shadow: 0 14px 28px -12px rgb(29 44 67 / 0.6);
+  transform: translateY(calc(var(--n) * 108%));
+  opacity: calc(2 - var(--n));
+  transition: transform var(--lift);
+}
+.rd-pick-stage .ce-out-sheet {
+  width: 240px;
+  margin-left: -120px;
+}
+.rd-pick-stage .is-in .ce-out-sheet,
+.rd-pick-stage.is-in .ce-out-sheet {
+  transform: translateY(180px);
+}
+.ce-portal-sheet {
+  position: absolute;
+  top: 36px;
+  left: 9%;
+  width: 44%;
+}
+.ce-form {
+  position: absolute;
+  top: 50%;
+  right: 7%;
+  display: grid;
+  gap: 8px;
+  width: 52%;
+  translate: 0 -50%;
+}
+.ce-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  padding: 8px 14px 9px;
+  border-radius: 6px;
+  background: var(--cvelevator-mark-orange);
+  box-shadow: 0 12px 24px -12px rgb(29 44 67 / 0.7);
+  color: var(--wordmark);
+  font-size: 16px;
+  line-height: 22px;
+  transition:
+    opacity 180ms ease-out,
+    transform 640ms var(--spring-soft);
+  transition-delay: calc(var(--n) * 130ms);
+}
+.ce-row small {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+}
+.is-empty .ce-row {
+  opacity: 0;
+  transform: translateY(48px);
+  transition-duration: 160ms, 0s;
+  transition-delay: 0s, 200ms;
+}
+
+/* Weak and better start. The hero strikes lines out already, here the marker shows what is specific. */
+.rd-edit {
+  border-radius: 8px;
+}
+.rd-edit s {
+  padding: 0;
+  margin: 0;
+  background: none;
+}
+.rd-edit mark {
+  transition-delay: calc(var(--i) * 200ms + 200ms);
+}
+.rd-edit.rd-wait mark {
+  background-size: 0 100%;
+}
+
+/* Closing band: the one blue band of the page, and the pages climb to the right */
+.rd-band {
+  background: var(--cvelevator-blue-deep);
+  color: var(--text-white);
+}
+.rd-band .rd-cta,
+.rd-band .rd-cta:hover {
+  background: var(--bg-primary);
+  color: var(--cvelevator-blue-deep);
+}
+.rd-band-text {
+  color: rgb(255 255 255 / 0.95);
+}
+.rd-band .rd-cta-2,
+.rd-band .rd-cta-2:hover {
+  background: none;
+  color: var(--text-white);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.6);
+}
+.rd-foot {
+  --drop: 26px;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.rd-foot .rd-page {
+  border-radius: 4px 4px 0 0;
+}
+.rd-foot.rd-wait .rd-page {
+  transform: translateY(80%);
+}
+.rd-foot .rd-page:nth-child(1) {
+  transition-delay: 0ms;
+  margin-top: calc(var(--drop) * 4);
+}
+.rd-foot .rd-page:nth-child(2) {
+  transition-delay: 60ms;
+  margin-top: calc(var(--drop) * 3);
+}
+.rd-foot .rd-page:nth-child(3) {
+  transition-delay: 120ms;
+  margin-top: calc(var(--drop) * 2);
+}
+.rd-foot .rd-page:nth-child(4) {
+  transition-delay: 180ms;
+  margin-top: var(--drop);
+}
+.rd-foot .rd-page:nth-child(5) {
+  transition-delay: 240ms;
+  margin-top: 0;
+}
+
+/* FAQ: a plus on a tile. The upright bar folds away when the answer is open. */
+.rd-pm {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: color-mix(in oklab, var(--cvelevator-blue) 16%, var(--bg-primary));
+}
+details[open] .rd-pm {
+  rotate: none;
+}
+.rd-pm svg {
+  display: none;
+}
+.rd-pm::before,
+.rd-pm::after {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 9px;
+  width: 14px;
+  height: 2px;
+  background: var(--wordmark);
+  transition: transform 260ms var(--ease-out);
+}
+.rd-pm::after {
+  transform: rotate(90deg);
+}
+details[open] .rd-pm::after {
+  transform: rotate(0deg);
+}
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  .rd-kinds-5 .ce-form {
+    right: 14px;
+    width: 204px;
+  }
+  .rd-kinds-5 .ce-row {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .rd-steps .rd-step-art {
+    margin: -12px -8px -12px 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .rd-steps .rd-step-art {
+    margin: 14px -4px -8px;
+  }
+  .ce-row {
+    font-size: 15px;
+    line-height: 20px;
+    padding: 8px 12px 9px;
+  }
+  .rd-foot {
+    --drop: 16px;
+  }
+  .rd-order .rd-si {
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+  }
+}
+@media (max-width: 767.98px) {
+  .rd-contact,
+  .rd-login,
+  .rd-lang {
+    display: none;
+  }
+  .rd-hero-art .rd-tabs {
+    width: calc(100% - 24px);
+  }
+  .rd-hero-art .rd-tab {
+    height: 40px;
+    padding: 0;
+  }
+  .ce-card {
+    right: -30px;
+    bottom: 16px;
+    left: -30px;
+    padding: 14px 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ce-line,
+  .ce-draft-text > *,
+  .rd-pm::after,
+  mark {
+    transition: none;
+  }
+  .rd-sheet:nth-child(n) {
+    transform: none;
+    transition: none;
+  }
+  .rd-sheet.is-under {
+    visibility: hidden;
+  }
+}

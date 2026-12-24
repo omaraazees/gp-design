@@ -11,7 +11,7 @@ for (const dir of ["projects", "shared", "preview", "design-system"]) fs.watch(p
 // Pages link to each other with the address of the live site. Opened from here, those links stay on this machine.
 const local = (rel, html) => {
   const [, project, brand] = rel.split("/");
-  return html.replace(/(<a href=")https:\/\/[^/"]+(\/[^"]*)"/g, (all, start, to) => (fs.existsSync(path.join(ROOT, project, brand || "", `${to}.html`)) ? `${start}/${project}/${brand}${to}"` : all));
+  return html.replace(/(<a href=")https:\/\/[^/"]+(\/[^"]*)"/g, (all, start, to) => (fs.existsSync(path.join(ROOT, project, brand || "", `${to.split("#")[0]}.html`)) ? `${start}/${project}/${brand}${to}"` : all));
 };
 http.createServer((req, res) => {
   let rel; try { rel = decodeURIComponent(new URL(req.url, "http://x").pathname); } catch { return res.writeHead(400).end(); }

@@ -16,7 +16,18 @@ The [CV Elevator Landing - A/B Test](https://claude.ai/artifact/9D1ZjeDuWHfUXcGN
 
 ## Brand slots in code
 
-`brands.css` holds what a landing page changes per brand: main and second CTA, CTA radius, headline accent and badge. Resumedone is the default; CV-Lite (`data-brand="cv-lite"`) overrides it. Dream Resume, CV Elevator and Elegant CV are not in it yet: add them from the table above when a project needs them.
+`brands.css` holds what a landing page changes per brand: main and second CTA, CTA radius, headline accent and badge. Resumedone is the default; CV-Lite, CV Elevator and Elegant CV override it with `data-brand`. Dream Resume is not in it yet. CV Elevator uses `cvelevator-accent` for the headline and both CTAs, as in the live hero. Its text links use `cvelevator-ink`, 5.3:1.
+
+### Colours of a CV Elevator landing page
+
+Checked on cvelevator.app on 24 Dec 2026. Orange is for actions, blue is for everything around them.
+
+- **Orange** `cvelevator-accent`: both CTAs, one word of the headline, picture panels. Main CTA: orange with `text-white`. Second CTA: white, with orange text and a 2px orange line. **Amber** `cvelevator-cta`: active chips and tabs, step badges. Text links use `cvelevator-ink`.
+- **Blue** `cvelevator-blue`: icon tiles, check marks, line drawings, some picture panels. One full blue band per page, `cvelevator-blue-deep`, with a white button on it.
+- **Backgrounds**: hero from `cvelevator-sky` to white, sections white or `cvelevator-canvas`. The live site has no cream.
+- **Text**: headings `wordmark`, supporting text `cvelevator-text-muted`. `brands.css` already swaps the shared greys for it.
+- **Text on amber is navy** (`wordmark`), icons too: 7.1:1, white would be 2:1. The two CTAs and the header are exceptions, kept in the colours of the live site: white on orange and orange on white are 2.85:1, so keep CTA text at 18px bold or larger.
+- No blue buttons for the main action, so the page stays apart from Resumedone.
 
 ## Shared rules
 

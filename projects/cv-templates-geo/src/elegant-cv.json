@@ -1,0 +1,1151 @@
+{
+ "templates": {
+  "Budapest": "A dark column for the details, a light one for the story.",
+  "Vienna": "A quiet band of color carries your name.",
+  "Riga": "Charcoal and gold. Formal, with a little warmth.",
+  "Sydney": "Fine lines, wide margins, a single yellow note.",
+  "Lima": "A soft column and a round portrait.",
+  "Tokyo": "One column and pale section bands. The plainest of the set.",
+  "Cali": "An even column of color, neatly aligned.",
+  "Prague": "Two columns set like a printed page, with almost no ornament.",
+  "Cannes": "A generous name, a portrait, calm text below.",
+  "Madrid": "A deep blue column closes the page on the right.",
+  "Kiev": "Pastel and paper white, balanced like stationery.",
+  "Monte Carlo": "Fine icons and a framed portrait.",
+  "Oslo": "A dark header above one steady column.",
+  "Chicago": "Letterspaced name with a round monogram.",
+  "Perth": "Strong weight for the first line, light lines for the rest.",
+  "San Francisco": "A dark banner over two balanced halves.",
+  "Brunei": "Slate blue, used twice and no more.",
+  "Vladivostok": "Black column, tall portrait. The most dramatic one here.",
+  "Shanghai": "Small icons keep a narrow column in order.",
+  "Rotterdam": "A large name with plenty of air beside it.",
+  "Gibraltar": "A name, a rule, one column. Minimal and complete.",
+  "Napoli": "A centered serif name, like the first page of a book.",
+  "Berlin": "Navy above, gold accents, a tidy column on the right.",
+  "Boston": "A slim column for facts, a wide one for text."
+ },
+ "countries": {
+  "uk": {
+   "lang": "en-GB",
+   "country": "United Kingdom",
+   "hub": "CV templates",
+   "doc": "CV",
+   "ctaUpload": "Upload my CV",
+   "title": "Elegant UK CV Templates: Two Calm Pages",
+   "description": "Refined CV templates for UK applications, with clear type and wide margins. Up to two pages, no photo needed. Download as a PDF or Word file.",
+   "h1a": "Elegant CV templates",
+   "h1b": "for the UK",
+   "lead": "Good type, quiet colour and enough space around your words. Each design keeps a UK CV within two pages that are easy to read.",
+   "proof": [
+    "24 designs",
+    "Up to six accent colours",
+    "PDF and Word"
+   ],
+   "rec": [
+    "Tokyo",
+    "Prague",
+    "Chicago",
+    "Sydney"
+   ],
+   "recLabel": "Our pick for the UK",
+   "galH": "Designs for a UK CV",
+   "galP": "The portraits show the layout. In the UK a CV has none, and the first four designs rely on type alone.",
+   "stepsH": "Three quiet steps",
+   "stepsP": "The design takes care of itself while you write.",
+   "steps": [
+    [
+     "Choose a design",
+     "Look at the margins and the headings, not only at the colour."
+    ],
+    [
+     "Add your details",
+     "Fill in the sections one by one, or upload the CV you have. The spacing adjusts as you go."
+    ],
+    [
+     "Download",
+     "An A4 PDF keeps the type exactly as you see it. Sixteen designs also export to Word. A subscription is needed."
+    ]
+   ],
+   "kindsH": "Find a design by purpose",
+   "glanceH": "The shape of a UK CV",
+   "glanceP": "Two A4 pages or fewer. A name, a line of contact details and a brief profile, then your work from the most recent position back. In the UK you leave out your portrait, your date of birth, your marital status and your nationality, which also gives the page more room.",
+   "source": [
+    "Follows the career advice of",
+    "prospects"
+   ],
+   "choose": {
+    "h": "Four designs that suit the UK",
+    "answer": "Tokyo is the simplest place to begin. It has one column and no portrait, and exports to PDF and Word.",
+    "rows": [
+     [
+      "Tokyo",
+      "You value clarity over decoration"
+     ],
+     [
+      "Prague",
+      "You apply to a firm with long traditions"
+     ],
+     [
+      "Chicago",
+      "You like generous letterspacing and a monogram"
+     ],
+     [
+      "Sydney",
+      "You prefer white space to colour"
+     ]
+    ]
+   },
+   "start": {
+    "h": "A first impression, before and after",
+    "p": "The better version is shorter, and it says more.",
+    "good": [
+     "<b>Rosalind Pryce</b>, HR Manager",
+     "Bath, 07700 900274, rosalind@example.com",
+     "“HR manager for a group of six hotels. Brought staff turnover down from 38% to 21%. Interested in a head of people role.”"
+    ],
+    "weak": [
+     "<b>CURRICULUM VITAE</b> in capital letters",
+     "A full postal address and a date of birth",
+     "“Dynamic people person with a passion for excellence.”"
+    ]
+   },
+   "five": {
+    "h": "Five details of a well-made UK CV",
+    "items": [
+     [
+      "A profile of three sentences",
+      "Expected",
+      "Profession, one achievement, direction. White space underneath.",
+      "Archivist with 9 years in museums. Catalogued 4,000 letters. Hoping to lead a collection.",
+      "write",
+      "prospects"
+     ],
+     [
+      "A header with only what is needed",
+      "Expected",
+      "Name, town, telephone, email. Your age, portrait and nationality are left out.",
+      "York, 07700 900831, edith@example.com",
+      "id",
+      "york"
+     ],
+     [
+      "Degree and class on one line",
+      "Expected for graduates",
+      "Set it plainly. Later in your career the class may go.",
+      "BA (Hons) History of Art, 2:1. Eight GCSEs, English at grade 7.",
+      "study",
+      "york"
+     ],
+     [
+      "Two pages, well filled",
+      "Expected",
+      "A half-empty third page weakens the first two. Shorten older posts.",
+      "2003 to 2010: gallery assistant in London and Bath.",
+      "pages",
+      "ncs"
+     ],
+     [
+      "An ending without a formula",
+      "Leave out",
+      "References can wait until someone asks for them. Close with your interests or a last result.",
+      "Volunteer guide at the city museum since 2018.",
+      "erase",
+      "york"
+     ]
+    ]
+   },
+   "moving": {
+    "h": "When your career crosses borders",
+    "abroad": [
+     [
+      "Mention sponsorship plainly, in the same small type as your address.",
+      "Resident in Vienna. Skilled Worker sponsorship needed."
+     ],
+     [
+      "Before you write, see whether the employer holds a sponsor licence.",
+      null,
+      "sponsors"
+     ],
+     [
+      "Keep the original name of your degree and add its UK level.",
+      "Magister in Musicology, equivalent to a UK master's degree.",
+      "york"
+     ]
+    ],
+    "arrived": [
+     [
+      "A single line settles the question of your status.",
+      "Right to work in the UK: settled status."
+     ],
+     [
+      "The share code is for the employer's check. Send it separately.",
+      null,
+      "rtw"
+     ],
+     [
+      "Retire the portrait and the date of birth from your earlier CV."
+     ]
+    ]
+   },
+   "compare": {
+    "h": "One career, four conventions"
+   },
+   "faqH": "Questions about UK CVs",
+   "faq": [
+    [
+     "Which design is the most understated?",
+     "Tokyo, followed by Prague. Neither has a portrait, and colour plays a very small part."
+    ],
+    [
+     "Does an elegant CV need a photo?",
+     "Not in the UK. A well-set name does the same work."
+    ],
+    [
+     "How do I mention a career break?",
+     "As you would a position: the years, then a few words. “2020 to 2022: caring for my father.”"
+    ],
+    [
+     "My degree has no English name. What do I write?",
+     "The original title, then the closest UK level after a comma."
+    ],
+    [
+     "What is included in the price?",
+     "A subscription covers PDF and Word downloads. The price appears before you confirm."
+    ],
+    [
+     "May I bring my existing CV?",
+     "Yes. Upload it and your details move into the new design."
+    ]
+   ],
+   "ctaH": "A calmer page for your UK applications",
+   "ctaP": "Upload your present CV and restyle it, or create a new one from the first line.",
+   "linksH": "Continue with"
+  },
+  "ae": {
+   "lang": "en-AE",
+   "country": "United Arab Emirates",
+   "hub": "CV templates",
+   "doc": "CV",
+   "ctaUpload": "Upload my CV",
+   "title": "Elegant UAE CV Templates, with or without a Portrait",
+   "description": "Refined CV templates for Dubai and Abu Dhabi. A place for your visa status and start date, and a portrait only if you want one. PDF and Word.",
+   "h1a": "Elegant CV templates",
+   "h1b": "for the UAE",
+   "lead": "A polished page for Dubai and Abu Dhabi, with your visa status and start date set clearly at the top. A portrait is welcome, and never necessary.",
+   "proof": [
+    "24 designs, 20 with a portrait slot",
+    "Up to six accent colours",
+    "PDF and Word"
+   ],
+   "rec": [
+    "Gibraltar",
+    "Oslo",
+    "Lima",
+    "Tokyo"
+   ],
+   "recLabel": "Our pick for the UAE",
+   "galH": "Designs with and without a portrait",
+   "galP": "Some samples include a portrait and a nationality. Others show how the page looks without them.",
+   "stepsH": "Three quiet steps",
+   "stepsP": "Choose a portrait first if you plan to use one. It sets the tone of the page.",
+   "steps": [
+    [
+     "Choose a design",
+     "Decide whether you want a portrait. Four of the designs have no place for one."
+    ],
+    [
+     "Add your details",
+     "Your visa status and the date you can start come first, then your work and your languages."
+    ],
+    [
+     "Download",
+     "An A4 PDF keeps the type exactly as you see it. Sixteen designs also export to Word. A subscription is needed."
+    ]
+   ],
+   "kindsH": "Find a design by purpose",
+   "glanceH": "The shape of a UAE CV",
+   "glanceP": "The UAE has no official CV format, only habits that recruiters share. One or two pages is customary. Beside your name, give your city, your visa status and your start date. Many people add a portrait and a nationality. Either can be left out without explanation.",
+   "source": [
+    "These habits are described by",
+    "bayt"
+   ],
+   "choose": {
+    "h": "Four designs that suit the UAE",
+    "answer": "For hotels, boutiques and airlines, begin with Gibraltar. For an international company, Tokyo is quieter and has no portrait.",
+    "rows": [
+     [
+      "Gibraltar",
+      "You want a portrait on an otherwise plain page"
+     ],
+     [
+      "Oslo",
+      "You want a portrait against a dark header"
+     ],
+     [
+      "Lima",
+      "You look after clients and may be asked for Word"
+     ],
+     [
+      "Tokyo",
+      "You prefer to be judged on the text alone"
+     ]
+    ]
+   },
+   "start": {
+    "h": "A first impression, before and after",
+    "p": "The better version leaves nothing to ask.",
+    "good": [
+     "<b>Yara Daher</b>, HR Manager",
+     "Dubai, UAE, telephone, email",
+     "Visa status: Employment visa",
+     "Available from: May 2027",
+     "Arabic (native), French (fluent), English (fluent)",
+     "At your discretion: portrait, nationality"
+    ],
+    "weak": [
+     "<b>Yara D.</b>",
+     "A telephone number on its own",
+     "“Flexible about location”",
+     "No word about a start date",
+     "“Fluent in many languages”",
+     "Copies of identity documents"
+    ]
+   },
+   "five": {
+    "h": "Five details of a well-made UAE CV",
+    "items": [
+     [
+      "City and status, on one line",
+      "Common",
+      "It answers the first question many recruiters have. From abroad, give the month of your move.",
+      "Abu Dhabi, UAE. Visa status: Golden visa.",
+      "stamp",
+      "bayt"
+     ],
+     [
+      "A date to begin",
+      "Common",
+      "Useful when a position is urgent. If your date is uncertain, say nothing.",
+      "Available from: September 2027.",
+      "send"
+     ],
+     [
+      "Nationality, discreetly",
+      "Common",
+      "Local recruiters often expect to see it. With an international employer it is easily omitted.",
+      "Nationality: French",
+      "id",
+      "bayt"
+     ],
+     [
+      "A portrait with a plain background",
+      "Common",
+      "Customary in hospitality, retail and aviation, less so at senior level.",
+      "Even light, a calm expression, business dress.",
+      "image",
+      "gulftalent"
+     ],
+     [
+      "Languages, each with its level",
+      "Expected with clients",
+      "Set them as a short list. Add a driving licence when the work calls for it.",
+      "English (fluent), Russian (native). UAE driving licence.",
+      "chat"
+     ]
+    ]
+   },
+   "moving": {
+    "h": "When your career crosses borders",
+    "abroad": [
+     [
+      "State where you are and when you could arrive.",
+      "Resident in Paris. Able to relocate in September 2027."
+     ],
+     [
+      "Write your telephone number in its international form."
+     ],
+     [
+      "A payment for a position is a warning sign. The law in the UAE places recruitment costs with the employer.",
+      null,
+      "uae"
+     ]
+    ],
+    "arrived": [
+     [
+      "Let the reader know that you can meet in person.",
+      "At present in Dubai, visit visa valid to 30 May 2027."
+     ],
+     [
+      "You cannot work on a visit visa. The work permit has to come first.",
+      null,
+      "uae"
+     ],
+     [
+      "Introduce former employers in a phrase.",
+      "Maison Leroux, perfume house, 12 boutiques in France."
+     ]
+    ]
+   },
+   "compare": {
+    "h": "One career, four conventions"
+   },
+   "faqH": "Questions about UAE CVs",
+   "faq": [
+    [
+     "Is a portrait expected?",
+     "Often in hospitality and retail, seldom in senior or international roles. We found no rule that asks for one."
+    ],
+    [
+     "What makes a good portrait for a CV?",
+     "Head and shoulders, soft light, a plain wall. The same dress you would choose for the interview."
+    ],
+    [
+     "Should I state my salary?",
+     "Only in reply to a question in the advertisement."
+    ],
+    [
+     "Which language should I use?",
+     "The language of the advertisement. English is usual in private companies."
+    ],
+    [
+     "What is included in the price?",
+     "A subscription covers PDF and Word downloads. The price appears before you confirm."
+    ],
+    [
+     "Which designs have no place for a portrait?",
+     "Tokyo, Sydney, Prague and Chicago."
+    ]
+   ],
+   "ctaH": "A polished page for Dubai and Abu Dhabi",
+   "ctaP": "Upload your present CV and restyle it, or create a new one and add your visa status.",
+   "linksH": "Continue with"
+  },
+  "us": {
+   "lang": "en",
+   "country": "United States",
+   "hub": "CV templates",
+   "doc": "CV",
+   "ctaUpload": "Upload my CV",
+   "title": "Elegant CV Templates: 24 Refined Layouts",
+   "description": "24 elegant CV templates with refined typography and calm layouts, 20 with a photo slot. Build your CV online and download a PDF or Word file.",
+   "h1a": "Elegant CV",
+   "h1b": "templates",
+   "lead": "Elegant CV templates with refined typography and calm spacing, built to look polished on screen and in print. Download as PDF or editable Word.",
+   "proof": [
+    "24 designs",
+    "Up to six accent colors",
+    "PDF and Word"
+   ],
+   "rec": [],
+   "recLabel": "Our pick",
+   "galH": "The collection",
+   "galP": "Look at each page from a distance first. The best one feels calm before you read a word.",
+   "stepsH": "Three quiet steps",
+   "stepsP": "The design takes care of itself while you write.",
+   "steps": [
+    [
+     "Choose a design",
+     "Look at the margins and the headings, not only at the color."
+    ],
+    [
+     "Add your details",
+     "Fill in the sections one by one, or upload the CV you have. The spacing adjusts as you go."
+    ],
+    [
+     "Download",
+     "Select A4 or US Letter in the builder. The PDF keeps the type as you see it, and sixteen designs also export to Word. A subscription is needed."
+    ]
+   ],
+   "kindsH": "Find a design by purpose",
+   "applyH": "An elegant resume for the US",
+   "glanceP": "In the US the document is called a resume, and it is brief: one page, or two after a long career. There is no portrait and no date of birth. A name, a city, a two-line summary and your most recent results are enough to fill it well.",
+   "source": [
+    "Follows the career advice of",
+    "ucdavis"
+   ],
+   "choose": {
+    "h": "Four designs that suit the US",
+    "answer": "Begin with Tokyo: a single column without a portrait, in PDF and Word.",
+    "rows": [
+     [
+      "Tokyo",
+      "You apply on the employer's own website"
+     ],
+     [
+      "Prague",
+      "You work in a formal profession"
+     ],
+     [
+      "Chicago",
+      "You want character without color"
+     ],
+     [
+      "Sydney",
+      "You have a short history and want it to look complete"
+     ]
+    ]
+   },
+   "start": {
+    "h": "A first impression, before and after",
+    "p": "The better version is shorter, and it says more.",
+    "good": [
+     "<b>Margaret Lowe</b>, HR Manager",
+     "Savannah, GA, phone, email",
+     "“HR manager with 9 years in health care. Filled open positions in 24 days instead of 41.”"
+    ],
+    "weak": [
+     "<b>CURRICULUM VITAE</b> in capital letters",
+     "A portrait, a birth date and a street address",
+     "“Objective: to grow within a respected company.”"
+    ]
+   },
+   "five": {
+    "h": "Five details of a well-made US resume",
+    "items": [
+     [
+      "Results in the first words",
+      "Expected",
+      "Begin each line with a verb. A number, when it is true, does the rest.",
+      "“Took part in fundraising” becomes “Raised $60,000 at two events”.",
+      "result"
+     ],
+     [
+      "One page, set with care",
+      "Expected early on",
+      "A long, relevant career justifies a second.",
+      "2001 to 2010: junior roles at two galleries, one line.",
+      "pages",
+      "ucdavis"
+     ],
+     [
+      "No private details",
+      "Expected",
+      "Leave out age, religion, marital status and portrait. City and state are sufficient.",
+      "Savannah, GA",
+      "nophoto",
+      "osu"
+     ],
+     [
+      "References kept aside",
+      "Leave out",
+      "The closing formula can go as well. Some public positions do ask for names.",
+      "A separate page with three names, ready to send.",
+      "chat",
+      "ucdavis"
+     ],
+     [
+      "The employer's own vocabulary",
+      "Expected",
+      "Where your work matches, use their term for it.",
+      "The posting says “donor relations”. Prefer it to “contact with sponsors”.",
+      "read"
+     ]
+    ]
+   },
+   "moving": {
+    "h": "When your career crosses borders",
+    "abroad": [
+     [
+      "Application forms ask about sponsorship. There is no need to raise it on the resume.",
+      null,
+      "eeoc"
+     ],
+     [
+      "Public data shows which employers have petitioned for H-1B workers. It describes the past only.",
+      null,
+      "uscis"
+     ]
+    ],
+    "arrived": [
+     [
+      "If you are free to work, a short note is enough.",
+      "Permanent resident of the United States."
+     ],
+     [
+      "Condense your CV to a page or two, and leave the portrait behind."
+     ],
+     [
+      "Add a brief gloss to institutions a US reader may not know."
+     ]
+    ]
+   },
+   "compare": {
+    "h": "One career, four conventions"
+   },
+   "moreFaq": [
+    [
+     "Do I call it a CV or a resume?",
+     "For a US company, a resume. The word CV is kept there for academic and research posts, where the document is longer."
+    ],
+    [
+     "Is a GPA worth the space?",
+     "For students and recent graduates it can be. Many career offices suggest 3.0 as a guide, not as a rule."
+    ],
+    [
+     "What is included in the price?",
+     "A subscription covers PDF and Word downloads. The price appears before you confirm."
+    ]
+   ],
+   "ctaH": "Start fresh or bring your old CV",
+   "ctaP": "Start from any of 24 elegant designs, or upload your current CV and restyle it.",
+   "linksH": "Continue with",
+   "faqH": "Questions about elegant CVs"
+  },
+  "au": {
+   "lang": "en-AU",
+   "country": "Australia",
+   "hub": "CV templates",
+   "doc": "resume",
+   "ctaUpload": "Upload my resume",
+   "title": "Elegant Resume Templates for Australia",
+   "description": "Refined resume templates for Australian jobs, with room for two or three pages and a section for referees. Download as a PDF or Word file.",
+   "h1a": "Elegant resume templates",
+   "h1b": "for Australia",
+   "lead": "An Australian resume often runs to two pages or more. These designs keep the second page as composed as the first, down to the referees.",
+   "proof": [
+    "24 designs",
+    "Up to six accent colours",
+    "PDF and Word"
+   ],
+   "rec": [
+    "Tokyo",
+    "Prague",
+    "Sydney",
+    "Chicago"
+   ],
+   "recLabel": "Our pick for Australia",
+   "galH": "Designs for longer resumes",
+   "galP": "The portrait is optional in every design. The headings and margins repeat from page to page, so a longer resume stays in order.",
+   "stepsH": "Three quiet steps",
+   "stepsP": "The design takes care of itself while you write.",
+   "steps": [
+    [
+     "Choose a design",
+     "Think of page two as well. A simple column carries over best."
+    ],
+    [
+     "Add your details",
+     "Fill in the sections one by one, or upload the resume you have. Referees come last."
+    ],
+    [
+     "Download",
+     "An A4 PDF keeps the type exactly as you see it. Sixteen designs also export to Word. A subscription is needed."
+    ]
+   ],
+   "kindsH": "Find a design by purpose",
+   "glanceH": "The shape of an Australian resume",
+   "glanceP": "One to three A4 pages, with two the most familiar length. It opens with your name, telephone, email and city, then a career summary. Your positions follow, newest first. A portrait, a date of birth and a nationality are not needed. Two or three referees complete the last page, or a note that they are available on request.",
+   "source": [
+    "Follows the career advice of the",
+    "sydney"
+   ],
+   "choose": {
+    "h": "Four designs that suit Australia",
+    "answer": "Tokyo is the simplest place to begin: one column, no portrait, PDF and Word.",
+    "rows": [
+     [
+      "Tokyo",
+      "You want a second page that looks like the first"
+     ],
+     [
+      "Prague",
+      "You have a long career in a formal field"
+     ],
+     [
+      "Sydney",
+      "You prefer white space to colour"
+     ],
+     [
+      "Chicago",
+      "You like a monogram in place of a portrait"
+     ]
+    ]
+   },
+   "start": {
+    "h": "A first impression, before and after",
+    "p": "The better version is shorter, and it says more.",
+    "good": [
+     "<b>Lucia Ferraro</b>, HR Manager",
+     "Hobart TAS, 0491 570 156, lucia@example.com",
+     "“HR manager with 9 years in wineries and hotels. Built a training program used at 14 sites. Interested in a people and culture role.”"
+    ],
+    "weak": [
+     "<b>RESUME</b> in capital letters",
+     "A portrait, a date of birth, a nationality",
+     "“Outgoing professional with a can-do attitude.”"
+    ]
+   },
+   "five": {
+    "h": "Five details of a well-made Australian resume",
+    "items": [
+     [
+      "A summary that fits in one breath",
+      "Expected",
+      "Up to three sentences on your profession, a result and your direction.",
+      "Conservator with 11 years in textiles. Prepared two touring exhibitions. Looking for a senior post.",
+      "write",
+      "uq"
+     ],
+     [
+      "A modest header",
+      "Leave out",
+      "No portrait, no birth date, no nationality. Your city and state will do.",
+      "Ballarat VIC, 0491 570 156, nora@example.com",
+      "id",
+      "sydney"
+     ],
+     [
+      "Pages that belong together",
+      "Expected",
+      "From page two, set your name and the page number in the footer.",
+      "Lucia Ferraro, 2 of 3",
+      "pages",
+      "sydney"
+     ],
+     [
+      "Referees, given with permission",
+      "Expected",
+      "Two or three, preferably people who managed you. Or note that they are available on request.",
+      "Mei Tanaka, General Manager, Ashdown Group",
+      "chat",
+      "anu"
+     ],
+     [
+      "Visa and work rights, if relevant",
+      "Optional",
+      "A courtesy when your career began elsewhere. Otherwise unnecessary.",
+      "Skilled visa, permanent",
+      "stamp",
+      "sydney"
+     ]
+    ]
+   },
+   "moving": {
+    "h": "When your career crosses borders",
+    "abroad": [
+     [
+      "Say where you live now, and what a move would require.",
+      "Resident in Milan. Sponsorship needed, available from August 2027."
+     ],
+     [
+      "The cost of a sponsorship stays with the employer. Asking you to return it is unlawful.",
+      null,
+      "migrant"
+     ],
+     [
+      "Describe foreign houses and institutions in a few words.",
+      "Tenuta Bellomo, winery and hotel near Siena, 90 staff."
+     ]
+    ],
+    "arrived": [
+     [
+      "Note your visa, its end date and any limit on hours.",
+      "Student visa to December 2028, limited hours in term.",
+      "study"
+     ],
+     [
+      "Through VEVO you can send an employer a record of your visa conditions.",
+      null,
+      "vevo"
+     ],
+     [
+      "Ask a supervisor or lecturer here to act as a referee, and thank them in advance."
+     ]
+    ]
+   },
+   "compare": {
+    "h": "One career, four conventions"
+   },
+   "faqH": "Questions about Australian resumes",
+   "faq": [
+    [
+     "Is a three-page resume still elegant?",
+     "Yes, if each page earns its place and the margins stay the same. Two pages are more usual."
+    ],
+    [
+     "Where do referees go?",
+     "At the very end, under a small heading. Name, position, employer, telephone."
+    ],
+    [
+     "May I withhold my referees?",
+     "Yes. A line saying that they are available on request is widely accepted."
+    ],
+    [
+     "Which design prints best?",
+     "Tokyo and Prague, since both are mostly white."
+    ],
+    [
+     "What is included in the price?",
+     "A subscription covers PDF and Word downloads. The price appears before you confirm."
+    ],
+    [
+     "May I bring my existing resume?",
+     "Yes. Upload it and your details move into the new design."
+    ]
+   ],
+   "ctaH": "Two pages that look like one hand made them",
+   "ctaP": "Upload your present resume and restyle it, or create a new one from the first line.",
+   "linksH": "Continue with"
+  }
+ },
+ "compareRows": [
+  [
+   "The document",
+   {
+    "uk": "CV",
+    "ae": "CV",
+    "us": "Resume",
+    "au": "Resume or CV"
+   }
+  ],
+  [
+   "Its length",
+   {
+    "uk": "One or two pages",
+    "ae": "One or two pages",
+    "us": "One page, two after a long career",
+    "au": "One to three pages"
+   }
+  ],
+  [
+   "A portrait",
+   {
+    "uk": "Omit",
+    "ae": "Customary, optional",
+    "us": "Omit",
+    "au": "Omit"
+   }
+  ],
+  [
+   "Nationality",
+   {
+    "uk": "Omit",
+    "ae": "Customary, optional",
+    "us": "Omit",
+    "au": "Omit"
+   }
+  ],
+  [
+   "Right to work",
+   {
+    "uk": "A line, if relevant",
+    "ae": "A line, as a habit",
+    "us": "A line, if relevant",
+    "au": "A line, if relevant"
+   }
+  ],
+  [
+   "References",
+   {
+    "uk": "Omit",
+    "ae": "When requested",
+    "us": "Omit",
+    "au": "Two or three, or on request"
+   }
+  ],
+  [
+   "Paper",
+   {
+    "uk": "A4",
+    "ae": "A4",
+    "us": "US Letter",
+    "au": "A4"
+   }
+  ]
+ ],
+ "filters": {
+  "ats": {
+   "rows": [
+    [
+     "Gibraltar",
+     "You want the most restrained page of the five"
+    ],
+    [
+     "Napoli",
+     "You want a serif name, centered"
+    ],
+    [
+     "Tokyo",
+     "You want the safest choice, or a Word file"
+    ],
+    [
+     "Oslo",
+     "You want one accent, in the header"
+    ]
+   ],
+   "uk": {
+    "card": [
+     "Refined, and still readable by software",
+     "Five designs that keep every word as text for online applications."
+    ],
+    "title": "Elegant ATS CV Templates for UK Applications",
+    "description": "Five refined CV designs for UK job portals. Style lives in type and spacing, and every word stays as text. Four have a single column.",
+    "h1a": "ATS CV templates",
+    "h1b": "for the UK, quietly styled",
+    "lead": "Software ignores fonts, margins and colour. It reads words in order. These five designs put the style where the software does not look.",
+    "hint": "Gibraltar, Napoli, Oslo and Tokyo have a single column. Budapest has two, so check its text order first.",
+    "chooseH": "Which design for a portal?",
+    "answer": "Gibraltar is the most refined, Tokyo the safest. Only Tokyo and Budapest export to Word.",
+    "tip": "Where a form repeats your CV, let the two agree: the same titles, the same months.",
+    "guideH": "Style that software does not mind",
+    "guide": [
+     [
+      "Conventional headings",
+      "Experience, Education, Skills. Save originality for the sentences.",
+      "read"
+     ],
+     [
+      "Real text everywhere",
+      "No words inside a logo, a photograph or an icon.",
+      "image"
+     ],
+     [
+      "A sober file name",
+      "Rosalind-Pryce-CV.pdf is all it needs.",
+      "tag"
+     ]
+    ],
+    "faq": [
+     [
+      "Does a serif font cause trouble?",
+      "No. Napoli uses one, and the letters are still text."
+     ],
+     [
+      "Are accent colours read by the software?",
+      "No, they are passed over. Choose the one that prints well."
+     ],
+     [
+      "Should I avoid columns?",
+      "For portals, one column is the more careful choice. Four of these five have one."
+     ],
+     [
+      "Can I keep a separate version for people?",
+      "Yes. Your text moves into any other design."
+     ]
+    ]
+   },
+   "ae": {
+    "card": [
+     "Refined, and still readable by software",
+     "Five designs for portals in the UAE, four with a portrait slot."
+    ],
+    "title": "Elegant ATS CV Templates for the UAE",
+    "description": "Five refined CV designs for job portals in Dubai and Abu Dhabi. Visa status as text, a portrait only if you want one.",
+    "h1a": "ATS CV templates",
+    "h1b": "for the UAE, quietly styled",
+    "lead": "A portal passes over your portrait and reads your words. In these five designs your visa status, start date and languages are all plain text.",
+    "hint": "Tokyo is the only one of the five without a portrait slot.",
+    "chooseH": "Which design for a portal?",
+    "answer": "Gibraltar if you want a portrait, Tokyo if you do not.",
+    "tip": "Set your visa status as a line of text among your details. Software cannot read it from an emblem or an image.",
+    "guideH": "Style that software does not mind",
+    "guide": [
+     [
+      "Details beside the portrait",
+      "Your name and number belong next to the picture, never on top of it.",
+      "id"
+     ],
+     [
+      "Status and date as sentences",
+      "“Employment visa. Available from May 2027.”",
+      "stamp"
+     ],
+     [
+      "Levels in words",
+      "“Fluent” is read. A row of filled circles is not.",
+      "chat"
+     ]
+    ],
+    "faq": [
+     [
+      "Will a portrait stop the software?",
+      "It is skipped, and the text beside it is read. Keep all details outside the image."
+     ],
+     [
+      "Which design is the most formal?",
+      "Napoli, with its centred serif name."
+     ],
+     [
+      "Can I send the same file to a person?",
+      "Yes. It is designed to be looked at as well."
+     ],
+     [
+      "Which of the five export to Word?",
+      "Tokyo and Budapest. The others are PDF."
+     ]
+    ]
+   },
+   "us": {
+    "tip": "When your title and theirs are the same in substance, use theirs.",
+    "card": [
+     "Refined, and still readable by software",
+     "Five designs that keep every word as text for online applications."
+    ],
+    "title": "Elegant ATS-Friendly CV Templates: 5 Layouts",
+    "description": "5 elegant ATS-friendly CV templates: refined design, standard headings, and real text for tracking systems.",
+    "h1a": "ATS CV templates",
+    "h1b": "with an elegant design",
+    "lead": "Elegant, ATS-friendly CV templates: refined design on the surface, standard headings and real text underneath, for software and recruiters.",
+    "hint": "Gibraltar, Napoli, Oslo and Tokyo have a single column. Budapest has two, so check its text order first.",
+    "chooseH": "Which design for a portal?",
+    "answer": "Gibraltar is the most refined, Tokyo the safest. Only Tokyo and Budapest export to Word."
+   },
+   "au": {
+    "card": [
+     "Refined, and still readable by software",
+     "Five designs for job boards and public sector sites."
+    ],
+    "title": "Elegant ATS Resume Templates for Australia",
+    "description": "Five refined resume designs for Australian job boards. Plain headings, real text and an orderly place for your referees.",
+    "h1a": "ATS resume templates",
+    "h1b": "for Australia, quietly styled",
+    "lead": "Two or three pages, read by software and then by a person. These five designs keep the order clear for both.",
+    "hint": "Gibraltar, Napoli, Oslo and Tokyo have a single column. Budapest has two, so check its text order first.",
+    "chooseH": "Which design for a job board?",
+    "answer": "Gibraltar for a quieter page, Tokyo if you need Word.",
+    "tip": "Public sector advertisements often list selection criteria. Echo their terms in your resume where they are true of you.",
+    "guideH": "Style that software does not mind",
+    "guide": [
+     [
+      "The same headings on every page",
+      "A section that continues on page two keeps its place in the text.",
+      "pages"
+     ],
+     [
+      "Referees at the end",
+      "A clear heading keeps their numbers apart from yours.",
+      "chat"
+     ],
+     [
+      "Qualifications in full",
+      "Write Certificate IV in Hospitality, not Cert IV Hosp.",
+      "seal"
+     ]
+    ],
+    "faq": [
+     [
+      "Does the software mind a long resume?",
+      "No. Length matters only to the person who reads it."
+     ],
+     [
+      "Is a page number in the footer a problem?",
+      "It is best to keep contact details out of headers and footers. A page number does no harm if it is skipped."
+     ],
+     [
+      "Which design holds two pages best?",
+      "Tokyo, since its single column simply continues."
+     ],
+     [
+      "Which of the five export to Word?",
+      "Tokyo and Budapest. The others are PDF."
+     ]
+    ]
+   }
+  },
+  "simple": {
+   "uk": {
+    "card": [
+     "Quiet on the page",
+     "Eight designs that rely on type and white space."
+    ]
+   },
+   "ae": {
+    "card": [
+     "Quiet on the page",
+     "Eight designs that rely on type and white space."
+    ]
+   },
+   "us": {
+    "card": [
+     "Quiet on the page",
+     "Eight designs that rely on type and white space."
+    ]
+   },
+   "au": {
+    "card": [
+     "Quiet on the page",
+     "Eight designs that rely on type and white space."
+    ]
+   }
+  },
+  "modern": {
+   "uk": {
+    "card": [
+     "A measured touch of colour",
+     "Ten designs with a strong header or side column."
+    ]
+   },
+   "ae": {
+    "card": [
+     "A measured touch of colour",
+     "Ten designs with a strong header or side column, all with a portrait slot."
+    ]
+   },
+   "us": {
+    "card": [
+     "A measured touch of color",
+     "Ten designs with a strong header or side column."
+    ]
+   },
+   "au": {
+    "card": [
+     "A measured touch of colour",
+     "Ten designs with a strong header or side column."
+    ]
+   }
+  },
+  "creative": {
+   "uk": {
+    "card": [
+     "For work that is seen",
+     "Six designs with an unusual composition, for visual professions."
+    ]
+   },
+   "ae": {
+    "card": [
+     "For work that is seen",
+     "Six designs with an unusual composition, for visual professions."
+    ]
+   },
+   "us": {
+    "card": [
+     "For work that is seen",
+     "Six designs with an unusual composition, for visual professions."
+    ]
+   },
+   "au": {
+    "card": [
+     "For work that is seen",
+     "Six designs with an unusual composition, for visual professions."
+    ]
+   }
+  },
+  "word": {
+   "uk": {
+    "card": [
+     "Yours to edit in Word",
+     "Sixteen designs that export to DOCX as well as PDF."
+    ]
+   },
+   "ae": {
+    "card": [
+     "Yours to edit in Word",
+     "Sixteen designs that export to DOCX as well as PDF."
+    ]
+   },
+   "us": {
+    "card": [
+     "Yours to edit in Word",
+     "Sixteen designs that export to DOCX as well as PDF."
+    ]
+   },
+   "au": {
+    "card": [
+     "Yours to edit in Word",
+     "Sixteen designs that export to DOCX as well as PDF."
+    ]
+   }
+  }
+ }
+}

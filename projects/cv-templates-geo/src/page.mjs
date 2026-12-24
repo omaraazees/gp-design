@@ -1,13 +1,16 @@
-// CV templates landing: three countries, one main page each plus a page per filter. Copy lives in content.json and filters.json, styles in ../assets/styles.css. The brand comes in as an argument, see shared/brands/index.mjs.
+// CV templates landing: a page for all countries, one page each for the UK, the UAE and Australia, plus a page per filter. Four brands share this file.
+// Copy: content.json and filters.json (Resumedone), <brand>.json (the others), live.json (the articles that are already on the live pages). Styles: ../assets.
 import { sectionIcon } from "./section-icons.mjs";
 import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
-const { templates, countries } = read("content.json");
+const { templates, countries, compareRows } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
-const OWN_COPY = { "cv-lite": read("cv-lite.json") }; // a brand with its own text, so two domains do not compete with the same page
-const colors = read("colors.json"); // accent colors of the hero templates, drawn by tools/colors.py
-const NAMES = { uk: ["Grace Whitmore", 165, 551], ae: ["Rania Khoury", 202, 518], us: ["Natalie Ortiz", 208, 511] }; // Tokyo: the name, and where it starts and ends on the 720px picture
-const CAST = { uk: ["Naomi", "Osei", "Chloe Marsh"], ae: ["Shamma", "Obaid", "Celine Mansour"], us: ["Imani", "Brooks", "Camila Moreno"] }; // the people on Vladivostok and Riga
+const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
+const live = read("live.json"); // articles and answers of the live pages, kept word for word
+const colors = read("colors.json"); // accent colors of the hero templates of CV Lite, drawn by tools/samples.py
+const samples = read("samples.json"); // who is on which sample, and which templates each country starts with
+const CAST = { uk: ["Naomi", "Osei", "Chloe Marsh"], ae: ["Shamma", "Obaid", "Celine Mansour"], us: ["Imani", "Brooks", "Camila Moreno"], au: ["Anika", "Sharma", "Chloe Papadakis"] }; // the people on Vladivostok and Riga
+const NAMES = read("tokyo.json"); // Tokyo: the name, and where it starts and ends on the 720px picture
 const icons = read("icons.json");
 const locales = read("locales.json"); // languages of the live /resume-templates pages, per brand and filter
 
@@ -17,19 +20,72 @@ const bySlug = Object.fromEntries(templates.map((t) => [t.name, t]));
 const ALL = templates.map((t) => t.name);
 
 const PAGES = {
-  uk: { route: "/cv-templates-uk", og: "cv-templates-uk.jpg", locale: "en_GB",
-    title: "CV Templates UK: 24 Designs in PDF and Word",
-    description: "Pick a UK CV template, add your details and download a PDF or Word file. 24 designs, including layouts with no photo for the 2-page UK format.",
-    ogAlt: "{brand} CV template for UK jobs with no photo, the name and work experience lifted off the page" },
-  ae: { route: "/cv-templates-uae", og: "cv-templates-uae.jpg", locale: "en_AE",
-    title: "UAE CV Templates for Dubai and Gulf Jobs",
-    description: "Pick a UAE CV template with a photo slot, add your nationality and visa status, and download a PDF or Word file for jobs in Dubai and Abu Dhabi.",
-    ogAlt: "{brand} CV template for UAE jobs, the photo and work experience lifted off the page" },
-  us: { route: "/resume-templates", og: "resume-templates-us.jpg", locale: "en_US",
-    title: "Resume Templates for US Jobs: PDF and Word",
-    description: "Pick a resume template, add your experience and download a PDF or Word file. 24 designs, including one-page layouts with no photo for US jobs.",
-    ogAlt: "{brand} resume template for US jobs with no photo, the name and work experience lifted off the page" },
+  uk: { route: "/cv-templates-uk", og: "cv-templates-uk.jpg", locale: "en_GB", short: "UK", links: "UK CV templates" },
+  ae: { route: "/cv-templates-uae", og: "cv-templates-uae.jpg", locale: "en_AE", short: "UAE", links: "UAE CV templates" },
+  us: { route: null, og: "resume-templates-us.jpg", locale: "en_US", short: "US" }, // the live page for every country, with one section about the US. Its address is brand.hub
+  au: { route: "/resume-templates-australia", og: "resume-templates-australia.jpg", locale: "en_AU", short: "Australia", links: "Australian resume templates" },
 };
+const LABELS = { uk: "United Kingdom", ae: "United Arab Emirates", us: "Global, with US section", au: "Australia" };
+const routeOf = (geo, brand) => PAGES[geo].route || brand.hub;
+
+// Every brand has the same layout: the same sections in this order, built the same way. The copy, the look and the pictures differ.
+const ORDER = {
+  country: ["choose", "steps", "kinds", "guide", "moving", "compare", "band", "faq"],
+  hub: ["article", "steps", "kinds", "apply", "compare", "band", "faq"],
+};
+// The names a brand gives to the small parts.
+const LOOK = {
+  resumedone: {
+    top: ["Good start", "Weak start"], place: ["I'm still abroad", "I just arrived"], heads: ["Template", "Choose it if...", "Columns", "Photo", "Download"], takeaways: "Key takeaways", line: "Line to copy", start: "The top of your",
+  },
+  "cv-lite": {
+    top: ["Write this", "Not this"], place: ["Not there yet", "Already there"], heads: ["Template", "Take it when", "Layout", "Headshot", "Files"], takeaways: "The short version", line: "Copy this line",
+  },
+  "cv-elevator": {
+    top: ["Rewritten", "First draft"], place: ["Before you move", "After you land"], heads: ["Layout", "Pick it when", "Columns", "Photo slot", "Saves as"], takeaways: "Key takeaways", line: "Use this line",
+  },
+  "elegant-cv": {
+    top: ["Composed", "Cluttered"], place: ["Still abroad", "Newly arrived"], heads: ["Design", "It suits you if", "Columns", "Portrait", "Formats"], takeaways: "Key takeaways", line: "A line to use",
+  },
+};
+// The page drawn next to "What a UK CV looks like". It shows what the paragraph of that brand says: length, order and photo.
+const PLAN = {
+  uk: { photo: "No", lines: 11, pages: [["Contact details", "Profile", "Work experience"], ["Work experience", "Education", "Skills"]] },
+  ae: { photo: "", lines: 9, pages: [["Contact details", "Visa status", "Start date", "Work experience"], ["Education", "Languages"]] },
+  us: { photo: "No", lines: 8, pages: [["Contact details", "Summary", "Work experience", "Education"]] },
+  au: { photo: "No", lines: 11, pages: [["Contact details", "Career summary", "Work experience"], ["Work experience", "Education", "Referees"]] },
+};
+const PLAN_SIZE = {
+  resumedone: { uk: "Two A4 pages at most", ae: "One or two pages", us: "One page, two for long experience", au: "One to three A4 pages" },
+  "cv-lite": { uk: "Two sides of A4 at most", ae: "One or two pages is normal", us: "One page, two with a long record", au: "Two pages, three for long experience" },
+  "cv-elevator": { uk: "Up to two A4 pages", ae: "One to two pages is usual", us: "One page is the usual length", au: "Two pages, sometimes three" },
+  "elegant-cv": { uk: "Two A4 pages or fewer", ae: "One or two pages is customary", us: "One page, two after a long career", au: "One to three A4 pages, often two" },
+};
+const PLAN_PHOTO = { resumedone: "photo", "cv-lite": "headshot", "cv-elevator": "photo", "elegant-cv": "portrait" };
+
+// Where the advice comes from. The copy names a source by its key.
+const SRC = {
+  ncs: ["National Careers Service", "https://nationalcareers.service.gov.uk/careers-advice/cv-sections"],
+  york: ["University of York", "https://www.york.ac.uk/students/work-volunteering-careers/apply-interview/cv/"],
+  prospects: ["Prospects", "https://prospects.ac.uk/careers-advice/cvs-and-cover-letters/how-to-write-a-cv"],
+  sponsors: ["Register of licensed sponsors", "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"],
+  rtw: ["GOV.UK", "https://www.gov.uk/prove-right-to-work"],
+  uae: ["UAE government", "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/tips-to-avoid-labour-and-visa-fraud"],
+  gulftalent: ["GulfTalent", "https://www.gulftalent.com/resources/dubai-jobs-guide/building-your-profile"],
+  bayt: ["Bayt", "https://www.bayt.com/en/blog/32538/cv-format-for-uae-jobs-the-complete-2026-guide/"],
+  ucdavis: ["UC Davis", "https://careercenter.ucdavis.edu/node/126"],
+  osu: ["Oregon State University", "https://blogs.oregonstate.edu/horizons/2025/06/03/resume-clean-up-8-things-to-take-off-your-resume-yes-off/"],
+  eeoc: ["EEOC", "https://www.eeoc.gov/pre-employment-inquiries-and-citizenship"],
+  uscis: ["USCIS", "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"],
+  greenhouse: ["Greenhouse", "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"],
+  sydney: ["University of Sydney", "https://www.sydney.edu.au/careers/students/applying-for-jobs/how-to-write-a-resume.html"],
+  uq: ["University of Queensland", "https://employability.uq.edu.au/files/179903/SEED-Careers-ResumeChecklist2022.pdf"],
+  anu: ["Australian National University", "https://www.anu.edu.au/students/careers-opportunities/careers/applications-interviews/resumes/resume-structure"],
+  study: ["Study Australia", "https://www.studyaustralia.gov.au/en_in/tools-and-resources/tips-and-advice-for-students/the-international-student-s-guide-to-writing-a-great-resume--"],
+  vevo: ["Home Affairs", "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online"],
+  migrant: ["Home Affairs", "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/migrant-worker-protections/information-for-employers-and-labour-hire-intermediaries"],
+};
+const cite = (key) => { if (!SRC[key]) throw new Error(`No source "${key}"`); return `<a href="${SRC[key][1]}">${SRC[key][0]}</a>`; };
 
 // Which templates a filter page shows. The label, icon and copy are in filters.json.
 const MATCH = {
@@ -38,6 +94,7 @@ const MATCH = {
   simple: (t) => t.style === "simple",
   modern: (t) => t.style === "modern",
   creative: (t) => t.style === "creative",
+  "with-photo": (t) => t.photo,
 };
 const PER_VIEW = 12; // cards before "See all"
 const GEOS = Object.keys(PAGES);
@@ -47,13 +104,13 @@ const each = (list, fn) => list.map(fn).join("\n");
 const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
 const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" style="--n:${i}"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="--n:${i};width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="--n:${i};width:${x}%"></i>`)).join("");
 
-const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-US": "us" };
-// Each page lists the pages that list it back. The US page is the live /resume-templates, so it keeps every language that page already has.
+const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-AU": "au", en: "us" };
+// Each page lists the pages that list it back. The page for all countries is the live one, so it keeps every language that page already has.
 function alternates(geo, brand, filter) {
-  const end = filter ? `/${filter}` : "";
-  const country = Object.entries(HREFLANG).map(([lang, id]) => [lang, PAGES[id].route + end]);
-  const other = Object.entries(locales[brand.slug + end] || {}).filter(([lang]) => geo === "us" || lang === "en");
-  return [...country, ...other, ["x-default", PAGES.us.route + end]].map(([lang, route]) => `<link rel="alternate" hreflang="${lang}" href="${brand.site}${route}">`).join("\n");
+  const end = filter ? `/${filter}` : "", exists = (id) => !filter || filters[filter].geos.includes(id);
+  const country = Object.entries(HREFLANG).filter(([, id]) => exists(id)).map(([lang, id]) => [lang, routeOf(id, brand) + end]);
+  const other = geo === "us" ? Object.entries(locales[brand.slug + end] || {}).filter(([lang]) => !(lang in HREFLANG)) : [];
+  return [...country, ...other, ...(exists("us") ? [["x-default", brand.hub + end]] : [])].map(([lang, route]) => `<link rel="alternate" hreflang="${lang}" href="${brand.site}${route}">`).join("\n");
 }
 
 // The @id values of Organization and WebSite match the ones the live site already uses.
@@ -81,50 +138,67 @@ const ctaIcon = {
 const ctas = (g, brand, where) => `<a href="${brand.site}/upload-resume" class="rd-btn rd-cta" data-cta="${where}_upload">${ctaIcon.upload}${esc(g.ctaUpload)}</a>
             <a href="${brand.site}/onboard/start" class="rd-btn rd-cta-2" data-cta="${where}_create">${ctaIcon.create}Create new ${g.doc}</a>`;
 
-// Hero: the most used templates of each market. In the US those have one column, plus Budapest.
-const HERO = {
-  uk: ["Budapest", "Riga", "Vienna", "Tokyo"],
-  ae: ["Budapest", "Riga", "Vienna", "Tokyo"],
-  us: ["Oslo", "Gibraltar", "Napoli", "Budapest", "Tokyo"],
-};
 const layoutMock = {
   uk: `<div>${bones("n56", 70, "h", 100, 92, 96, 60, "h", 100, 88, 94, 72)}</div>`,
   ae: `<div class="rd-lp"><div class="rd-lp-side"><i class="rd-ph"></i>${bones(80, 64, 72, 56, 70)}</div><div class="rd-lp-main">${bones("n70", "h", 100, 90, 96, 62, "h", 100, 84, 70)}</div></div>`,
   creative: `<div class="rd-cr"><div class="rd-cr-top">${bones("n60", 40)}</div><div class="rd-cr-side">${bones("h", 100, 72, 88, "h", 100, 64)}</div><div class="rd-cr-main">${bones("h", 100, 92, 68, "h", 100, 84, 60)}</div></div>`,
 };
 
-export const pages = Object.entries(PAGES).flatMap(([geo, p]) => [
-  { id: geo, route: p.route, label: countries[geo].country, og: p.og },
-  ...Object.entries(filters).map(([id, f]) => ({ id: `${geo}/${id}`, route: `${p.route}/${id}`, label: `${countries[geo].country} - ${f.label}`, og: p.og, brands: f.brands, parent: p.route })),
-]);
+// The page for all countries has another address per brand, so it is listed once per address.
+const HUBS = [["/resume-templates", ["resumedone", "cv-lite"]], ["/cv-templates", ["cv-elevator", "elegant-cv"]]];
+export const pages = GEOS.flatMap((geo) => (PAGES[geo].route ? [[PAGES[geo].route, Object.keys(LOOK)]] : HUBS).flatMap(([route, group]) => [
+  { id: geo, route, label: LABELS[geo], og: PAGES[geo].og, brands: group },
+  ...Object.entries(filters).filter(([, f]) => f.geos.includes(geo)).map(([id, f]) => ({ id: `${geo}/${id}`, route: `${route}/${id}`, label: `${LABELS[geo]} - ${f.label}`, og: PAGES[geo].og, brands: group.filter((b) => !f.brands || f.brands.includes(b)), parent: route })).filter((x) => x.brands.length),
+]));
+
+const table = (caption, head, rows, cls = "", rowAttrs = () => "") => `<div class="rd-table${cls}" role="region" aria-label="${esc(caption)}" tabindex="0"><table>
+          <caption>${esc(caption)}</caption>
+          <thead><tr>${head.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead>
+          <tbody>
+${each(rows, ([first, ...rest], i) => `            <tr${rowAttrs(i)}><th scope="row">${first}</th>${rest.map((x) => `<td>${x}</td>`).join("")}</tr>`)}
+          </tbody>
+        </table></div>`;
 
 export function render(id, brand) {
-  const [geo, filter] = id.split("/");
-  const own = OWN_COPY[brand.slug], shared = countries[geo], main = { ...shared, ...own?.countries[geo] };
+  const [geo, filter] = id.split("/"), look = LOOK[brand.slug], isUS = geo === "us";
+  const own = OWN_COPY[brand.slug], shared = countries[geo], ownMain = own?.countries[geo];
+  const liveText = isUS ? live[brand.slug]?.[filter || "main"] : null;
+  const main = { ...shared, ...ownMain, ...(isUS && { lang: "en" }) };
   // A filter page has its own text, the closing call stays general.
   const filterCopy = (key) => ({ ...filters[key][geo], ...own?.filters[key]?.[geo] });
-  const g = { ...main, ...(filter && { ctaH: own ? main.ctaH : shared.ctaH, ...filterCopy(filter) }) };
-  const about = (n) => own?.templates[n] || bySlug[n].description;
-  const hub = PAGES[geo].route, p = { ...PAGES[geo], ...(filter && { route: `${hub}/${filter}` }), ...(filter && { title: g.title, description: g.description }) };
-  const SITE = brand.site, url = SITE + p.route, isUS = geo === "us";
-  const title = `${g.title || p.title} | ${brand.name}`, description = g.description || p.description;
-  const alt = (n) => `${n} ${g.doc} template: ${bySlug[n].columns === 1 ? "one column" : "two columns"}, ${bySlug[n].photo ? "with a photo" : "no photo"}`;
+  const g = { ...main, ...(filter && { ...filterCopy(filter) }) };
+  g.faq = (liveText?.faq || (filter ? filterCopy(filter).faq : main.faq)).concat((!filter && (own ? ownMain.moreFaq : main.moreFaq)) || []);
+  const article = isUS ? liveText || (!filter && g.article) : null;
+  const about = (n) => { const text = own?.templates[n] || bySlug[n].description; return isUS ? text : text.replace(/\b([Cc])olor/g, "$1olour").replace(/\b([Cc])entered\b/g, "$1entred"); };
+  const hub = routeOf(geo, brand), p = { ...PAGES[geo], route: filter ? `${hub}/${filter}` : hub };
+  const SITE = brand.site, url = SITE + p.route, doc = g.doc;
+  const title = `${g.title} | ${brand.name}`, description = g.description;
+  // Every sample shows a photo where the template has a slot. US Letter on the page with the US section.
+  const pics = geo, askPhoto = geo === "ae" || geo === "us", letter = pics === "us", SIZE = `width="720" height="${letter ? 931 : 1018}"`;
+  const alt = (n) => `${n} ${doc} template: ${bySlug[n].columns === 1 ? "one column" : "two columns"}, ${bySlug[n].photo ? "with a photo" : "no photo"}`;
   // Links inside FAQ answers. The structured data keeps the plain text.
-  // The word for the document follows the country: CV in the UK and the UAE, resume in the US.
-  const doc = isUS ? "resume" : "CV";
-  const linked = (text) => esc(text).replace(/AI (?:CV|resume) translator/, `<a href="${SITE}/ai-resume-translator">$&</a>`).replace("import your LinkedIn profile", `<a href="${SITE}${brand.linkedin}">$&</a>`);
-  const kinds = Object.entries(filters).filter(([, f]) => !f.brands || f.brands.includes(brand.slug));
-  const crumbs = [["Home", "/"], ...(filter ? [[isUS ? g.hub : `${{ uk: "UK", ae: "UAE" }[geo]} ${g.hub}`, hub], [filters[filter].label, p.route]] : isUS ? [[g.hub, hub]] : [[g.hub, PAGES.us.route], [g.country, hub]])];
-  const other = { uk: "UK CV templates", ae: "UAE CV templates", us: "US resume templates" };
+  const linked = (text) => esc(text).replace(/AI (?:CV|resume) translator/, `<a href="${SITE}${brand.translator}">$&</a>`).replace("import your LinkedIn profile", `<a href="${SITE}${brand.linkedin}">$&</a>`);
+  // Every brand and country shows the same five filters. Where a filter has no page of its own, main.js sorts the templates on the main page.
+  const kinds = Object.entries(filters).filter(([, f]) => f.chip !== false);
+  const hasPage = (key) => filters[key].geos.includes(geo) && (!filters[key].brands || filters[key].brands.includes(brand.slug));
+  const kindLink = (key) => (hasPage(key) ? `href="${SITE}${hub}/${key}"` : filter ? `href="${SITE}${hub}#${key}"` : `href="#${key}" data-filter="${key}"`);
+  const grid = (key) => filters[key].grid[GEOS.indexOf(geo)].replace(/\bCV\b|\bresume\b/, doc);
+  const home = own?.countries.us.hub || countries.us.hub; // "Resume templates" or "CV templates"
+  const nameOf = (x) => PAGES[x].links || home;
+  const crumbs = [["Home", "/"], [home, brand.hub], ...(isUS ? [] : [[filter ? nameOf(geo) : g.country, hub]]), ...(filter ? [[filters[filter].label, p.route]] : [])];
   const more = [
-    ...GEOS.filter((x) => x !== geo).map((x) => [PAGES[x].route + (filter ? `/${filter}` : ""), filter ? `${other[x]} - ${filters[filter].label}` : other[x]]),
-    // The live photo page is not part of this design. The link keeps it reachable from the page that replaces /resume-templates.
-    ...(isUS && !filter && brand.photoPage ? [[brand.photoPage, "Resume templates with photo"]] : []),
-    ["/resume-samples", isUS ? "Resume examples by job" : "CV examples by job"],
+    ...GEOS.filter((x) => x !== geo && (!filter || filters[filter].geos.includes(x))).map((x) => [routeOf(x, brand) + (filter ? `/${filter}` : ""), filter ? `${nameOf(x)} - ${filters[filter].label}` : nameOf(x)]),
+    // Live pages without a chip in the filter bar. The links keep them reachable.
+    ...(isUS && brand.slug === "resumedone" && filter !== "with-photo" ? [["/resume-templates/with-photo", "Resume templates with photo"]] : []),
+    ...(isUS ? brand.more : []),
+    ["/resume-samples", doc === "resume" ? "Resume examples by job" : "CV examples by job"],
   ];
-  const img = (n) => `${ASSETS}/templates/${geo}/${bySlug[n].slug}.webp`;
+  const mine = samples.people[brand.slug]?.[pics] || {}; // samples with a person of this brand
+  const img = (n) => `${ASSETS}/templates/${pics}/${mine[n] ? `${brand.slug}/` : ""}${bySlug[n].slug}.webp`;
   const all = g.rec.concat(ALL.filter((n) => !g.rec.includes(n)));
-  const order = all.filter((n) => !filter || MATCH[filter](bySlug[n]));
+  const atsRows = own?.filters.ats.rows || filters.ats.rows, chooseRows = filter === "ats" ? atsRows : g.choose?.rows;
+  // The ATS page starts with the templates of its table.
+  const order = filter === "ats" ? [...new Set([...atsRows.map(([n]) => n), ...ALL.filter((n) => bySlug[n].ats)])] : all.filter((n) => !filter || MATCH[filter](bySlug[n]));
 
   // Filters are links, so every filter has its own address, title and answers.
   const cols = kinds.length - (filter ? 1 : 0); // category cards, without the page itself
@@ -132,10 +206,10 @@ export function render(id, brand) {
 
   const crumbNav = `<nav class="rd-crumbs" aria-label="Breadcrumb"><ol>${crumbs.map(([name, to], i) => (i === crumbs.length - 1 ? `<li aria-current="page">${name}</li>` : `<li><a href="${SITE}${to}" class="rd-crumb rd-hit">${name}</a></li><li aria-hidden="true">/</li>`)).join("")}</ol></nav>`;
 
-  const hero = HERO[geo], lite = brand.slug === "cv-lite";
+  const hero = samples.hero, lite = brand.slug === "cv-lite", lifts = brand.slug === "cv-elevator";
   // CV Lite shows its templates in color. `first` is the color a template starts with, the first one in the list is the picture of the gallery.
   const first = (n) => (lite && colors.start[n]) || 0;
-  const paint = (n, i) => (i ? `${ASSETS}/templates/${geo}/colors/${bySlug[n].slug}-${colors.templates[n][i][0]}.webp` : img(n));
+  const paint = (n, i) => (i ? `${ASSETS}/templates/${pics}/cv-lite/${bySlug[n].slug}-${colors.templates[n][i][0]}.webp` : img(n));
   // Closing band: templates the hero did not show. Budapest, Lima and Cali share one layout, so at most one of them appears.
   const twins = ["Budapest", "Lima", "Cali"], used = [...hero], foot = [];
   for (const n of all) {
@@ -143,9 +217,9 @@ export function render(id, brand) {
     used.push(n); foot.push(n);
   }
 
-  const atsRows = geo === "ae" ? ["Photo", "Contact", "Experience", "Skills"] : ["Contact", isUS ? "Summary" : "Profile", "Experience", "Skills"];
+  const parsed = geo === "ae" ? ["Visa status", "Contact", "Experience", "Skills"] : ["Contact", geo === "uk" ? "Profile" : "Summary", "Experience", "Skills"];
   const art = {
-    ats: `<div class="rd-ats"><span class="rd-ats-scan"></span><span class="rd-ats-h">ATS read</span>${atsRows.map((x, i) => `<span class="rd-ats-row"><span>${x}</span><svg class="rd-ats-ok" style="animation-delay:${i * 350 + 460}ms" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="${icons.atsOk}"/></svg></span>`).join("")}</div>`,
+    ats: `<div class="rd-ats"><span class="rd-ats-scan"></span><span class="rd-ats-h">ATS read</span>${parsed.map((x, i) => `<span class="rd-ats-row"><span>${x}</span><svg class="rd-ats-ok" style="animation-delay:${i * 350 + 460}ms" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="${icons.atsOk}"/></svg></span>`).join("")}</div>`,
     simple: `<div class="rd-pv">${layoutMock.uk}</div>`,
     modern: `<div class="rd-pv">${layoutMock.ae}</div>`,
     creative: `<div class="rd-pv">${layoutMock.creative}</div>`,
@@ -153,65 +227,93 @@ export function render(id, brand) {
   };
 
   const field = (cls, label, value) => `<div class="rd-fld ${cls}"><span class="rd-fld-label">${label}</span><span class="rd-fld-box"><span class="rd-type">${value}</span><span class="rd-caret"></span></span><span class="rd-fld-ok">${icon("fieldOk", 16)}</span></div>`;
-  const second = { uk: ["Location", "Manchester"], ae: ["Visa status", "Employment visa"], us: ["Location", "Austin, TX"] }[geo];
+  const second = { uk: ["Location", "Manchester"], ae: ["Visa status", "Employment visa"], us: ["Location", "Austin, TX"], au: ["Location", "Brisbane QLD"] }[geo];
+  const pair = g.rec.length ? g.rec : g.choose.rows.map(([n]) => n);
   const steps = [
     ["Pick a template", "Start with one of the templates above. You can switch to another one later without retyping anything.",
-      `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(g.rec[0])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><img class="rd-dimB" src="${img(g.rec[1])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-sel"></span><span class="rd-cursor"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5h6.3z" fill="currentColor" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
-    [isUS ? "Add your experience" : "Add your details",
-      geo === "ae" ? "Fill in each section in the builder or upload your current CV. Then add your photo, nationality and visa status." : `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
+      `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(pair[0])}" alt="" ${SIZE} loading="lazy" decoding="async"><img class="rd-dimB" src="${img(pair[1])}" alt="" ${SIZE} loading="lazy" decoding="async"><span class="rd-sel"></span><span class="rd-cursor"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5h6.3z" fill="currentColor" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
+    [isUS || geo === "au" ? "Add your experience" : "Add your details",
+      g.stepsText ? g.stepsText : `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
       `<div class="rd-mock rd-mock-form">${field("is-ok", "Job title", "Marketing manager")}${field("is-focus", ...second)}<span class="rd-mock-upload">${icon("uploadSmall", 14)}Upload my ${g.doc}</span></div>`],
-    ["Download it", `Download ${isUS ? "a US Letter" : "an A4"} PDF, or a Word file if the template supports it. PDF and Word downloads need a subscription.`,
+    ["Download it", `${isUS ? "Choose your page size in the builder, then download a PDF" : "Download an A4 PDF"}, or a Word file if the template supports it. PDF and Word downloads need a subscription.`,
       `<div class="rd-mock"><div class="rd-dl"><span class="rd-dl-icon rd-dl-pdf">${icon("pdf")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.pdf</span><span class="rd-dl-state"><span class="rd-ready">${icon("ready", 14)}Ready</span><span class="rd-bar"><span class="rd-fill"></span></span></span></span><span class="rd-dl-go rd-ping">${icon("download", 16)}</span></div><div class="rd-dl rd-dl-line"><span class="rd-dl-icon rd-dl-word">${icon("word")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.docx</span><span class="rd-dl-meta">Word</span></span><span class="rd-dl-go rd-dl-go-idle">${icon("download", 16)}</span></div></div>`],
   ];
 
-  own?.countries[geo].steps.forEach((text, i) => steps[i].splice(0, 2, ...text));
+  ownMain?.steps.forEach((text, i) => steps[i].splice(0, 2, ...text));
 
   const tint = (key) => ` style="--tone:#${colors.stages[key]}"`;
   // A swatch rail in the hero, and pictures of real templates for the steps and categories.
-  const pic = (src) => `<img src="${src}" alt="" width="720" height="1018" loading="lazy" decoding="async">`;
+  const pic = (src) => `<img src="${src}" alt="" ${SIZE} loading="lazy" decoding="async">`;
   const rail = (n, i) => { const list = colors.templates[n], one = list.length < 2; return `<div class="lt-rail${i ? "" : " is-on"}${one ? " is-one" : ""}"${i ? " inert" : ""}${colors.pale.includes(n) ? " data-pale" : ""} data-auto="${JSON.stringify(colors.auto[n] || [])}" style="--at:${first(n)}" role="group" aria-label="${n} ${isUS ? "colors" : "colours"}">${list.map(([hex, name], j) => { const label = isUS ? name : name.replace("Gray", "Grey"); return `<button type="button" class="lt-dot" style="--c:#${hex}" data-src="${paint(n, j)}" aria-label="${label}" title="${label}" aria-pressed="${j === first(n)}"></button>`; }).join("")}<span class="lt-ring" aria-hidden="true"></span></div>`; };
   const scene = ["pick", "form", "download"], stage = {};
   if (lite) {
-    const [name, x1, x2] = NAMES[geo], tag = (kind) => `<span class="lt-tag lt-tag-${kind}">${{ pdf: "PDF", doc: "DOCX" }[kind]}</span>`;
+    const [name, x1, x2] = NAMES[brand.slug][geo], tag = (kind) => `<span class="lt-tag lt-tag-${kind}">${{ pdf: "PDF", doc: "DOCX" }[kind]}</span>`;
     scene.splice(0, 3, "shuffle", "name", "save");
     [["layout", `<div class="lt-fan">${[paint("Vienna", 3), paint("Budapest", 3), paint("Tokyo", 5)].map((src, i) => pic(src).replace("<img", `<img data-slot="${i}"`)).join("")}</div>`],
       ["type", `<div class="lt-write"><span class="lt-sheet">${pic(paint("Tokyo", 5))}<span class="lt-cover" style="--from:${(x1 / 7.2).toFixed(2)}%;--to:${((720 - x2) / 7.2).toFixed(2)}%"></span></span><span class="lt-field"><span>Full name</span><b><span class="rd-type">${name}</span><i class="lt-caret"></i></b></span></div>`],
       ["save", `<div class="lt-save">${pic(paint("Budapest", 3))}${tag("pdf")}${tag("doc")}</div>`],
     ].forEach(([key, html], i) => { steps[i][2] = html; steps[i][3] = tint(key); });
     // Every category card acts out its answer. The text on the drawings is hidden from screen readers with the stage.
-    const [given, family, writer] = CAST[geo], lines = (n) => "<i></i>".repeat(n);
+    const [given, family, writer] = CAST[pics], lines = (n) => "<i></i>".repeat(n);
     const field = (label, value) => `<span class="lt-got"><small>${label}</small><b>${value}${icon("check", 14)}</b></span>`;
     Object.assign(art, {
       ats: `<div class="lt-read"><span class="lt-sheet">${pic(img("Tokyo"))}${lines(3)}<span class="lt-scan"></span></span><span class="lt-gots">${field("Name", name)}${field("Latest job", "Senior Graphic Designer")}${field("Education", "MA Graphic Design")}</span></div>`,
       modern: `<div class="lt-turn"><span class="lt-block"></span><span class="lt-face">${pic(img("Vienna"))}</span><span class="lt-lines lt-lines-a">${lines(4)}</span><span class="lt-lines lt-lines-b">${lines(7)}</span></div>`,
       creative: `<div class="lt-photo">${pic(img("Vladivostok"))}</div><p class="lt-sign"><span>${given}</span><b>${family}</b><small>Photographer</small></p>`,
+      simple: `<div class="lt-plain">${pic(img("Tokyo"))}${pic(paint("Tokyo", 5))}</div>`,
       word: `<div class="lt-word"><span class="lt-bar"><b>DOCX</b><span>${writer.toLowerCase().replace(" ", "-")}</span><small>Saved</small></span><span class="lt-tools"><b>B</b><em>I</em><u>U</u>${lines(3)}</span><strong>${writer}</strong><span class="lt-line">Marketing <span class="rd-type">manager</span><i class="lt-caret"></i></span>${lines(3)}</div>`,
     });
-    const act = { ats: "read", modern: "turn", word: "retype" };
+    const act = { ats: "read", simple: "plain", modern: "turn", word: "retype" };
     for (const k of Object.keys(art)) stage[k] = `${act[k] ? ` data-scene="${act[k]}"` : ""}${colors.stages[k] ? tint(k) : ""} data-kind="${k}"`;
   }
 
-  const useUrl = ({ builder, photo }) => esc(`${SITE}/resume-options?template=${builder[0]}&color=${builder[1]}&uploadPhotoConfirmation=${photo ? "addPhotoNow" : "skipForNow"}`);
+  // [brackets] in the CV Elevator copy become the marker of the AI writer.
+  const marked = (text) => esc(text).replace(/\[(.+?)\]/g, "<mark>$1</mark>");
+  if (lifts) {
+    const [name] = NAMES[brand.slug][geo], floors = [...new Set([...pair, ...chooseRows.map(([n]) => n), ...hero])].slice(0, 4);
+    scene.splice(0, 3, "floors", "draft", "lift");
+    [`<div class="ce-floors">${floors.map((n, i) => pic(img(n)).replace("<img", `<img style="--n:${i}"`)).join("")}<span class="ce-frame">${icon("check", 16)}</span></div>`,
+      `<div class="ce-draft"><span class="ce-draft-label">Work experience</span><span class="ce-draft-text"><span class="ce-note"><span class="rd-type">${esc(own.draft[0])}</span><i class="ce-caret"></i></span><b class="ce-full">${marked(own.draft[1])}</b></span><span class="ce-draft-go">${icon("arrow", 16, "ce-up")}Rewrite</span></div>`,
+      `<div class="ce-out"><span class="ce-out-sheet">${pic(img(pair[0]))}</span><span class="ce-tray"><span class="ce-names"><b>My-${doc}.pdf</b><b>My-${doc}.docx</b></span><span class="ce-tray-go">${icon("arrow", 18, "ce-up")}</span></span></div>`,
+    ].forEach((html, i) => { steps[i][2] = html; });
+    const row = (label, value, i) => `<span class="ce-row" style="--n:${i}"><small>${label}</small><b>${value}</b>${icon("check", 16)}</span>`;
+    art.ats = `<div class="ce-portal"><span class="ce-portal-sheet">${pic(img("Tokyo"))}</span><span class="ce-form">${[["Name", name], ["Latest job", "Senior Graphic Designer"], ["Education", "MA Graphic Design"]].map(([a, b], i) => row(a, b, i)).join("")}</span></div>`;
+    stage.ats = ` data-scene="portal"`;
+    // Three templates of the category ride past. The Word file comes out of the tray of step 3.
+    for (const [k, list] of Object.entries({ simple: ["Tokyo", "Chicago", "Napoli"], modern: ["Oslo", "Berlin", "Rotterdam"], creative: ["Kiev", "Shanghai", "Brunei"] })) {
+      art[k] = `<div class="ce-ride">${list.map((n, i) => pic(img(n)).replace("<img", `<img style="--n:${i}"`)).join("")}</div>`;
+      stage[k] = ` data-scene="ride" data-kind="${k}"`;
+    }
+    art.word = `<div class="ce-out"><span class="ce-out-sheet">${pic(img("Riga"))}</span><span class="ce-tray"><b>My-${doc}.docx</b><span class="ce-tray-go">${icon("arrow", 18, "ce-up")}</span></span></div>`;
+    stage.word = ` data-scene="dip" data-kind="word"`;
+  }
+
+  // Elegant CV: templates of the category hang side by side, like in the hero.
+  if (brand.slug === "elegant-cv") for (const [k, list] of Object.entries({ simple: ["Prague", "Tokyo", "Boston"], modern: ["Berlin", "Oslo", "Madrid"], creative: ["Kiev", "Brunei", "Shanghai"], word: ["Riga"] })) {
+    art[k] = `<div class="el-hang">${list.map((n) => pic(img(n))).join("")}${k === "word" ? `<b>DOCX</b><b>PDF</b>` : ""}</div>`;
+  }
+
+  const useUrl = ({ builder, photo }) => esc(`${SITE}/resume-options?template=${builder[0]}&color=${builder[1]}&uploadPhotoConfirmation=${photo && askPhoto ? "addPhotoNow" : "skipForNow"}`);
   const card = (n, i) => {
     const t = bySlug[n], best = g.rec.includes(n) && !filter;
-    const tags = [t.columns + (t.columns === 1 ? " column" : " columns"), t.word ? "PDF, Word" : "PDF", ...(t.ats ? ["ATS"] : [])];
-    return `          <li data-template="${t.slug}"${i < PER_VIEW ? ` style="view-transition-name:rd-t-${t.slug}"` : " hidden"}>
+    const tags = [t.columns + (t.columns === 1 ? " column" : " columns"), t.word ? "PDF, Word" : "PDF", ...(t.photo ? ["Photo slot"] : []), ...(t.ats ? ["ATS"] : [])];
+    return `          <li id="t-${t.slug}" data-template="${t.slug}" data-kinds="${kinds.map(([k]) => k).filter((k) => MATCH[k](t)).join(" ")}"${i < PER_VIEW ? ` style="view-transition-name:rd-t-${t.slug}"` : " hidden"}>
             <a href="${useUrl(t)}" class="rd-card" data-cta="gallery_use_template" aria-label="${esc(`Use the ${n} template. ${about(n)} ${tags.join(", ")}`)}">
-              <span class="rd-prev"><img src="${img(n)}" alt="${alt(n)}" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-scrim" aria-hidden="true"></span><span class="rd-use" aria-hidden="true">Use template</span></span>
+              <span class="rd-prev"><img src="${img(n)}" alt="${alt(n)}" ${SIZE} loading="lazy" decoding="async"><span class="rd-scrim" aria-hidden="true"></span><span class="rd-use" aria-hidden="true">Use template</span></span>
               <h3 class="rd-card-name">${n}</h3>
               <span class="rd-card-desc">${esc(about(n))}</span>
-              <span class="rd-tags">${best || (t.badge && !own) ? `<span class="rd-tag rd-tag-badge">${best ? g.recLabel : t.badge}</span>` : ""}${tags.map((x) => `<span class="rd-tag">${x}</span>`).join("")}</span>
+              <span class="rd-tags">${best || (t.badge && !own && isUS) ? `<span class="rd-tag rd-tag-badge">${best ? g.recLabel : t.badge}</span>` : ""}${tags.map((x) => `<span class="rd-tag">${x}</span>`).join("")}</span>
             </a>
           </li>`;
   };
 
   const gallery = `    <section id="templates" class="rd-section rd-gallery" aria-labelledby="rd-gal">
       <nav class="rd-filters" aria-label="Template filters"><ul>
-${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a href="${SITE}${hub}${key && `/${key}`}" class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
+${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc(filterCopy(key).card[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
       </ul></nav>
       <div class="rd-gal-head">
-        <h2 id="rd-gal">${filter ? `${order.length} ${filters[filter].grid[GEOS.indexOf(geo)]}` : g.galH}</h2>
-        <p class="rd-hint">${esc(filter ? g.hint : g.galP)}</p>
+        <h2 id="rd-gal">${filter ? `${order.length} ${grid(filter)}` : g.galH}</h2>
+        <p class="rd-hint" aria-live="polite">${esc(filter ? g.hint : g.galP)}</p>
       </div>
       <ul id="rd-gal-list" class="rd-cards">
 ${each(order, card)}
@@ -221,39 +323,69 @@ ${order.length > PER_VIEW ? `      <p class="rd-more-row" data-gallery-more><spa
 
   const links = `<nav class="rd-links" aria-labelledby="rd-links"><h2 id="rd-links">${g.linksH || "More templates and examples"}</h2><ul>${more.map(([route, label]) => `<li><a href="${SITE}${route}">${label}</a></li>`).join("")}</ul></nav>`;
 
-  const body = `${filter ? `    <section class="rd-hero rd-hero-page" aria-labelledby="rd-h1">
-      <div class="rd-hero-copy" data-hero-ctas>
-        ${crumbNav}
-        <h1 id="rd-h1"><span>${g.h1a}</span> ${g.h1b}</h1>
-        <p class="rd-lead">${esc(g.lead)}</p>
-      </div>
-    </section>` : `    <section class="rd-hero" aria-labelledby="rd-h1">
-      <div class="rd-hero-copy">
-        ${crumbNav}
-        <h1 id="rd-h1"><span>${g.h1a}</span> ${g.h1b}</h1>
-        <p class="rd-lead">${esc(g.lead)}</p>
-        <div class="rd-ctas" data-hero-ctas>
-            ${ctas(g, brand, "hero")}
+  // Section heads are h2. Inside "Applying in the US?" the same blocks sit one level lower.
+  const head = (level, text, id = "") => `<h${level}${id && ` id="${id}"`}>${esc(text)}</h${level}>`;
+  const yes = (x) => (x ? "Yes" : "No");
+  const choose = (level) => {
+    const rows = chooseRows.map(([n, why]) => { const t = bySlug[n]; return [`<a href="#t-${t.slug}" class="rd-pickname">${n}</a>`, esc(why), t.columns, yes(t.photo), t.word ? "PDF, Word" : "PDF"]; });
+    const pickName = chooseRows[0][0]; // the template the answer names first
+    const caption = filter ? `ATS ${doc} templates with one column` : `${doc === "CV" ? "CV" : "Resume"} templates for ${isUS ? "US jobs" : g.country === "United Kingdom" ? "UK jobs" : geo === "ae" ? "UAE jobs" : "jobs in Australia"}`;
+    return `<div class="rd-choose">
+        <div class="rd-answer" data-answer>
+          <div class="rd-headline">${head(level, filter ? g.chooseH : g.choose.h, level === 2 ? "rd-choose" : "")}<p>${esc(filter ? g.answer : g.choose.answer)}</p></div>
+          <div class="rd-answer-stage">${chooseRows.map(([n], i) => `<img src="${img(n)}" alt="${i ? "" : alt(n)}" ${SIZE} loading="lazy" decoding="async"${i ? "" : ` class="is-on"`}>`).join("")}</div>
+          <a href="${useUrl(bySlug[pickName])}" class="rd-btn rd-cta" data-cta="choose_use_template"><span>Use the <span data-answer-name>${pickName}</span> template</span></a>
+          ${table(caption, look.heads, rows, " rd-table-pick", (i) => ` data-use="${useUrl(bySlug[chooseRows[i][0]])}"${i ? "" : ` class="is-on"`}`)}
         </div>
-      </div>
-      <div class="rd-hero-art"${lite ? ` style="--tone:#${colors.templates[hero[0]][first(hero[0])][0]}"` : ""}>
-        <div class="rd-tbx rd-loop" data-hero-tabs>
-          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page rd-deck">${hero.map((n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"><img src="${paint(n, first(n))}" alt="${alt(n)}" width="720" height="1018" decoding="async" fetchpriority="${i ? "low" : "high"}"></span>`).join("")}<span class="rd-shade"></span></span>${lite ? `<div class="lt-rails" data-float>${hero.map(rail).join("")}</div>` : ""}</div>
-          <div class="rd-tabs" style="--tabs:${hero.length}" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
+        ${filter ? `<div class="rd-tip" data-play>${sectionIcon("tag")}<p>${esc(g.tip)}</p></div>
+        <p class="rd-note">Photos, columns, text boxes and headers can cause parsing errors, according to ${cite("greenhouse")}. Check the text of your file before you send it.</p>` : `<p class="rd-note"><a href="#templates" data-gallery-all>See all templates</a></p>`}
+      </div>`;
+  };
+  const mark = (name) => icon(name === "good" ? "check" : "cross", 18);
+  const startBlock = (level) => {
+    const line = (text) => text.replace(/\[(.+?)\]/g, "<mark>$1</mark>"); // [brackets] are the words CV Elevator marks
+    return `<div class="rd-start-block">
+        <div class="rd-headline">${head(level, g.start.h)}<p>${esc(g.start.p)}</p></div>
+        <div class="rd-edit" data-enter>
+          <p class="rd-edit-head" aria-hidden="true"><span>${mark("weak")}${look.top[1]}</span><span>${mark("good")}${look.top[0]}</span></p>
+          <ul>
+${each(g.start.good, (good, i) => `            <li style="--i:${i}"><p class="rd-edit-old"><span class="rd-sr">${look.top[1]}: </span><s>${g.start.weak[i]}</s></p><p class="rd-edit-new"><span class="rd-sr">${look.top[0]}: </span>${line(good)}</p></li>`)}
+          </ul>
         </div>
-      </div>
-      <ul class="rd-proof">${g.proof.map((x) => `<li>${icon("check", 18)}${esc(x)}</li>`).join("")}</ul>
-    </section>`}
+      </div>`;
+  };
+  const LEVEL = (text) => (/^leave/i.test(text) ? "out" : text.split(" ")[0].toLowerCase());
+  const five = (level) => `<div class="rd-order">
+        ${head(level, g.five.h)}
+        <ol class="rd-three rd-five">
+${each(g.five.items, ([h, tier, text, example, pic, src]) => `          <li data-play>${sectionIcon(pic)}<div class="rd-five-head"><span class="rd-level rd-level-${LEVEL(tier)}">${esc(tier)}</span><h${level + 1}>${esc(h)}</h${level + 1}></div><p>${esc(text)}</p><p class="rd-eg"><span>Example</span>${esc(example)}</p>${src ? `<p class="rd-src">Source: ${cite(src)}</p>` : ""}</li>`)}
+        </ol>
+        <p class="rd-note rd-follow">If the job ad asks for something different, follow the ad.</p>
+      </div>`;
+  const drawing = () => {
+    const { photo, lines, pages } = PLAN[geo], word = PLAN_PHOTO[brand.slug], bars = (n) => `<i class="rd-plan-bars">${"<i></i>".repeat(n)}</i>`;
+    const part = (x, page) => `<li><span>${x}</span>${bars(x === "Work experience" ? (page ? 5 : lines) : /^(Visa|Start)/.test(x) ? 1 : 2)}</li>`;
+    return `<figure class="rd-plan" data-enter><figcaption>${PLAN_SIZE[brand.slug][geo]}</figcaption><div>${pages.map((parts, i) => `<ul class="rd-plan-page">${parts.map((x) => part(x, i)).join("")}${i ? "" : `<li class="rd-plan-photo${photo ? " is-out" : ""}"><span>${photo ? `No ${word}` : `${word[0].toUpperCase()}${word.slice(1)}: optional`}</span></li>`}</ul>`).join("")}</div></figure>`;
+  };
+  const glance = (level, text, id) => `<div class="rd-glance"><div>${head(level, text, id)}<p class="rd-facts-lead">${esc(g.glanceP)}</p><p class="rd-updated">Updated <time datetime="${UPDATED[0]}">${UPDATED[1]}</time>. ${esc(g.source[0])} ${cite(g.source[1])}.</p></div>${drawing()}</div>`;
+  const moving = (level) => {
+    const point = ([text, line, src]) => `<li><p>${esc(text)}${src ? ` <span class="rd-src">(${cite(src)})</span>` : ""}</p>${line ? `<div class="rd-line"><p><span>${look.line}</span>${esc(line)}</p><button type="button" class="rd-copy" data-copy="${esc(line)}" aria-label="Copy: ${esc(line)}">${icon("copy", 18, "rd-copy-a")}${icon("check", 18, "rd-copy-b")}</button></div>` : ""}</li>`;
+    return `<div class="rd-moving">
+        ${head(level, g.moving.h, level === 2 ? "rd-moving" : "")}
+        <div class="rd-places">
+${each([["abroad", "send"], ["arrived", "stamp"]], ([key, pic], i) => `          <div class="rd-place" data-play><div class="rd-place-head">${sectionIcon(pic)}<h${level + 1}>${esc(look.place[i])}</h${level + 1}></div><ul>${g.moving[key].map(point).join("")}</ul></div>`)}
+        </div>
+        <div class="rd-moving-end"><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="moving_upload">${ctaIcon.upload}Update my ${isUS ? "resume" : doc}</a><p class="rd-note">Visa rules change. Check the official site before you apply.</p></div>
+      </div>`;
+  };
+  const rowsOf = own?.compareRows || compareRows, columns = [geo, ...GEOS.filter((x) => x !== geo)];
+  const longTable = ([top, ...rows]) => `<details class="rd-more-table"><summary>${icon("caret", 18)}${rows.length > 12 ? `Show the table with all ${rows.length} templates` : "Show the table"}</summary>${table(`All ${rows.length} templates compared`, top, rows.map(([n, ...rest]) => [esc(n), ...rest.map(esc)]))}</details>`;
+  const block = ([kind, x]) => (kind === "table" ? (x.length > 12 ? longTable(x) : table(kind === "table" && filter === "ats" ? "The ATS templates compared" : filter === "word" ? "PDF and Word compared" : "Photo habits by country", x[0], x.slice(1).map((r) => r.map(esc)))) : kind === "ul" || kind === "ol" ? `<${kind}>${x.map((li) => `<li>${esc(li)}</li>`).join("")}</${kind}>` : `<${kind}>${esc(x)}</${kind}>`);
+  const ownTable = () => `<h2>${esc(article.tableH)}</h2>${longTable([["Template", "Layout", "Headshot", "Files"], ...ALL.map((n) => { const t = bySlug[n]; return [n, t.columns === 1 ? "One column" : "Two columns", t.photo ? "Has a place" : "No place", t.word ? "PDF, Word" : "PDF"]; })])}`;
 
-${gallery}
-
-${filter ? `    <section class="rd-section rd-tint rd-guide" aria-labelledby="rd-guide">
-      <h2 id="rd-guide">${g.guideH}</h2>
-      <ol class="rd-three">
-${each(g.guide, ([h, text, pic]) => `        <li data-play>${sectionIcon(pic)}<h3>${esc(h)}</h3><p>${esc(text)}</p></li>`)}
-      </ol>
-    </section>` : `    <section class="rd-section rd-steps" aria-labelledby="rd-steps">
-      <div class="rd-steps-head">
+  const SECTIONS = {
+    choose: () => ["rd-choose", choose(2)],
+    steps: () => ["rd-steps", `<div class="rd-steps-head">
         <h2 id="rd-steps">${g.stepsH}</h2>
         <p>${esc(g.stepsP)}</p>
       </div>
@@ -263,60 +395,122 @@ ${each(steps, ([h, text, mock, tone = ""], i) => `        <li>
           <p>${esc(text)}</p>
           <div class="rd-step-art rd-loop" data-scene="${scene[i]}"${tone} aria-hidden="true">${mock}</div>
         </li>`)}
-      </ol>
-    </section>`}
-
-    <section class="rd-section rd-pick${filter ? " rd-pick-page" : ""}" aria-labelledby="rd-pick">
-      <h2 id="rd-pick">${filter ? g.moreH || `More ${g.doc} templates by category` : g.kindsH || `Browse ${g.doc} templates by category`}</h2>
+      </ol>`],
+    kinds: () => cols && ["rd-pick", `<h2 id="rd-pick">${filter ? g.moreH || `More ${doc} templates by category` : g.kindsH || `Browse ${doc} templates by category`}</h2>
       <ul class="rd-kinds rd-kinds-${cols}" style="--cols:${cols}">
-${each(kinds.filter(([k]) => k !== filter), ([k, f]) => { const [h, text] = filterCopy(k).card, n = templates.filter(MATCH[k]).length; return `        <li><a href="${SITE}${hub}/${k}" class="rd-kind" data-cta="category_${k}"><div class="rd-pick-stage rd-loop"${stage[k] || ""} aria-hidden="true">${art[k]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p><span class="rd-kind-go">See ${n} ${f.grid[GEOS.indexOf(geo)]}${icon("arrow", 18)}</span></div></a></li>`; })}
-      </ul>
-    </section>
-
-${filter ? "" : `    <section class="rd-section rd-tint" aria-labelledby="rd-glance">
-      <div class="rd-facts">
-        <div class="rd-facts-copy">
-          <h2 id="rd-glance">${g.glanceH}</h2>
-          <p class="rd-facts-lead">${esc(g.glanceP)}</p>
-          <p class="rd-updated">Updated <time datetime="${UPDATED[0]}">${UPDATED[1]}</time>${g.source ? `. ${g.source[0]} <a href="${g.source[1]}">${g.source[2]}</a>.` : ""}</p>
+${each(kinds.filter(([k]) => k !== filter), ([k]) => { const [h, text] = filterCopy(k).card, n = templates.filter(MATCH[k]).length; return `        <li><a ${kindLink(k)} class="rd-kind" data-cta="category_${k}"><div class="rd-pick-stage rd-loop"${stage[k] || ""} aria-hidden="true">${art[k]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p><span class="rd-kind-go">See ${n} ${grid(k)}${icon("arrow", 18)}</span></div></a></li>`; })}
+      </ul>`],
+    guide: () => (filter ? ["rd-guide", `<h2 id="rd-guide">${g.guideH}</h2>
+      <ol class="rd-three">
+${each(g.guide, ([h, text, pic]) => `        <li data-play>${sectionIcon(pic)}<h3>${esc(h)}</h3><p>${esc(text)}</p></li>`)}
+      </ol>`] : ["rd-advice", `${glance(2, g.glanceH, "rd-advice")}
+      ${startBlock(2)}
+      ${five(2)}`]),
+    apply: () => ["rd-advice rd-apply", `${glance(2, g.applyH, "rd-advice")}
+      ${startBlock(3)}
+      ${five(3)}
+      ${choose(3)}
+      ${moving(3)}`],
+    moving: () => ["rd-moving", moving(2)],
+    compare: () => ["rd-compare", `<div class="rd-headline"><h2 id="rd-compare">${esc(g.compare.h)}</h2></div>
+      ${table(`${doc === "CV" ? "CV" : "Resume"} habits in the ${columns.slice(0, -1).map((x) => PAGES[x].short).join(", ").replace("the Australia", "Australia")} and ${PAGES[columns.at(-1)].short}`.replace("in the Australia", "in Australia"), ["", ...columns.map((x) => PAGES[x].short)], rowsOf.map(([label, by]) => [esc(label), ...columns.map((x) => esc(by[x]))]), " rd-table-compare")}`],
+    article: () => article && ["rd-article", `<div class="rd-article-in">
+        <div class="rd-takeaways"><h2 id="rd-article">${look.takeaways}</h2><ul>${article.takeaways.map((x) => `<li>${icon("check", 18)}<span>${esc(x)}</span></li>`).join("")}</ul></div>
+        <div class="rd-prose">
+${each(article.blocks, block)}
+${article.tableH ? ownTable() : ""}
         </div>
-        <dl>
-${each(g.facts, ([k, v]) => `          <div><dt>${k}</dt><dd>${esc(v)}</dd></div>`)}
-        </dl>
-      </div>
-      <div class="rd-order">
-        <h2 id="rd-order">${g.orderH}</h2>
-        <ol class="rd-three">
-${each(g.order, ([h, text, example, pic]) => `          <li data-play>${sectionIcon(pic)}<h3>${h}</h3><p>${esc(text)}</p><p class="rd-eg"><span>Example</span>${esc(example)}</p></li>`)}
-        </ol>
-      </div>
-    </section>
-`}
-    <section class="rd-section" aria-labelledby="rd-cta">
-      <div class="rd-band">
+      </div>`],
+    band: () => ["rd-close", `<div class="rd-band">
         <div class="rd-band-copy">
-          <p id="rd-cta" class="rd-band-title">${esc(g.ctaH)}</p>
-          <p class="rd-band-text">${esc(g.ctaP)}</p>
+          <p id="rd-close" class="rd-band-title">${esc(main.ctaH)}</p>
+          <p class="rd-band-text">${esc(main.ctaP)}</p>
           <div class="rd-ctas">
             ${ctas(g, brand, "footer")}
           </div>
         </div>
-        <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" width="720" height="1018" loading="lazy" decoding="async"></span>`).join("")}</div>
-      </div>
-    </section>
-
-    <section class="rd-section rd-tint" aria-labelledby="rd-faq">
-      <div class="rd-faq">
-        <h2 id="rd-faq">${filter ? (own ? `Quick answers about ${filters[filter].grid[GEOS.indexOf(geo)]}` : `${filters[filter].label} ${g.doc} template FAQ`) : g.faqH}</h2>
+        <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>
+      </div>`],
+    faq: () => ["rd-faqs", `<div class="rd-faq">
+        <h2 id="rd-faqs">${filter ? (own ? `Quick answers about ${grid(filter)}` : `${filters[filter].label} ${doc} template FAQ`) : g.faqH || `${doc === "CV" ? "CV" : "Resume"} questions`}</h2>
         <div class="rd-faq-list">
 ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${linked(a)}</p></details>`)}
         </div>
         ${links}
-      </div>
+      </div>`],
+  };
+  // White and tinted sections take turns. The categories continue the steps.
+  const plan = filter ? [article ? "article" : "guide", ...(filter === "ats" ? ["choose"] : []), "kinds", "band", "faq"] : ORDER[isUS ? "hub" : "country"];
+  let tinted = false, before = "";
+  const sections = plan.map((key) => {
+    const made = SECTIONS[key]();
+    if (!made) return "";
+    const joined = key === "kinds" && before === "steps";
+    if (!joined) tinted = !tinted;
+    before = key;
+    const id = made[0].split(" ")[0];
+    return `    <section class="rd-section ${made[0]}${tinted ? " rd-tint" : ""}${joined ? " is-joined" : ""}" aria-labelledby="${id}">
+      ${made[1]}
     </section>`;
+  }).filter(Boolean).join("\n\n");
+
+  const h1 = brand.slug === "elegant-cv" ? `<span>${g.h1a.replace(/^(Elegant|ATS)/, "<em>$1</em>")}</span> ${g.h1b}` : `<span>${g.h1a}</span> ${g.h1b}`;
+  const copy = `<div class="rd-hero-copy"${filter ? " data-hero-ctas" : ""}>
+        ${crumbNav}
+        <h1 id="rd-h1">${h1}</h1>
+        <p class="rd-lead">${esc(g.lead)}</p>${filter ? "" : `
+        <div class="rd-ctas" data-hero-ctas>
+            ${ctas(g, brand, "hero")}
+        </div>`}
+      </div>`;
+  const proof = filter ? "" : `<ul class="rd-proof">${g.proof.map((x) => `<li>${icon("check", 18)}${esc(x)}</li>`).join("")}</ul>`;
+  const row = brand.slug === "elegant-cv"; // the sheets hang side by side, --o is the distance to the one in front
+  const sheet = (n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"${row ? ` style="--o:${i === 3 ? -1 : i}"` : ""}><img src="${paint(n, first(n))}" alt="${alt(n)}" ${SIZE} decoding="async" fetchpriority="${i ? "low" : "high"}"></span>`;
+  const crops = `<span class="rd-grid" aria-hidden="true"></span>${["a", "b", "c", "d"].map((x) => `<span class="rd-crop rd-c${x}" aria-hidden="true"></span>`).join("")}`;
+  // The arrow behind the CV Elevator sheet is the one from its mark.
+  // The hero is a sheet with four tabs. What moves on the sheet is the idea of the brand.
+  const idea = {
+    resumedone: () => ["", crops],
+    "cv-lite": () => [`<div class="lt-rails" data-float>${hero.map(rail).join("")}</div>`],
+    // A weak line of this sample gives way to the good one that is on it, see "rewrite" in cv-elevator.js.
+    "cv-elevator": () => [`<div class="ce-card rd-loop" data-scene="rewrite" data-float>${own.heroLines.map(([weak, good], i) => `<div class="ce-pair${i ? "" : " is-on"}">
+            <p class="ce-line ce-weak"><span class="ce-tag">${mark("weak")}${look.top[1]}</span><s>${esc(weak)}</s></p>
+            <p class="ce-line ce-good"><span class="ce-tag">${mark("good")}${look.top[0]}</span><span>${marked(good)}</span></p>
+          </div>`).join("")}</div>`, `<svg class="ce-rise" viewBox="0 0 162 171" aria-hidden="true"><path d="M6.0525 170.154C10.0947 169.467 14.1368 168.991 18.1265 168.093C50.0964 160.798 77.0267 145.363 97.3425 118.987C107.579 105.719 112.409 90.2842 114.456 73.8979C115.086 68.8234 115.296 63.749 115.559 58.6216C115.768 54.8686 114.036 53.1243 110.256 52.9657C107.999 52.86 105.689 53.0186 103.432 52.86C99.9673 52.7014 98.6024 50.0056 100.65 47.2041C109.574 35.0994 118.498 23.0475 127.528 10.9956C129.522 8.29981 131.99 8.35267 134.037 11.0485C143.119 22.8889 152.2 34.7822 161.125 46.7284C161.912 47.7855 162.28 49.847 161.755 51.0099C161.335 51.9614 159.445 52.5957 158.08 52.8071C156.4 53.1243 154.615 52.86 152.83 52.9129C148.001 53.0186 146.216 54.9744 146.268 59.7845C146.478 73.6865 144.064 87.1127 138.814 100.01C130.94 119.304 118.446 134.739 100.965 146.103C90.0456 153.187 78.969 159.9 66.6325 164.181C54.0861 168.516 41.1196 170.26 27.9432 170.736C21.5387 170.947 15.1868 170.947 8.78228 171C7.83736 171 6.94492 170.841 6 170.736C6.0525 170.577 6.0525 170.366 6.0525 170.154Z"/></svg>`],
+    "elegant-cv": () => [""],
+  };
+  const heroArt = () => {
+    const [above, below = ""] = idea[brand.slug]();
+    return `<div class="rd-hero-art"${lite ? ` style="--tone:#${colors.templates[hero[0]][first(hero[0])][0]}"` : ""}>
+        <div class="rd-tbx rd-loop" data-hero-tabs${row ? `="row"` : lifts ? `="lift"` : ""}>
+          <div class="rd-doc">${below}<span class="rd-page rd-deck">${hero.map(sheet).join("")}<span class="rd-shade"></span></span>${above}</div>
+          <div class="rd-tabs" style="--tabs:${hero.length}" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
+        </div>
+      </div>`;
+  };
+  const body = `    <section class="rd-hero${filter ? " rd-hero-page" : ""}" aria-labelledby="rd-h1">
+      ${copy}${filter ? "" : `
+      ${heroArt()}
+      ${proof}`}
+    </section>
+
+${gallery}
+
+${sections}`;
+
+  // Headers copy the live ones. English is a label here, the live site opens its language list from it.
+  const globe = `<span class="rd-lang">${icon("globe")}<span>English</span></span>`;
+  const account = {
+    "cv-elevator": `<a href="${SITE}/contact-us" class="rd-contact">Contact Us</a>
+      <a href="${SITE}/login" class="rd-btn rd-login">Login</a>
+      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_build">Build my CV</a>
+      ${globe}`,
+    "elegant-cv": `${globe}
+      <a href="${SITE}/login" class="rd-login">Login</a>`,
+  }[brand.slug] || `<a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${doc}</a>`;
 
   return `<!doctype html>
-<html lang="${g.lang}" data-brand="${brand.slug}">
+<html lang="${g.lang}" data-brand="${brand.slug}"${letter ? ` data-paper="letter"` : ""}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -334,7 +528,7 @@ ${alternates(geo, brand, filter)}
 <meta property="og:image" content="${SITE}/og/${p.og}">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="${esc(lite ? `The same ${brand.name} ${g.doc} template in three colors, stacked like sheets of paper` : p.ogAlt.replace("{brand}", brand.name))}">
+<meta property="og:image:alt" content="${esc(`A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
 ${filter ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
@@ -344,8 +538,8 @@ ${filter ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(her
 <link rel="stylesheet" href="/shared/brands.css">
 <link rel="stylesheet" href="${ASSETS}/styles.css">
 <link rel="stylesheet" href="${ASSETS}/motion.css">
-${lite ? `<link rel="stylesheet" href="${ASSETS}/cv-lite.css">
-<script src="${ASSETS}/cv-lite.js" defer></script>
+${own ? `<link rel="stylesheet" href="${ASSETS}/${brand.slug}.css">
+` : ""}${lite || lifts ? `<script src="${ASSETS}/${brand.slug}.js" defer></script>
 ` : ""}<script src="${ASSETS}/main.js" defer></script>
 <noscript><style>.rd-cards [hidden]{display:block!important}</style></noscript>
 <script type="application/ld+json">
@@ -356,7 +550,7 @@ ${JSON.stringify(jsonLd(g, p, order, about, brand, title, description, crumbs), 
   <header class="rd-header">
     <a href="${SITE}/" class="rd-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
     <nav class="rd-account" aria-label="Account">
-      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${g.doc}</a>
+      ${account}
     </nav>
   </header>
 
@@ -367,15 +561,14 @@ ${body}
   <footer class="rd-footer">
     <div class="rd-footer-main">
       <div class="rd-footer-intro"><p>Advance your career with the best professional ${doc} tool</p><p>Downloading a ${doc} in DOCX or PDF requires a subscription.</p></div>
-      <div class="rd-plans">
+      <div class="rd-plans${brand.savings ? "" : " is-one"}">
         <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${doc}s as you want from multiple ${doc} templates in our ${doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
-        <div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>
+        ${brand.savings ? `<div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>` : ""}
       </div>
       <div class="rd-pay"><p>We accept these payments:</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
     </div>
     <div class="rd-legal">
-      <nav aria-label="Account links">${[["Login", "/login"], ["Contact Us", "/contact-us"], ["Cancel Subscription", "/cancel-subscription"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${x}</a>`).join("")}</nav>
-      <nav aria-label="Footer">${[["Terms & Conditions", "/terms-and-conditions"], ["Terms and Conditions of Sale", "/terms-and-conditions-of-sale"], ["Privacy Policy", "/privacy-policy"], ["Cookie Policy", "/cookie-policy"], [isUS ? "Resume Templates" : "CV Templates", hub], ["Legal Notice", "/legal-notice"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
+${brand.footer.map((row, i) => `      <nav aria-label="${["Footer", "Footer, continued"][i]}">${(i ? [...row, [home, brand.hub]] : row).map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>`).join("\n")}
       <div><p>GREAT PONTON LIMITED</p><p>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p></div>
     </div>
   </footer>
