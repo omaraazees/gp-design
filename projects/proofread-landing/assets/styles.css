@@ -80,7 +80,7 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
 /* Shared pieces */
 .pr-header { padding: 20px var(--gutter); display: flex; align-items: center; justify-content: space-between; background: var(--bg-primary); }
 .pr-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; white-space: nowrap; transition: background-color 150ms ease-out, scale 150ms ease-out; }
-.pr-btn:active, .apply:active, .quiet:active { scale: 0.97; }
+.pr-btn:active, .apply:active, .apply.is-pressed, .quiet:active { scale: 0.97; }
 .pr-start { min-height: 44px; padding: 0 20px; border-radius: 8px; background: var(--bg-primary); box-shadow: var(--shadow-md); color: var(--wordmark); font-weight: 600; font-size: 16px; }
 .pr-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 .pr-cta, .pr-cta-2 { min-height: 56px; border-radius: 12px; font-size: 18px; font-weight: 700; }
@@ -272,6 +272,67 @@ details p { max-width: 65ch; padding-bottom: 20px; font-size: 16px; line-height:
   .pr-band { min-height: 0; padding: 40px 20px 0; margin-bottom: 64px; grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .pr-band-art { position: static; height: 260px; overflow: hidden; }
   .pr-band-art .bp { zoom: 0.4; }
+}
+/* Motion. Enters use a strong ease-out. "is-waiting" is set by motion.js on parts below the screen, so without it everything is simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  /* The headline does not wait or fade, it is the first thing to read. */
+  .ed-hero .pr-lead, .ed-hero .pr-ctas, .ed-app { animation: rise 600ms var(--ease-out) backwards; }
+  .ed-hero .pr-ctas { animation-delay: 70ms; }
+  .ed-app { --from: 40px; animation-duration: 800ms; animation-delay: 140ms; }
+  @keyframes rise { from { opacity: 0; translate: 0 var(--from, 14px); } }
+
+  .pr-cta svg { transition: translate 200ms var(--ease-out); }
+  .ed-list li { transition: background-color 200ms ease-out, box-shadow 200ms ease-out; }
+
+  /* Examples: the mark is drawn over the mistake, the note opens, the old text is struck, the new one appears. */
+  .crop .mk { background: linear-gradient(var(--banner-error-border), var(--banner-error-border)) 0 0 / 100% 100% no-repeat; transition: background-size 450ms cubic-bezier(0.645, 0.045, 0.355, 1) 150ms; }
+  [dir="rtl"] .crop .mk { background-position: 100% 0; }
+  .ed-note { transform-origin: 30% 0; transition: opacity 250ms ease-out 550ms, translate 400ms var(--ease-out) 550ms, scale 400ms var(--ease-out) 550ms; }
+  .ed-note del { transition: text-decoration-color 200ms ease-out 900ms; }
+  .ed-note ins { transition: opacity 250ms ease-out 1100ms; }
+  .is-waiting .mk { background-size: 0 100%; }
+  .is-waiting .ed-note { opacity: 0; translate: 0 14px; scale: 0.96; }
+  .is-waiting .ed-note del { text-decoration-color: transparent; }
+  .is-waiting .ed-note ins { opacity: 0; }
+
+  /* Steps: in reading order, then each one does its own small thing. */
+  .pr-steps li { --at: calc(var(--i, 0) * 140ms); }
+  .pr-shot > div { transition: opacity 300ms ease-out var(--at), translate 500ms var(--ease-out) var(--at), scale 500ms var(--ease-out) var(--at); }
+  .s-file svg { transition: translate 500ms var(--ease-out) calc(var(--at) + 200ms); }
+  .s-tile path { stroke-dasharray: 1; transition: stroke-dashoffset 600ms ease-out calc(var(--at) + 200ms); }
+  .s-fix del { transition: text-decoration-color 200ms ease-out calc(var(--at) + 300ms); }
+  .s-fix ins { transition: opacity 250ms ease-out calc(var(--at) + 450ms); }
+  .s-done b svg { transition: opacity 200ms ease-out calc(var(--at) + 300ms), scale 350ms var(--ease-out) calc(var(--at) + 300ms); }
+  .is-waiting .pr-shot > div { opacity: 0; translate: 0 18px; scale: 0.97; }
+  .is-waiting .s-file svg { translate: 0 10px; }
+  .is-waiting .s-tile path { stroke-dashoffset: 1; }
+  .is-waiting .s-fix del { text-decoration-color: transparent; }
+  .is-waiting .s-fix ins, .is-waiting .s-done b svg { opacity: 0; }
+  .is-waiting .s-done b svg { scale: 0.6; }
+
+  /* Lists arrive one by one, the whole list within 500 ms. */
+  .pr-answer dl > div, .pr-yours li, .pr-faq details { transition: opacity 300ms ease-out calc(var(--i, 0) * 45ms), translate 450ms var(--ease-out) calc(var(--i, 0) * 45ms); }
+  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li, .pr-faq .is-waiting > details { opacity: 0; translate: 0 12px; }
+
+  /* Table: only our column moves, its checks appear row by row. */
+  .pr-vs td svg { transition: opacity 200ms ease-out calc(150ms + var(--i, 0) * 90ms), scale 350ms var(--ease-out) calc(150ms + var(--i, 0) * 90ms); }
+  .pr-vs .is-waiting td svg { opacity: 0; scale: 0.6; }
+
+  /* Closing: the corrected resume slides up like a sheet of paper, then its fixes light up. */
+  .pr-band-art .bp { transition: translate 800ms var(--ease-out); }
+  .pr-band .mk { transition: background-color 400ms ease-out calc(500ms + var(--i, 0) * 120ms); }
+  .pr-band.is-waiting .bp { translate: 0 96px; }
+  .pr-band.is-waiting .mk { background-color: transparent; }
+
+  /* Questions open to their real height, where the browser can do it. */
+  @supports (interpolate-size: allow-keywords) {
+    details { interpolate-size: allow-keywords; }
+    details::details-content { height: 0; overflow: clip; opacity: 0; transition: height 250ms var(--ease-out), opacity 200ms ease-out, content-visibility 250ms allow-discrete; }
+    details[open]::details-content { height: auto; opacity: 1; }
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
+  .pr-cta:hover svg { translate: 0 -2px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ed-pan, .ed-bar i, summary svg { transition: none; }

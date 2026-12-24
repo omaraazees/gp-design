@@ -31,6 +31,7 @@ Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero i
 - `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
 - `assets/demo.js`: the demo. It has no text of its own
+- `assets/motion.js`: starts the motion of a section when it comes into view
 - `og/render.mjs`: draws the share image from the demo
 - Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
 
@@ -63,7 +64,24 @@ Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and 
 - A fix folds its card to one green line with Undo, changes the resume and lights up the new word once.
 - On a phone the resume is above the panel and moves to the corrected word.
 - Without JavaScript the resume and the issues are readable and the buttons are hidden.
-- No scroll animation. Reduced motion removes the slide, the progress animation and the press scale.
+- The first fix plays by itself, once, when its button is in view. A click, key or scroll in the demo stops it.
+- After a fix the other cards slide to their new place in 280 ms. A second click starts from the place on screen, so nothing jumps.
+
+## Motion
+
+Every section has one, and each shows something about the feature. Titles and paragraphs do not fade in, only the hero lead does.
+
+| Section | What moves |
+| --- | --- |
+| Hero | Lead, buttons and demo rise once. The H1 does not wait, it counts for the loading speed |
+| What it catches | The mistake is marked, the note opens, the old text is struck, the new text appears |
+| Steps | The four pictures arrive in reading order |
+| Facts, own checks, questions | The items arrive one by one, 45 ms apart |
+| Table | The checks in our column appear row by row |
+| Closing | The corrected resume slides up and its fixes light up |
+
+- `assets/motion.js` hides only parts that are still below the screen. Without it, with reduced motion and in print, everything is visible at once.
+- Only opacity, translate and scale move. Exceptions: the mark (background), the color of the strike line, and the height of an opened question.
 
 ## Buttons
 

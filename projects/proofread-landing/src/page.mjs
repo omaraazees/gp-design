@@ -16,7 +16,7 @@ const I = {
   caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
 };
 // The proofread mark of the product: design-system/icons/proofread.svg.
-const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16l6-12 6 12M8 12h8M16 20l2 2 4-4"/></svg>`;
+const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M6 16l6-12 6 12M8 12h8M16 20l2 2 4-4"/></svg>`;
 
 const product = (name) => fs.readFileSync(new URL(`../../../design-system/icons/${name}.svg`, import.meta.url), "utf8").replace("<svg", '<svg aria-hidden="true"').trim();
 
@@ -122,6 +122,7 @@ export function render(id, brand) {
 <link rel="stylesheet" href="${ASSETS}/styles.css">
 <noscript><style>.ed-top .apply, .ed-chips, .ed-acts { display: none; }</style></noscript>
 <script src="${ASSETS}/demo.js" defer></script>
+<script src="${ASSETS}/motion.js" defer></script>
 <script type="application/ld+json">
 ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 </script>

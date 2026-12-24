@@ -51,24 +51,69 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     mark(i).animate([{ backgroundColor: tint, color: "black", offset: 0 }, { backgroundColor: tint, color: "black", offset: 0.6 }, { backgroundColor: "transparent" }], { duration: 1600, easing: "ease-out" });
   };
   const focus = (el) => el.focus({ preventScroll: true });
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const out = "cubic-bezier(0.23, 1, 0.32, 1)";
+  // Changes the list, then lets every row slide from where it was to its new place. It starts from the place on screen, so a fast second click does not jump.
+  const slide = (change) => {
+    const rows = all("[data-section] > h2, [data-card]"), was = new Map(rows.map((el) => [el, el.getBoundingClientRect()])), folded = new Set(cards.filter((c) => c.classList.contains("is-fixed")));
+    change();
+    if (calm.matches) return;
+    rows.forEach((el) => el.getAnimations().filter((a) => a.id === "slide").forEach((a) => a.cancel()));
+    const now = rows.map((el) => el.getBoundingClientRect());
+    rows.forEach((el, i) => {
+      if (!now[i].height) return;
+      const dy = was.get(el).top - now[i].top;
+      if (!was.get(el).height) el.animate([{ opacity: 0 }, {}], { id: "slide", duration: 200, easing: "ease-out" });
+      else if (Math.abs(dy) > 1) el.animate([{ translate: `0 ${dy}px` }, { translate: "0 0" }], { id: "slide", duration: 280, easing: out });
+    });
+    cards.forEach((c) => {
+      const fixed = c.classList.contains("is-fixed");
+      if (c.hidden || fixed === folded.has(c)) return;
+      c.querySelector(fixed ? ".ed-done" : ".ed-open").animate([{ opacity: 0 }, {}], { duration: 200, easing: "ease-out" });
+      if (fixed) c.querySelector(".ed-state").animate([{ scale: 0.6 }, { scale: 1 }], { duration: 280, easing: out });
+    });
+  };
+  const fix = (i) => { at = i; slide(() => { state[i] = "fixed"; draw(); }); place(); flash(i); };
   demo.addEventListener("click", (e) => {
     const d = e.target.closest("button")?.dataset;
     if (!d) return;
-    if (d.fix) { at = d.fix; state[at] = "fixed"; draw(); place(); flash(at); focus(cardOf(at).querySelector("[data-undo]")); }
-    else if (d.undo) { at = d.undo; delete state[at]; draw(); place(); focus(cardOf(at).querySelector("[data-fix]")); }
-    else if (d.dismiss) { state[d.dismiss] = "dismissed"; draw(); focus(one("[data-list]")); }
+    if (d.fix) { fix(d.fix); focus(cardOf(at).querySelector("[data-undo]")); }
+    else if (d.undo) { at = d.undo; slide(() => { delete state[at]; draw(); }); place(); focus(cardOf(at).querySelector("[data-fix]")); }
+    else if (d.dismiss) { slide(() => { state[d.dismiss] = "dismissed"; draw(); }); focus(one("[data-list]")); }
     else if ("all" in d) {
       const left = cards.map((c) => c.dataset.card).filter((i) => !state[i]);
-      left.forEach((i) => (state[i] = "fixed"));
-      type = ""; at = cards[0].dataset.card;
-      draw(); place(); left.forEach(flash); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
+      at = cards[0].dataset.card;
+      slide(() => { left.forEach((i) => (state[i] = "fixed")); type = ""; draw(); });
+      place(); left.forEach(flash); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
     }
-    else if ("reset" in d) { for (const k in state) delete state[k]; draw(); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
-    else if ("filter" in d) { type = d.filter; draw(); one("[data-list]").scrollTop = 0; }
+    else if ("reset" in d) { slide(() => { for (const k in state) delete state[k]; draw(); }); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
+    else if ("filter" in d) { slide(() => { type = d.filter; draw(); }); one("[data-list]").scrollTop = 0; }
   });
   addEventListener("resize", place);
   document.fonts.ready.then(place);
   draw();
+
+  // The first fix plays by itself, once, to show what the panel does. Any click, key or scroll in the demo comes first and stops it.
+  if (!calm.matches) {
+    const stop = new AbortController();
+    ["pointerdown", "keydown", "wheel", "touchstart", "focusin"].forEach((e) => demo.addEventListener(e, () => stop.abort(), { signal: stop.signal, passive: true }));
+    const button = one("[data-fix]"), wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
+    const seen = new IntersectionObserver(async ([e]) => {
+      if (!e.isIntersecting) return;
+      seen.disconnect();
+      await wait(1400);
+      if (stop.signal.aborted) return;
+      button.classList.add("is-pressed");
+      await wait(180);
+      button.classList.remove("is-pressed");
+      if (stop.signal.aborted) return;
+      one("[data-count]").setAttribute("aria-live", "off"); // not an action of the visitor, so it is not read out
+      fix(button.dataset.fix);
+      await wait(500);
+      one("[data-count]").setAttribute("aria-live", "polite");
+    }, { threshold: 0.9 });
+    seen.observe(button);
+  }
 }
 
 // The examples show an enlarged part of the resume. The CSS offsets fit the English text. Where another text moves the word out of view, this brings it back.
