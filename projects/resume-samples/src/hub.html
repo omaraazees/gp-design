@@ -12,14 +12,14 @@
 <meta property="og:title" content="Resume Samples &amp; Examples by Job and Industry - Resumedone">
 <meta property="og:description" content="Browse free resume samples for jobs in IT, healthcare, finance, marketing, education and more. Open a sample, load it into the builder and download it as PDF or Word.">
 <meta property="og:url" content="https://resumedone.co/resume-samples">
-<meta property="og:image" content="{{A}}/og/hub.png">
+<meta property="og:image" content="{{A}}/og/resumedone/hub.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Resume samples from Resumedone">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Resume Samples &amp; Examples by Job and Industry - Resumedone">
 <meta name="twitter:description" content="Browse free resume samples for jobs in IT, healthcare, finance, marketing, education and more. Open a sample, load it into the builder and download it as PDF or Word.">
-<meta name="twitter:image" content="{{A}}/og/hub.png">
+<meta name="twitter:image" content="{{A}}/og/resumedone/hub.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://resumedone.co/#org", "name": "Resumedone", "url": "https://resumedone.co/"}, {"@type": "CollectionPage", "@id": "https://resumedone.co/resume-samples#page", "url": "https://resumedone.co/resume-samples", "name": "Resume Samples & Examples", "description": "Browse free resume samples for jobs in IT, healthcare, finance, marketing, education and more. Open a sample, load it into the builder and download it as PDF or Word.", "isPartOf": {"@type": "WebSite", "name": "Resumedone", "url": "https://resumedone.co/"}, "publisher": {"@id": "https://resumedone.co/#org"}, "breadcrumb": {"@id": "https://resumedone.co/resume-samples#breadcrumb"}, "mainEntity": {"@id": "https://resumedone.co/resume-samples#list"}, "inLanguage": "en"}, {"@type": "BreadcrumbList", "@id": "https://resumedone.co/resume-samples#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://resumedone.co/"}, {"@type": "ListItem", "position": 2, "name": "Resume Samples", "item": "https://resumedone.co/resume-samples"}]}, {"@type": "ItemList", "@id": "https://resumedone.co/resume-samples#list", "name": "Resume samples", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Full Stack Developer resume sample", "url": "https://resumedone.co/resume-samples/full-stack-developer"}, {"@type": "ListItem", "position": 2, "name": "DevOps Engineer resume sample", "url": "https://resumedone.co/resume-samples/devops-engineer"}, {"@type": "ListItem", "position": 3, "name": "Cloud Architect resume sample", "url": "https://resumedone.co/resume-samples/cloud-architect"}, {"@type": "ListItem", "position": 4, "name": "Database Administrator resume sample", "url": "https://resumedone.co/resume-samples/database-administrator"}, {"@type": "ListItem", "position": 5, "name": "Nurse Practitioner resume sample", "url": "https://resumedone.co/resume-samples/nurse-practitioner"}, {"@type": "ListItem", "position": 6, "name": "ICU Nurse resume sample", "url": "https://resumedone.co/resume-samples/icu-nurse"}, {"@type": "ListItem", "position": 7, "name": "Pediatrician resume sample", "url": "https://resumedone.co/resume-samples/pediatrician"}, {"@type": "ListItem", "position": 8, "name": "Physical Therapist resume sample", "url": "https://resumedone.co/resume-samples/physical-therapist"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a resume sample?", "acceptedAnswer": {"@type": "Answer", "text": "A resume sample is a complete, filled-in resume written for one specific job. It shows how to word the profile, which results to list in the work history and which skills employers in that field expect, so you can see a finished example before you write your own."}}, {"@type": "Question", "name": "How do I use a resume sample on Resumedone?", "acceptedAnswer": {"@type": "Answer", "text": "Search for your job title or pick an industry, open the sample that fits, then select Use this sample. The sample opens in the resume builder, where you replace the details with your own, change the template if you want and download the result as PDF or Word."}}, {"@type": "Question", "name": "Can I copy a resume sample word for word?", "acceptedAnswer": {"@type": "Answer", "text": "Use a sample as a structure and a source of wording, not as your final text. Replace every role, number and skill with your own, and mirror the keywords in the job post you are applying to, because recruiters and applicant tracking systems look for a match with that post."}}, {"@type": "Question", "name": "How long should my resume be?", "acceptedAnswer": {"@type": "Answer", "text": "One page is enough for most people with under 10 years of experience. A two-page resume suits senior candidates with many relevant roles or projects. Keep only what supports the job you are applying for."}}]}]}</script>
 
 <style>
@@ -94,6 +94,18 @@ a{color:var(--text-brand-primary);text-decoration:none}@media (hover:hover) and 
 [hidden]{display:none!important}
 .fchip{border:1px solid transparent;color:var(--samples-chip-fg)}
 .fchip[aria-current="page"]{border-color:var(--border-brand);color:var(--text-brand-primary)}
+/* Buttons: one hover and press behaviour for every button (24 Dec 2026, from CTA option B).
+   Filled: darker blue on hover, darkest while pressed. Outlined: light blue fill and darker blue text and edge. Text buttons: darker blue text. */
+.btn-primary,.btn-secondary,.btn-text{transition:background-color 150ms var(--ease-out),color 150ms var(--ease-out),border-color 150ms var(--ease-out),box-shadow 150ms var(--ease-out),transform 160ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){
+.btn-primary:hover{background:var(--button-primary-bg_hover)!important;color:var(--text-white)!important}
+.btn-secondary:hover{background:var(--bg-brand-subtle)!important;color:var(--link-hover)!important;border-color:var(--link-hover)!important}
+.btn-text:hover{color:var(--link-hover)!important}
+}
+.btn-primary:active{background:var(--button-primary-bg_active)!important;transform:scale(.97)}
+.btn-secondary:active{background:var(--bg-brand-subtle)!important;transform:scale(.97)}
+.btn-text:active{transform:scale(.97)}
+@media (prefers-reduced-motion:reduce){.btn-primary:active,.btn-secondary:active,.btn-text:active{transform:none}}
 </style><style>
 /* Emil Kowalski pass, from the Resumedone Design System (9 Dec 2026). Brand colours unchanged. */
 a[href],button,summary,select,label{touch-action:manipulation}
@@ -116,7 +128,7 @@ body{margin:0}
 <nav style="display: flex; gap: 24px; align-items: center; flex-wrap: wrap">
 <a href="#" style="display: flex; gap: 8px; align-items: center; font-size: 14px; font-weight: 500; color: var(--text-primary_alt)"><img src="{{A}}/img/e32efc184fd11f095d28cc292482e784.svg" alt="" style="width: 18px; height: 18px; display: block">English</a>
 <a href="#" style="padding: 9px 8px; font-size: 15px; font-weight: 600; color: var(--landing-header-button-fg)">Login</a>
-<a href="#" class="site-cta">Get started</a>
+<a href="#" class="site-cta btn-primary">Get started</a>
 </nav>
 </header>
 
@@ -133,9 +145,9 @@ body{margin:0}
 <div style="max-width: 820px">
 <h1 class="hub-h1" style="margin: 0; font-size: 52px; line-height: 57px; font-weight: 700; color: var(--wordmark)"><span style="color: var(--text-brand-primary)">Resume Samples</span> &amp; Examples</h1>
 <p class="hub-intro clamp" style="margin: 16px 0 0; font-size: 18px; line-height: 28px; font-weight: 500; color: var(--text-secondary)">Browse resume samples written for real jobs, from nurses and pediatricians to full stack developers and cloud architects. Each sample shows how to word a profile, which results to put in your work history and which skills recruiters in that field look for. Search for your job title or pick an industry below, open a sample to read it in full, then load it into the builder and replace the details with your own. You can change the template later and download the finished resume as PDF or Word.</p>
-<button type="button" class="intro-more" style="margin-top: 4px; height: 44px; padding: 0; border: 0; background: none; font-family: inherit; font-size: 16px; font-weight: 700; color: var(--text-brand-primary); cursor: pointer">Read more</button>
+<button type="button" class="intro-more btn-text" style="margin-top: 4px; height: 44px; padding: 0; border: 0; background: none; font-family: inherit; font-size: 16px; font-weight: 700; color: var(--text-brand-primary); cursor: pointer">Read more</button>
 </div>
-<a href="#" class="skip-top" style="flex: none; display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px; border: 1px solid var(--border-brand); border-radius: 16px; font-size: 14px; font-weight: 500; color: var(--text-brand-primary)">Skip it, write my CV from scratch <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M248.67,114.66,160.48,58.5A15.91,15.91,0,0,0,136,71.84v37.3L56.48,58.5A15.91,15.91,0,0,0,32,71.84V184.16A15.92,15.92,0,0,0,56.48,197.5L136,146.86v37.3a15.92,15.92,0,0,0,24.48,13.34l88.19-56.16a15.8,15.8,0,0,0,0-26.68ZM48,183.94V72.07L135.82,128Zm104,0V72.07L239.82,128Z"></path></svg></a>
+<a href="#" class="skip-top btn-secondary" style="flex: none; display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px; border: 1px solid var(--border-brand); border-radius: 16px; font-size: 14px; font-weight: 500; color: var(--text-brand-primary)">Skip it, write my CV from scratch <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M248.67,114.66,160.48,58.5A15.91,15.91,0,0,0,136,71.84v37.3L56.48,58.5A15.91,15.91,0,0,0,32,71.84V184.16A15.92,15.92,0,0,0,56.48,197.5L136,146.86v37.3a15.92,15.92,0,0,0,24.48,13.34l88.19-56.16a15.8,15.8,0,0,0,0-26.68ZM48,183.94V72.07L135.82,128Zm104,0V72.07L239.82,128Z"></path></svg></a>
 </div>
 
 <h2 class="hub-h2-select" style="margin: 40px 0 0; font-size: 20px; line-height: 26px; font-weight: 700; color: var(--wordmark)">Select a sample resume</h2>
@@ -218,7 +230,7 @@ body{margin:0}
 <a class="fchip extra" href="#personal-and-domestic-services" aria-current="false">Personal &amp; Domestic Services</a>
 
 <span class="row-break" aria-hidden="true"></span>
-<button type="button" class="press more-btn" aria-expanded="false" style="height: 40px; padding: 0 8px; display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; font-family: inherit; font-size: 16px; font-weight: 700; color: var(--text-brand-primary); cursor: pointer">See more <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true" class="caret" style=""><path fill="currentColor" d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></button>
+<button type="button" class="press more-btn btn-text" aria-expanded="false" style="height: 40px; padding: 0 8px; display: inline-flex; align-items: center; gap: 6px; border: 0; background: none; font-family: inherit; font-size: 16px; font-weight: 700; color: var(--text-brand-primary); cursor: pointer">See more <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true" class="caret" style=""><path fill="currentColor" d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></button>
 </div>
 
 <div class="cat-head" id="hub-cat" hidden style="margin-top: 32px; padding: 24px 32px; border-radius: 12px; background: var(--dashboard-bg); display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 32px; align-items: baseline">
@@ -290,7 +302,7 @@ body{margin:0}
 </div>
 
 <div class="load-more" id="hub-more" style="margin-top: 32px; display: flex; flex-direction: column; align-items: center; gap: 12px">
-<a class="press load-btn" href="?page=2" rel="next" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 28px; box-sizing: border-box; border: 1px solid var(--border-brand); border-radius: 12px; font-size: 16px; font-weight: 700; color: var(--text-brand-primary)">Show 12 more samples <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></a>
+<a class="press load-btn btn-secondary" href="?page=2" rel="next" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 28px; box-sizing: border-box; border: 1px solid var(--border-brand); border-radius: 12px; font-size: 16px; font-weight: 700; color: var(--text-brand-primary)">Show 12 more samples <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></a>
 <p style="margin: 0; font-size: 14px; font-weight: 500; color: var(--link-muted)">Showing 12 of 135 samples</p>
 </div>
 
@@ -298,7 +310,7 @@ body{margin:0}
 <p style="margin: 0; font-size: 20px; line-height: 26px; font-weight: 700; color: var(--wordmark)"></p>
 <p style="margin: 8px 0 0; font-size: 16px; line-height: 24px; color: var(--link-muted)">Try another job title, or start from scratch.</p>
 </div>
-<p class="skip-bottom" style="margin: 24px 0 0; font-size: 15px; line-height: 22px; font-weight: 500; color: var(--link-muted)">Prefer a blank page? <a href="#" style="font-weight: 700; color: var(--text-brand-primary)">Write my CV from scratch</a></p>
+<p class="skip-bottom" style="margin: 24px 0 0; font-size: 15px; line-height: 22px; font-weight: 500; color: var(--link-muted)">Prefer a blank page? <a href="#" class="btn-text" style="font-weight: 700; color: var(--text-brand-primary)">Write my CV from scratch</a></p>
 
 <section aria-labelledby="hub-faq" style="margin-top: 96px" class="faq-wrap">
 <h2 id="hub-faq" class="faq-h2" style="margin: 0 0 32px; text-align: center; text-wrap: balance; font-size: 40px; line-height: 46px; font-weight: 700; color: var(--wordmark)">Frequently asked questions</h2>
