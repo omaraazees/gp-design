@@ -65,7 +65,8 @@ Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and 
 - On a phone the resume is above the panel and moves to the corrected word.
 - Without JavaScript the resume and the issues are readable and the buttons are hidden.
 - The first fix plays by itself, once, when its button is in view. A click, key or scroll in the demo stops it.
-- After a fix the other cards slide to their new place in 280 ms. A second click starts from the place on screen, so nothing jumps.
+- After a fix the other cards slide to their new place in 280 ms. A second click starts from the place on screen, so nothing jumps. The old card fades in 120 ms while they move.
+- A fix made with the keyboard shows its result at once, without motion.
 
 ## Motion
 
@@ -75,12 +76,16 @@ Every section has one, and each shows something about the feature. Titles and pa
 | --- | --- |
 | Hero | Lead, buttons and demo rise once. The H1 does not wait, it counts for the loading speed |
 | What it catches | The mistake is marked, the note opens, the old text is struck, the new text appears, then the word in the resume is corrected. Starts when 60% of the picture is in view |
-| Steps | The four pictures arrive in reading order |
-| Facts, own checks, questions | The items arrive one by one, 45 ms apart |
+| Steps | The four pictures arrive in reading order, the first one from furthest away |
+| Facts, own checks | The items arrive one by one, the first one leads |
+| Questions | They only fade in, they are there to be read |
 | Table | The checks in our column appear row by row |
 | Closing | The corrected resume slides up and its fixes light up |
 
 - `assets/motion.js` hides only parts that are still below the screen. Without it, with reduced motion and in print, everything is visible at once.
+- In a group the gaps get shorter: 90, 61, 54 ms. Equal gaps look mechanical.
+- Curves come from the design system tokens: `--ease-out` for enters, `--ease-in-out` for the marks, `--ease-drawer` for the resume and the phone bar, `ease` for color and opacity. No `ease-in`, so `--ease-exit` is not used.
+- The intro does not play again after the back button of the browser. With reduced motion only fades are left.
 - Only opacity, translate and scale move. Exceptions: the mark (background), the color of the strike line, and the height of an opened question.
 
 ## Design system

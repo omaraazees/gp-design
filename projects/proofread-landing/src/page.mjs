@@ -129,6 +129,7 @@ export function render(id, brand) {
 <link rel="stylesheet" href="/shared/brands.css">
 <style>${css}</style>
 <link rel="stylesheet" href="${ASSETS}/styles.css">
+<script>if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") document.documentElement.classList.add("is-back");</script>
 <noscript><style>.ed-top .apply, .ed-chips, .ed-acts { display: none; }</style></noscript>
 <script src="${ASSETS}/demo.js" defer></script>
 <script src="${ASSETS}/motion.js" defer></script>

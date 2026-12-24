@@ -18,6 +18,10 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     const py = y > h * 0.8 ? Math.min(Math.max(0, page.bottom - from.top + 28 - h), y - h * 0.4) : 0;
     pan.style.transform = `translate(${-px}px, ${-py}px)`;
   };
+  const go = () => {
+    pan.style.transition = keys ? "none" : "";
+    place();
+  };
   const draw = () => {
     const open = cards.filter((c) => !state[c.dataset.card]), done = N - open.length;
     if (!open.some((c) => c.dataset.type === type)) type = "";
@@ -48,43 +52,60 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
   // The corrected word lights up once, then the resume is clean again.
   const flash = (i) => {
     const tint = getComputedStyle(demo).getPropertyValue("--banner-success-border");
-    mark(i).animate([{ backgroundColor: tint, color: "black", offset: 0 }, { backgroundColor: tint, color: "black", offset: 0.6 }, { backgroundColor: "transparent" }], { duration: 1600, easing: "ease-out" });
+    mark(i).animate([{ backgroundColor: tint, color: "black", offset: 0 }, { backgroundColor: tint, color: "black", offset: 0.6 }, { backgroundColor: "transparent" }], { duration: 1600, easing: "ease" });
   };
   const focus = (el) => el.focus({ preventScroll: true });
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const out = "cubic-bezier(0.23, 1, 0.32, 1)";
   // Changes the list, then lets every row slide from where it was to its new place. It starts from the place on screen, so a fast second click does not jump.
-  const slide = (change) => {
+  // With a key the result is simply there. With reduced motion nothing moves, but the fades stay.
+  let keys = false;
+  const ghost = (c, r) => {
+    const list = one("[data-list]"), box = list.getBoundingClientRect(), old = c.cloneNode(true);
+    [old, ...old.querySelectorAll("*")].forEach((el) => Object.keys(el.dataset).forEach((k) => delete el.dataset[k]));
+    old.classList.add("ed-ghost");
+    old.inert = true;
+    old.ariaHidden = "true";
+    Object.assign(old.style, { top: `${r.top - box.top + list.scrollTop}px`, left: `${r.left - box.left}px`, width: `${r.width}px`, height: `${r.height}px` });
+    return () => { list.prepend(old); old.animate([{ opacity: 1 }, calm.matches ? { opacity: 0 } : { opacity: 0, filter: "blur(2px)" }], { duration: 120, easing: "ease" }).finished.finally(() => old.remove()); };
+  };
+  const slide = (change, leaving = []) => {
+    if (keys) return change();
+    const ghosts = leaving.map((i) => cardOf(i)).filter((c) => !c.hidden).map((c) => ghost(c, c.getBoundingClientRect()));
     const rows = all("[data-section] > h2, [data-card]"), was = new Map(rows.map((el) => [el, el.getBoundingClientRect()])), folded = new Set(cards.filter((c) => c.classList.contains("is-fixed")));
     change();
-    if (calm.matches) return;
+    ghosts.forEach((show) => show());
+    if (!calm.matches) move(rows, was);
+    cards.forEach((c) => {
+      const fixed = c.classList.contains("is-fixed");
+      if (c.hidden || fixed === folded.has(c)) return;
+      c.querySelector(fixed ? ".ed-done" : ".ed-open").animate([{ opacity: 0 }, {}], { duration: 200, delay: fixed ? 70 : 0, fill: "backwards", easing: "ease" }); // after the old text has mostly gone
+      if (fixed && !calm.matches) c.querySelector(".ed-state").animate([{ scale: 0.6 }, { scale: 1 }], { duration: 280, easing: out });
+    });
+  };
+  const move = (rows, was) => {
     rows.forEach((el) => el.getAnimations().filter((a) => a.id === "slide").forEach((a) => a.cancel()));
     const now = rows.map((el) => el.getBoundingClientRect());
     rows.forEach((el, i) => {
       if (!now[i].height) return;
       const dy = was.get(el).top - now[i].top;
-      if (!was.get(el).height) el.animate([{ opacity: 0 }, {}], { id: "slide", duration: 200, easing: "ease-out" });
+      if (!was.get(el).height) el.animate([{ opacity: 0 }, {}], { id: "slide", duration: 200, easing: "ease" });
       else if (Math.abs(dy) > 1) el.animate([{ translate: `0 ${dy}px` }, { translate: "0 0" }], { id: "slide", duration: 280, easing: out });
     });
-    cards.forEach((c) => {
-      const fixed = c.classList.contains("is-fixed");
-      if (c.hidden || fixed === folded.has(c)) return;
-      c.querySelector(fixed ? ".ed-done" : ".ed-open").animate([{ opacity: 0 }, {}], { duration: 200, easing: "ease-out" });
-      if (fixed) c.querySelector(".ed-state").animate([{ scale: 0.6 }, { scale: 1 }], { duration: 280, easing: out });
-    });
   };
-  const fix = (i) => { at = i; slide(() => { state[i] = "fixed"; draw(); }); place(); flash(i); };
+  const fix = (i) => { at = i; slide(() => { state[i] = "fixed"; draw(); }, [i]); go(); flash(i); };
   demo.addEventListener("click", (e) => {
     const d = e.target.closest("button")?.dataset;
     if (!d) return;
+    keys = e.detail === 0; // a click made with Enter or Space
     if (d.fix) { fix(d.fix); focus(cardOf(at).querySelector("[data-undo]")); }
-    else if (d.undo) { at = d.undo; slide(() => { delete state[at]; draw(); }); place(); focus(cardOf(at).querySelector("[data-fix]")); }
-    else if (d.dismiss) { slide(() => { state[d.dismiss] = "dismissed"; draw(); }); focus(one("[data-list]")); }
+    else if (d.undo) { at = d.undo; slide(() => { delete state[at]; draw(); }); go(); focus(cardOf(at).querySelector("[data-fix]")); }
+    else if (d.dismiss) { slide(() => { state[d.dismiss] = "dismissed"; draw(); }, [d.dismiss]); focus(one("[data-list]")); }
     else if ("all" in d) {
       const left = cards.map((c) => c.dataset.card).filter((i) => !state[i]);
       at = cards[0].dataset.card;
-      slide(() => { left.forEach((i) => (state[i] = "fixed")); type = ""; draw(); });
-      place(); left.forEach(flash); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
+      slide(() => { left.forEach((i) => (state[i] = "fixed")); type = ""; draw(); }, left);
+      go(); left.forEach(flash); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
     }
     else if ("reset" in d) { slide(() => { for (const k in state) delete state[k]; draw(); }); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
     else if ("filter" in d) { slide(() => { type = d.filter; draw(); }); one("[data-list]").scrollTop = 0; }
@@ -98,10 +119,12 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     const stop = new AbortController();
     ["pointerdown", "keydown", "wheel", "touchstart", "focusin"].forEach((e) => demo.addEventListener(e, () => stop.abort(), { signal: stop.signal, passive: true }));
     const button = one("[data-fix]"), wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
+    const shown = () => document.hidden && new Promise((ok) => document.addEventListener("visibilitychange", ok, { once: true }));
     const seen = new IntersectionObserver(async ([e]) => {
       if (!e.isIntersecting) return;
       seen.disconnect();
       await wait(1400);
+      await shown();
       if (stop.signal.aborted) return;
       button.classList.add("is-pressed");
       await wait(180);

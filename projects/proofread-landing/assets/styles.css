@@ -90,8 +90,8 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .mk.is-fixed:has(.now:empty) { min-height: 12px; padding-inline: 14px; background: var(--banner-success-bg); }
 
 /* Shared pieces */
-.pr-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; white-space: nowrap; transition: background-color 150ms ease-out, scale 150ms ease-out; }
-.pr-btn:active, .apply:active, .apply.is-pressed, .quiet:active { scale: 0.97; }
+.pr-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; white-space: nowrap; transition: background-color 150ms ease, scale 150ms var(--ease-out); }
+.pr-btn:active, .apply:active, .apply.is-pressed, .quiet:active, .ed-chips button:active, .ed-undo:active, .ed-ready button:active { scale: 0.97; }
 .pr-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 /* CtaButtons in the brand slots: upload in the second color, create in the main one (coral on Resumedone). */
 .pr-cta, .pr-cta-2 { min-height: var(--landing-cta-height); padding: 0 28px; border-radius: var(--cta-radius); font-size: 18px; font-weight: 600; }
@@ -107,7 +107,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .pr-steps, .pr-vs, .pr-faq { --muted: var(--link-muted); padding-block: var(--sec-md); background: var(--dashboard-bg); }
 .pr-head { max-width: 720px; margin-bottom: 48px; }
 .pr-head .pr-text { margin-top: 16px; }
-.apply, .quiet { min-height: 44px; padding: 0 18px; border: 0; border-radius: 6px; font: 600 15px/20px var(--font-sans); cursor: pointer; transition: background-color 150ms ease-out, scale 150ms ease-out; }
+.apply, .quiet { min-height: 44px; padding: 0 18px; border: 0; border-radius: 6px; font: 600 15px/20px var(--font-sans); cursor: pointer; transition: background-color 150ms ease, scale 150ms var(--ease-out); }
 .apply { min-width: 104px; background: var(--button-primary-bg); color: var(--button-primary-fg); }
 .quiet { padding: 0 12px; background: none; color: var(--link-muted); }
 @media (hover: hover) and (pointer: fine) {
@@ -185,10 +185,10 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .ed-count { font-size: 14px; line-height: 20px; color: var(--link-muted); font-variant-numeric: tabular-nums; }
 .ed-top .apply { min-width: 132px; font-variant-numeric: tabular-nums; }
 .ed-bar { height: 3px; margin: 0 20px; overflow: hidden; border-radius: 2px; background: var(--border-primary); }
-.ed-bar i { display: block; height: 100%; background: var(--button-primary-bg); transform: scaleX(0); transform-origin: 0 0; transition: transform 250ms cubic-bezier(0.32, 0.72, 0, 1); }
+.ed-bar i { display: block; height: 100%; background: var(--button-primary-bg); transform: scaleX(0); transform-origin: 0 0; transition: transform 250ms var(--ease-drawer); }
 [dir="rtl"] .ed-bar i { transform-origin: 100% 0; }
 .ed-chips { padding: 16px 20px 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.ed-chips button { position: relative; min-height: 32px; padding: 0 12px; border: 0; border-radius: 16px; background: var(--bg-primary); box-shadow: inset 0 0 0 1px var(--border-primary); color: var(--link-muted); font: 500 13px/18px var(--font-sans); font-variant-numeric: tabular-nums; white-space: nowrap; cursor: pointer; }
+.ed-chips button { position: relative; min-height: 32px; padding: 0 12px; border: 0; border-radius: 16px; background: var(--bg-primary); box-shadow: inset 0 0 0 1px var(--border-primary); color: var(--link-muted); font: 500 13px/18px var(--font-sans); font-variant-numeric: tabular-nums; white-space: nowrap; cursor: pointer; transition: scale 150ms var(--ease-out); }
 .ed-chips button::before { content: ""; position: absolute; inset: -3px 0; }
 .ed-chips button[aria-pressed="true"] { background: var(--chip-active); box-shadow: none; color: var(--link-hover); }
 .ed-list { position: relative; flex: 1; min-height: 0; margin-top: 4px; padding: 12px 20px 24px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--thumb) transparent; }
@@ -197,7 +197,9 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .ed-list h2 svg { width: 20px; height: 20px; justify-self: center; color: var(--link-hover); }
 .ed-list small { display: block; font-size: 14px; line-height: 20px; font-weight: 400; color: var(--link-muted); }
 .ed-list ol { display: grid; gap: 10px; }
-.ed-list li { border-radius: 8px; background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); font-size: 15px; line-height: 22px; }
+.ed-list li { border-radius: 8px; background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); font-size: 15px; line-height: 22px; transition: background-color 200ms ease, box-shadow 200ms ease; }
+/* The old look of a card that folds or leaves. It fades while the others already move up. */
+.ed-list .ed-ghost { position: absolute; margin: 0; list-style: none; pointer-events: none; }
 .ed-open { padding: 18px; }
 .ed-open h3 { font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0; }
 .ed-open > small { margin: 2px 0 8px; }
@@ -217,7 +219,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .ed-done del { text-decoration: none; }
 .ed-done small { margin-top: 2px; font-size: 13px; }
 .ed-state { width: 20px; height: 20px; margin-top: 1px; display: grid; place-items: center; border-radius: 50%; box-shadow: inset 0 0 0 1.75px var(--success-text-strong); color: var(--success-text-strong); }
-.ed-undo, .ed-ready button { position: relative; min-height: 32px; padding: 0 8px; display: inline-flex; align-items: center; align-self: start; gap: 6px; border: 0; border-radius: 6px; background: none; color: var(--link-hover); font: 600 14px/20px var(--font-sans); white-space: nowrap; cursor: pointer; }
+.ed-undo, .ed-ready button { position: relative; min-height: 32px; padding: 0 8px; display: inline-flex; align-items: center; align-self: start; gap: 6px; border: 0; border-radius: 6px; background: none; color: var(--link-hover); font: 600 14px/20px var(--font-sans); white-space: nowrap; cursor: pointer; transition: scale 150ms var(--ease-out); }
 .ed-undo { margin-top: -5px; }
 .ed-undo::before { content: ""; position: absolute; inset: -6px 0; }
 .ed-ready { margin-bottom: 24px; padding: 16px; display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: 12px; align-items: center; border-radius: 8px; background: var(--banner-success-bg); box-shadow: 0 0 0 1px var(--banner-success-border); font-size: 14px; line-height: 20px; }
@@ -227,7 +229,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .ed-stage .mk { padding: 0; background: none; color: inherit; }
 .ed-stage .mk.is-fixed:has(.now:empty) { display: none; }
 .ed-stage { position: relative; overflow: hidden; background: var(--surface-soft-2); }
-.ed-pan { padding: 28px 0; display: flex; justify-content: center; will-change: transform; transition: transform 450ms cubic-bezier(0.645, 0.045, 0.355, 1); }
+.ed-pan { padding: 28px 0; display: flex; justify-content: center; will-change: transform; transition: transform 500ms var(--ease-drawer); }
 .ed-pan .bp { zoom: 0.88; box-shadow: var(--shadow-lg); }
 
 .ed-catch article { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 80px; align-items: center; }
@@ -261,6 +263,8 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .ed-catch article:nth-of-type(even) > div:first-child { order: 0; }
   .pr-band { padding-inline-start: 40px; }
 }
+/* The name on the resume stays whole next to the panel. */
+@media (max-width: 819.98px) { .ed-pan .bp { zoom: 0.61; } }
 @media (max-width: 767.98px) {
   .pr-header { min-height: 64px; }
   .pr-login { display: none; }
@@ -296,74 +300,78 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-band-art { position: static; height: 260px; overflow: hidden; }
   .pr-band-art .bp { zoom: 0.4; }
 }
+@media (max-width: 379.98px) { .ed-pan .bp { zoom: 0.58; } }
 /* Phones: the upload button stays in reach once the hero buttons are out of view. */
 @media (max-width: 767.98px) {
-  .pr-sticky { position: fixed; inset: auto 0 0; z-index: 2; display: block; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--bg-primary); box-shadow: 0 -1px 0 var(--rule); visibility: hidden; translate: 0 100%; transition: translate var(--duration-exit) var(--ease-exit), visibility 0s var(--duration-exit); }
+  .pr-sticky { position: fixed; inset: auto 0 0; z-index: 2; display: block; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--bg-primary); box-shadow: 0 -1px 0 var(--rule); visibility: hidden; translate: 0 100%; transition: translate 200ms var(--ease-out), visibility 0s 200ms; }
   .pr-sticky .pr-btn { display: flex; box-shadow: none; }
   .pr-sticky.is-on { visibility: visible; translate: 0 0; transition: translate var(--duration-expand) var(--ease-drawer), visibility 0s; }
 }
 @media (max-width: 767.98px) and (prefers-reduced-motion: reduce) {
-  .pr-sticky { translate: 0 0; opacity: 0; transition: opacity 150ms ease-out, visibility 0s 150ms; }
-  .pr-sticky.is-on { opacity: 1; transition: opacity 150ms ease-out; }
+  .pr-sticky { translate: 0 0; opacity: 0; transition: opacity 150ms ease, visibility 0s 150ms; }
+  .pr-sticky.is-on { opacity: 1; transition: opacity 150ms ease; }
 }
-/* Motion. Enters use a strong ease-out. "is-waiting" is set by motion.js on parts below the screen, so without it everything is simply there. */
+/* Motion. Enters use a strong ease-out, things that move on screen ease-in-out, opacity and color ease. In a group the first item leads:
+   it travels the most, and the gaps after it get shorter (--at, set by motion.js). "is-waiting" is set by motion.js on parts below the screen, so without it everything is simply there. */
 @media (prefers-reduced-motion: no-preference) {
   /* The headline does not wait or fade, it is the first thing to read. */
   .ed-hero .pr-lead, .ed-hero .pr-ctas, .ed-app { animation: rise 600ms var(--ease-out) backwards; }
-  .ed-hero .pr-ctas { animation-delay: 70ms; }
+  .ed-hero .pr-ctas { --from: 8px; animation-delay: 80ms; }
   .ed-app { --from: 40px; animation-duration: 800ms; animation-delay: 140ms; }
+  .is-back :is(.ed-hero .pr-lead, .ed-hero .pr-ctas, .ed-app) { animation: none; }
   @keyframes rise { from { opacity: 0; translate: 0 var(--from, 14px); } }
 
   .pr-ctas svg { transition: translate 200ms var(--ease-out); }
-  .ed-list li { transition: background-color 200ms ease-out, box-shadow 200ms ease-out; }
 
   /* Examples: the mark is drawn over the mistake, the note opens, the old text is struck, the new one appears. Then the resume itself is corrected. */
-  .crop .mk { background: linear-gradient(var(--banner-error-border), var(--banner-error-border)) 0 0 / 100% 100% no-repeat; transition: background-size 450ms cubic-bezier(0.645, 0.045, 0.355, 1) 150ms; }
+  .crop .mk { background: linear-gradient(var(--banner-error-border), var(--banner-error-border)) 0 0 / 100% 100% no-repeat; transition: background-size 450ms var(--ease-in-out) 150ms; }
   [dir="rtl"] .crop .mk { background-position: 100% 0; }
-  .crop .mk.is-fixed { background-image: linear-gradient(var(--banner-success-border), var(--banner-success-border)); animation: fixed 450ms cubic-bezier(0.645, 0.045, 0.355, 1); }
+  .crop .mk.is-fixed { background-image: linear-gradient(var(--banner-success-border), var(--banner-success-border)); animation: fixed 450ms var(--ease-in-out); }
   @keyframes fixed { from { background-size: 0 100%; } }
-  .ed-note { transform-origin: 30% 0; transition: opacity 250ms ease-out 550ms, translate 400ms var(--ease-out) 550ms, scale 400ms var(--ease-out) 550ms; }
-  .ed-note del { transition: text-decoration-color 200ms ease-out 900ms; }
-  .ed-note ins { transition: opacity 250ms ease-out 1100ms; }
+  .ed-note { transform-origin: 30% 0; transition: opacity 250ms ease 550ms, translate 400ms var(--ease-out) 550ms, scale 400ms var(--ease-out) 550ms; }
+  .ed-note del { transition: text-decoration-color 200ms ease 900ms; }
+  .ed-note ins { transition: opacity 250ms ease 1100ms; }
   .is-waiting .mk { background-size: 0 100%; }
   .is-waiting .ed-note { opacity: 0; translate: 0 14px; scale: 0.96; }
   .is-waiting .ed-note del { text-decoration-color: transparent; }
   .is-waiting .ed-note ins { opacity: 0; }
 
   /* Steps: in reading order, then each one does its own small thing. */
-  .pr-steps li { --at: calc(var(--i, 0) * 140ms); }
-  .pr-shot > div { transition: opacity 300ms ease-out var(--at), translate 500ms var(--ease-out) var(--at), scale 500ms var(--ease-out) var(--at); }
-  .s-file svg { transition: translate 500ms var(--ease-out) calc(var(--at) + 200ms); }
-  .s-tile path { stroke-dasharray: 1; transition: stroke-dashoffset 600ms ease-out calc(var(--at) + 200ms); }
-  .s-fix del { transition: text-decoration-color 200ms ease-out calc(var(--at) + 300ms); }
-  .s-fix ins { transition: opacity 250ms ease-out calc(var(--at) + 450ms); }
-  .s-done b svg { transition: opacity 200ms ease-out calc(var(--at) + 300ms), scale 350ms var(--ease-out) calc(var(--at) + 300ms); }
-  .is-waiting .pr-shot > div { opacity: 0; translate: 0 18px; scale: 0.97; }
+  .pr-shot > div { transition: opacity 300ms ease var(--at, 0ms), translate 500ms var(--ease-out) var(--at, 0ms), scale 500ms var(--ease-out) var(--at, 0ms); }
+  .s-file svg { transition: translate 500ms var(--ease-out) calc(var(--at, 0ms) + 200ms); }
+  .s-tile path { stroke-dasharray: 1; transition: stroke-dashoffset 600ms var(--ease-in-out) calc(var(--at, 0ms) + 200ms); }
+  .s-fix del { transition: text-decoration-color 200ms ease calc(var(--at, 0ms) + 300ms); }
+  .s-fix ins { transition: opacity 250ms ease calc(var(--at, 0ms) + 450ms); }
+  .s-done b svg { transition: opacity 200ms ease calc(var(--at, 0ms) + 300ms), scale 350ms var(--ease-out) calc(var(--at, 0ms) + 300ms); }
+  .is-waiting .pr-shot > div { opacity: 0; translate: 0 10px; scale: 0.97; }
+  .is-waiting li:first-child .pr-shot > div { translate: 0 20px; }
   .is-waiting .s-file svg { translate: 0 10px; }
   .is-waiting .s-tile path { stroke-dashoffset: 1; }
   .is-waiting .s-fix del { text-decoration-color: transparent; }
   .is-waiting .s-fix ins, .is-waiting .s-done b svg { opacity: 0; }
   .is-waiting .s-done b svg { scale: 0.6; }
 
-  /* Lists arrive one by one, the whole list within 500 ms. */
-  .pr-answer dl > div, .pr-yours li, .pr-faq details { transition: opacity 300ms ease-out calc(var(--i, 0) * 45ms), translate 450ms var(--ease-out) calc(var(--i, 0) * 45ms); }
-  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li, .pr-faq .is-waiting > details { opacity: 0; translate: 0 12px; }
+  /* Lists arrive one by one. The questions only fade: they are there to be read and clicked. */
+  .pr-answer dl > div, .pr-yours li, .pr-faq details { transition: opacity 300ms ease var(--at, 0ms), translate 450ms var(--ease-out) var(--at, 0ms); }
+  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li, .pr-faq .is-waiting > details { opacity: 0; }
+  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li { translate: 0 8px; }
+  .pr-answer .is-waiting > div:first-child, .pr-yours .is-waiting > li:first-child { translate: 0 16px; }
 
   /* Table: only our column moves, its checks appear row by row. */
-  .pr-vs td svg { transition: opacity 200ms ease-out calc(150ms + var(--i, 0) * 90ms), scale 350ms var(--ease-out) calc(150ms + var(--i, 0) * 90ms); }
+  .pr-vs td svg { transition: opacity 200ms ease calc(150ms + var(--at, 0ms)), scale 350ms var(--ease-out) calc(150ms + var(--at, 0ms)); }
   .pr-vs .is-waiting td svg { opacity: 0; scale: 0.6; }
 
   /* Closing: the corrected resume slides up like a sheet of paper, then its fixes light up. */
   .pr-band-art .bp { transition: translate 800ms var(--ease-out); }
-  .pr-band .mk { transition: background-color 400ms ease-out calc(500ms + var(--i, 0) * 120ms); }
+  .pr-band .mk { transition: background-color 400ms ease calc(500ms + var(--at, 0ms)); }
   .pr-band.is-waiting .bp { translate: 0 96px; }
   .pr-band.is-waiting .mk { background-color: transparent; }
 
   /* Questions open to their real height, where the browser can do it. */
   @supports (interpolate-size: allow-keywords) {
     details { interpolate-size: allow-keywords; }
-    details::details-content { height: 0; overflow: clip; opacity: 0; transition: height 250ms var(--ease-out), opacity 200ms ease-out, content-visibility 250ms allow-discrete; }
-    details[open]::details-content { height: auto; opacity: 1; }
+    details::details-content { height: 0; overflow: clip; opacity: 0; transition: height 180ms var(--ease-out), opacity 120ms ease, content-visibility 180ms allow-discrete; }
+    details[open]::details-content { height: auto; opacity: 1; transition-duration: 250ms, 200ms, 250ms; }
   }
 }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
@@ -371,5 +379,5 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 }
 @media (prefers-reduced-motion: reduce) {
   .ed-pan, .ed-bar i, summary svg { transition: none; }
-  .pr-btn:active, .apply:active, .quiet:active { scale: 1; }
+  .pr-btn:active, .apply:active, .apply.is-pressed, .quiet:active, .ed-chips button:active, .ed-undo:active, .ed-ready button:active { scale: 1; }
 }
