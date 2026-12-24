@@ -11,8 +11,16 @@ const ARROWS = "M181.66,133.66l-32,32a8,8,0,0,1-11.32-11.32L156.69,136H99.31l18.
 const words = (x) => `<span class="was">${esc(x.before)}</span><span class="now">${esc(x.after)}</span>`;
 const live = (i) => `<button type="button" class="mk" data-mark="${i}" aria-label="Mistake ${i + 1}: ${esc(D.issues[i].title)}">${words(D.issues[i])}</button>`;
 const still = (fixed, only) => (i) => { const x = D.issues[i]; return only !== undefined && only !== i ? esc(x.after || x.before) : `<span class="mk${fixed ? " is-fixed" : ""}">${words(x)}</span>`; };
+const text = (i) => `<span class="mk" data-mark="${i}">${words(D.issues[i])}</span>`; // Editor: like the product, the page itself carries no marks.
 const resume = (m) => sheet({ fields: D.fields, mark: m });
 const diff = (x) => `<dl class="diff"><div><dt>Before</dt><dd><del>${esc(x.before)}</del></dd></div><div><dt>After</dt><dd>${x.after ? `<ins>${esc(x.after)}</ins>` : "<ins>Removed</ins>"}</dd></div></dl>`;
+// The issue card of the live Proofread panel: open, then folded once the fix is in.
+const svg = (name) => fs.readFileSync(new URL(`../../../design-system/icons/${name}.svg`, import.meta.url), "utf8").replace("<svg", '<svg aria-hidden="true"').trim();
+const SECTIONS = [["Contact details", "contact"], ["Professional Summary", "summary"], ["Employment History", "employment"], ["Skills", "skills"]];
+const UNDO = "M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z";
+const context = ([a, b, z]) => `${esc(a)}${b ? `<ins>${esc(b)}</ins>` : ""}${esc(z)}`;
+const box = (x) => `<div class="e-diff"><dl>${x.old ? `<div><dt>Before</dt><dd><del>${esc(x.old)}</del></dd></div>` : ""}<div><dt>After</dt><dd>${x.new ? `<ins>${esc(x.new)}</ins>` : "Removed"}</dd></div></dl><p>${context(x.context)}</p></div>`;
+const card = (x, i) => `<li data-card="${i}" data-type="${esc(x.type)}"><div class="e-open"><h3>${esc(x.title)}</h3><small>${esc(x.place)}</small><p>${esc(x.why)}</p>${box(x)}<div class="e-acts"><button type="button" class="apply" data-fix="${i}" aria-label="Apply fix: ${esc(x.title)}, ${esc(x.place)}">${icon(I.check, 16)}Apply fix</button><button type="button" class="quiet" data-dismiss="${i}">Dismiss</button></div></div><div class="e-done"><span class="e-state">${icon(I.check, 12)}</span><div><p>${context(x.context)}</p>${x.old ? `<small>Before: <del>${esc(x.old)}</del></small>` : ""}<small>${esc(x.place)}</small></div><button type="button" class="e-undo" data-undo="${i}" aria-label="Undo: ${esc(x.title)}, ${esc(x.place)}">${icon(UNDO, 16)}Undo</button></div></li>`;
 // A real part of the resume, enlarged around one mistake.
 const crop = (i) => `<div class="crop crop-${i}" aria-hidden="true">${resume(still(false, i))}</div>`;
 
@@ -43,16 +51,19 @@ const editor = (c, p) => `<main class="variant v-editor" data-variant="1">
     ${p.ctas("hero")}
     <div class="e-app" data-demo="editor">
       <div class="e-panel">
-        <div class="e-top">${mark}<p>Proofread resume</p><p class="e-count" data-count aria-live="polite">7 issues found</p></div>
-        <div class="e-chips" role="group" aria-label="Filter issues"><button type="button" data-filter="" aria-pressed="true">All 7</button>${TYPES.map((t) => `<button type="button" data-filter="${esc(t)}" aria-pressed="false">${esc(t)} ${D.issues.filter((x) => x.type === t).length}</button>`).join("")}</div>
-        <ol class="e-list" data-list>${D.issues.map((x, i) => `<li data-card="${i}" data-type="${esc(x.type)}"${i ? "" : ' class="is-at"'}><button type="button" class="e-row" data-go="${i}" aria-expanded="${!i}"><span class="e-state">${icon(I.check, 12)}</span><span><b>${esc(x.title)}</b><small>${esc(x.place)}</small></span></button><div class="e-body"><p>${esc(x.why)}</p>${diff(x)}<div class="e-acts"><button type="button" class="apply" data-fix="${i}">Apply fix</button><button type="button" class="quiet" data-next>Next issue</button></div></div></li>`).join("")}</ol>
-        <div class="e-foot"><button type="button" class="apply" data-all>Apply all 7 fixes</button></div>
+        <div class="e-top"><div><p class="e-name">Proofread</p><p class="e-count" data-count aria-live="polite">0 of 7 resolved</p></div><button type="button" class="apply" data-all>Apply 7 fixes</button></div>
+        <div class="e-bar"><i data-bar></i></div>
+        <div class="e-chips" data-chips role="group" aria-label="Filter issues">${["", ...TYPES].map((t) => `<button type="button" data-filter="${esc(t)}" aria-pressed="${!t}">${esc(t || "All")} <span>${t ? D.issues.filter((x) => x.type === t).length : 7}</span></button>`).join("")}</div>
+        <div class="e-list" data-list tabindex="0" role="region" aria-label="Issues by section">
+          <div class="e-ready" data-ready hidden><span class="e-state">${icon(I.check, 12)}</span><p><b>All issues resolved</b>No issues left. Your resume is ready to send.</p><button type="button" data-reset>${icon(UNDO, 16)}Undo all</button></div>
+          ${SECTIONS.map(([name, ico]) => `<section data-section><h2>${svg(ico)}${name}<small data-left></small></h2><ol>${D.issues.map((x, i) => (x.section === name ? card(x, i) : "")).join("")}</ol></section>`).join("\n          ")}
+        </div>
       </div>
-      <div class="e-stage" role="group" aria-label="Sample resume with 7 mistakes"><div class="e-pan" data-pan>${resume(live)}</div></div>
+      <div class="e-stage" role="group" aria-label="Preview of the sample resume"><div class="e-pan" data-pan>${resume(text)}</div></div>
     </div>
   </section>
   <section class="v-sec e-catch" aria-labelledby="e-catch"><div class="v-head"><h2 id="e-catch">${esc(c.checks.h2)}</h2><p class="v-text">${esc(c.checks.intro)}</p></div>
-    ${D.catches.map((x) => `<article><div><p class="v-eyebrow">${esc(x.type)}</p><h3>${esc(x.title)}</h3><p class="v-text">${esc(x.text)}</p></div><div class="e-frame">${crop(x.issue)}<div class="e-note"><b>${esc(D.issues[x.issue].title)}</b>${diff(D.issues[x.issue])}</div></div></article>`).join("\n    ")}
+    ${D.catches.map((x) => `<article><div><p class="v-eyebrow">${esc(x.type)}</p><h3>${esc(x.title)}</h3><p class="v-text">${esc(x.text)}</p></div><div class="e-frame">${crop(x.issue)}<div class="e-note"><b>${esc(D.issues[x.issue].title)}</b>${box(D.issues[x.issue])}</div></div></article>`).join("\n    ")}
   </section>
   ${p.steps}${p.answer}${p.compare}${p.yours}${p.faq}${p.band}
 </main>`;
