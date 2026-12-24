@@ -145,6 +145,27 @@
     enter.observe(el);
   });
 
+  // Section icons: play once when the card arrives, cards of the same row follow each other. A mouse plays its card again, never on top of a running one.
+  const play = (card, delay, hover) => {
+    if (still.matches || card.getAnimations({ subtree: true }).length) return;
+    card.classList.remove("rd-wait", "is-play");
+    card.classList.toggle("is-hover", hover);
+    card.style.setProperty("--at", `${delay}ms`);
+    void card.offsetWidth; // restarts the keyframes
+    card.classList.add("is-play");
+  };
+  const arrive = new IntersectionObserver((entries) => entries.filter((e) => e.isIntersecting).forEach(({ target }, i) => {
+    arrive.unobserve(target);
+    target.classList.remove("rd-wait");
+    play(target, i * 110, false);
+  }), { threshold: 0.5 });
+  $$("[data-play]").forEach((card) => {
+    card.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse" && !card.classList.contains("rd-wait")) play(card, 0, true); });
+    if (still.matches || card.getBoundingClientRect().top < innerHeight) return;
+    card.classList.add("rd-wait");
+    arrive.observe(card);
+  });
+
   // Step scenes. Each one is a short script; `wait` stops it as soon as the mockup leaves the screen.
   const type = async (field, text, wait) => {
     const value = $(".rd-type", field);

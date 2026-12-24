@@ -201,6 +201,207 @@
   }
 }
 
+/* Section by section: each icon does what its section is about, once when the card comes into view and again under a mouse.
+   Lengths are in the 256 unit grid of the icon, so 16px here is 3px on screen. --at is the wait for the card's place in the row. */
+.rd-si * {
+  transform-box: view-box;
+}
+.rd-si .d {
+  stroke-dasharray: 1;
+}
+.rd-wait .rd-si {
+  opacity: 0;
+}
+.is-play .rd-si {
+  animation: rd-si-in 200ms ease-out var(--at, 0ms) backwards;
+}
+.is-hover .rd-si {
+  animation: none;
+}
+.is-play .rd-si .d {
+  animation: rd-si-draw 320ms var(--ease-out) calc(var(--at, 0ms) + var(--after, 260ms)) backwards;
+}
+.rd-si .d2 {
+  --after: 380ms;
+}
+.rd-si .d3 {
+  --after: 500ms;
+}
+@keyframes rd-si-in {
+  from {
+    opacity: 0;
+  }
+}
+/* A round cap still shows a dot at length 0, so the line is invisible until it starts. */
+@keyframes rd-si-draw {
+  from {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
+  }
+}
+/* Contact: the person pops into the card, then the lines fill in. */
+.rd-si-id .who {
+  transform-origin: 96px 144px;
+}
+.is-play .rd-si-id .who {
+  animation: rd-si-pop 480ms var(--spring-pop) calc(var(--at, 0ms) + 60ms) backwards;
+}
+@keyframes rd-si-pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}
+/* Profile: the pencil scribbles while the line appears. */
+.rd-si-write .d {
+  --after: 120ms;
+}
+.is-play .rd-si-write .d {
+  animation-duration: 640ms;
+  animation-timing-function: linear;
+}
+.is-play .rd-si-write .pen {
+  animation: rd-si-scribble 800ms ease-in-out var(--at, 0ms) backwards;
+  transform-origin: 40px 216px;
+}
+@keyframes rd-si-scribble {
+  15% {
+    transform: translate(6px, -10px) rotate(4deg);
+  }
+  32% {
+    transform: translate(14px, 0) rotate(-3deg);
+  }
+  49% {
+    transform: translate(20px, -10px) rotate(4deg);
+  }
+  66% {
+    transform: translate(28px, 0) rotate(-3deg);
+  }
+  82% {
+    transform: translate(14px, -14px) rotate(2deg);
+  }
+}
+/* Work: the case is set down and the handle flips up. */
+.is-play .rd-si-work .case {
+  animation: rd-si-drop 460ms var(--spring-pop) var(--at, 0ms) backwards;
+}
+.rd-si-work .handle {
+  transform-origin: 128px 64px;
+}
+.is-play .rd-si-work .handle {
+  animation: rd-si-handle 460ms var(--spring-pop) calc(var(--at, 0ms) + 180ms) backwards;
+}
+@keyframes rd-si-drop {
+  from {
+    transform: translateY(-36px);
+  }
+}
+@keyframes rd-si-handle {
+  from {
+    transform: scaleY(0);
+  }
+}
+/* Education: the cap is thrown and lands, the tassel swings on a little longer. */
+.rd-si-study .cap {
+  transform-origin: 128px 96px;
+}
+.is-play .rd-si-study .cap {
+  animation: rd-si-toss 760ms var(--at, 0ms) backwards;
+}
+@keyframes rd-si-toss {
+  0% {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  42% {
+    transform: translateY(-64px) rotate(-14deg);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+  76% {
+    transform: translateY(8px) rotate(2deg);
+    animation-timing-function: ease-out;
+  }
+}
+.rd-si-study .tassel {
+  transform-origin: 184px 126px;
+}
+.is-play .rd-si-study .tassel {
+  animation: rd-si-swing 1150ms ease-in-out var(--at, 0ms) backwards;
+}
+@keyframes rd-si-swing {
+  28% {
+    transform: rotate(20deg);
+  }
+  52% {
+    transform: rotate(-22deg);
+  }
+  70% {
+    transform: rotate(12deg);
+  }
+  86% {
+    transform: rotate(-5deg);
+  }
+}
+/* Skills: one tick after another. */
+.rd-si-skills .d {
+  --after: 80ms;
+}
+.rd-si-skills .d2 {
+  --after: 240ms;
+}
+.rd-si-skills .d3 {
+  --after: 400ms;
+}
+/* References: one asks, the other answers. Each bubble grows from its tail. */
+.rd-si-chat .say {
+  transform-origin: 32px 170px;
+}
+.rd-si-chat .say2 {
+  --after: 260ms;
+  transform-origin: 224px 218px;
+}
+.is-play .rd-si-chat .say {
+  animation: rd-si-pop 460ms var(--spring-pop) calc(var(--at, 0ms) + var(--after, 0ms)) backwards;
+}
+/* Visa: lift, press, and the mark is left on the paper. */
+.rd-si-stamp .press {
+  transform-origin: 128px 192px;
+}
+.is-play .rd-si-stamp .press {
+  animation: rd-si-press 680ms var(--at, 0ms) backwards;
+}
+.is-play .rd-si-stamp .d {
+  --after: 330ms;
+}
+@keyframes rd-si-press {
+  0% {
+    animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+  }
+  40% {
+    transform: translateY(-40px) rotate(-4deg);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+  58%,
+  68% {
+    transform: translateY(16px) scaleY(0.95);
+    animation-timing-function: var(--ease-out);
+  }
+}
+/* Certifications: the seal turns into place, then it is checked. */
+.rd-si-seal .turn {
+  transform-origin: 128px 128px;
+}
+.is-play .rd-si-seal .turn {
+  animation: rd-si-turn 620ms var(--spring-soft) var(--at, 0ms) backwards;
+}
+@keyframes rd-si-turn {
+  from {
+    transform: rotate(-90deg) scale(0.8);
+  }
+}
+
 /* Steps, 1: a pointer moves over, presses, and the selection follows. */
 .rd-sel {
   transition: transform 450ms var(--spring-soft);
@@ -384,6 +585,8 @@
   .rd-cursor {
     display: none;
   }
+  .is-play .rd-si,
+  .is-play .rd-si *,
   .rd-ats-ok,
   .rd-pv .rd-sk,
   .is-focus .rd-caret {

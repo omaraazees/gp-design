@@ -1,620 +1,878 @@
 {
-  "templates": [
-    {
-      "name": "Budapest",
-      "slug": "budapest",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": true,
-      "badge": "Most popular",
-      "description": "Dark sidebar for contacts and skills, clean main column for experience."
-    },
-    {
-      "name": "Vienna",
-      "slug": "vienna",
-      "photo": true,
-      "columns": 2,
-      "word": false,
-      "ats": false,
-      "badge": "Recommended",
-      "description": "Bold header with your photo and a calm two-column body."
-    },
-    {
-      "name": "Riga",
-      "slug": "riga",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "New",
-      "description": "Strong dark header that puts your name and role first."
-    },
-    {
-      "name": "Sydney",
-      "slug": "sydney",
-      "photo": false,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "Minimal two-column layout with plenty of white space."
-    },
-    {
-      "name": "Lima",
-      "slug": "lima",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "Soft sidebar with a photo, good for client-facing roles."
-    },
-    {
-      "name": "Tokyo",
-      "slug": "tokyo",
-      "photo": false,
-      "columns": 1,
-      "word": true,
-      "ats": true,
-      "badge": "",
-      "description": "Single column with clear section bands. Easy for recruiters to scan."
-    },
-    {
-      "name": "Cali",
-      "slug": "cali",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "Colored sidebar that keeps contact details easy to find."
-    },
-    {
-      "name": "Prague",
-      "slug": "prague",
-      "photo": false,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "Text-first layout for traditional industries."
-    },
-    {
-      "name": "Cannes",
-      "slug": "cannes",
-      "photo": true,
-      "columns": 2,
-      "word": false,
-      "ats": false,
-      "badge": "",
-      "description": "Large name and photo with a tidy two-column body."
-    },
-    {
-      "name": "Madrid",
-      "slug": "madrid",
-      "photo": true,
-      "columns": 2,
-      "word": false,
-      "ats": false,
-      "badge": "",
-      "description": "Photo and a dark side column on the right for skills and languages."
-    },
-    {
-      "name": "Kiev",
-      "slug": "kiev",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A soft side column holds your photo, contact details, and skills."
-    },
-    {
-      "name": "Monte Carlo",
-      "slug": "monte-carlo",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A framed photo header and icon-marked section titles across two columns."
-    },
-    {
-      "name": "Oslo",
-      "slug": "oslo",
-      "photo": true,
-      "columns": 1,
-      "word": false,
-      "ats": true,
-      "badge": "",
-      "description": "A dark header with your photo, then one column for everything else."
-    },
-    {
-      "name": "Chicago",
-      "slug": "chicago",
-      "photo": false,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A wide-spaced name over two clean columns. No photo needed."
-    },
-    {
-      "name": "Perth",
-      "slug": "perth",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A bold name and round photo, with skill ratings in the side column."
-    },
-    {
-      "name": "San Francisco",
-      "slug": "san-francisco",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A dark name banner across the top, with a photo and two balanced columns."
-    },
-    {
-      "name": "Brunei",
-      "slug": "brunei",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A colored name band and a matching side column for contact and skills."
-    },
-    {
-      "name": "Vladivostok",
-      "slug": "vladivostok",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A tall dark side column carries your photo, name, and skills."
-    },
-    {
-      "name": "Shanghai",
-      "slug": "shanghai",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "Name and contact on top, icon-led sections in a narrow left column."
-    },
-    {
-      "name": "Rotterdam",
-      "slug": "rotterdam",
-      "photo": true,
-      "columns": 2,
-      "word": true,
-      "ats": false,
-      "badge": "",
-      "description": "A large name beside a round photo, with personal details in a light side column."
-    },
-    {
-      "name": "Gibraltar",
-      "slug": "gibraltar",
-      "photo": true,
-      "columns": 1,
-      "word": false,
-      "ats": true,
-      "badge": "",
-      "description": "Your photo next to your name, then one column in plain reading order."
-    },
-    {
-      "name": "Napoli",
-      "slug": "napoli",
-      "photo": true,
-      "columns": 1,
-      "word": false,
-      "ats": true,
-      "badge": "",
-      "description": "A centered serif name and a traditional one-column layout."
-    },
-    {
-      "name": "Berlin",
-      "slug": "berlin",
-      "photo": true,
-      "columns": 2,
-      "word": false,
-      "ats": false,
-      "badge": "",
-      "description": "A navy header with your photo and a right column for skill ratings."
-    },
-    {
-      "name": "Boston",
-      "slug": "boston",
-      "photo": true,
-      "columns": 2,
-      "word": false,
-      "ats": false,
-      "badge": "",
-      "description": "Photo and contact in a slim left column, experience on the right."
-    }
-  ],
-  "countries": {
-    "uk": {
-      "lang": "en-GB",
-      "srcUrl": "https://nationalcareers.service.gov.uk/careers-advice/cv-sections",
-      "country": "United Kingdom",
-      "hub": "CV templates",
-      "doc": "CV",
-      "h1a": "CV Templates",
-      "h1b": "for UK Jobs",
-      "lead": "Pick one of 24 CV templates, add your details and download a PDF or Word file. UK employers expect up to two pages and no photo, so start with a layout made for that.",
-      "ctaUpload": "Upload my CV",
-      "proof": [
-        "24 templates",
-        "PDF and Word downloads",
-        "5 ATS layouts"
-      ],
-      "glanceH": "What a UK CV looks like",
-      "glanceP": "A UK CV is two A4 pages at most, with no photo and no date of birth. It opens with your contact details and a short personal profile, then lists your work experience from the most recent job back.",
-      "galH": "CV templates for UK applications",
-      "galP": "These four have no photo slot, so nothing on the page looks empty or out of place to a UK recruiter.",
-      "rec": [
-        "Tokyo",
-        "Chicago",
-        "Sydney",
-        "Prague"
-      ],
-      "recLabel": "Best for the UK",
-      "photoChip": false,
-      "pickH": "How to choose a CV template for a UK job",
-      "pick": [
-        [
-          "Applying through job portals?",
-          "Pick one column with standard headings, so applicant tracking systems can read every section."
-        ],
-        [
-          "Finance, law or the public sector?",
-          "Keep it plain: a text-first layout with clear headings and no photo."
-        ],
-        [
-          "Asked for a Word file?",
-          "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
-        ]
-      ],
-      "stepsH": "How to make your CV in 3 steps",
-      "stepsP": "Start from a template, the CV you already have, or your LinkedIn profile.",
-      "faqH": "UK CV template FAQ",
-      "faq": [
-        [
-          "Which CV template is best for UK jobs?",
-          "For most UK roles, pick a layout without a photo. Tokyo is our only ATS layout without a photo, so start there for online application portals. Prague is a text-first layout for traditional industries, Chicago puts a wide-spaced name over two clean columns, and Sydney keeps a minimal two-column layout with plenty of white space."
-        ],
-        [
-          "Should I put a photo on my CV in the UK?",
-          "No. UK employers do not expect a photo, and many prefer CVs without one to keep hiring fair. Add one only if the job ad asks for it, as some acting and modelling jobs do."
-        ],
-        [
-          "How long should a CV be in the UK?",
-          "Two A4 pages for most people. If you are a student or a recent graduate, one page is usually enough."
-        ],
-        [
-          "What personal details go on a UK CV?",
-          "Your name, phone number, email, town or city and LinkedIn profile. Leave out your date of birth, age, marital status and nationality. If the job ad asks about your right to work in the UK, answer it in your cover letter."
-        ],
-        [
-          "Is a CV the same as a resume in the UK?",
-          "Yes, for job applications. In the UK, CV is the everyday word for what Americans call a resume. An academic CV is the exception: it is longer and lists publications and research."
-        ],
-        [
-          "Should I send my CV as a PDF or a Word file?",
-          "Send a PDF unless the job ad asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
-        ],
-        [
-          "Are the CV templates ATS-friendly?",
-          "Tokyo, Budapest, Oslo, Gibraltar and Napoli are built for applicant tracking systems: standard headings, a clear reading order and all key details as text. Tokyo is the only one of the five without a photo slot."
-        ],
-        [
-          "What is a personal profile on a UK CV?",
-          "A few short lines under your name and contact details that sum up who you are, what you do best and the job you want next."
-        ],
-        [
-          "Should I add references to my CV in the UK?",
-          "Only if someone has already agreed to give you one, such as a current or previous employer or a teacher. If not, leave the section out."
-        ],
-        [
-          "Can I use the CV I already have?",
-          "Yes. Upload your current CV as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
-        ]
-      ],
-      "ctaH": "Ready for your next UK application?",
-      "ctaP": "Upload the CV you have or import your LinkedIn profile, then pick a template and download a PDF or Word file.",
-      "facts": [
-        [
-          "Called",
-          "CV"
-        ],
-        [
-          "Length",
-          "2 pages. Students and graduates: 1 page"
-        ],
-        [
-          "Photo",
-          "Leave it out"
-        ],
-        [
-          "Contact",
-          "Name, phone, email, town or city, LinkedIn"
-        ],
-        [
-          "Personal details",
-          "Leave out date of birth, age, marital status and nationality"
-        ],
-        [
-          "Paper",
-          "A4"
-        ],
-        [
-          "Spelling",
-          "British English"
-        ],
-        [
-          "File",
-          "PDF, unless the job ad asks for Word"
-        ]
-      ]
-    },
-    "ae": {
-      "lang": "en-AE",
-      "country": "United Arab Emirates",
-      "hub": "CV templates",
-      "doc": "CV",
-      "h1a": "UAE CV Templates",
-      "h1b": "for Dubai and Gulf Jobs",
-      "lead": "Pick a CV template with a photo slot, put your nationality and visa status at the top, and download a PDF or Word file for jobs in Dubai, Abu Dhabi and across the UAE.",
-      "ctaUpload": "Upload my CV",
-      "proof": [
-        "20 templates with a photo slot",
-        "PDF and Word downloads",
-        "4 ATS layouts with a photo"
-      ],
-      "glanceH": "What a UAE CV looks like",
-      "glanceP": "A UAE CV is one to two pages, starts with a professional photo, and shows your nationality and visa status next to your contact details. Recruiters in Dubai and Abu Dhabi use those details to check when you can start.",
-      "galH": "CV templates for UAE applications",
-      "galP": "All eight have a photo slot. Budapest, Oslo, Gibraltar and Napoli are also built for applicant tracking systems.",
-      "rec": [
-        "Budapest",
-        "Oslo",
-        "Gibraltar",
-        "Napoli",
-        "Vienna",
-        "Lima",
-        "Riga",
-        "Kiev"
-      ],
-      "recLabel": "Best for the UAE",
-      "photoChip": true,
-      "pickH": "How to choose a CV template for a UAE job",
-      "pick": [
-        [
-          "Applying on job portals?",
-          "Pick an ATS layout with a photo slot, so you keep your photo and every section stays readable."
-        ],
-        [
-          "Client-facing role?",
-          "Pick a sidebar layout that puts your photo and contact details next to your experience."
-        ],
-        [
-          "Asked for a Word file?",
-          "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
-        ]
-      ],
-      "stepsH": "How to make your UAE CV in 3 steps",
-      "stepsP": "Have your photo, visa status and notice period ready before you start.",
-      "faqH": "UAE CV template FAQ",
-      "faq": [
-        [
-          "What is the best CV format for jobs in the UAE?",
-          "A reverse-chronological CV of one to two pages, with a professional photo and your nationality, visa status and notice period near the top. Budapest, Oslo, Gibraltar and Napoli give you that layout and are built for applicant tracking systems."
-        ],
-        [
-          "Should I add a photo to my CV in the UAE?",
-          "Usually yes. Most UAE employers expect a professional headshot on a plain background. 20 of our 24 templates have a photo slot."
-        ],
-        [
-          "What personal details go on a UAE CV?",
-          "Your name, a UAE phone number with +971 if you have one, email, city, LinkedIn, nationality, visa status and notice period. Do not write your Emirates ID or passport number on your CV."
-        ],
-        [
-          "How do I write my visa status on a CV?",
-          "Put it on one line under your contact details, for example Visa status: Employment visa, transferable, or Visa status: Visit visa, valid until March 2027. Add your notice period on the next line."
-        ],
-        [
-          "Should my UAE CV be in English or Arabic?",
-          "Most job ads in the UAE are in English, so an English CV is the default. If the ad asks for an Arabic CV, the AI resume translator turns your CV into Arabic in the same template, and you can edit every line before you download."
-        ],
-        [
-          "How long should a CV be for UAE jobs?",
-          "One page if you have up to five years of experience, two pages if you have more. Recruiters scan quickly, so keep the most recent roles first."
-        ],
-        [
-          "Should I send my CV as a PDF or a Word file?",
-          "Send a PDF unless the job ad asks for Word. 16 of our 24 templates also download as Word, including Budapest, Lima, Riga and Kiev."
-        ],
-        [
-          "Should I list languages on a UAE CV?",
-          "Yes. List each language with your level, for example English (fluent) and Arabic (conversational). Many UAE employers work in more than one language."
-        ],
-        [
-          "Can I use a template without a photo for UAE jobs?",
-          "Yes, if the job ad asks for a CV without a photo. Tokyo is our ATS layout with no photo slot."
-        ],
-        [
-          "Can I use the CV I already have?",
-          "Yes. Upload your current CV as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
-        ]
-      ],
-      "ctaH": "Ready for your next job in the UAE?",
-      "ctaP": "Upload the CV you have or import your LinkedIn profile, then pick a template with a photo slot and add your visa status.",
-      "facts": [
-        [
-          "Called",
-          "CV"
-        ],
-        [
-          "Length",
-          "1 to 2 pages"
-        ],
-        [
-          "Photo",
-          "Add a professional headshot"
-        ],
-        [
-          "Contact",
-          "Name, +971 phone, email, city, LinkedIn"
-        ],
-        [
-          "Personal details",
-          "Add nationality, visa status and notice period. Leave out Emirates ID and passport numbers"
-        ],
-        [
-          "Paper",
-          "A4"
-        ],
-        [
-          "Spelling",
-          "British or American, used consistently"
-        ],
-        [
-          "File",
-          "PDF, unless the job ad asks for Word"
-        ]
-      ]
-    },
-    "us": {
-      "lang": "en-US",
-      "country": "United States",
-      "hub": "Resume templates",
-      "doc": "resume",
-      "h1a": "Resume Templates",
-      "h1b": "for US Jobs",
-      "lead": "Pick one of 24 resume templates, add your experience and download a PDF or Word file. US recruiters expect one page and no photo, so start with a layout made for that.",
-      "ctaUpload": "Upload my resume",
-      "proof": [
-        "24 templates",
-        "PDF and Word downloads",
-        "5 ATS layouts"
-      ],
-      "glanceH": "What a US resume looks like",
-      "glanceP": "A US resume fits on one page, has no photo and leaves out personal details such as age or marital status. It starts with your contact details and a short summary, then your experience from the most recent job back.",
-      "galH": "Resume templates for US applications",
-      "galP": "These four have no photo slot, so your resume follows US hiring norms from the start.",
-      "rec": [
-        "Tokyo",
-        "Chicago",
-        "Prague",
-        "Sydney"
-      ],
-      "recLabel": "Best for the US",
-      "photoChip": false,
-      "pickH": "How to choose a resume template for a US job",
-      "pick": [
-        [
-          "Applying through job portals?",
-          "Pick one column with standard headings, so applicant tracking systems can read every section."
-        ],
-        [
-          "Want two columns without a photo?",
-          "Put short details in a narrow column and your experience beside it, with no photo slot."
-        ],
-        [
-          "Asked for a Word file?",
-          "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
-        ]
-      ],
-      "stepsH": "How to make your resume in 3 steps",
-      "stepsP": "Start from a template, the resume you already have, or your LinkedIn profile.",
-      "faqH": "Resume template FAQ",
-      "faq": [
-        [
-          "Which resume template is best for US jobs?",
-          "A one-page layout without a photo. Tokyo is our only ATS layout without a photo, so start there for online application portals. Chicago, Prague and Sydney also have no photo slot."
-        ],
-        [
-          "Should I put a photo on my resume in the US?",
-          "No. US employers avoid photos to keep hiring decisions free of bias, and some recruiters set aside resumes that include one."
-        ],
-        [
-          "How long should a resume be?",
-          "One page if you have less than ten years of experience. Two pages are fine for senior roles with a long track record."
-        ],
-        [
-          "What personal information should I leave off a US resume?",
-          "Your date of birth, age, marital status, photo and Social Security number. City and state are enough, so you can skip your street address."
-        ],
-        [
-          "What is the difference between a resume and a CV in the US?",
-          "In the US, a resume is a short summary of your experience for a job application. A CV is a longer academic record used for research, teaching and medical roles."
-        ],
-        [
-          "Should I send my resume as a PDF or a Word file?",
-          "Send a PDF unless the job ad asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
-        ],
-        [
-          "Are the resume templates ATS-friendly?",
-          "Tokyo, Budapest, Oslo, Gibraltar and Napoli are built for applicant tracking systems: standard headings, a clear reading order and all key details as text. Tokyo is the only one of the five without a photo slot."
-        ],
-        [
-          "Should I use a creative or a simple resume template?",
-          "Use a simple layout when you apply through a job portal, because applicant tracking systems read it reliably. Tokyo is our ATS layout without a photo."
-        ],
-        [
-          "Do I need a summary at the top of a US resume?",
-          "Usually yes. Two or three lines with your role, years of experience and best results help a recruiter decide in seconds whether to read on."
-        ],
-        [
-          "Can I use the resume I already have?",
-          "Yes. Upload your current resume as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
-        ]
-      ],
-      "ctaH": "Ready for your next application?",
-      "ctaP": "Upload the resume you have or import your LinkedIn profile, then pick a template and download a PDF or Word file.",
-      "facts": [
-        [
-          "Called",
-          "Resume"
-        ],
-        [
-          "Length",
-          "1 page. 2 pages with 10+ years of experience"
-        ],
-        [
-          "Photo",
-          "Leave it out"
-        ],
-        [
-          "Contact",
-          "Name, phone, email, city and state, LinkedIn"
-        ],
-        [
-          "Personal details",
-          "Leave out date of birth, age, marital status and full street address"
-        ],
-        [
-          "Paper",
-          "US Letter"
-        ],
-        [
-          "Spelling",
-          "American English"
-        ],
-        [
-          "File",
-          "PDF, unless the job ad asks for Word"
-        ]
-      ]
-    }
+ "templates": [
+  {
+   "name": "Budapest",
+   "slug": "budapest",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": true,
+   "badge": "Most popular",
+   "description": "Dark sidebar for contacts and skills, clean main column for experience.",
+   "builder": [
+    "budapest",
+    "black"
+   ]
+  },
+  {
+   "name": "Vienna",
+   "slug": "vienna",
+   "photo": true,
+   "columns": 2,
+   "word": false,
+   "ats": false,
+   "badge": "Recommended",
+   "description": "Bold header with your photo and a calm two-column body.",
+   "builder": [
+    "vienna",
+    "viennaBlack"
+   ]
+  },
+  {
+   "name": "Riga",
+   "slug": "riga",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "New",
+   "description": "Strong dark header that puts your name and role first.",
+   "builder": [
+    "riga",
+    "rigaGold"
+   ]
+  },
+  {
+   "name": "Sydney",
+   "slug": "sydney",
+   "photo": false,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "Minimal two-column layout with plenty of white space.",
+   "builder": [
+    "sydney",
+    "black"
+   ]
+  },
+  {
+   "name": "Lima",
+   "slug": "lima",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "Soft sidebar with a photo, good for client-facing roles.",
+   "builder": [
+    "lima",
+    "black"
+   ]
+  },
+  {
+   "name": "Tokyo",
+   "slug": "tokyo",
+   "photo": false,
+   "columns": 1,
+   "word": true,
+   "ats": true,
+   "badge": "",
+   "description": "Single column with clear section bands. Easy for recruiters to scan.",
+   "builder": [
+    "atsresume",
+    "atsLightBlue"
+   ]
+  },
+  {
+   "name": "Cali",
+   "slug": "cali",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "Colored sidebar that keeps contact details easy to find.",
+   "builder": [
+    "cali",
+    "black"
+   ]
+  },
+  {
+   "name": "Prague",
+   "slug": "prague",
+   "photo": false,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "Text-first layout for traditional industries.",
+   "builder": [
+    "prague",
+    "black"
+   ]
+  },
+  {
+   "name": "Cannes",
+   "slug": "cannes",
+   "photo": true,
+   "columns": 2,
+   "word": false,
+   "ats": false,
+   "badge": "",
+   "description": "Large name and photo with a tidy two-column body.",
+   "builder": [
+    "cannes",
+    "cannesBlack"
+   ]
+  },
+  {
+   "name": "Madrid",
+   "slug": "madrid",
+   "photo": true,
+   "columns": 2,
+   "word": false,
+   "ats": false,
+   "badge": "",
+   "description": "Photo and a dark side column on the right for skills and languages.",
+   "builder": [
+    "madrid",
+    "madridGirlBlue"
+   ]
+  },
+  {
+   "name": "Kiev",
+   "slug": "kiev",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A soft side column holds your photo, contact details, and skills.",
+   "builder": [
+    "kiev",
+    "fairPink"
+   ]
+  },
+  {
+   "name": "Monte Carlo",
+   "slug": "monte-carlo",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A framed photo header and icon-marked section titles across two columns.",
+   "builder": [
+    "montecarlo",
+    "black"
+   ]
+  },
+  {
+   "name": "Oslo",
+   "slug": "oslo",
+   "photo": true,
+   "columns": 1,
+   "word": false,
+   "ats": true,
+   "badge": "",
+   "description": "A dark header with your photo, then one column for everything else.",
+   "builder": [
+    "oslo",
+    "osloBlack"
+   ]
+  },
+  {
+   "name": "Chicago",
+   "slug": "chicago",
+   "photo": false,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A wide-spaced name over two clean columns. No photo needed.",
+   "builder": [
+    "chicago",
+    "black"
+   ]
+  },
+  {
+   "name": "Perth",
+   "slug": "perth",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A bold name and round photo, with skill ratings in the side column.",
+   "builder": [
+    "perth",
+    "black"
+   ]
+  },
+  {
+   "name": "San Francisco",
+   "slug": "san-francisco",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A dark name banner across the top, with a photo and two balanced columns.",
+   "builder": [
+    "sf",
+    "black"
+   ]
+  },
+  {
+   "name": "Brunei",
+   "slug": "brunei",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A colored name band and a matching side column for contact and skills.",
+   "builder": [
+    "brunei",
+    "bruneiBlue"
+   ]
+  },
+  {
+   "name": "Vladivostok",
+   "slug": "vladivostok",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A tall dark side column carries your photo, name, and skills.",
+   "builder": [
+    "vladivostok",
+    "vladivostokBlack"
+   ]
+  },
+  {
+   "name": "Shanghai",
+   "slug": "shanghai",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "Name and contact on top, icon-led sections in a narrow left column.",
+   "builder": [
+    "shanghai",
+    "shanghaiBlack"
+   ]
+  },
+  {
+   "name": "Rotterdam",
+   "slug": "rotterdam",
+   "photo": true,
+   "columns": 2,
+   "word": true,
+   "ats": false,
+   "badge": "",
+   "description": "A large name beside a round photo, with personal details in a light side column.",
+   "builder": [
+    "rotterdam",
+    "rotterdamGray"
+   ]
+  },
+  {
+   "name": "Gibraltar",
+   "slug": "gibraltar",
+   "photo": true,
+   "columns": 1,
+   "word": false,
+   "ats": true,
+   "badge": "",
+   "description": "Your photo next to your name, then one column in plain reading order.",
+   "builder": [
+    "gibraltar",
+    "gibraltarblack"
+   ]
+  },
+  {
+   "name": "Napoli",
+   "slug": "napoli",
+   "photo": true,
+   "columns": 1,
+   "word": false,
+   "ats": true,
+   "badge": "",
+   "description": "A centered serif name and a traditional one-column layout.",
+   "builder": [
+    "napoli",
+    "napoliblack"
+   ]
+  },
+  {
+   "name": "Berlin",
+   "slug": "berlin",
+   "photo": true,
+   "columns": 2,
+   "word": false,
+   "ats": false,
+   "badge": "",
+   "description": "A navy header with your photo and a right column for skill ratings.",
+   "builder": [
+    "berlin",
+    "berlinNavy"
+   ]
+  },
+  {
+   "name": "Boston",
+   "slug": "boston",
+   "photo": true,
+   "columns": 2,
+   "word": false,
+   "ats": false,
+   "badge": "",
+   "description": "Photo and contact in a slim left column, experience on the right.",
+   "builder": [
+    "boston",
+    "bostonBlack"
+   ]
   }
+ ],
+ "countries": {
+  "uk": {
+   "lang": "en-GB",
+   "country": "United Kingdom",
+   "hub": "CV templates",
+   "doc": "CV",
+   "h1a": "CV Templates",
+   "h1b": "for UK Jobs",
+   "lead": "Pick one of 24 CV templates, add your details and download a PDF or Word file. UK employers expect up to two pages and no photo, so start with a layout made for that.",
+   "ctaUpload": "Upload my CV",
+   "proof": [
+    "24 templates",
+    "PDF and Word downloads",
+    "5 ATS layouts"
+   ],
+   "glanceH": "What a UK CV looks like",
+   "glanceP": "A UK CV is two A4 pages at most, with no photo and no date of birth. It opens with your contact details and a short personal profile, then lists your work experience from the most recent job back.",
+   "galH": "CV templates for UK applications",
+   "galP": "These four have no photo slot, so nothing on the page looks empty or out of place to a UK recruiter.",
+   "rec": [
+    "Tokyo",
+    "Chicago",
+    "Sydney",
+    "Prague"
+   ],
+   "recLabel": "Best for the UK",
+   "photoChip": false,
+   "pickH": "How to choose a CV template for a UK job",
+   "pick": [
+    [
+     "Applying through job portals?",
+     "Pick one column with standard headings, so applicant tracking systems can read every section."
+    ],
+    [
+     "Finance, law or the public sector?",
+     "Keep it plain: a text-first layout with clear headings and no photo."
+    ],
+    [
+     "Asked for a Word file?",
+     "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+    ]
+   ],
+   "stepsH": "How to make your CV in 3 steps",
+   "stepsP": "Start from a template, the CV you already have, or your LinkedIn profile.",
+   "faqH": "UK CV template FAQ",
+   "faq": [
+    [
+     "Which CV template is best for UK jobs?",
+     "For most UK roles, pick a layout without a photo. Tokyo is our only ATS layout without a photo, so start there for online application portals. Prague is a text-first layout for traditional industries, Chicago puts a wide-spaced name over two clean columns, and Sydney keeps a minimal two-column layout with plenty of white space."
+    ],
+    [
+     "Are the CV templates free?",
+     "You can browse all 24 templates and start a draft for free. PDF and Word downloads need a subscription, and the price is shown before you pay. In the UK, the plain text (TXT) download is free."
+    ],
+    [
+     "Should I put a photo on my CV in the UK?",
+     "No. UK employers do not expect a photo, and many prefer CVs without one to keep hiring fair. Add one only if the job ad asks for it, as some acting and modelling jobs do."
+    ],
+    [
+     "How long should a CV be in the UK?",
+     "Two A4 pages for most people. If you are a student or a recent graduate, one page is usually enough."
+    ],
+    [
+     "What personal details go on a UK CV?",
+     "Your name, phone number, email, town or city and LinkedIn profile. Leave out your date of birth, age, marital status and nationality. If the job ad asks about your right to work in the UK, answer it in your cover letter."
+    ],
+    [
+     "Is a CV the same as a resume in the UK?",
+     "Yes, for job applications. In the UK, CV is the everyday word for what Americans call a resume. An academic CV is the exception: it is longer and lists publications and research."
+    ],
+    [
+     "Should I send my CV as a PDF or a Word file?",
+     "Send a PDF unless the job ad asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
+    ],
+    [
+     "Are the CV templates ATS-friendly?",
+     "Tokyo, Budapest, Oslo, Gibraltar and Napoli are built for applicant tracking systems: standard headings, a clear reading order and all key details as text. Tokyo is the only one of the five without a photo slot."
+    ],
+    [
+     "What is a personal profile on a UK CV?",
+     "A few short lines under your name and contact details that sum up who you are, what you do best and the job you want next."
+    ],
+    [
+     "Should I add references to my CV in the UK?",
+     "Only if someone has already agreed to give you one, such as a current or previous employer or a teacher. Leave their contact details off and write that references are available on request."
+    ],
+    [
+     "Can I use the CV I already have?",
+     "Yes. Upload your current CV as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+    ]
+   ],
+   "ctaH": "Ready for your next UK application?",
+   "ctaP": "Upload the CV you have or import your LinkedIn profile, then pick a template and download a PDF or Word file.",
+   "facts": [
+    [
+     "Called",
+     "CV"
+    ],
+    [
+     "Length",
+     "2 pages. Students and graduates: 1 page"
+    ],
+    [
+     "Photo",
+     "Leave it out"
+    ],
+    [
+     "Contact",
+     "Name, phone, email, town or city, LinkedIn"
+    ],
+    [
+     "Personal details",
+     "Leave out date of birth, age, marital status and nationality"
+    ],
+    [
+     "Paper",
+     "A4"
+    ],
+    [
+     "Spelling",
+     "British English"
+    ],
+    [
+     "File",
+     "PDF, unless the job ad asks for Word"
+    ]
+   ],
+   "source": [
+    "Personal details, profile and references advice follow the",
+    "https://nationalcareers.service.gov.uk/careers-advice/cv-sections",
+    "National Careers Service"
+   ],
+   "orderH": "What to put on a UK CV, section by section",
+   "order": [
+    [
+     "Contact details",
+     "Your name, phone number, email, town or city and LinkedIn profile, at the very top.",
+     "Grace Whitmore, Manchester, linkedin.com/in/gracewhitmore",
+     "id"
+    ],
+    [
+     "Personal profile",
+     "A few short lines on who you are, what you do best and the job you want.",
+     "Graphic designer with 10 years in print and digital, looking for a senior role in retail.",
+     "write"
+    ],
+    [
+     "Work experience",
+     "Most recent job first. Add the job title, employer and dates, then two or three lines on what you did.",
+     "Senior Graphic Designer, Harbour Print Co, 2022 to present. Lead design for eight long-term clients.",
+     "work"
+    ],
+    [
+     "Education",
+     "Latest first. Move it above work experience if you are a student or a recent graduate.",
+     "MA Graphic Design, 2014 to 2015",
+     "study"
+    ],
+    [
+     "Skills",
+     "Use the words from the job ad for the skills you really have.",
+     "InDesign, typography, print production",
+     "skills"
+    ],
+    [
+     "References",
+     "Add this section only if someone has agreed to give you one.",
+     "References available on request",
+     "chat"
+    ]
+   ],
+   "cv-lite": {
+    "title": "Simple CV Templates UK: No Photo, PDF and Word",
+    "description": "Simple CV templates for UK jobs, with clear headings and no photo. Fill in your details step by step and download your CV as a PDF or Word file.",
+    "h1a": "Simple CV Templates",
+    "lead": "Start with a clear layout and fill it in step by step. The four UK picks have no photo slot, use standard headings and fit the two pages employers expect.",
+    "galH": "Simple CV templates for UK jobs",
+    "ctaH": "Make a simple UK CV today"
+   }
+  },
+  "ae": {
+   "lang": "en-AE",
+   "country": "United Arab Emirates",
+   "hub": "CV templates",
+   "doc": "CV",
+   "h1a": "UAE CV Templates",
+   "h1b": "for Dubai and Gulf Jobs",
+   "lead": "Pick a CV template with a photo slot, put your nationality and visa status at the top, and download a PDF or Word file for jobs in Dubai, Abu Dhabi and across the UAE.",
+   "ctaUpload": "Upload my CV",
+   "proof": [
+    "20 templates with a photo slot",
+    "PDF and Word downloads",
+    "4 ATS layouts with a photo"
+   ],
+   "glanceH": "What a UAE CV looks like",
+   "glanceP": "A UAE CV is one to two pages, usually starts with a professional photo, and shows your nationality and visa status next to your contact details. Recruiters in Dubai and Abu Dhabi use those details to check when you can start.",
+   "galH": "CV templates for UAE applications",
+   "galP": "All eight have a photo slot. Budapest, Oslo, Gibraltar and Napoli are also built for applicant tracking systems.",
+   "rec": [
+    "Budapest",
+    "Oslo",
+    "Gibraltar",
+    "Napoli",
+    "Vienna",
+    "Lima",
+    "Riga",
+    "Kiev"
+   ],
+   "recLabel": "Best for the UAE",
+   "photoChip": true,
+   "pickH": "How to choose a CV template for a UAE job",
+   "pick": [
+    [
+     "Applying on job portals?",
+     "Pick an ATS layout with a photo slot, so you keep your photo and every section stays readable."
+    ],
+    [
+     "Client-facing role?",
+     "Pick a sidebar layout that puts your photo and contact details next to your experience."
+    ],
+    [
+     "Asked for a Word file?",
+     "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+    ]
+   ],
+   "stepsH": "How to make your UAE CV in 3 steps",
+   "stepsP": "Have your photo, visa status and notice period ready before you start.",
+   "faqH": "UAE CV template FAQ",
+   "faq": [
+    [
+     "What is the best CV format for jobs in the UAE?",
+     "A reverse-chronological CV of one to two pages, with your nationality, visa status and notice period near the top and, in most cases, a professional photo. Budapest, Oslo, Gibraltar and Napoli give you that layout and are built for applicant tracking systems."
+    ],
+    [
+     "Are the CV templates free?",
+     "You can browse all 24 templates and start a draft for free. PDF and Word downloads need a subscription, and the price is shown before you pay."
+    ],
+    [
+     "Should I add a photo to my CV in the UAE?",
+     "Often yes. Many UAE employers still expect a professional headshot on a plain background, but some prefer a CV without one, so follow the job ad. 20 of our 24 templates have a photo slot."
+    ],
+    [
+     "What personal details go on a UAE CV?",
+     "Your name, a UAE phone number with +971 if you have one, email, city, LinkedIn, nationality, visa status and notice period. Do not write your Emirates ID or passport number on your CV."
+    ],
+    [
+     "How do I write my visa status on a CV?",
+     "Put it on one line under your contact details, for example Visa status: Employment visa, transferable, or Visa status: Visit visa, valid until March 2027. Add your notice period on the next line."
+    ],
+    [
+     "Should my UAE CV be in English or Arabic?",
+     "Most job ads in the UAE are in English, so an English CV is the default. If the ad asks for an Arabic CV, the AI resume translator turns your CV into Arabic in the same template, and you can edit every line before you download."
+    ],
+    [
+     "How long should a CV be for UAE jobs?",
+     "One page if you have up to five years of experience, two pages if you have more. Recruiters scan quickly, so keep the most recent roles first."
+    ],
+    [
+     "Should I send my CV as a PDF or a Word file?",
+     "Send a PDF unless the job ad asks for Word. 16 of our 24 templates also download as Word, including Budapest, Lima, Riga and Kiev."
+    ],
+    [
+     "Should I list languages on a UAE CV?",
+     "Yes. List each language with your level, for example English (fluent) and Arabic (conversational). Many UAE employers work in more than one language."
+    ],
+    [
+     "Can I use a template without a photo for UAE jobs?",
+     "Yes, if the job ad asks for a CV without a photo. Tokyo is our ATS layout with no photo slot."
+    ],
+    [
+     "Can I use the CV I already have?",
+     "Yes. Upload your current CV as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+    ]
+   ],
+   "ctaH": "Ready for your next job in the UAE?",
+   "ctaP": "Upload the CV you have or import your LinkedIn profile, then pick a template with a photo slot and add your visa status.",
+   "facts": [
+    [
+     "Called",
+     "CV"
+    ],
+    [
+     "Length",
+     "1 to 2 pages"
+    ],
+    [
+     "Photo",
+     "Professional headshot, unless the job ad says otherwise"
+    ],
+    [
+     "Contact",
+     "Name, +971 phone, email, city, LinkedIn"
+    ],
+    [
+     "Personal details",
+     "Add nationality, visa status and notice period. Leave out Emirates ID and passport numbers"
+    ],
+    [
+     "Paper",
+     "A4"
+    ],
+    [
+     "Spelling",
+     "British or American, used consistently"
+    ],
+    [
+     "File",
+     "PDF, unless the job ad asks for Word"
+    ]
+   ],
+   "orderH": "What to put on a UAE CV, section by section",
+   "order": [
+    [
+     "Photo and contact details",
+     "A headshot on a plain background next to your name, +971 number, email and city.",
+     "Layla Haddad, Dubai, +971 50 000 4481",
+     "id"
+    ],
+    [
+     "Nationality and visa status",
+     "One line each, right under your contact details, with your notice period.",
+     "Visa status: Employment visa, transferable. Notice period: 1 month",
+     "stamp"
+    ],
+    [
+     "Professional summary",
+     "Two or three lines with your role, years of experience and the job you want.",
+     "Brand designer with 10 years of experience building identities for retail and food brands.",
+     "write"
+    ],
+    [
+     "Work experience",
+     "Most recent job first, with the job title, employer, city and dates.",
+     "Senior Brand Designer, Saffron Studio, Dubai, 2021 to present",
+     "work"
+    ],
+    [
+     "Education",
+     "Latest first, with the country if you studied outside the UAE.",
+     "MA Graphic Branding, Dubai, 2014 to 2015",
+     "study"
+    ],
+    [
+     "Skills and languages",
+     "Skills from the job ad that you really have, then each language with your level.",
+     "English (fluent), Arabic (native)",
+     "skills"
+    ]
+   ],
+   "cv-lite": {
+    "title": "Simple UAE CV Templates with a Photo Slot",
+    "description": "Simple CV templates for jobs in Dubai and Abu Dhabi, with room for a photo, nationality and visa status. Download as a PDF or Word file.",
+    "h1a": "Simple UAE CV Templates",
+    "lead": "Start with a clear layout and fill it in step by step. The UAE picks have a photo slot and keep your visa status and contact details easy to find.",
+    "galH": "Simple CV templates for UAE jobs",
+    "ctaH": "Make a simple UAE CV today"
+   }
+  },
+  "us": {
+   "lang": "en-US",
+   "country": "United States",
+   "hub": "Resume templates",
+   "doc": "resume",
+   "h1a": "Resume Templates",
+   "h1b": "for US Jobs",
+   "lead": "Pick one of 24 resume templates, add your experience and download a PDF or Word file. US recruiters expect one page and no photo, so start with a layout made for that.",
+   "ctaUpload": "Upload my resume",
+   "proof": [
+    "24 templates",
+    "PDF and Word downloads",
+    "5 ATS layouts"
+   ],
+   "glanceH": "What a US resume looks like",
+   "glanceP": "A US resume fits on one page, has no photo and leaves out personal details such as age or marital status. It starts with your contact details and a short summary, then your experience from the most recent job back.",
+   "galH": "Resume templates for US applications",
+   "galP": "These four have no photo slot, so your resume follows US hiring norms from the start.",
+   "rec": [
+    "Tokyo",
+    "Chicago",
+    "Prague",
+    "Sydney"
+   ],
+   "recLabel": "Best for the US",
+   "photoChip": false,
+   "pickH": "How to choose a resume template for a US job",
+   "pick": [
+    [
+     "Applying through job portals?",
+     "Pick one column with standard headings, so applicant tracking systems can read every section."
+    ],
+    [
+     "Want two columns without a photo?",
+     "Put short details in a narrow column and your experience beside it, with no photo slot."
+    ],
+    [
+     "Asked for a Word file?",
+     "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+    ]
+   ],
+   "stepsH": "How to make your resume in 3 steps",
+   "stepsP": "Start from a template, the resume you already have, or your LinkedIn profile.",
+   "faqH": "Resume template FAQ",
+   "faq": [
+    [
+     "Which resume template is best for US jobs?",
+     "A one-page layout without a photo. Tokyo is our only ATS layout without a photo, so start there for online application portals. Chicago, Prague and Sydney also have no photo slot."
+    ],
+    [
+     "Are the resume templates free?",
+     "You can browse all 24 templates and start a draft for free. PDF and Word downloads need a subscription, and the price is shown before you pay."
+    ],
+    [
+     "Should I put a photo on my resume in the US?",
+     "No. The US Equal Employment Opportunity Commission says employers should not ask applicants for a photo, so pick a layout without a photo slot."
+    ],
+    [
+     "How long should a resume be?",
+     "One page if you have less than ten years of experience. Two pages are fine for senior roles with a long track record."
+    ],
+    [
+     "What personal information should I leave off a US resume?",
+     "Your date of birth, age, marital status, photo and Social Security number. City and state are enough, so you can skip your street address."
+    ],
+    [
+     "What is the difference between a resume and a CV in the US?",
+     "In the US, a resume is a short summary of your experience for a job application. A CV is a longer academic record used for research, teaching and medical roles."
+    ],
+    [
+     "Should I send my resume as a PDF or a Word file?",
+     "Send a PDF unless the job ad asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
+    ],
+    [
+     "Are the resume templates ATS-friendly?",
+     "Tokyo, Budapest, Oslo, Gibraltar and Napoli are built for applicant tracking systems: standard headings, a clear reading order and all key details as text. Tokyo is the only one of the five without a photo slot."
+    ],
+    [
+     "Should I use a creative or a simple resume template?",
+     "Use a simple layout when you apply through a job portal, because applicant tracking systems read it reliably. Tokyo is our ATS layout without a photo."
+    ],
+    [
+     "Do I need a summary at the top of a US resume?",
+     "Usually yes. Two or three lines with your role, years of experience and best results help a recruiter decide in seconds whether to read on."
+    ],
+    [
+     "Can I use the resume I already have?",
+     "Yes. Upload your current resume as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+    ]
+   ],
+   "ctaH": "Ready for your next application?",
+   "ctaP": "Upload the resume you have or import your LinkedIn profile, then pick a template and download a PDF or Word file.",
+   "facts": [
+    [
+     "Called",
+     "Resume"
+    ],
+    [
+     "Length",
+     "1 page. 2 pages with 10+ years of experience"
+    ],
+    [
+     "Photo",
+     "Leave it out"
+    ],
+    [
+     "Contact",
+     "Name, phone, email, city and state, LinkedIn"
+    ],
+    [
+     "Personal details",
+     "Leave out date of birth, age, marital status and full street address"
+    ],
+    [
+     "Paper",
+     "US Letter"
+    ],
+    [
+     "Spelling",
+     "American English"
+    ],
+    [
+     "File",
+     "PDF, unless the job ad asks for Word"
+    ]
+   ],
+   "source": [
+    "The photo advice follows the",
+    "https://www.eeoc.gov/prohibited-employment-policiespractices",
+    "US Equal Employment Opportunity Commission"
+   ],
+   "orderH": "What to put on a US resume, section by section",
+   "order": [
+    [
+     "Contact details",
+     "Your name, phone number, email, city and state, and LinkedIn profile, at the very top.",
+     "Natalie Ortiz, Austin, TX, linkedin.com/in/natalieortiz",
+     "id"
+    ],
+    [
+     "Summary",
+     "Two or three lines with your role, years of experience and best results.",
+     "Graphic designer with 10 years of experience in print and digital work for retail and food brands.",
+     "write"
+    ],
+    [
+     "Work experience",
+     "Most recent job first. Start each bullet with a verb and add a number where you have one.",
+     "Prepared 200 print files a year without a reprint.",
+     "work"
+    ],
+    [
+     "Education",
+     "Latest degree first. Move it above experience if you just graduated.",
+     "MA Graphic Design, 2013 to 2015",
+     "study"
+    ],
+    [
+     "Skills",
+     "Match the wording of the job posting for the skills you really have.",
+     "InDesign, typography, print production",
+     "skills"
+    ],
+    [
+     "Certifications",
+     "Add licenses and certificates the job asks for, with the year. Skip this section if you have none.",
+     "Adobe Certified Professional, 2024",
+     "seal"
+    ]
+   ],
+   "cv-lite": {
+    "title": "Simple Resume Templates: One Page, No Photo",
+    "description": "Simple resume templates for US jobs, with clear headings and no photo. Fill in your details step by step and download a PDF or Word file.",
+    "h1a": "Simple Resume Templates",
+    "lead": "Start with a clear layout and fill it in step by step. The four US picks have no photo slot, use standard headings and work on one page.",
+    "galH": "Simple resume templates for US jobs",
+    "ctaH": "Make a simple resume today"
+   }
+  }
+ }
 }

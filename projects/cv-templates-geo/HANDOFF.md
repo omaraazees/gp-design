@@ -17,15 +17,17 @@ Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sit
 | Resumedone | Final design |
 | CV Lite | Design ready, open points below |
 
-A brand changes the logo, name, domain in the metadata, CTA colors, headline color and badge color. Layout and copy stay the same. Open points before CV Lite can go live:
+A brand changes the logo, name, domain in the metadata, CTA colors, headline color and badge color. Layout stays the same. CV Lite has its own title, description, H1, intro and gallery heading (the `cv-lite` block per country in `content.json`). Open points before CV Lite can go live:
 
-- **Copy**: the same text on both domains competes for the same search. CV Lite needs its own angle.
-- **Routes**: `/resume-options` and `/resume-templates` are Resumedone routes. Confirm them on cv-lite.com.
+- **Copy**: the head and hero differ, but about 95% of the sentences below them are the same as on Resumedone. Write a CV Lite version before launch, or launch these pages on one domain only.
+- **Free downloads and prices**: the "Are the templates free?" answer follows the llms.txt of each site. Confirm it with product.
+- **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). The button goes to `/upload-resume` until that is fixed.
 - **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in.
 
 ## Files
 
 - `src/content.json`: all country copy and template data
+- `src/locales.json`: languages of the live `/resume-templates` page, for hreflang
 - `src/page.mjs`: the markup, metadata and structured data
 - `assets/styles.css`: layout and components
 - `assets/motion.css`: everything that moves, with the two springs at the top
@@ -51,6 +53,7 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 - **Gallery motion**: cards that stay slide to their new place in 380ms, new cards fade in 30ms apart.
 - **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.
 - **How to choose**: the scan ticks each row as it passes, the page writes itself, the two files fan out once.
+- **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`.
 - **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
 - **Closing pages**: rise once when the band comes into view.
 - **FAQ**: native `details` with a shared `name`, so one answer is open at a time.
@@ -62,10 +65,26 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 
 Layout, copy, template order per country, breakpoints and motion.
 
+## SEO and GEO
+
+Google's own guide treats AI search as normal SEO: no llms.txt, special markup or text rewrites needed. So the work is in the page itself.
+
+- **One query per page**: cv templates uk, cv template uae, resume templates. CV Lite targets the "simple" version of each.
+- **Render on the server**: head tags, JSON-LD, all 24 cards and all FAQ answers must be in the first HTML response.
+- **JSON-LD** is built from the visible text. Change the text and the markup follows. The Organization and WebSite `@id` values match the live site. FAQ markup no longer gives a rich result in Google; it is kept because it costs nothing.
+- **hreflang** only works when pages link back to each other. Add `en-GB`, `en-AE` and `en-US` to the live `/resume-templates` page and to each of its language versions, in the same release as the new pages.
+- **US page** replaces the content of the live `/resume-templates`. That page has a comparison table and ATS, Word and photo sections that this design does not have. Compare Search Console data before replacing it.
+- **Sources**: UK advice follows the National Careers Service, US photo advice follows the EEOC. The UAE page has no official source, so its photo advice says "often", not "always".
+- **After launch**: add the new URLs to the sitemap, link to them from `/resume-templates`, and request indexing in Search Console.
+- **Update date**: `UPDATED` in `page.mjs`. Change it only when the content changes.
+
+## Links
+
+All links point to live pages, checked on 24 Dec 2026. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
+
 ## Placeholder or to connect
 
-- Links with `href="#"`: Upload, LinkedIn, Get started, language, footer
-- Template cards link to `/resume-options`. Pass the chosen template in your own way.
+- Links with `href="#"`: language, Pricing, FAQ
 - Header, footer, prices and payment logos: use the product's own components
 - Share images are in `assets/og/`. The metadata expects them at `/og/` on the live site.
 - Gilroy is a licensed font: the files are in `design-system/fonts/`, keep them out of public repos

@@ -1,11 +1,13 @@
 // CV templates landing: one layout, three countries. Copy lives in content.json, styles in ../assets/styles.css. The brand comes in as an argument, see shared/brands/index.mjs.
+import { sectionIcon } from "./section-icons.mjs";
 import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const { templates, countries } = read("content.json");
 const icons = read("icons.json");
+const locales = read("locales.json"); // languages of the live /resume-templates page, per brand
 
 const ASSETS = "/cv-templates-geo/assets";
-const UPDATED = ["2026-12-17", "December 17, 2026"];
+const UPDATED = ["2026-12-24", "December 24, 2026"];
 const bySlug = Object.fromEntries(templates.map((t) => [t.name, t]));
 const ALL = templates.map((t) => t.name);
 
@@ -31,21 +33,33 @@ const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""}
 const linkedin = `<svg class="rd-linkedin" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>`;
 const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" style="--n:${i}"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="--n:${i};width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="--n:${i};width:${x}%"></i>`)).join("");
 
-function jsonLd(geo, g, p, order, SITE, title) {
-  const url = SITE + p.route;
-  const crumbs = [["Home", SITE + "/"], [g.hub, SITE + "/resume-templates"]].concat(geo === "us" ? [] : [[g.country, url]]);
+const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-US": "us" };
+// Each page lists the pages that list it back. The US page is the live /resume-templates, so it keeps every language that page already has.
+function alternates(geo, brand) {
+  const country = Object.entries(HREFLANG).map(([lang, id]) => [lang, PAGES[id].route]);
+  const other = Object.entries(locales[brand.slug]).filter(([lang]) => geo === "us" || lang === "en");
+  return [...country, ...other, ["x-default", PAGES.us.route]].map(([lang, route]) => `<link rel="alternate" hreflang="${lang}" href="${brand.site}${route}">`).join("\n");
+}
+
+// The @id values of Organization and WebSite match the ones the live site already uses.
+function jsonLd(geo, g, p, order, brand, title, description) {
+  const SITE = brand.site, url = SITE + p.route, org = { "@id": SITE + "/#org" };
+  const crumbs = [["Home", SITE + "/"], [g.hub, SITE + PAGES.us.route]].concat(geo === "us" ? [] : [[g.country, url]]);
   return { "@context": "https://schema.org", "@graph": [
-    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description: p.description, inLanguage: g.lang, dateModified: UPDATED[0],
-      isPartOf: { "@id": SITE + "/#website" }, breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
+    { "@type": "Organization", ...org, name: brand.name, url: SITE + "/" },
+    { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: brand.name, publisher: org },
+    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description, inLanguage: g.lang, dateModified: UPDATED[0],
+      isPartOf: { "@id": SITE + "/#website" }, publisher: org, primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/og/${p.og}`, width: 1200, height: 630 },
+      breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
     { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
     { "@type": "ItemList", "@id": url + "#templates", name: g.h1a + " " + g.h1b, numberOfItems: order.length,
-      itemListElement: order.map((n, i) => ({ "@type": "ListItem", position: i + 1, name: n + " template" })) },
+      itemListElement: order.map((n, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", name: `${n} ${g.doc} template`, description: bySlug[n].description } })) },
     { "@type": "FAQPage", "@id": url + "#faq", mainEntity: g.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
 }
 
-const ctas = (g, where) => `<a href="#" class="rd-btn rd-cta" data-cta="${where}_upload">${icon("upload")}${esc(g.ctaUpload)}</a>
-            <a href="#" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${linkedin}Start with LinkedIn</a>`;
+const ctas = (g, brand, where) => `<a href="${brand.site}/upload-resume" class="rd-btn rd-cta" data-cta="${where}_upload">${icon("upload")}${esc(g.ctaUpload)}</a>
+            <a href="${brand.site}${brand.linkedin}" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${linkedin}Start with LinkedIn</a>`;
 
 const layoutMock = {
   uk: `<div>${bones("n56", 70, "h", 100, 92, 96, 60, "h", 100, 88, 94, 72)}</div>`,
@@ -56,7 +70,17 @@ const layoutMock = {
 export const pages = Object.entries(PAGES).map(([id, p]) => ({ id, route: p.route, label: countries[id].country }));
 
 export function render(geo, brand) {
-  const g = countries[geo], p = PAGES[geo], SITE = brand.site, url = SITE + p.route, title = `${p.title} | ${brand.name}`, isUS = geo === "us";
+  // A brand can replace any country text, so two domains do not compete with the same page.
+  const g = { ...countries[geo], ...countries[geo][brand.slug] }, p = PAGES[geo], SITE = brand.site, url = SITE + p.route, isUS = geo === "us";
+  const title = `${g.title || p.title} | ${brand.name}`, description = g.description || p.description;
+  const alt = (n) => `${n} ${g.doc} template: ${bySlug[n].columns === 1 ? "one column" : "two columns"}, ${bySlug[n].photo ? "with a photo" : "no photo"}`;
+  // Links inside FAQ answers. The structured data keeps the plain text.
+  const linked = (text) => esc(text).replace("AI resume translator", `<a href="${SITE}/ai-resume-translator">$&</a>`).replace("import your LinkedIn profile", `<a href="${SITE}${brand.linkedin}">$&</a>`);
+  const more = [
+    ...[["uk", "UK CV templates"], ["ae", "UAE CV templates"], ["us", "US resume templates"]].filter(([id]) => id !== geo).map(([id, label]) => [PAGES[id].route, label]),
+    ...(brand.categories ? [["/resume-templates/ats", `ATS ${g.doc} templates`], ["/resume-templates/word", `Word ${g.doc} templates`], ["/resume-templates/with-photo", `${isUS ? "Resume" : "CV"} templates with a photo`]] : []),
+    ["/resume-samples", isUS ? "Resume examples by job" : "CV examples by job"],
+  ];
   const img = (n) => `${ASSETS}/templates/${geo}/${bySlug[n].slug}.webp`;
   const slugs = (list) => list.map((n) => bySlug[n].slug).join(" ");
   const order = g.rec.concat(ALL.filter((n) => !g.rec.includes(n)));
@@ -103,9 +127,9 @@ export function render(geo, brand) {
     const t = bySlug[n];
     const tags = [t.photo ? "Photo slot" : "No photo", t.columns + (t.columns === 1 ? " column" : " columns"), t.word ? "PDF, Word" : "PDF", ...(t.ats ? ["ATS"] : [])];
     return `          <li data-template="${t.slug}"${g.rec.slice(0, 8).includes(n) ? "" : " hidden"}>
-            <a href="${SITE}/resume-options" class="rd-card" data-cta="gallery_use_template" aria-label="${esc(`Use the ${n} template. ${t.description} ${tags.join(", ")}`)}">
-              <span class="rd-prev"><img src="${img(n)}" alt="" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-scrim" aria-hidden="true"></span><span class="rd-use" aria-hidden="true">Use template</span></span>
-              <span class="rd-card-name">${n}</span>
+            <a href="${esc(`${SITE}/resume-options?template=${t.builder[0]}&color=${t.builder[1]}&uploadPhotoConfirmation=${t.photo ? "addPhotoNow" : "skipForNow"}`)}" class="rd-card" data-cta="gallery_use_template" aria-label="${esc(`Use the ${n} template. ${t.description} ${tags.join(", ")}`)}">
+              <span class="rd-prev"><img src="${img(n)}" alt="${alt(n)}" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-scrim" aria-hidden="true"></span><span class="rd-use" aria-hidden="true">Use template</span></span>
+              <h3 class="rd-card-name">${n}</h3>
               <span class="rd-card-desc">${esc(t.description)}</span>
               <span class="rd-tags">${t.badge ? `<span class="rd-tag rd-tag-badge">${t.badge}</span>` : ""}${tags.map((x) => `<span class="rd-tag">${x}</span>`).join("")}</span>
             </a>
@@ -118,14 +142,12 @@ export function render(geo, brand) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
-<meta name="description" content="${esc(p.description)}">
+<meta name="description" content="${esc(description)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="${url}">
-<link rel="alternate" hreflang="en-GB" href="${SITE}${PAGES.uk.route}">
-<link rel="alternate" hreflang="en-AE" href="${SITE}${PAGES.ae.route}">
-<link rel="alternate" hreflang="en-US" href="${SITE}${PAGES.us.route}">
-<link rel="alternate" hreflang="x-default" href="${SITE}${PAGES.us.route}">
+${alternates(geo, brand)}
 <meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(p.description)}">
+<meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${brand.name}">
@@ -136,7 +158,8 @@ export function render(geo, brand) {
 <meta property="og:image:alt" content="${esc(p.ogAlt.replace("Three ", `Three ${brand.name} `))}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
-<link rel="preload" as="image" href="${img(hero[0])}">
+<link rel="preload" as="image" href="${img(hero[0])}" fetchpriority="high">
+<link rel="preload" as="font" type="font/otf" href="/shared/fonts/gilroy-700.otf" crossorigin>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
 <link rel="stylesheet" href="/shared/brands.css">
@@ -144,7 +167,7 @@ export function render(geo, brand) {
 <link rel="stylesheet" href="${ASSETS}/motion.css">
 <script src="${ASSETS}/main.js" defer></script>
 <script type="application/ld+json">
-${JSON.stringify(jsonLd(geo, g, p, order, SITE, title), null, 2).replace(/</g, "\\u003c")}
+${JSON.stringify(jsonLd(geo, g, p, order, brand, title, description), null, 2).replace(/</g, "\\u003c")}
 </script>
 </head>
 <body>
@@ -152,23 +175,23 @@ ${JSON.stringify(jsonLd(geo, g, p, order, SITE, title), null, 2).replace(/</g, "
     <a href="${SITE}/" class="rd-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
     <nav class="rd-account" aria-label="Account">
       <a href="#" class="rd-crumb rd-lang" aria-label="Language: English">${icon("globe")}<span>English</span></a>
-      <a href="#" class="rd-btn rd-start" data-cta="header_get_started">Get started</a>
+      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_get_started">Get started</a>
     </nav>
   </header>
 
   <main>
     <section class="rd-hero" aria-labelledby="rd-h1">
       <div class="rd-hero-copy">
-        <nav class="rd-crumbs" aria-label="Breadcrumb"><ol><li><a href="${SITE}/" class="rd-crumb rd-hit">Home</a></li><li aria-hidden="true">/</li><li><a href="${SITE}/resume-templates" class="rd-crumb rd-hit">${g.hub}</a></li><li aria-hidden="true">/</li><li aria-current="page">${g.country}</li></ol></nav>
+        <nav class="rd-crumbs" aria-label="Breadcrumb"><ol><li><a href="${SITE}/" class="rd-crumb rd-hit">Home</a></li><li aria-hidden="true">/</li>${isUS ? `<li aria-current="page">${g.hub}</li>` : `<li><a href="${SITE}${PAGES.us.route}" class="rd-crumb rd-hit">${g.hub}</a></li><li aria-hidden="true">/</li><li aria-current="page">${g.country}</li>`}</ol></nav>
         <h1 id="rd-h1"><span>${g.h1a}</span> ${g.h1b}</h1>
         <p class="rd-lead">${esc(g.lead)}</p>
         <div class="rd-ctas" data-hero-ctas>
-            ${ctas(g, "hero")}
+            ${ctas(g, brand, "hero")}
         </div>
       </div>
       <div class="rd-hero-art">
         <div class="rd-tbx rd-loop" data-hero-tabs>
-          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page rd-deck">${hero.map((n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"><img src="${img(n)}" alt="" width="720" height="1018" decoding="async"></span>`).join("")}<span class="rd-shade"></span></span></div>
+          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page rd-deck">${hero.map((n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"><img src="${img(n)}" alt="${alt(n)}" width="720" height="1018" decoding="async" fetchpriority="${i ? "low" : "high"}"></span>`).join("")}<span class="rd-shade"></span></span></div>
           <div class="rd-tabs" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
         </div>
       </div>
@@ -199,11 +222,17 @@ ${each(g.pick, ([h, text], i) => `        <li><div class="rd-pick-stage rd-loop"
         <div class="rd-facts-copy">
           <h2 id="rd-glance">${g.glanceH}</h2>
           <p class="rd-facts-lead">${esc(g.glanceP)}</p>
-          <p class="rd-updated">Updated <time datetime="${UPDATED[0]}">${UPDATED[1]}</time>${g.srcUrl ? `. Personal details and profile advice follow the <a href="${g.srcUrl}">National Careers Service</a>.` : ""}</p>
+          <p class="rd-updated">Updated <time datetime="${UPDATED[0]}">${UPDATED[1]}</time>${g.source ? `. ${g.source[0]} <a href="${g.source[1]}">${g.source[2]}</a>.` : ""}</p>
         </div>
         <dl>
 ${each(g.facts, ([k, v]) => `          <div><dt>${k}</dt><dd>${esc(v)}</dd></div>`)}
         </dl>
+      </div>
+      <div class="rd-order">
+        <h2 id="rd-order">${g.orderH}</h2>
+        <ol class="rd-three">
+${each(g.order, ([h, text, example, pic]) => `          <li data-play>${sectionIcon(pic)}<h3>${h}</h3><p>${esc(text)}</p><p class="rd-eg"><span>Example</span>${esc(example)}</p></li>`)}
+        </ol>
       </div>
     </section>
 
@@ -225,8 +254,9 @@ ${each(steps, ([h, text, mock], i) => `        <li>
       <div class="rd-faq">
         <h2 id="rd-faq">${g.faqH}</h2>
         <div class="rd-faq-list">
-${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${esc(a)}</p></details>`)}
+${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${linked(a)}</p></details>`)}
         </div>
+        <nav class="rd-links" aria-labelledby="rd-links"><h2 id="rd-links">More templates and examples</h2><ul>${more.map(([route, label]) => `<li><a href="${SITE}${route}">${label}</a></li>`).join("")}</ul></nav>
       </div>
     </section>
 
@@ -236,7 +266,7 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
           <p id="rd-cta" class="rd-band-title">${esc(g.ctaH)}</p>
           <p class="rd-band-text">${esc(g.ctaP)}</p>
           <div class="rd-ctas">
-            ${ctas(g, "footer")}
+            ${ctas(g, brand, "footer")}
           </div>
         </div>
         <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" width="720" height="1018" loading="lazy" decoding="async"></span>`).join("")}</div>
@@ -254,13 +284,13 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
       <div class="rd-pay"><p>We accept these payments:</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
     </div>
     <div class="rd-legal">
-      <nav aria-label="Account links">${["Login", "Contact Us", "Cancel Subscription"].map((x) => `<a href="#" class="rd-flink">${x}</a>`).join("")}</nav>
-      <nav aria-label="Footer">${["Terms & Conditions", "Terms and Conditions of Sale", "Privacy Policy", "Pricing", "Cookie Policy", "Resume Templates", "Legal Notice", "FAQ"].map((x) => `<a href="#" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
+      <nav aria-label="Account links">${[["Login", "/login"], ["Contact Us", "/contact-us"], ["Cancel Subscription", "/cancel-subscription"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${x}</a>`).join("")}</nav>
+      <nav aria-label="Footer">${[["Terms & Conditions", "/terms-and-conditions"], ["Terms and Conditions of Sale", "/terms-and-conditions-of-sale"], ["Privacy Policy", "/privacy-policy"], ["Pricing"], ["Cookie Policy", "/cookie-policy"], ["Resume Templates", "/resume-templates"], ["Legal Notice", "/legal-notice"], ["FAQ"]].map(([x, to]) => `<a href="${to ? SITE + to : "#"}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
       <div><p>GREAT PONTON LIMITED</p><p>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p></div>
     </div>
   </footer>
 
-  <div class="rd-sticky" data-sticky inert><a href="#" class="rd-btn rd-cta" data-cta="sticky_upload">${icon("upload")}${esc(g.ctaUpload)}</a></div>
+  <div class="rd-sticky" data-sticky inert><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="sticky_upload">${icon("upload")}${esc(g.ctaUpload)}</a></div>
 </body>
 </html>
 `;

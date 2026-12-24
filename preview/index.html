@@ -63,7 +63,7 @@ main.innerHTML = WIDTHS.map((w) => `<figure data-w="${w}"><figcaption>${w}px</fi
 const figures = [...main.children];
 const frames = figures.map((f) => f.querySelector("iframe"));
 
-function load() {
+function load(top) {
   const project = PROJECTS.find((p) => p.slug === slug);
   if (!project.brands.some((b) => b.slug === brand)) brand = project.brands[0].slug;
   const url = pageUrl();
@@ -71,9 +71,18 @@ function load() {
   $("brands").innerHTML = project.brands.map((b) => `<button type="button" data-brand="${b.slug}" aria-pressed="${b.slug === brand}">${b.name}</button>`).join("");
   $("open").href = url;
   history.replaceState(null, "", `#${slug}--${brand}--${route}`);
-  const at = position(frames.find((f, i) => !figures[i].hidden));
+  const at = top ? 0 : position(frames.find((f, i) => !figures[i].hidden));
   frames.forEach((f) => {
-    f.onload = () => { bars(f); for (const type of ["wheel", "touchstart", "pointerdown", "keydown"]) f.contentWindow.addEventListener(type, () => { lead = f; }, { passive: true, capture: true }); if (at) scrollTo(f, at); f.contentWindow.addEventListener("scroll", () => sync(f), { passive: true }); };
+    f.onload = () => { bars(f);
+      f.contentDocument.addEventListener("click", (e) => {
+        const link = e.target.closest("a[href^=http]");
+        if (!link) return;
+        const page = project.pages.find((x) => x.route === new URL(link.href).pathname);
+        if (!page) { link.target = "_blank"; link.rel = "noopener"; return; }
+        e.preventDefault();
+        route = page.route.slice(1);
+        load(true);
+      }); for (const type of ["wheel", "touchstart", "pointerdown", "keydown"]) f.contentWindow.addEventListener(type, () => { lead = f; }, { passive: true, capture: true }); if (at) scrollTo(f, at); f.contentWindow.addEventListener("scroll", () => sync(f), { passive: true }); };
     f.contentWindow.location.replace(url);
   });
 }
