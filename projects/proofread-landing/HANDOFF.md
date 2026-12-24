@@ -97,6 +97,7 @@ On purpose different from the system:
 | Point | Here | Why |
 | --- | --- | --- |
 | Order of the two buttons | Upload first, create second | The page is for people who already have a resume |
+| Upload below 980px | Shown, also in the sticky bar | See Buttons |
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
 | Language switch in the header | Left out | There is one language. Add it with the first translation |
@@ -107,9 +108,9 @@ On purpose different from the system:
 
 **CtaButtons** through the brand slots: upload in blue, create in coral. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site.
 
-- Below 980px upload is hidden, the rule for every landing. On this page that costs the most, because visitors come with a finished resume.
-- At 767px and below a bar with the create button shows once the hero button is out of view, and hides when the closing button is on screen.
-- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_create`.
+- Upload shows at every width. The design system hides it below 980px, but visitors of this page already have a resume, and the CV templates pages show it too. Decided on 24 Dec 2026.
+- At 767px and below a bar with the upload button shows once the hero buttons are out of view, and hides when the closing buttons are on screen.
+- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_upload`.
 
 ## SEO and GEO
 
@@ -130,7 +131,6 @@ On purpose different from the system:
 | What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
 | Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
-| Upload below 980px | Hidden | The design system says so, but the CV templates pages do offer it there, and this page needs it most. Confirm the rule for this page |
 
 ## Not done
 

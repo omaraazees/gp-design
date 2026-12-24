@@ -193,7 +193,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
   </main>
 
   ${footer(c, brand)}
-  <div class="pr-sticky" data-sticky><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="sticky_create">${icon(I.create, 22)}${esc(c.ctaCreate)}</a></div>
+  <div class="pr-sticky" data-sticky><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="sticky_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a></div>
 </body>
 </html>
 `;

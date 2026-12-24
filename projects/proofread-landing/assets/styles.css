@@ -296,11 +296,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-band-art { position: static; height: 260px; overflow: hidden; }
   .pr-band-art .bp { zoom: 0.4; }
 }
-/* No upload on a landing below 980px: only "create" stays. */
-@media (max-width: 979.98px) {
-  .pr-ctas { grid-template-columns: minmax(0, 1fr); }
-  .pr-cta { display: none; }
-}
+/* Phones: the upload button stays in reach once the hero buttons are out of view. */
 @media (max-width: 767.98px) {
   .pr-sticky { position: fixed; inset: auto 0 0; z-index: 2; display: block; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--bg-primary); box-shadow: 0 -1px 0 var(--rule); visibility: hidden; translate: 0 100%; transition: translate var(--duration-exit) var(--ease-exit), visibility 0s var(--duration-exit); }
   .pr-sticky .pr-btn { display: flex; box-shadow: none; }
