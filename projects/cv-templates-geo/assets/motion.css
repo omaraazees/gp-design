@@ -72,11 +72,29 @@
 }
 
 /* Buttons and cards */
-.rd-btn svg {
-  transition: translate 200ms var(--ease-out);
+/* Icons act out their button on hover: a new arrow follows the first one up into the file, the plus makes a quarter turn.
+   One spring for both, and transitions only, so leaving halfway turns the movement around instead of restarting it. */
+.rd-ci,
+.rd-ci-go,
+.rd-ci-turn {
+  transition: 260ms var(--ease-out);
+  transition-property: translate, rotate;
+}
+.rd-ci-old,
+.rd-ci-new {
+  transition: opacity 110ms ease-out;
+}
+.rd-ci-new {
+  opacity: 0;
+}
+.rd-ci-turn {
+  transform-box: view-box;
+  transform-origin: 128px 128px;
 }
 .rd-more svg {
-  transition: rotate var(--duration-expand) var(--ease-out);
+  transition:
+    rotate var(--duration-expand) var(--ease-out),
+    translate 260ms var(--ease-out);
 }
 .rd-card .rd-prev img {
   transition:
@@ -85,7 +103,31 @@
     box-shadow 250ms ease-out;
 }
 @media (hover: hover) and (pointer: fine) {
-  .rd-cta:hover svg {
+  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
+  .rd-more:hover svg {
+    transition-duration: 550ms;
+    transition-timing-function: var(--spring-soft);
+  }
+  .rd-btn:hover .rd-ci {
+    translate: 0 -1px;
+  }
+  .rd-btn:hover .rd-ci-go {
+    translate: 0 -96px;
+  }
+  .rd-btn:hover .rd-ci-old {
+    opacity: 0;
+  }
+  .rd-btn:hover .rd-ci-new {
+    opacity: 1;
+    transition: opacity 160ms ease-out 50ms;
+  }
+  .rd-btn:hover .rd-ci-turn {
+    rotate: 90deg;
+  }
+  .rd-more:hover svg {
+    translate: 0 2px;
+  }
+  .rd-more[aria-expanded="true"]:hover svg {
     translate: 0 -2px;
   }
   .rd-card:hover .rd-prev img {
@@ -597,15 +639,23 @@
   .rd-foot .rd-page {
     transition: none;
   }
-  .rd-btn svg,
+  .rd-btn :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
   .rd-more svg,
   .rd-card .rd-prev img {
     transition: box-shadow 150ms ease-out;
   }
-  .rd-cta:hover svg,
+  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
+  .rd-more:hover svg,
+  .rd-more[aria-expanded="true"]:hover svg,
   .rd-card:hover .rd-prev img {
     translate: none;
     scale: none;
+  }
+  .rd-btn:hover .rd-ci-old {
+    opacity: 1;
+  }
+  .rd-btn:hover .rd-ci-new {
+    opacity: 0;
   }
   .rd-pick li:hover .rd-file {
     --fan: -3deg;

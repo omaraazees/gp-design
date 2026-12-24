@@ -21,7 +21,7 @@ A brand changes the logo, name, domain in the metadata, CTA colors, headline col
 
 - **Copy**: the head and hero differ, but about 95% of the sentences below them are the same as on Resumedone. Write a CV Lite version before launch, or launch these pages on one domain only.
 - **Free downloads and prices**: the "Are the templates free?" answer follows the llms.txt of each site. Confirm it with product.
-- **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). The button goes to `/upload-resume` until that is fixed.
+- **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import until that is fixed. Set `linkedin` in `shared/brands/index.mjs` to bring the copy back.
 - **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in.
 
 ## Files
@@ -49,10 +49,12 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 
 ## Behavior
 
+- **CTAs**: only two on every page and brand. "Upload my CV" opens `/upload-resume`, "Create new CV" opens `/onboard/start`. The US page says resume. Template cards keep "Use template".
 - **Gallery**: all 24 templates are in the HTML. A filter reorders and hides cards. Lists longer than 8 show "See all" and "Show fewer".
 - **Gallery motion**: cards that stay slide to their new place in 380ms, new cards fade in 30ms apart.
 - **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.
 - **How to choose**: the scan ticks each row as it passes, the page writes itself, the two files fan out once.
+- **Button icons**: on hover the upload arrow travels up through the file and the plus makes a quarter turn, both on the same spring. Leaving early turns the movement around.
 - **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`.
 - **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
 - **Closing pages**: rise once when the band comes into view.
@@ -80,11 +82,10 @@ Google's own guide treats AI search as normal SEO: no llms.txt, special markup o
 
 ## Links
 
-All links point to live pages, checked on 24 Dec 2026. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
+All links point to live pages, checked on 24 Dec 2026, except the new UK and UAE pages. Those return a 404 until launch. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
 
 ## Placeholder or to connect
 
-- Links with `href="#"`: language, Pricing, FAQ
 - Header, footer, prices and payment logos: use the product's own components
 - Share images are in `assets/og/`. The metadata expects them at `/og/` on the live site.
 

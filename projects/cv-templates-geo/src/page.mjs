@@ -29,8 +29,6 @@ const PAGES = {
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const each = (list, fn) => list.map(fn).join("\n");
 const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
-// The official LinkedIn logo, not a Phosphor icon.
-const linkedin = `<svg class="rd-linkedin" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>`;
 const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" style="--n:${i}"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="--n:${i};width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="--n:${i};width:${x}%"></i>`)).join("");
 
 const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-US": "us" };
@@ -58,8 +56,21 @@ function jsonLd(geo, g, p, order, brand, title, description) {
   ] };
 }
 
-const ctas = (g, brand, where) => `<a href="${brand.site}/upload-resume" class="rd-btn rd-cta" data-cta="${where}_upload">${icon("upload")}${esc(g.ctaUpload)}</a>
-            <a href="${brand.site}${brand.linkedin}" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${linkedin}Start with LinkedIn</a>`;
+// Phosphor file-arrow-up and plus as strokes, so the arrow and the plus can move on their own. The inner svg is the window the arrow travels through.
+const ctaSvg = (parts) => `<svg class="rd-ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${parts}</svg>`;
+const ctaIcon = {
+  upload: ctaSvg(`<path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/><svg x="88" y="96" width="80" height="112" viewBox="88 96 80 112"><g class="rd-ci-go"><path class="rd-ci-old" d="M104 144l24-24 24 24M128 120v64"/><path class="rd-ci-new" d="M104 240l24-24 24 24M128 216v64"/></g></svg>`),
+  create: ctaSvg(`<path class="rd-ci-turn" d="M40 128h176M128 40v176"/>`),
+};
+const ctas = (g, brand, where) => `<a href="${brand.site}/upload-resume" class="rd-btn rd-cta" data-cta="${where}_upload">${ctaIcon.upload}${esc(g.ctaUpload)}</a>
+            <a href="${brand.site}/onboard/start" class="rd-btn rd-cta-2" data-cta="${where}_create">${ctaIcon.create}Create new ${g.doc}</a>`;
+
+// A brand without a LinkedIn import page does not promise the import in its copy.
+const LINKEDIN_COPY = [
+  [/Start from a template, the (.+?), or your LinkedIn profile\./g, "Start from a template or the $1."],
+  [/ You can also import your LinkedIn profile\./g, ""],
+];
+const withoutLinkedIn = (copy) => JSON.parse(LINKEDIN_COPY.reduce((text, [from, to]) => text.replace(from, to), JSON.stringify(copy)));
 
 const layoutMock = {
   uk: `<div>${bones("n56", 70, "h", 100, 92, 96, 60, "h", 100, 88, 94, 72)}</div>`,
@@ -71,7 +82,8 @@ export const pages = Object.entries(PAGES).map(([id, p]) => ({ id, route: p.rout
 
 export function render(geo, brand) {
   // A brand can replace any country text, so two domains do not compete with the same page.
-  const g = { ...countries[geo], ...countries[geo][brand.slug] }, p = PAGES[geo], SITE = brand.site, url = SITE + p.route, isUS = geo === "us";
+  const copy = { ...countries[geo], ...countries[geo][brand.slug] };
+  const g = brand.linkedin ? copy : withoutLinkedIn(copy), p = PAGES[geo], SITE = brand.site, url = SITE + p.route, isUS = geo === "us";
   const title = `${g.title || p.title} | ${brand.name}`, description = g.description || p.description;
   const alt = (n) => `${n} ${g.doc} template: ${bySlug[n].columns === 1 ? "one column" : "two columns"}, ${bySlug[n].photo ? "with a photo" : "no photo"}`;
   // Links inside FAQ answers. The structured data keeps the plain text.
@@ -117,7 +129,7 @@ export function render(geo, brand) {
     ["Pick a template", "Start with one of the templates above. You can switch to another one later without retyping anything.",
       `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(g.rec[0])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><img class="rd-dimB" src="${img(g.rec[1])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-sel"></span><span class="rd-cursor"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5h6.3z" fill="currentColor" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
     [isUS ? "Add your experience" : "Add your details",
-      geo === "ae" ? "Fill in each section in the builder, add your photo, nationality and visa status, or upload your current CV." : `Fill in each section in the builder, upload your current ${g.doc}, or import your LinkedIn profile. Your content moves into the template you picked.`,
+      geo === "ae" ? "Fill in each section in the builder, add your photo, nationality and visa status, or upload your current CV." : `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
       `<div class="rd-mock rd-mock-form">${field("is-ok", "Job title", "Marketing manager")}${field("is-focus", ...second)}<span class="rd-mock-upload">${icon("uploadSmall", 14)}Upload my ${g.doc}</span></div>`],
     ["Download it", `Download ${isUS ? "a US Letter" : "an A4"} PDF, or a Word file if the template supports it. PDF and Word downloads need a subscription.`,
       `<div class="rd-mock"><div class="rd-dl"><span class="rd-dl-icon rd-dl-pdf">${icon("pdf")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.pdf</span><span class="rd-dl-state"><span class="rd-ready">${icon("ready", 14)}Ready</span><span class="rd-bar"><span class="rd-fill"></span></span></span></span><span class="rd-dl-go rd-ping">${icon("download", 16)}</span></div><div class="rd-dl rd-dl-line"><span class="rd-dl-icon rd-dl-word">${icon("word")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.docx</span><span class="rd-dl-meta">Word</span></span><span class="rd-dl-go rd-dl-go-idle">${icon("download", 16)}</span></div></div>`],
@@ -174,8 +186,7 @@ ${JSON.stringify(jsonLd(geo, g, p, order, brand, title, description), null, 2).r
   <header class="rd-header">
     <a href="${SITE}/" class="rd-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
     <nav class="rd-account" aria-label="Account">
-      <a href="#" class="rd-crumb rd-lang" aria-label="Language: English">${icon("globe")}<span>English</span></a>
-      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_get_started">Get started</a>
+      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${g.doc}</a>
     </nav>
   </header>
 
@@ -285,12 +296,12 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
     </div>
     <div class="rd-legal">
       <nav aria-label="Account links">${[["Login", "/login"], ["Contact Us", "/contact-us"], ["Cancel Subscription", "/cancel-subscription"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${x}</a>`).join("")}</nav>
-      <nav aria-label="Footer">${[["Terms & Conditions", "/terms-and-conditions"], ["Terms and Conditions of Sale", "/terms-and-conditions-of-sale"], ["Privacy Policy", "/privacy-policy"], ["Pricing"], ["Cookie Policy", "/cookie-policy"], ["Resume Templates", "/resume-templates"], ["Legal Notice", "/legal-notice"], ["FAQ"]].map(([x, to]) => `<a href="${to ? SITE + to : "#"}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
+      <nav aria-label="Footer">${[["Terms & Conditions", "/terms-and-conditions"], ["Terms and Conditions of Sale", "/terms-and-conditions-of-sale"], ["Privacy Policy", "/privacy-policy"], ["Cookie Policy", "/cookie-policy"], ["Resume Templates", "/resume-templates"], ["Legal Notice", "/legal-notice"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
       <div><p>GREAT PONTON LIMITED</p><p>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p></div>
     </div>
   </footer>
 
-  <div class="rd-sticky" data-sticky inert><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="sticky_upload">${icon("upload")}${esc(g.ctaUpload)}</a></div>
+  <div class="rd-sticky" data-sticky inert><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="sticky_upload">${ctaIcon.upload}${esc(g.ctaUpload)}</a></div>
 </body>
 </html>
 `;
