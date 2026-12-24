@@ -1,0 +1,142 @@
+# Handoff - Resume proofreader
+
+Landing page for the Proofread resume feature. Resumedone in English only, not final.
+
+## Get this project
+
+This clones only this project and the shared files it needs. Node is the only requirement, there is nothing to install.
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/omaraazees/gp-design.git proofread-landing
+cd proofread-landing
+git sparse-checkout set projects/proofread-landing shared design-system preview
+node serve.mjs   # http://localhost:4810/preview/proofread-landing
+```
+
+Live route: `/ai-resume-proofreader`, next to `/ai-resume-translator`. It returned a 404 on 24 Dec 2026, so it is free to use.
+
+## Decision
+
+Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero is the Proofread panel of the product next to a resume, because it is the easiest to translate.
+
+- Kept from the product: groups by resume section, before and after with the sentence around it, Apply fix, Dismiss, Undo, Apply all. The resume itself carries no marks, because the product has none.
+- 3 sample mistakes instead of 7: a repeated address, a repeated skill and one typo. The first two work in every language, so only the typo is written per language.
+- Rejected, Red pen: the headline was a typo corrected in the text ("tpyo"). It needs a new joke in every language, and a crawler reads the wrong word in the H1.
+- Rejected, Before / after slider: it shows the result and not the feature, and it depends on red marks in the resume that the product does not have.
+
+## Files
+
+- `src/resumedone.json`: every word of the page, the demo, the sample resume and the screen reader labels included
+- `src/page.mjs`: markup, metadata and JSON-LD, built from that text
+- `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
+- `assets/styles.css`: layout and components, tokens only
+- `assets/demo.js`: the demo. It has no text of its own
+- `assets/motion.js`: starts the motion of a section when it comes into view, and shows the upload bar on phones
+- `og/render.mjs`: draws the share image from the demo
+- Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
+
+## New brand or language
+
+Copy the JSON, translate the values and keep the keys. No text is shared between brands.
+
+- `lang` and `dir` set the language, the date format, the numbers and the direction.
+- `fixAll`, `left` and `applied` have one text per plural form (`one`, `few`, `many`, `other`, as in `Intl.PluralRules`). `other` is required.
+- `sample.fields` is the resume. A number in a list is the place of that issue in `sample.issues`. A missing field stops the build.
+- Write a real typo of the language in issue 0. Do not translate "releaunch".
+- Issue 3, the missing article, has `"demo": false`: it is only in "What it catches". For a language without articles, take a mistake that language does have, or remove `issue` from that check and it becomes text only.
+- The build makes one file per brand today. A language needs its own route and `hreflang`, as in `cv-templates-geo`.
+
+Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. Not checked: real translations and fonts for other scripts. In RTL the Budapest resume itself is not mirrored. Check what the product does.
+
+## Sections
+
+1. Hero: H1, lead, upload and create buttons, working demo of the feature
+2. What it catches: one enlarged part of the resume per group
+3. How to proofread your resume in 4 steps
+4. What does the Resumedone resume proofreader do: answer paragraph and facts
+5. Resume proofreader, spell checker or AI chat: table
+6. What you still need to check yourself
+7. Questions
+8. Closing buttons
+
+## Demo
+
+- A fix folds its card to one green line with Undo, changes the resume and lights up the new word once.
+- On a phone the resume is above the panel and moves to the corrected word.
+- Without JavaScript the resume and the issues are readable and the buttons are hidden.
+- The first fix plays by itself, once, when its button is in view. A click, key or scroll in the demo stops it.
+- After a fix the other cards slide to their new place in 280 ms. A second click starts from the place on screen, so nothing jumps. The old card fades in 120 ms while they move.
+- A fix made with the keyboard shows its result at once, without motion.
+
+## Motion
+
+Every section has one, and each shows something about the feature. Titles and paragraphs do not fade in, only the hero lead does.
+
+| Section | What moves |
+| --- | --- |
+| Hero | Lead, buttons and demo rise once. The H1 does not wait, it counts for the loading speed |
+| What it catches | The mistake is marked, the note opens, the old text is struck, the new text appears, then the word in the resume is corrected. Starts when 60% of the picture is in view |
+| Steps | The four pictures arrive in reading order, the first one from furthest away |
+| Facts, own checks | The items arrive one by one, the first one leads |
+| Questions | They only fade in, they are there to be read |
+| Table | The checks in our column appear row by row |
+| Closing | The corrected resume slides up and its fixes light up |
+
+- `assets/motion.js` hides only parts that are still below the screen. Without it, with reduced motion and in print, everything is visible at once.
+- In a group the gaps get shorter: 90, 61, 54 ms. Equal gaps look mechanical.
+- Curves come from the design system tokens: `--ease-out` for enters, `--ease-in-out` for the marks, `--ease-drawer` for the resume and the phone bar, `ease` for color and opacity. No `ease-in`, so `--ease-exit` is not used.
+- The intro does not play again after the back button of the browser. With reduced motion only fades are left.
+- Only opacity, translate and scale move. Exceptions: the mark (background), the color of the strike line, and the height of an opened question.
+
+## Design system
+
+The page follows the Great Ponton Design System in `design-system/`.
+
+- **Type** uses "Landing type steps" (H1 64, 52, 36), not the older 52px `landing-display` token.
+- **Spacing** is 96, 80, 64 on white and 80, 64, 64 on `dashboard-bg`. White and tinted sections alternate.
+- **Components:** SiteHeader, Breadcrumb, CtaButtons, NumberedSteps, Faq, SiteFooter. The demo copies the live Proofread panel and keeps its own sizes.
+- **Text** is `text-secondary` on white. The hero and the tinted sections use `link-muted`, because `text-secondary` is below 4.5:1 there.
+
+On purpose different from the system:
+
+| Point | Here | Why |
+| --- | --- | --- |
+| Order of the two buttons | Upload first, create second | The page is for people who already have a resume |
+| Upload below 980px | Shown, also in the sticky bar | See Buttons |
+| Icons in the buttons | Yes | Design choice for this page |
+| NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
+| Language switch in the header | Left out | There is one language. Add it with the first translation |
+| SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
+| HeroUpload | Not used | It is the orange CV Elevator zone and would push the demo down |
+
+## Buttons
+
+**CtaButtons** through the brand slots: upload in blue, create in coral. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site.
+
+- Upload shows at every width. The design system hides it below 980px, but visitors of this page already have a resume, and the CV templates pages show it too. Decided on 24 Dec 2026.
+- At 767px and below a bar with the upload button shows once the hero buttons are out of view, and hides when the closing buttons are on screen.
+- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_upload`.
+
+## SEO and GEO
+
+- Main query: ai resume proofreader. Second: resume grammar checker, covered in the text and not in the H1.
+- Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The facts under it are a `dl`, the comparison is a real `table`, the steps are an `ol`.
+- Two of the questions come from People also ask for the main query: "Can AI proofread my resume?" and "Can ChatGPT be used as a proofreader?" (Google US, 24 Dec 2026).
+- Everything is in the first HTML response. Keep it that way.
+- JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
+- After launch: add the URL to the sitemap and link to it from the home page and `/ai-resume-translator`. No `hreflang` until the page is translated.
+- `updated` in the JSON is the date on the page. Change it only when the content changes.
+
+## Confirm before launch
+
+| Point | Used on the page | Why |
+| --- | --- | --- |
+| Where an upload lands | "Open the Finish it step" in step 2 | Today the check is on the last step of the builder. A visitor from this page expects the results right after the upload. Best fix: open the proofread results directly |
+| Upload formats | PDF, Word, ODT, TXT, RTF, HTML, JPG, PNG, HEIC | Read from the upload field on 16 Dec 2026 |
+| What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
+| Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
+| Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
+
+## Not done
+
+Other brands, translations, a keyboard and screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.

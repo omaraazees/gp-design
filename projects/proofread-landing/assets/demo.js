@@ -1,0 +1,153 @@
+// The Proofread panel of the product, on a sample resume. A fix folds its card and changes the page next to it.
+// Its words come from the page (data-words), so a translation needs no change here.
+for (const demo of document.querySelectorAll("[data-demo]")) {
+  const all = (s) => [...demo.querySelectorAll(s)], one = (s) => demo.querySelector(s);
+  const words = JSON.parse(one("[data-words]").textContent), plural = new Intl.PluralRules(words.lang), number = new Intl.NumberFormat(words.lang);
+  const say = (forms, n) => ((n === 0 && forms.zero) || forms[plural.select(n)] || forms.other).replace("{n}", number.format(n));
+  const cards = all("[data-card]"), N = cards.length, state = {}; // state: undefined, "fixed" or "dismissed"
+  const mark = (i) => one(`[data-mark="${i}"]`), cardOf = (i) => one(`[data-card="${i}"]`);
+  const pan = one("[data-pan]"), stage = one(".ed-stage");
+  let type = "", at = cards[0].dataset.card;
+
+  // Slides the resume under its frame until the corrected word is in view.
+  const place = () => {
+    const frame = stage.getBoundingClientRect(), from = pan.getBoundingClientRect(), page = pan.querySelector(".bp").getBoundingClientRect(), m = mark(at).getBoundingClientRect();
+    const x = m.left - from.left, y = m.top - from.top, w = frame.width, h = frame.height; // where the word is, whatever the pan is now
+    const center = x + m.width / 2 - w / 2;
+    const px = x + m.width + 20 > w ? Math.min(page.right - from.left + 20 - w, center) : x < 20 ? Math.max(page.left - from.left - 20, center) : 0;
+    const py = y > h * 0.8 ? Math.min(Math.max(0, page.bottom - from.top + 28 - h), y - h * 0.4) : 0;
+    pan.style.transform = `translate(${-px}px, ${-py}px)`;
+  };
+  const go = () => {
+    pan.style.transition = keys ? "none" : "";
+    place();
+  };
+  const draw = () => {
+    const open = cards.filter((c) => !state[c.dataset.card]), done = N - open.length;
+    if (!open.some((c) => c.dataset.type === type)) type = "";
+    cards.forEach((c) => {
+      const s = state[c.dataset.card];
+      c.classList.toggle("is-fixed", s === "fixed");
+      c.hidden = s === "dismissed" || (!!type && c.dataset.type !== type);
+      mark(c.dataset.card).classList.toggle("is-fixed", s === "fixed");
+    });
+    all("[data-section]").forEach((sec) => {
+      const mine = [...sec.querySelectorAll("[data-card]")];
+      sec.hidden = mine.every((c) => c.hidden);
+      sec.querySelector("[data-left]").textContent = say(words.left, mine.filter((c) => open.includes(c) && !c.hidden).length);
+    });
+    all("[data-filter]").forEach((f) => {
+      const n = open.filter((c) => !f.dataset.filter || c.dataset.type === f.dataset.filter).length;
+      f.setAttribute("aria-pressed", f.dataset.filter === type);
+      f.querySelector("span").textContent = number.format(n);
+      f.hidden = !n;
+    });
+    one("[data-count]").textContent = words.count.replace("{n}", number.format(done)).replace("{total}", number.format(N));
+    one("[data-bar]").style.transform = `scaleX(${done / N})`;
+    if (open.length) one("[data-all]").textContent = say(words.fixAll, open.length);
+    one("[data-all]").style.visibility = open.length ? "" : "hidden";
+    one("[data-chips]").hidden = !open.length;
+    one("[data-ready]").hidden = !!open.length;
+  };
+  // The corrected word lights up once, then the resume is clean again.
+  const flash = (i) => {
+    const tint = getComputedStyle(demo).getPropertyValue("--banner-success-border");
+    mark(i).animate([{ backgroundColor: tint, color: "black", offset: 0 }, { backgroundColor: tint, color: "black", offset: 0.6 }, { backgroundColor: "transparent" }], { duration: 1600, easing: "ease" });
+  };
+  const focus = (el) => el.focus({ preventScroll: true });
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const out = "cubic-bezier(0.23, 1, 0.32, 1)";
+  // Changes the list, then lets every row slide from where it was to its new place. It starts from the place on screen, so a fast second click does not jump.
+  // With a key the result is simply there. With reduced motion nothing moves, but the fades stay.
+  let keys = false;
+  const ghost = (c, r) => {
+    const list = one("[data-list]"), box = list.getBoundingClientRect(), old = c.cloneNode(true);
+    [old, ...old.querySelectorAll("*")].forEach((el) => Object.keys(el.dataset).forEach((k) => delete el.dataset[k]));
+    old.classList.add("ed-ghost");
+    old.inert = true;
+    old.ariaHidden = "true";
+    Object.assign(old.style, { top: `${r.top - box.top + list.scrollTop}px`, left: `${r.left - box.left}px`, width: `${r.width}px`, height: `${r.height}px` });
+    return () => { list.prepend(old); old.animate([{ opacity: 1 }, calm.matches ? { opacity: 0 } : { opacity: 0, filter: "blur(2px)" }], { duration: 120, easing: "ease" }).finished.finally(() => old.remove()); };
+  };
+  const slide = (change, leaving = []) => {
+    if (keys) return change();
+    const ghosts = leaving.map((i) => cardOf(i)).filter((c) => !c.hidden).map((c) => ghost(c, c.getBoundingClientRect()));
+    const rows = all("[data-section] > h2, [data-card]"), was = new Map(rows.map((el) => [el, el.getBoundingClientRect()])), folded = new Set(cards.filter((c) => c.classList.contains("is-fixed")));
+    change();
+    ghosts.forEach((show) => show());
+    if (!calm.matches) move(rows, was);
+    cards.forEach((c) => {
+      const fixed = c.classList.contains("is-fixed");
+      if (c.hidden || fixed === folded.has(c)) return;
+      c.querySelector(fixed ? ".ed-done" : ".ed-open").animate([{ opacity: 0 }, {}], { duration: 200, delay: fixed ? 70 : 0, fill: "backwards", easing: "ease" }); // after the old text has mostly gone
+      if (fixed && !calm.matches) c.querySelector(".ed-state").animate([{ scale: 0.6 }, { scale: 1 }], { duration: 280, easing: out });
+    });
+  };
+  const move = (rows, was) => {
+    rows.forEach((el) => el.getAnimations().filter((a) => a.id === "slide").forEach((a) => a.cancel()));
+    const now = rows.map((el) => el.getBoundingClientRect());
+    rows.forEach((el, i) => {
+      if (!now[i].height) return;
+      const dy = was.get(el).top - now[i].top;
+      if (!was.get(el).height) el.animate([{ opacity: 0 }, {}], { id: "slide", duration: 200, easing: "ease" });
+      else if (Math.abs(dy) > 1) el.animate([{ translate: `0 ${dy}px` }, { translate: "0 0" }], { id: "slide", duration: 280, easing: out });
+    });
+  };
+  const fix = (i) => { at = i; slide(() => { state[i] = "fixed"; draw(); }, [i]); go(); flash(i); };
+  demo.addEventListener("click", (e) => {
+    const d = e.target.closest("button")?.dataset;
+    if (!d) return;
+    keys = e.detail === 0; // a click made with Enter or Space
+    if (d.fix) { fix(d.fix); focus(cardOf(at).querySelector("[data-undo]")); }
+    else if (d.undo) { at = d.undo; slide(() => { delete state[at]; draw(); }); go(); focus(cardOf(at).querySelector("[data-fix]")); }
+    else if (d.dismiss) { slide(() => { state[d.dismiss] = "dismissed"; draw(); }, [d.dismiss]); focus(one("[data-list]")); }
+    else if ("all" in d) {
+      const left = cards.map((c) => c.dataset.card).filter((i) => !state[i]);
+      at = cards[0].dataset.card;
+      slide(() => { left.forEach((i) => (state[i] = "fixed")); type = ""; draw(); }, left);
+      go(); left.forEach(flash); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
+    }
+    else if ("reset" in d) { slide(() => { for (const k in state) delete state[k]; draw(); }); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
+    else if ("filter" in d) { slide(() => { type = d.filter; draw(); }); one("[data-list]").scrollTop = 0; }
+  });
+  addEventListener("resize", place);
+  document.fonts.ready.then(place);
+  draw();
+
+  // The first fix plays by itself, once, to show what the panel does. Any click, key or scroll in the demo comes first and stops it.
+  if (!calm.matches) {
+    const stop = new AbortController();
+    ["pointerdown", "keydown", "wheel", "touchstart", "focusin"].forEach((e) => demo.addEventListener(e, () => stop.abort(), { signal: stop.signal, passive: true }));
+    const button = one("[data-fix]"), wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
+    const shown = () => document.hidden && new Promise((ok) => document.addEventListener("visibilitychange", ok, { once: true }));
+    const seen = new IntersectionObserver(async ([e]) => {
+      if (!e.isIntersecting) return;
+      seen.disconnect();
+      await wait(1400);
+      await shown();
+      if (stop.signal.aborted) return;
+      button.classList.add("is-pressed");
+      await wait(180);
+      button.classList.remove("is-pressed");
+      if (stop.signal.aborted) return;
+      one("[data-count]").setAttribute("aria-live", "off"); // not an action of the visitor, so it is not read out
+      fix(button.dataset.fix);
+      await wait(500);
+      one("[data-count]").setAttribute("aria-live", "polite");
+    }, { threshold: 0.9 });
+    seen.observe(button);
+  }
+}
+
+// The examples show an enlarged part of the resume. The CSS offsets fit the English text. Where another text moves the word out of view, this brings it back.
+const crops = () => document.querySelectorAll("[data-crop]").forEach((crop) => {
+  const page = crop.querySelector(".bp"), zoom = +getComputedStyle(page).zoom || 1;
+  page.style.translate = "";
+  const c = crop.getBoundingClientRect(), n = crop.parentElement.querySelector("[data-note]").getBoundingClientRect(), m = crop.querySelector(".mk").getBoundingClientRect(), p = page.getBoundingClientRect();
+  if (m.left >= c.left + 16 && m.right <= c.right - 16 && m.top >= c.top + 16 && m.bottom <= n.top - 16) return;
+  const x = Math.max(c.right - p.right, Math.min(c.left - p.left, (c.left + c.right) / 2 - (m.left + m.right) / 2));
+  const y = Math.min(c.top - p.top, (c.top + n.top) / 2 - (m.top + m.bottom) / 2);
+  page.style.translate = `${x / zoom}px ${y / zoom}px`;
+});
+addEventListener("resize", crops);
+document.fonts.ready.then(crops);
