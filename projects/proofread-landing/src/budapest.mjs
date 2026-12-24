@@ -22,13 +22,14 @@ const body = src.slice(src.indexOf('<section'), src.lastIndexOf("</section>") + 
   .replace(/ id="[^"]*"/g, "").replace(/<a /g, "<span ").replace(/<\/a>/g, "</span>")
   .replace(/src="[^"]*photo\.webp"/, `src="${ASSETS}/photo.webp"`).replace('alt="Portrait"', 'alt="" width="142" height="142"');
 
-// mark(i) draws issue i. A value is text, or a list of text and issue numbers.
+// mark(i) draws issue i. A value is text, or a list of text and issue numbers. A missing key stops the build, so no English is left in a translation.
 export function sheet({ fields, mark }) {
   const seen = {};
-  const html = body.replace(/(data-t="([^"]*)"[^>]*>)([^<]*)/g, (all, open, key, old) => {
+  const html = body.replace(/(data-t="([^"]*)"[^>]*>)[^<]*/g, (all, open, key) => {
     const n = (seen[key] = (seen[key] ?? -1) + 1);
     const v = fields[`${key}#${n}`] ?? fields[key];
-    const text = v === undefined ? old : [v].flat().map((x) => (typeof x === "number" ? mark(x) : esc(x))).join("");
+    if (v === undefined) throw new Error(`sample.fields: "${key}#${n}" has no text`);
+    const text = [v].flat().map((x) => (typeof x === "number" ? mark(x) : esc(x))).join("");
     return open.replace(/data-t="[^"]*"/, "").replace(/\s+>/, ">") + text;
   });
   return `<div class="bp">${html}</div>`;

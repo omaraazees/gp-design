@@ -1,69 +1,82 @@
-// Resume proofreader landing. The text of a brand is in <brand>.json, so a new brand needs its own file and never shares copy.
+// Resume proofreader landing. Every word on the page is in <brand>.json, the sample resume included, so a new brand or language needs its own file and no code.
 import fs from "node:fs";
-import { variants } from "./variants.mjs";
+import { css, sheet } from "./budapest.mjs";
 
-export const ASSETS = "/proofread-landing/assets";
+const ASSETS = "/proofread-landing/assets";
 const ROUTE = "/ai-resume-proofreader";
-export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-export const read = (slug) => JSON.parse(fs.readFileSync(new URL(`${slug}.json`, import.meta.url), "utf8"));
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const fill = (s, v) => s.replace(/\{(\w+)\}/g, (all, k) => v[k] ?? all);
 
 // Phosphor regular and bold (MIT), drawn inline so they take the text color.
-export const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
-export const I = {
+const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
+const I = {
   upload: "M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-42.34-77.66a8,8,0,0,1-11.32,11.32L136,139.31V184a8,8,0,0,1-16,0V139.31l-10.34,10.35a8,8,0,0,1-11.32-11.32l24-24a8,8,0,0,1,11.32,0Z",
   check: "M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z",
+  undo: "M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z",
   caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
 };
 // The proofread mark of the product: design-system/icons/proofread.svg.
-export const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16l6-12 6 12M8 12h8M16 20l2 2 4-4"/></svg>`;
+const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16l6-12 6 12M8 12h8M16 20l2 2 4-4"/></svg>`;
 
-// A correction in running text. Real <del> and <ins>, so it reads right without CSS and for a crawler.
-const fix = ([pre, before, after, post]) => `${esc(pre)}<del>${esc(before)}</del>${after ? ` <ins>${esc(after)}</ins>` : ""}${esc(post)}`;
+const product = (name) => fs.readFileSync(new URL(`../../../design-system/icons/${name}.svg`, import.meta.url), "utf8").replace("<svg", '<svg aria-hidden="true"').trim();
 
-const TYPES = ["Spelling", "Grammar & punctuation", "Repeated details"];
+// The sample resume with its issues. In the demo the page carries no marks, like the product. In the examples below it does.
+const words = (x) => `<span class="was">${esc(x.before)}</span><span class="now">${esc(x.after)}</span>`;
+const resume = (c, mark) => sheet({ fields: c.sample.fields, mark: (i) => mark(c.sample.issues[i], i) });
+const inDemo = (x) => x.demo !== false;
+const plain = (x) => esc(x.after || x.before);
 
-function demo({ name, role, contact, sections, issues }) {
-  const slot = (i) => { const x = issues[i]; return `<button type="button" class="pr-mark" data-issue="${i}" aria-label="Issue ${i + 1}: ${esc(x.title)}"><span class="pr-was">${esc(x.before)}</span><span class="pr-now">${esc(x.after)}</span></button>`; };
-  const line = (parts) => parts.map((p) => (typeof p === "number" ? slot(p) : esc(p))).join("");
-  const n = (type) => issues.filter((x) => x.type === type).length;
-  const card = (x, i) => `<li class="pr-issue" data-card="${i}" data-of="${esc(x.type)}"${i ? " hidden" : ""}>
-              <p class="pr-place">${esc(x.place)}</p>
-              <p class="pr-title">${esc(x.title)}</p>
-              <p class="pr-why">${esc(x.why)}</p>
-              <dl class="pr-diff"><div><dt>Before</dt><dd><del>${esc(x.before.replace(/^, /, "Figma, WordPress, Teamwork, "))}</del></dd></div><div><dt>After</dt><dd><ins>${esc(x.after || "Figma, WordPress, Teamwork")}</ins></dd></div></dl>
-            </li>`;
-  return `<div class="pr-demo" data-demo>
-        <div class="pr-sheet" role="group" aria-label="Sample resume with ${issues.length} mistakes">
-          <div class="pr-top"><div><p class="pr-name">${esc(name)}</p><p class="pr-role">${esc(role)}</p></div><p class="pr-contact">${contact.map(esc).join("<br>")}</p></div>
-          ${sections.map((s) => `<div class="pr-sec"><p class="pr-sec-title">${esc(s.title)}</p>${s.lines.map((l) => `<p>${line(l)}</p>`).join("")}</div>`).join("\n          ")}
+// The issue card of the live Proofread panel: open, then folded once the fix is in.
+const context = ([a, b, z]) => `${esc(a)}${b ? `<ins>${esc(b)}</ins>` : ""}${esc(z)}`;
+const box = (x, t) => { const old = x.old ?? x.before, now = x.new ?? x.after; return `<div class="ed-diff"><dl>${old ? `<div><dt>${esc(t.before)}</dt><dd><del>${esc(old)}</del></dd></div>` : ""}<div><dt>${esc(t.after)}</dt><dd>${now ? `<ins>${esc(now)}</ins>` : esc(t.removed)}</dd></div></dl><p>${context(x.context)}</p></div>`; };
+const card = (x, i, t) => `<li data-card="${i}" data-type="${x.type}"><div class="ed-open"><h3>${esc(x.title)}</h3><small>${esc(x.place)}</small><p>${esc(x.why)}</p>${box(x, t)}<div class="ed-acts"><button type="button" class="apply" data-fix="${i}" data-cta="demo_apply" aria-label="${esc(`${t.fix}: ${x.title}, ${x.place}`)}">${icon(I.check, 16)}${esc(t.fix)}</button><button type="button" class="quiet" data-dismiss="${i}" aria-label="${esc(`${t.dismiss}: ${x.title}, ${x.place}`)}">${esc(t.dismiss)}</button></div></div><div class="ed-done"><span class="ed-state">${icon(I.check, 12)}</span><div><p>${context(x.context)}</p><small>${esc(t.before)}: <del>${esc(x.old ?? x.before)}</del></small><small>${esc(x.place)}</small></div><button type="button" class="ed-undo" data-undo="${i}" aria-label="${esc(`${t.undo}: ${x.title}, ${x.place}`)}">${icon(I.undo, 16)}${esc(t.undo)}</button></div></li>`;
+
+function demo(c) {
+  const t = c.ui, issues = c.sample.issues.filter(inDemo), total = issues.length;
+  const chips = ["all", ...Object.keys(t.types).filter((k) => issues.some((x) => x.type === k))];
+  const sections = Object.keys(t.sections).filter((k) => issues.some((x) => x.section === k));
+  return `<div class="ed-app" data-demo>
+      <script type="application/json" data-words>${JSON.stringify({ lang: c.lang, count: t.count, fixAll: t.fixAll, left: t.left }).replace(/</g, "\\u003c")}</script>
+      <div class="ed-panel">
+        <div class="ed-top"><div><p class="ed-name">${esc(t.name)}</p><p class="ed-count" data-count aria-live="polite">${esc(fill(t.count, { n: 0, total }))}</p></div><button type="button" class="apply" data-all data-cta="demo_apply_all">${esc(count(c, t.fixAll, total))}</button></div>
+        <div class="ed-bar"><i data-bar></i></div>
+        <div class="ed-chips" data-chips role="group" aria-label="${esc(t.filter)}">${chips.map((k) => `<button type="button" data-filter="${k === "all" ? "" : k}" aria-pressed="${k === "all"}">${esc(t.types[k])} <span>${k === "all" ? total : issues.filter((x) => x.type === k).length}</span></button>`).join("")}</div>
+        <div class="ed-list" data-list tabindex="0" role="region" aria-label="${esc(t.list)}">
+          <div class="ed-ready" data-ready hidden><span class="ed-state">${icon(I.check, 12)}</span><p><b>${esc(t.done)}</b>${esc(t.doneText)}</p><button type="button" data-reset>${icon(I.undo, 16)}${esc(t.undoAll)}</button></div>
+          ${sections.map((k) => `<section data-section><h2>${product(k)}${esc(t.sections[k])}<small data-left>${esc(count(c, t.left, issues.filter((x) => x.section === k).length))}</small></h2><ol>${c.sample.issues.map((x, i) => (x.section === k && inDemo(x) ? card(x, i, t) : "")).join("")}</ol></section>`).join("\n          ")}
         </div>
-        <div class="pr-panel">
-          <div class="pr-panel-head">${mark}<p>Proofread resume</p><p class="pr-count" data-count aria-live="polite">${issues.length} issues found</p></div>
-          <ul class="pr-types">${TYPES.map((t) => `<li data-type="${esc(t)}"><span class="pr-tick">${icon(I.check, 14)}</span><span>${esc(t)}</span><span class="pr-num" data-num>${n(t)}</span></li>`).join("")}</ul>
-          <ol class="pr-issues">
-            ${issues.map(card).join("\n            ")}
-          </ol>
-          <div class="pr-actions" data-actions hidden>
-            <button type="button" class="pr-apply" data-apply data-cta="demo_apply">Apply fix</button>
-            <button type="button" class="pr-quiet" data-all data-cta="demo_apply_all">Apply all</button>
-          </div>
-        </div>
-      </div>`;
+      </div>
+      <div class="ed-stage" role="group" aria-label="${esc(t.preview)}"><div class="ed-pan" data-pan>${resume(c, (x, i) => (inDemo(x) ? `<span class="mk" data-mark="${i}">${words(x)}</span>` : plain(x)))}</div></div>
+    </div>`;
 }
+
+// "Apply 1 fix", "Apply 3 fixes": the JSON has one text per plural form of the language (Intl.PluralRules).
+const count = (c, forms, n) => fill(forms[new Intl.PluralRules(c.lang).select(n)] ?? forms.other, { n: new Intl.NumberFormat(c.lang).format(n) });
+
+// A check with an issue shows it in a part of the resume. Without one it is text only, for a language that does not have that kind of mistake.
+const caught = (c, x) => { const y = c.sample.issues[x.issue]; return `<article${y ? "" : ' class="is-text"'}><div><p class="pr-eyebrow">${esc(c.ui.types[x.type])}</p><h3>${esc(x.title)}</h3><p class="pr-text">${esc(x.text)}</p></div>${y ? `<div class="ed-frame"><div class="crop crop-${x.type}" data-crop aria-hidden="true">${resume(c, (z) => (z === y ? `<span class="mk">${words(z)}</span>` : plain(z)))}</div><div class="ed-note" data-note><b>${esc(y.title)}</b>${box(y, c.ui)}</div></div>` : ""}</article>`; };
+
+// Each step shows the piece of the product it talks about.
+const shots = (c) => { const t = c.ui.steps, x = c.sample.issues[0]; return [
+  `<div class="s-file">${icon(I.upload, 28)}<b>${esc(t.file)}</b><span>${esc(t.uploaded)}</span></div>`,
+  `<div class="s-tile">${mark}<b>${esc(t.tile)}</b><span>${esc(t.tileText)}</span></div>`,
+  `<div class="s-fix"><del>${esc(x.before)}</del><ins>${esc(x.after)}</ins><i>${esc(c.ui.fix)}</i></div>`,
+  `<div class="s-done"><b>${icon(I.check, 18)}${esc(count(c, t.applied, c.sample.issues.filter(inDemo).length))}</b>${t.formats.map((f) => `<span>${esc(f)}</span>`).join("")}</div>`,
+]; };
 
 function jsonLd(c, brand, url) {
   const site = brand.site, org = `${site}/#organization`;
   return { "@context": "https://schema.org", "@graph": [
     { "@type": "Organization", "@id": org, name: brand.name, url: `${site}/` },
     { "@type": "WebSite", "@id": `${site}/#website`, name: brand.name, url: `${site}/`, publisher: { "@id": org } },
-    { "@type": "WebPage", "@id": `${url}#webpage`, url, name: c.title, description: c.description, inLanguage: "en", dateModified: c.updated, isPartOf: { "@id": `${site}/#website` }, about: { "@id": `${url}#app` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
-    { "@type": "WebApplication", "@id": `${url}#app`, name: `${brand.name} resume proofreader`, url, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: c.answer.text, featureList: [...c.checks.items.map((x) => x.title), "Before and after for every fix", "Apply, dismiss or undo a fix"], publisher: { "@id": org } },
-    { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${site}/` }, { "@type": "ListItem", position: 2, name: c.crumb, item: url }] },
+    { "@type": "WebPage", "@id": `${url}#webpage`, url, name: c.title, description: c.description, inLanguage: c.lang, dateModified: c.updated, isPartOf: { "@id": `${site}/#website` }, about: { "@id": `${url}#app` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
+    { "@type": "WebApplication", "@id": `${url}#app`, name: fill(c.ui.appName, { brand: brand.name }), url, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: c.answer.text, featureList: [...c.checks.items.map((x) => c.ui.types[x.type]), ...c.ui.features], publisher: { "@id": org } },
+    { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: c.ui.home, item: `${site}/` }, { "@type": "ListItem", position: 2, name: c.crumb, item: url }] },
     { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
 }
 
-export const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
+const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
     <p class="pr-footer-title">Advance your career with the best professional ${c.doc} tool</p>
     <p>Downloading a ${c.doc} in DOCX or PDF requires a subscription.</p>
     <div class="pr-plans">
@@ -76,17 +89,16 @@ export const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer
   </footer>`;
 
 export function render(id, brand) {
-  if (id === "variants") return variants(brand);
-  const c = read(brand.slug), SITE = brand.site, url = SITE + ROUTE;
-  const upload = (at) => `<a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a>`;
-  const ctas = (at) => `<div class="pr-ctas">${upload(at)}<a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${esc(c.ctaCreate)}</a></div>`;
+  const c = JSON.parse(fs.readFileSync(new URL(`${brand.slug}.json`, import.meta.url), "utf8")), t = c.ui, SITE = brand.site, url = SITE + ROUTE;
+  const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${esc(c.ctaCreate)}</a></div>`;
   const image = `${SITE}/og/ai-resume-proofreader.jpg`;
+  const steps = shots(c);
 
   return `<!doctype html>
-<html lang="en" data-brand="${brand.slug}">
+<html lang="${c.lang}" dir="${c.dir}" data-brand="${brand.slug}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(c.title)}</title>
 <meta name="description" content="${esc(c.description)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -99,75 +111,74 @@ export function render(id, brand) {
 <meta property="og:image" content="${image}">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="A resume with its mistakes marked, next to the list of fixes">
+<meta property="og:image:alt" content="${esc(c.ui.imageAlt)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${image}">
 <link rel="preload" as="font" type="font/otf" href="/shared/fonts/gilroy-700.otf" crossorigin>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
 <link rel="stylesheet" href="/shared/brands.css">
+<style>${css}</style>
 <link rel="stylesheet" href="${ASSETS}/styles.css">
+<noscript><style>.ed-top .apply, .ed-chips, .ed-acts { display: none; }</style></noscript>
 <script src="${ASSETS}/demo.js" defer></script>
 <script type="application/ld+json">
 ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 </script>
 </head>
 <body>
-  <a href="#main" class="pr-skip">Skip to content</a>
+  <a href="#main" class="pr-skip">${esc(t.skip)}</a>
   <header class="pr-header">
-    <a href="${SITE}/" class="pr-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
-    <a href="${SITE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaCreate)}</a>
+    <a href="${SITE}/" class="pr-logo" aria-label="${esc(fill(t.homeLabel, { brand: brand.name }))}">${brand.mark}<span>${brand.name}</span></a>
+    <a href="${SITE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a>
   </header>
 
   <main id="main">
-    <section class="pr-hero" aria-labelledby="pr-h1">
-      <div class="pr-hero-copy">
-        <nav class="pr-crumbs" aria-label="Breadcrumb"><ol><li><a href="${SITE}/">Home</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>
-        <h1 id="pr-h1"><span>${esc(c.h1[0])}</span> ${esc(c.h1[1])}</h1>
-        <p class="pr-lead">${esc(c.lead)}</p>
-        ${ctas("hero")}
-      </div>
-      ${demo(c.demo)}
+    <section class="ed-hero" aria-labelledby="pr-h1">
+      <nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${SITE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>
+      <h1 id="pr-h1"><span>${esc(c.h1[0])}</span> ${esc(c.h1[1])}</h1>
+      <p class="pr-lead">${esc(c.lead)}</p>
+      ${ctas("hero")}
+      ${demo(c)}
     </section>
 
-    <section class="pr-section pr-answer" aria-labelledby="pr-what">
-      <div><h2 id="pr-what">${esc(c.answer.h2)}</h2><p class="pr-body">${esc(c.answer.text)}</p></div>
-      <dl class="pr-facts">${c.answer.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    <section class="pr-sec ed-catch" aria-labelledby="pr-checks">
+      <div class="pr-head"><h2 id="pr-checks">${esc(c.checks.h2)}</h2><p class="pr-text">${esc(c.checks.intro)}</p></div>
+      ${c.checks.items.map((x) => caught(c, x)).join("\n      ")}
     </section>
 
-    <section class="pr-section pr-tint" aria-labelledby="pr-checks">
-      <div class="pr-head"><h2 id="pr-checks">${esc(c.checks.h2)}</h2><p class="pr-body">${esc(c.checks.intro)}</p></div>
-      ${c.checks.items.map((x) => `<article class="pr-check"><div><h3>${esc(x.title)}</h3><p class="pr-body">${esc(x.text)}</p></div><ul>${x.examples.map((e) => `<li>${fix(e)}</li>`).join("")}</ul></article>`).join("\n      ")}
-    </section>
-
-    <section class="pr-section" aria-labelledby="pr-steps">
+    <section class="pr-sec pr-steps" aria-labelledby="pr-steps">
       <div class="pr-head"><h2 id="pr-steps">${esc(c.steps.h2)}</h2></div>
-      <ol class="pr-steps">${c.steps.items.map(([t, d]) => `<li><h3>${esc(t)}</h3><p class="pr-body">${esc(d)}</p></li>`).join("")}</ol>
+      <ol>${c.steps.items.map(([h, d], i) => `<li><div class="pr-shot" aria-hidden="true">${steps[i]}</div><h3>${esc(h)}</h3><p>${esc(d)}</p></li>`).join("")}</ol>
     </section>
 
-    <section class="pr-section pr-tint" aria-labelledby="pr-compare">
-      <div class="pr-head"><h2 id="pr-compare">${esc(c.compare.h2)}</h2><p class="pr-body">${esc(c.compare.intro)}</p></div>
+    <section class="pr-sec pr-answer" aria-labelledby="pr-what">
+      <div><h2 id="pr-what">${esc(c.answer.h2)}</h2><p class="pr-text">${esc(c.answer.text)}</p></div>
+      <dl>${c.answer.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    </section>
+
+    <section class="pr-sec pr-vs" aria-labelledby="pr-compare">
+      <div class="pr-head"><h2 id="pr-compare">${esc(c.compare.h2)}</h2><p class="pr-text">${esc(c.compare.intro)}</p></div>
       <div class="pr-scroll" tabindex="0" role="region" aria-labelledby="pr-compare"><table>
         <thead><tr><td></td>${c.compare.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead>
-        <tbody>${c.compare.rows.map(([h, ...cells]) => `<tr><th scope="row">${esc(h)}</th>${cells.map((x) => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</tbody>
+        <tbody>${c.compare.rows.map(([h, ...cells]) => `<tr><th scope="row">${esc(h)}</th>${cells.map((x, i) => `<td>${i ? "" : icon(I.check, 18)}<span>${esc(x)}</span></td>`).join("")}</tr>`).join("")}</tbody>
       </table></div>
     </section>
 
-    <section class="pr-section pr-yours" aria-labelledby="pr-yours">
-      <div class="pr-head"><h2 id="pr-yours">${esc(c.yours.h2)}</h2><p class="pr-body">${esc(c.yours.intro)}</p></div>
-      <dl>${c.yours.items.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    <section class="pr-sec pr-yours" aria-labelledby="pr-yours">
+      <div class="pr-head"><h2 id="pr-yours">${esc(c.yours.h2)}</h2><p class="pr-text">${esc(c.yours.intro)}</p></div>
+      <ul>${c.yours.items.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ul>
     </section>
 
-    <section class="pr-section pr-tint pr-faq" aria-labelledby="pr-faq">
-      <h2 id="pr-faq">Questions and answers</h2>
-      <div>${c.faq.map(([q, a]) => `<details name="faq"><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}</p></details>`).join("\n      ")}</div>
-      <p class="pr-updated">Updated <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
+    <section class="pr-sec pr-faq" aria-labelledby="pr-faq">
+      <h2 id="pr-faq">${esc(t.faq)}</h2>
+      <div>${c.faq.map(([q, a], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}</p></details>`).join("\n      ")}</div>
+      <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.lang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
     </section>
 
-    <section class="pr-section pr-band" aria-labelledby="pr-band">
-      <p class="pr-band-title" id="pr-band">${c.band.title.map(esc).join(" ")}</p>
-      <p class="pr-lead">${esc(c.band.text)}</p>
-      ${ctas("footer")}
+    <section class="pr-band" aria-labelledby="pr-band">
+      <div><p class="pr-band-title" id="pr-band">${esc(c.band.title)}</p><p class="pr-text">${esc(c.band.text)}</p>${ctas("footer")}</div>
+      <div class="pr-band-art" aria-hidden="true">${resume(c, (x) => (inDemo(x) ? `<span class="mk is-fixed">${words(x)}</span>` : plain(x)))}</div>
     </section>
   </main>
 

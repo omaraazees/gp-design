@@ -1,30 +1,16 @@
 {
+  "lang": "en",
+  "dir": "ltr",
   "doc": "resume",
   "updated": "2026-12-24",
   "title": "AI Resume Proofreader: Fix Typos and Grammar | Resumedone",
   "description": "Upload your resume and check it for spelling, grammar, punctuation and repeated details. See each fix before and after, then apply it in the resume itself.",
   "crumb": "Resume proofreader",
   "h1": ["AI resume", "proofreader"],
-  "lead": "Find the typos, grammar slips and repeated details in your resume. See each fix before and after, and apply it without touching your layout.",
+  "lead": "Upload your resume and get the mistakes listed by section, each with its correction. Apply them one by one or all at once.",
   "ctaUpload": "Upload my resume",
   "ctaCreate": "Create new resume",
-  "demo": {
-    "name": "Emily Carter",
-    "role": "Senior Brand Designer",
-    "contact": ["New York, NY", "+1 (212) 555-0193", "emily.carter@example.com"],
-    "sections": [
-      { "title": "About me", "lines": [["Brand designer who aligns creative solutions with ", 0, "."]] },
-      { "title": "Work experience", "lines": [["Led identity systems for Fortune 500 clients, ", 1, " in brand recall."], ["Directed the ", 2, " across digital and print."], ["Created motion assets for onboarding flows, ", 3, " in bounce."]] },
-      { "title": "Skills", "lines": [["Figma, WordPress, Teamwork", 4]] }
-    ],
-    "issues": [
-      { "type": "Grammar & punctuation", "place": "About me", "title": "Plural needed: “objectives”", "why": "You align with more than one goal, so use the plural.", "before": "business objective", "after": "business objectives" },
-      { "type": "Grammar & punctuation", "place": "Employment History", "title": "Missing article “a”", "why": "Add “a” before a single amount, like “20% lift”.", "before": "achieving 20% lift", "after": "achieving a 20% lift" },
-      { "type": "Spelling", "place": "Employment History", "title": "Misspelled word", "why": "“Relaunch” has no second “e”.", "before": "releaunch", "after": "relaunch" },
-      { "type": "Grammar & punctuation", "place": "Employment History", "title": "Missing article “an”", "why": "“18” is read as “eighteen”, so it takes “an”.", "before": "driving 18% drop", "after": "driving an 18% drop" },
-      { "type": "Repeated details", "place": "Skills", "title": "“Figma” listed twice", "why": "List each skill only once.", "before": ", Figma", "after": "" }
-    ]
-  },
+  "ctaHeader": "Get started",
   "answer": {
     "h2": "What does the Resumedone resume proofreader do?",
     "text": "The Resumedone resume proofreader is an AI tool that checks a whole resume for spelling, grammar, punctuation and repeated details, then applies the corrections inside the resume. Every issue names the section it is in, says what is wrong and shows the text before and after. You apply fixes one by one or all at once, and you can undo them.",
@@ -41,9 +27,24 @@
     "h2": "What it catches in a resume",
     "intro": "Resumes are written in fragments, so the mistakes are different from those in an email. These are the three groups you see in the results.",
     "items": [
-      { "title": "Spelling", "text": "Misspelled words, including the ones in job titles and headings that you stop seeing after the tenth read.", "examples": [["Directed the ", "releaunch", "relaunch", " across digital and print"], ["", "Recieved", "Received", " the regional sales award"]] },
-      { "title": "Grammar and punctuation", "text": "Missing articles, singular and plural, and capital letters where they do not belong.", "examples": [["Ran ", "iterative A/B test", "iterative A/B tests", " on landing pages"], ["", "driving 18% drop", "driving an 18% drop", " in bounce on first-run screens"], ["Expert in ", "Brand Identity", "brand identity", " and packaging"]] },
-      { "title": "Repeated details", "text": "The same fact twice. It often comes from moving sections around or importing an older file.", "examples": [["Figma, WordPress, Teamwork", ", Figma", "", ""], ["320 W 57th St, ", "New York, New York", "New York", ", NY 10019"]] }
+      {
+        "type": "spelling",
+        "title": "Typos you stopped seeing",
+        "text": "After the tenth read, your eye fills in the right word. The check reads every section, job titles and headings included.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammar that breaks in bullet points",
+        "text": "Resume lines are fragments, so articles and plurals go missing. Each fix says why the text changes.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "The same detail twice",
+        "text": "A skill listed twice, or a city repeated in your address. It often happens when you import an older file or move sections.",
+        "issue": 2
+      }
     ]
   },
   "steps": {
@@ -86,5 +87,175 @@
     ["Which files can I upload?", "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC."],
     ["When should I proofread my resume?", "Last, after you have finished the content and picked a template. Run the check again if you change the text for a new job."]
   ],
-  "band": { "title": ["Fix it before", "a recruiter", "sees it."], "text": "Upload your resume, run the check and send the corrected version." }
+  "band": {
+    "title": "Fix it before a recruiter sees it.",
+    "text": "Upload your resume, run the check and send the corrected version."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "homeLabel": "{brand} home",
+    "breadcrumb": "Breadcrumb",
+    "updated": "Updated",
+    "faq": "Questions about proofreading your resume",
+    "imageAlt": "The Proofread panel with the mistakes in a resume, next to the resume",
+    "appName": "{brand} resume proofreader",
+    "features": ["Before and after for every fix", "Apply, dismiss or undo a fix"],
+    "name": "Proofread",
+    "types": {
+      "all": "All",
+      "spelling": "Spelling",
+      "grammar": "Grammar & punctuation",
+      "repeated": "Repeated details"
+    },
+    "sections": {
+      "contact": "Contact details",
+      "summary": "Professional Summary",
+      "employment": "Employment History",
+      "skills": "Skills"
+    },
+    "before": "Before",
+    "after": "After",
+    "removed": "Removed",
+    "fix": "Apply fix",
+    "dismiss": "Dismiss",
+    "undo": "Undo",
+    "undoAll": "Undo all",
+    "filter": "Filter issues",
+    "list": "Issues by section",
+    "preview": "Preview of the sample resume",
+    "done": "All issues resolved",
+    "doneText": "No issues left. Your resume is ready to send.",
+    "count": "{n} of {total} resolved",
+    "fixAll": {
+      "one": "Apply {n} fix",
+      "other": "Apply {n} fixes"
+    },
+    "left": {
+      "zero": "No issues",
+      "one": "{n} issue",
+      "other": "{n} issues"
+    },
+    "steps": {
+      "file": "Emily-Carter.pdf",
+      "uploaded": "Uploaded",
+      "tile": "Proofread resume",
+      "tileText": "Typos, grammar & more",
+      "applied": {
+        "one": "{n} fix applied",
+        "other": "{n} fixes applied"
+      },
+      "formats": ["PDF", "Word"]
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Emily",
+      "{last}": "Carter",
+      "{title}": "Senior Brand Designer",
+      "{address}": ["320 West 57th Street, Apt 4, ", 2, ", NY 10019"],
+      "{phone}": "+1 (212) 555-0193",
+      "{email}": "emily.carter@example.com",
+      "{^h.summary}": "SUMMARY",
+      "{sum}": "Senior brand designer who shapes identity, packaging and digital products. Experienced in management of small design teams.",
+      "{^h.links}": "LINKS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/emily-carter",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "emily-carter.example.com",
+      "{^h.langs}": "LANGUAGES",
+      "{g.0}": "English",
+      "{g.1}": "French",
+      "{g.2}": "Spanish",
+      "{^h.hobbies}": "HOBBIES",
+      "{hob}": "Art, Traveling, Photography, Sports, Movies",
+      "{^h.pubs}": "PUBLICATIONS",
+      "{pub.t}": "The Evolving Role of Visual Identity in Digital Branding",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 May 2021",
+      "{^h.work}": "WORK EXPERIENCE",
+      "{e.0.c}": "Northbeam Studio",
+      "{e.0.l}#0": "New York",
+      "{e.0.d}": "Mar 2022 - Present",
+      "{e.0.b.0}": "Led identity work for 14 clients, achieving a 20% lift in recall.",
+      "{e.0.b.1}": ["Directed the ", 0, " across digital, print and packaging."],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "New York",
+      "{e.1.d}": "Jun 2019 - Feb 2022",
+      "{e.1.t}": "Digital Designer",
+      "{e.1.b.0}": ["Created onboarding motion, ", 3, " in bounce."],
+      "{e.1.b.1}": "Ran an iterative A/B test on landing pages and emails.",
+      "{e.2.c}": "Fieldhouse",
+      "{e.0.l}#2": "Chicago",
+      "{e.2.d}": "Jan 2016 - May 2019",
+      "{e.2.t}": "Junior Brand Designer",
+      "{e.2.b.0}": "Drew logo and packaging concepts for retail clients.",
+      "{e.2.b.1}": "Prepared print files and checked proofs with suppliers.",
+      "{^h.edu}": "EDUCATION",
+      "{d.0.c}": "Rhode Island School of Design",
+      "{d.0.l}#0": "Providence",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master of Arts in Visual Communication",
+      "{d.0.b.0}": "Specialized in brand systems and typography.",
+      "{d.0.b.1}": "Graduated with honors.",
+      "{d.1.c}": "California Institute of the Arts",
+      "{d.0.l}#1": "Santa Clarita",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bachelor of Fine Arts in Graphic Design",
+      "{d.1.b.0}": "Foundation in drawing, print and layout.",
+      "{d.1.b.1}": "Active member of the student design association.",
+      "{^h.skills}": "SKILLS",
+      "{s.0}": "Figma",
+      "{s.1}": "Illustrator",
+      "{s.2}": "WordPress",
+      "{s.3}": "Communication",
+      "{s.4}": "Creativity",
+      "{s.5}": [1]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Northbeam Studio",
+        "title": "Misspelled word",
+        "why": "“Releaunch” is a misspelling of “relaunch”.",
+        "before": "releaunch",
+        "after": "relaunch",
+        "context": ["Directed the ", "relaunch", " across digital, print and packaging."]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Skill",
+        "title": "Repeated skill",
+        "why": "“Figma” appears more than once in your skills.",
+        "before": "Figma",
+        "after": "",
+        "context": ["Figma, Illustrator, WordPress, Communication, Creativity", "", ""]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Address",
+        "title": "Repeated address details",
+        "why": "The same place appears more than once in your contact details.",
+        "before": "New York, New York",
+        "after": "New York",
+        "context": ["…Apt 4, ", "New York", ", NY 10019"]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Missing article",
+        "why": "The singular noun “drop” needs an article.",
+        "before": "driving 18% drop",
+        "after": "driving an 18% drop",
+        "context": ["Created onboarding motion, driving ", "an", " 18% drop in bounce."],
+        "old": "",
+        "new": "an",
+        "demo": false
+      }
+    ]
+  }
 }

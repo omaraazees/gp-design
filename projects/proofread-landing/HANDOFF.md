@@ -1,6 +1,6 @@
 # Handoff - Resume proofreader
 
-Landing page for the Proofread resume feature. First version, Resumedone only, not final.
+Landing page for the Proofread resume feature. Resumedone in English only, not final.
 
 ## Get this project
 
@@ -15,33 +15,55 @@ node serve.mjs   # http://localhost:4810/preview/proofread-landing
 
 Live route: `/ai-resume-proofreader`, next to `/ai-resume-translator`. It returned a 404 on 24 Dec 2026, so it is free to use.
 
+## Decision
+
+Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero is the Proofread panel of the product next to a resume, because it is the easiest to translate.
+
+- Kept from the product: groups by resume section, before and after with the sentence around it, Apply fix, Dismiss, Undo, Apply all. The resume itself carries no marks, because the product has none.
+- 3 sample mistakes instead of 7: a repeated address, a repeated skill and one typo. The first two work in every language, so only the typo is written per language.
+- Rejected, Red pen: the headline was a typo corrected in the text ("tpyo"). It needs a new joke in every language, and a crawler reads the wrong word in the H1.
+- Rejected, Before / after slider: it shows the result and not the feature, and it depends on red marks in the resume that the product does not have.
+
 ## Files
 
-- `src/resumedone.json`: all text of the page, the demo included. A new brand gets its own `<brand>.json` with its own wording, and its slug in `project.mjs`. No text is shared between brands.
+- `src/resumedone.json`: every word of the page, the demo, the sample resume and the screen reader labels included
 - `src/page.mjs`: markup, metadata and JSON-LD, built from that text
+- `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
-- `assets/demo.js`: the hero demo
+- `assets/demo.js`: the demo. It has no text of its own
 - `og/render.mjs`: draws the share image from the demo
-- Header, footer, prices and payment logos are placeholders for the product's own components
+- Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
+
+## New brand or language
+
+Copy the JSON, translate the values and keep the keys. No text is shared between brands.
+
+- `lang` and `dir` set the language, the date format, the numbers and the direction.
+- `fixAll`, `left` and `applied` have one text per plural form (`one`, `few`, `many`, `other`, as in `Intl.PluralRules`). `other` is required.
+- `sample.fields` is the resume. A number in a list is the place of that issue in `sample.issues`. A missing field stops the build.
+- Write a real typo of the language in issue 0. Do not translate "releaunch".
+- Issue 3, the missing article, has `"demo": false`: it is only in "What it catches". For a language without articles, take a mistake that language does have, or remove `issue` from that check and it becomes text only.
+- The build makes one file per brand today. A language needs its own route and `hreflang`, as in `cv-templates-geo`.
+
+Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. Not checked: real translations and fonts for other scripts. In RTL the Budapest resume itself is not mirrored. Check what the product does.
 
 ## Sections
 
 1. Hero: H1, lead, upload and create buttons, working demo of the feature
-2. What does the Resumedone resume proofreader do: answer paragraph and facts
-3. What it catches: spelling, grammar and punctuation, repeated details, with real corrections
-4. How to proofread your resume in 4 steps
+2. What it catches: one enlarged part of the resume per group
+3. How to proofread your resume in 4 steps
+4. What does the Resumedone resume proofreader do: answer paragraph and facts
 5. Resume proofreader, spell checker or AI chat: table
 6. What you still need to check yourself
-7. Questions and answers
+7. Questions
 8. Closing buttons
 
 ## Demo
 
-- It copies the product: same three groups, same issue titles, before and after, Apply fix, Apply all, Undo.
-- Click a marked word to see its issue. After a fix it goes to the next open issue. Issues and buttons do not change place.
-- One mark for the whole page: red strike for the mistake, green for the correction, as real `del` and `ins`. It is not used as decoration.
-- Without JavaScript the mistakes and the first issue are shown and the buttons are hidden.
-- Motion is limited to 150 ms on hover, press and the group check mark. No scroll animation. Reduced motion removes the scale.
+- A fix folds its card to one green line with Undo, changes the resume and lights up the new word once.
+- On a phone the resume is above the panel and moves to the corrected word.
+- Without JavaScript the resume and the issues are readable and the buttons are hidden.
+- No scroll animation. Reduced motion removes the slide, the progress animation and the press scale.
 
 ## Buttons
 
@@ -50,7 +72,7 @@ Upload is the only filled button in the hero, because the page is for people who
 ## SEO and GEO
 
 - Main query: ai resume proofreader. Second: resume grammar checker, covered in the text and not in the H1.
-- Section 2 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The facts under it are a `dl`, the comparison is a real `table`, the steps are an `ol`.
+- Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The facts under it are a `dl`, the comparison is a real `table`, the steps are an `ol`.
 - Two of the questions come from People also ask for the main query: "Can AI proofread my resume?" and "Can ChatGPT be used as a proofreader?" (Google US, 24 Dec 2026).
 - Everything is in the first HTML response. Keep it that way.
 - JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
@@ -65,9 +87,9 @@ Upload is the only filled button in the hero, because the page is for people who
 | Upload formats | PDF, Word, ODT, TXT, RTF, HTML, JPG, PNG, HEIC | Read from the upload field on 16 Dec 2026 |
 | What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
-| Layout stays the same after a fix | Hero lead and comparison table | Longer text can move a line to the next page |
+| Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
 | Upload on phones | Button links to `/upload-resume` | The design system says no upload below 980px, the CV templates pages do offer it. Pick one |
 
 ## Not done
 
-Other brands, translations, final header and footer, analytics events beyond the `data-cta` names.
+Other brands, translations, a keyboard and screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.

@@ -1,5 +1,5 @@
 // node projects/proofread-landing/og/render.mjs: draws the share image from the hero demo of the built page (run node serve.mjs first).
-// No text besides the demo, so it works next to any title. CHROME sets the browser.
+// No text besides the demo, so it works next to any title. Run it again for a new brand or language. CHROME sets the browser.
 import { spawn } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
@@ -26,7 +26,8 @@ await run(`(async () => {
   const demo = document.querySelector("[data-demo]");
   document.body.replaceChildren(demo);
   document.body.style.cssText = "height:630px;display:grid;place-items:center;overflow:hidden;background:var(--dashboard-bg)";
-  demo.style.cssText = "width:640px;zoom:.82;translate:0 -12px";
+  demo.style.cssText = "width:1364px;height:716px;margin:0;border-radius:0;box-shadow:none;zoom:.88";
+  demo.querySelector("[data-list]").style.scrollbarWidth = "none";
   await document.fonts.ready;
 })()`);
 const { data } = await send("Page.captureScreenshot", { format: "jpeg", quality: 88 });
