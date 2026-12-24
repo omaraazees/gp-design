@@ -1,4 +1,4 @@
-# Great Ponton
+# GP Design
 
 Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript. No framework and no dependencies.
 
@@ -9,13 +9,13 @@ Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript
 ## Run
 
 ```bash
-git clone https://github.com/omaraazees/great-ponton.git
-cd great-ponton
+git clone https://github.com/omaraazees/gp-design.git
+cd gp-design
 node serve.mjs   # http://localhost:4810, plus an address to open on a phone on the same Wi-Fi
 node build.mjs   # only checks and writes the static pages into dist/
 ```
 
-`node artifact.mjs` writes `dist-artifact/`, the same preview for people without this repo. It is published as [Great Ponton](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D), a copy that changes only when it is published again. This repo is the reference.
+`node artifact.mjs` writes `dist-artifact/`, the same preview for people without this repo. It is published as [GP Design](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D), a copy that changes only when it is published again. This repo is the reference.
 
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
 
@@ -29,7 +29,7 @@ node build.mjs   # only checks and writes the static pages into dist/
 Each project's HANDOFF.md starts with its own clone command. It leaves out the other projects and keeps `shared/`, `design-system/` and `preview/`, which every project needs:
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/omaraazees/great-ponton.git <name>
+git clone --filter=blob:none --sparse https://github.com/omaraazees/gp-design.git <name>
 cd <name>
 git sparse-checkout set projects/<project> shared design-system preview
 ```

@@ -25,7 +25,7 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 | [CV Elevator Landing - A/B Test](https://claude.ai/artifact/9D1ZjeDuWHfUXcGNFH9Cbe) | CV Elevator | Brand - CV Elevator group, upload dropzone with all states, landing spacing rules, 54-language check |
 | [CV-Lite Dashboard - Redesign](https://claude.ai/artifact/UGkNJQQozTjP9VRBXdbaPV) | CV-Lite | In progress (14 Dec): Brand - CV-Lite group, three dashboard directions, 54-language dashboard with RTL |
 | [AI Cover Letter landing - Prototype](https://claude.ai/artifact/868VKmSZq8AS751dkEtyiQ) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Landing ends in the live cover letter builder, copied 1:1 (LiveCoverLetterBuilder) |
-| [Great Ponton](https://github.com/omaraazees/great-ponton) | Resumedone, CV-Lite | Landing pages in code. This folder lives in that repo; first project: CV templates by country |
+| [GP Design](https://github.com/omaraazees/gp-design) | Resumedone, CV-Lite | Landing pages in code. This folder lives in that repo; first project: CV templates by country |
 
 ## How to use it
 

@@ -7,7 +7,7 @@ Three countries. Each has one main page and one page per filter. Same HTML at ev
 This clones only this project and the shared files it needs. Node is the only requirement, there is nothing to install.
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/omaraazees/great-ponton.git cv-templates
+git clone --filter=blob:none --sparse https://github.com/omaraazees/gp-design.git cv-templates
 cd cv-templates
 git sparse-checkout set projects/cv-templates-geo shared design-system preview
 node serve.mjs   # http://localhost:4810/preview
