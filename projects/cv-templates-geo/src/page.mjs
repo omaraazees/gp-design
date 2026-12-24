@@ -111,7 +111,7 @@ export function render(geo, brand) {
   };
 
   return `<!doctype html>
-<html lang="${g.lang}">
+<html lang="${g.lang}" data-brand="${brand.slug}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -135,8 +135,9 @@ export function render(geo, brand) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
 <link rel="preload" as="image" href="${img(hero[0])}">
-<link rel="stylesheet" href="/shared/tokens.css">${brand.css ? `
-<link rel="stylesheet" href="${brand.css}">` : ""}
+<link rel="stylesheet" href="/shared/fonts/gilroy.css">
+<link rel="stylesheet" href="/shared/tokens.css">
+<link rel="stylesheet" href="/shared/brands.css">
 <link rel="stylesheet" href="${ASSETS}/styles.css">
 <script src="${ASSETS}/main.js" defer></script>
 <script type="application/ld+json">

@@ -1,11 +1,9 @@
-// One entry per brand. Colours that differ from Resumedone go in <slug>.css; the mark is <slug>.svg.
+// One entry per brand. The mark is <slug>.svg, the colors are in ../brands.css.
 import fs from "node:fs";
 const brand = (slug, name, site, markSize = 24) => {
-  const has = (ext) => fs.existsSync(new URL(`${slug}.${ext}`, import.meta.url));
   const svg = fs.readFileSync(new URL(`${slug}.svg`, import.meta.url), "utf8").trim();
   return {
     slug, name, site,
-    css: has("css") ? `/shared/brands/${slug}.css` : "",
     mark: svg.replace(/^<svg[^>]*viewBox="([^"]+)"[^>]*>/, `<svg width="${markSize}" height="${markSize}" viewBox="$1" fill="none" aria-hidden="true">`),
   };
 };

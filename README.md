@@ -10,7 +10,7 @@ Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript
 
 ```bash
 node serve.mjs   # http://localhost:4810, plus an address to open on a phone on the same Wi-Fi
-node build.mjs   # only writes the static pages into dist/
+node build.mjs   # only checks and writes the static pages into dist/
 ```
 
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
@@ -30,6 +30,12 @@ dist/                 built, not in git
 
 **Add a project**: create `projects/<name>/project.mjs` that exports `title`, `brands`, `pages` (`{ id, route, label }`) and `render(id, brand)`. Put its files in `assets/`, served at `/<name>/assets/`. Add a row to the table above.
 
-**Add a brand**: put `<slug>.svg` in `shared/brands/`, add a line in `index.mjs`, and add `<slug>.css` if its colors differ. Then list the slug in the project.
+**Add a brand**: put `<slug>.svg` in `shared/brands/`, add a line in `index.mjs`, and add its colors to `brands.css` in the design system. Then list the slug in the project.
+
+## Consistency
+
+`shared/tokens.css` and `shared/brands.css` are copies from the Great Ponton design system. Do not edit them here: change the design system, then run `node sync-tokens.mjs`.
+
+Every build checks the CSS and page source of each project. It stops on a raw color such as `#1688fe` or a token that does not exist, so a new color goes into the design system first. Logos and other artwork belong in files, and translucent `rgb()` shadows are allowed.
 
 Gilroy is a licensed font and is not in this repo, see [shared/fonts](shared/fonts/README.md). Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.

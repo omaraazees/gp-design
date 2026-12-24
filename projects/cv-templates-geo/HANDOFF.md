@@ -20,7 +20,7 @@ Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sit
 
 A brand changes the logo, name, domain in the metadata, CTA colors, headline color and badge color. Layout and copy stay the same. Open points before CV Lite or Dream Resume could go live:
 
-- **Contrast**: white on `#ff9900` and `#ff9900` on white are about 2.1:1 and fail WCAG AA. They follow the live dreamresume.app. Change `--cta-text` and `--headline-accent` in `shared/brands/dream-resume.css` to fix it.
+- **Contrast**: white on `#ff9900` and `#ff9900` on white are about 2.1:1 and fail WCAG AA. They follow the live dreamresume.app. Change `--cta-text` and `--headline-accent` in the design system's `brands.css` to fix it.
 - **Copy**: the same text on several domains competes for the same search. Each brand needs its own angle.
 - **Routes**: `/resume-options` and `/resume-templates` are Resumedone routes. Confirm them on the other domains.
 - **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in.
@@ -31,8 +31,9 @@ A brand changes the logo, name, domain in the metadata, CTA colors, headline col
 - `src/page.mjs`: the markup, metadata and structured data
 - `assets/styles.css`: layout, components, motion
 - `assets/main.js`: gallery filter, hero tabs, step loops, sticky bar
-- `../../shared/tokens.css`: design tokens, with the brand slots at the end
-- `../../shared/brands/`: name, domain, mark and color overrides per brand
+- `../../shared/tokens.css`: Great Ponton design system tokens
+- `../../shared/brands.css`: CTA, headline and badge colors per brand
+- `../../shared/brands/`: name, domain and mark per brand
 
 Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 

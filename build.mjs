@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { BRANDS } from "./shared/brands/index.mjs";
+import { check } from "./check.mjs";
 
 const ROOT = import.meta.dirname, DIST = path.join(ROOT, "dist");
 const write = (rel, text) => {
@@ -12,6 +13,7 @@ const write = (rel, text) => {
   fs.writeFileSync(file, text);
 };
 
+check();
 fs.rmSync(DIST, { recursive: true, force: true });
 const manifest = [];
 for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {

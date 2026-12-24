@@ -1,9 +1,0 @@
-/* Dream Resume: orange headline and main CTA, brand blue second CTA, as on dreamresume.app.
-   White on #ff9900 and #ff9900 on white are both about 2.1:1 and fail WCAG AA. */
-:root {
-  --cta-bg: #ff9900;
-  --cta-radius: var(--radius-md);
-  --headline-accent: #ff9900;
-  --badge-bg: #fff3e0;
-  --badge-text: #8a4b00;
-}

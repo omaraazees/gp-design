@@ -1,0 +1,33 @@
+/* Copied from the Great Ponton design system by sync-tokens.mjs. Do not edit here. */
+/* Brand slots for landing pages. Load after tokens.css and set data-brand on <html>. Resumedone is the default. */
+:root {
+  --cta-bg: var(--logo-coral);
+  --cta-text: var(--text-white);
+  --cta-2-bg: var(--bg-brand-solid);
+  --cta-2-bg-hover: var(--button-primary-bg_hover);
+  --cta-2-text: var(--text-white);
+  --cta-2-ring: transparent;
+  --cta-radius: var(--radius-lg);
+  --headline-accent: var(--text-brand-primary);
+  --badge-bg: var(--tint-coral);
+  --badge-text: var(--tint-coral-fg);
+}
+/* CV Lite: every CTA is brand blue, coral stays in the mark. */
+[data-brand="cv-lite"] {
+  --cta-bg: var(--bg-brand-solid);
+  --cta-2-bg: var(--bg-primary);
+  --cta-2-bg-hover: var(--chip-active);
+  --cta-2-text: var(--link-hover);
+  --cta-2-ring: var(--border-brand);
+  --badge-bg: var(--cvlite-pro-bg);
+  --badge-text: var(--cvlite-pro-fg);
+}
+/* Dream Resume: orange headline and main CTA, brand blue second CTA, as on dreamresume.app.
+   White on the accent and the accent on white are both about 2.1:1 and fail WCAG AA. */
+[data-brand="dream-resume"] {
+  --cta-bg: var(--dreamresume-accent);
+  --cta-radius: var(--radius-md);
+  --headline-accent: var(--dreamresume-accent);
+  --badge-bg: #fff3e0;
+  --badge-text: #8a4b00;
+}
