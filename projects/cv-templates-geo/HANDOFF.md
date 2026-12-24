@@ -154,6 +154,7 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 - **Copy buttons** in "from abroad": the icon turns into a check for 1.5 seconds.
 - **Tables**: real `table` elements. On a phone the first column stays and the rest scrolls sideways.
 - **Filter bar**: links, not buttons. The ones with `data-filter` sort the page in place. It stays 12px from the top while the templates scroll and leaves with the last one. On a phone it scrolls to the active filter.
+- **Filters in the preview**: `preview/index.html` follows links itself, but leaves filters and `#` links to the page. Opening the page again would undo the filter.
 - **Between filter pages**: a cross-document view transition (`@view-transition` in `motion.css`). The dark pill slides and templates on both pages move to their new place in 380ms. It needs a full page load on the same domain. If the product uses client-side routing, use `document.startViewTransition` with the same names. A browser without support just opens the page.
 - **Gallery**: every template of the page is in the HTML. Longer lists show "See all" and "Show fewer", new cards fade in 30ms apart. Without JavaScript all cards show.
 - **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.

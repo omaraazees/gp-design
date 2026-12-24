@@ -164,7 +164,8 @@ function load(top) {
     f.onload = () => { bars(f); if (f === frames.at(-1)) share(f.contentDocument);
       f.contentDocument.addEventListener("click", (e) => {
         const link = e.target.closest("a[href]");
-        if (!link) return;
+        // A filter, or a jump within the page, is the page's own business. Loading it again would undo it.
+        if (!link || e.defaultPrevented || link.getAttribute("href").startsWith("#")) return;
         const path = new URL(link.href).pathname.replace(`/${slug}/${brand}`, ""); // serve.mjs keeps links on this machine
         const page = project.pages.find((x) => x.route === path && has(x));
         if (!page) { link.target = "_blank"; link.rel = "noopener"; return; }
