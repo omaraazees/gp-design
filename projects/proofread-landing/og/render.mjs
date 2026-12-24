@@ -1,0 +1,36 @@
+// node projects/proofread-landing/og/render.mjs: draws the share image from the hero demo of the built page (run node serve.mjs first).
+// No text besides the demo, so it works next to any title. CHROME sets the browser.
+import { spawn } from "node:child_process";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+const PAGE = "http://localhost:4810/proofread-landing/resumedone/ai-resume-proofreader";
+const OUT = path.join(import.meta.dirname, "../assets/og/resumedone/ai-resume-proofreader.jpg");
+const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), "og-"));
+const chrome = spawn(CHROME, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, ...(process.env.CHROME_FLAGS || "").split(" ").filter(Boolean), "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+const browser = await new Promise((ok) => chrome.stderr.on("data", (d) => { const m = /ws:\/\/\S+/.exec(d); if (m) ok(m[0]); }));
+const [tab] = (await (await fetch(`http://${new URL(browser).host}/json`)).json()).filter((t) => t.type === "page");
+const ws = new WebSocket(tab.webSocketDebuggerUrl), waiting = new Map(); let id = 0, loaded;
+await new Promise((ok) => (ws.onopen = ok));
+ws.onmessage = ({ data }) => { const m = JSON.parse(data); if (m.id) waiting.get(m.id)(m.result); else if (m.method === "Page.loadEventFired") loaded(); };
+const send = (method, params = {}) => new Promise((ok) => { waiting.set(++id, ok); ws.send(JSON.stringify({ id, method, params })); });
+const run = async (expression) => (await send("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true })).result.value;
+await send("Page.enable");
+await send("Emulation.setDeviceMetricsOverride", { width: 1200, height: 630, deviceScaleFactor: 2, mobile: false });
+const done = new Promise((ok) => (loaded = ok));
+await send("Page.navigate", { url: PAGE });
+await done;
+await run(`(async () => {
+  const demo = document.querySelector("[data-demo]");
+  document.body.replaceChildren(demo);
+  document.body.style.cssText = "height:630px;display:grid;place-items:center;overflow:hidden;background:var(--dashboard-bg)";
+  demo.style.cssText = "width:640px;zoom:.82;translate:0 -12px";
+  await document.fonts.ready;
+})()`);
+const { data } = await send("Page.captureScreenshot", { format: "jpeg", quality: 88 });
+fs.writeFileSync(OUT, Buffer.from(data, "base64"));
+chrome.kill();
+console.log(`${path.basename(OUT)}: ${Math.round(fs.statSync(OUT).size / 1024)} KB`);
+process.exit();

@@ -5,6 +5,7 @@ Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript
 | Project | Brands | Handoff | Artifact |
 | --- | --- | --- | --- |
 | [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [Resume Geo UK US UAE](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D) |
+| [Resume proofreader](projects/proofread-landing/) | Resumedone | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | |
 | [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | |
 
 ## Run

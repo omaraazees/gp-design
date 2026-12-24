@@ -1,0 +1,90 @@
+{
+  "doc": "resume",
+  "updated": "2026-12-24",
+  "title": "AI Resume Proofreader: Fix Typos and Grammar | Resumedone",
+  "description": "Upload your resume and check it for spelling, grammar, punctuation and repeated details. See each fix before and after, then apply it in the resume itself.",
+  "crumb": "Resume proofreader",
+  "h1": ["AI resume", "proofreader"],
+  "lead": "Find the typos, grammar slips and repeated details in your resume. See each fix before and after, and apply it without touching your layout.",
+  "ctaUpload": "Upload my resume",
+  "ctaCreate": "Create new resume",
+  "demo": {
+    "name": "Emily Carter",
+    "role": "Senior Brand Designer",
+    "contact": ["New York, NY", "+1 (212) 555-0193", "emily.carter@example.com"],
+    "sections": [
+      { "title": "About me", "lines": [["Brand designer who aligns creative solutions with ", 0, "."]] },
+      { "title": "Work experience", "lines": [["Led identity systems for Fortune 500 clients, ", 1, " in brand recall."], ["Directed the ", 2, " across digital and print."], ["Created motion assets for onboarding flows, ", 3, " in bounce."]] },
+      { "title": "Skills", "lines": [["Figma, WordPress, Teamwork", 4]] }
+    ],
+    "issues": [
+      { "type": "Grammar & punctuation", "place": "About me", "title": "Plural needed: “objectives”", "why": "You align with more than one goal, so use the plural.", "before": "business objective", "after": "business objectives" },
+      { "type": "Grammar & punctuation", "place": "Employment History", "title": "Missing article “a”", "why": "Add “a” before a single amount, like “20% lift”.", "before": "achieving 20% lift", "after": "achieving a 20% lift" },
+      { "type": "Spelling", "place": "Employment History", "title": "Misspelled word", "why": "“Relaunch” has no second “e”.", "before": "releaunch", "after": "relaunch" },
+      { "type": "Grammar & punctuation", "place": "Employment History", "title": "Missing article “an”", "why": "“18” is read as “eighteen”, so it takes “an”.", "before": "driving 18% drop", "after": "driving an 18% drop" },
+      { "type": "Repeated details", "place": "Skills", "title": "“Figma” listed twice", "why": "List each skill only once.", "before": ", Figma", "after": "" }
+    ]
+  },
+  "answer": {
+    "h2": "What does the Resumedone resume proofreader do?",
+    "text": "The Resumedone resume proofreader is an AI tool that checks a whole resume for spelling, grammar, punctuation and repeated details, then applies the corrections inside the resume. Every issue names the section it is in, says what is wrong and shows the text before and after. You apply fixes one by one or all at once, and you can undo them.",
+    "facts": [
+      ["Checks", "Spelling, grammar and punctuation, repeated details"],
+      ["Works on", "A resume you upload or one you build in Resumedone"],
+      ["Upload", "PDF, Word, ODT, TXT, RTF, HTML, or a photo (JPG, PNG, HEIC)"],
+      ["You get", "Corrections applied in the resume, not a separate report"],
+      ["Control", "Apply, dismiss or undo any fix"],
+      ["Download", "PDF or Word, with a subscription"]
+    ]
+  },
+  "checks": {
+    "h2": "What it catches in a resume",
+    "intro": "Resumes are written in fragments, so the mistakes are different from those in an email. These are the three groups you see in the results.",
+    "items": [
+      { "title": "Spelling", "text": "Misspelled words, including the ones in job titles and headings that you stop seeing after the tenth read.", "examples": [["Directed the ", "releaunch", "relaunch", " across digital and print"], ["", "Recieved", "Received", " the regional sales award"]] },
+      { "title": "Grammar and punctuation", "text": "Missing articles, singular and plural, and capital letters where they do not belong.", "examples": [["Ran ", "iterative A/B test", "iterative A/B tests", " on landing pages"], ["", "driving 18% drop", "driving an 18% drop", " in bounce on first-run screens"], ["Expert in ", "Brand Identity", "brand identity", " and packaging"]] },
+      { "title": "Repeated details", "text": "The same fact twice. It often comes from moving sections around or importing an older file.", "examples": [["Figma, WordPress, Teamwork", ", Figma", "", ""], ["320 W 57th St, ", "New York, New York", "New York", ", NY 10019"]] }
+    ]
+  },
+  "steps": {
+    "h2": "How to proofread your resume in 4 steps",
+    "items": [
+      ["Add your resume", "Upload the file you have, or build a new resume in the editor."],
+      ["Run the check", "Open the Finish it step and choose Proofread resume. It reads every section."],
+      ["Go through the fixes", "Compare before and after. Apply the ones you agree with, dismiss the rest, or apply them all."],
+      ["Read it once more, then download", "Check names, dates and numbers yourself. Then save the resume as a PDF or Word file."]
+    ]
+  },
+  "compare": {
+    "h2": "Resume proofreader, spell checker or AI chat?",
+    "intro": "All three find typos. They differ in what they know about your resume and in how much work is left for you.",
+    "cols": ["Resumedone proofreader", "Spell checker", "AI chat"],
+    "rows": [
+      ["Where the fix goes", "Into your resume, the layout stays", "Into the text you typed", "Into a reply you copy back"],
+      ["Repeated skills or address details", "Checked every time", "Usually not checked", "If you ask for it"],
+      ["Shows which section has the issue", "Yes", "Underlines the word", "If you ask for it"],
+      ["Before and after for each change", "Yes", "A suggestion per word", "If you ask for it"],
+      ["Best for", "A full resume before you send it", "Typing in any app", "Rewording a sentence"]
+    ]
+  },
+  "yours": {
+    "h2": "What you still need to check yourself",
+    "intro": "A proofreader sees the text, not your career. It cannot know that these are wrong:",
+    "items": [
+      ["Facts", "Dates, job titles, figures and company names."],
+      ["Contact details", "Call the number and send yourself an email."],
+      ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname."],
+      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job."]
+    ]
+  },
+  "faq": [
+    ["Can AI proofread my resume?", "Yes. AI is good at spelling, missing articles, singular and plural, and details that appear twice. It cannot check whether your dates, figures and job titles are true, so read the resume once yourself before you send it."],
+    ["Is the Resumedone resume proofreader free?", "Downloading your resume as a PDF or Word file requires a subscription. The Starter plan costs $0.60 for the first 3 days, then continues at $29.99 per month."],
+    ["Will the proofreader rewrite my resume?", "No. It corrects mistakes and removes repeated details. You see the text before and after each fix, and nothing changes until you apply it."],
+    ["Can I undo a fix?", "Yes. You can undo a single fix or all of them, and you can dismiss a suggestion you do not agree with."],
+    ["Can I use ChatGPT to proofread my resume?", "You can, but you paste the text in, ask for each type of check and copy the corrections back into your file. In Resumedone the fixes are applied in the resume itself, so the layout stays as it is."],
+    ["Which files can I upload?", "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC."],
+    ["When should I proofread my resume?", "Last, after you have finished the content and picked a template. Run the check again if you change the text for a new job."]
+  ],
+  "band": { "title": ["Fix it before", "a recruiter", "sees it."], "text": "Upload your resume, run the check and send the corrected version." }
+}
