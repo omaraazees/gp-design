@@ -7,7 +7,7 @@
   --text-tertiary_alt: #7e8489; /* Alternate tertiary grey. Same contrast limits as text-tertiary. */
   --text-placeholder: #bfc5d6; /* Input placeholders. 1.7:1 on white: fails WCAG, kept as in the source. */
   --text-disabled: #9c9cb5; /* Disabled labels and close-button icons. */
-  --text-brand-primary: #1688fe; /* Links, dropdown hover/selected text, banner info title. 3.5:1 on white: passes only at 18px+ or 14px bold. */
+  --text-brand-primary: #1688fe; /* Links, dropdown hover/selected text, banner info title. 3.5:1 on white: passes AA only as large text (24px, or 18.66px bold). */
   --text-error-primary: #dc2626; /* Error messages and error badge text. */
   --text-success-primary: #14a483; /* Success badge and banner title. */
   --text-warning-primary: #b45309; /* Warning badge and banner title. */
@@ -248,7 +248,7 @@
   --text-button: 600 16px/18px var(--font-sans); /* Buttons. */
   --text-step-label: 500 12px/16px var(--font-sans); /* Stepper labels, uppercase. Below 560px only the current step shows its label. */
   --text-field-label: 600 11px/20px var(--font-sans); /* Floating label chip on the field border, uppercase, colour field-label. */
-  --text-landing-display: 700 52px/57px var(--font-sans); /* Hero H1 of a landing page, one per page. Highlight the first words in text-brand-primary. Colour wordmark (#1D2C43). Drop to 36px under 640px wide. */
+  --text-landing-display: 700 64px/72px var(--font-sans); /* Hero H1 of a landing page, one per page. Highlight the first words in text-brand-primary. Colour wordmark (#1D2C43). Desktop size: step to 52px/60px on tablet and 36px/44px on mobile. */
   --text-landing-title: 700 40px/46px var(--font-sans); /* H2 section title on landing pages. Colour wordmark. Drop to 30px under 640px wide. */
   --text-landing-subtitle: 700 22px/28px var(--font-sans); /* H3 in landing cards and feature blocks; same size as the TemplateCard name. */
   --text-landing-lead: 500 18px/28px var(--font-sans); /* Lead under a hero or section title. Colour text-secondary; on dashboard-bg it drops below 4.5:1, so keep it on white or at 18px+. */
@@ -355,10 +355,10 @@
 }
 .landing-display {
   font-family: var(--font-sans);
-  font-size: 52px;
-  line-height: 57px;
+  font-size: 64px;
+  line-height: 72px;
   font-weight: 700;
-  letter-spacing: 0;
+  letter-spacing: -0.02em;
 }
 .landing-title {
   font-family: var(--font-sans);

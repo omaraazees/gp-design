@@ -74,19 +74,22 @@ Every section has one, and each shows something about the feature. Titles and pa
 
 | Section | What moves |
 | --- | --- |
-| Hero | Lead, buttons and demo rise once. The H1 does not wait, it counts for the loading speed |
-| What it catches | The mistake is marked, the note opens, the old text is struck, the new text appears, then the word in the resume is corrected. Starts when 60% of the picture is in view |
-| Steps | The four pictures arrive in reading order, the first one from furthest away |
-| Facts, own checks | The items arrive one by one, the first one leads |
+| Hero | Lead and buttons rise, the demo follows from 72px lower and grows to full size. The H1 does not wait, it counts for the loading speed |
+| Demo | A highlighter passes over the corrected word and leaves on the other side. With "Apply all" the marks follow each other. The check is written in its circle, the cards slide to their new place |
+| What it catches | The view moves in on the word, the mistake is marked, the note slides up, the strike line is drawn, the new text appears, then the resume is corrected. Starts when 60% is in view and plays again each time it comes back on screen |
+| Steps | The pictures arrive in reading order. Then the arrow goes up, the proofread mark is drawn, the button is pressed and the word changes, the check is written |
+| Facts, own checks | The items arrive one by one, the first one from furthest away |
+| Table | Our column fills from top to bottom, each check is written as the color passes |
 | Questions | They only fade in, they are there to be read |
-| Table | The checks in our column appear row by row |
-| Closing | The corrected resume slides up and its fixes light up |
+| Closing | The corrected resume slides up at an angle and settles straight, then its fixes are marked one by one |
 
-- `assets/motion.js` hides only parts that are still below the screen. Without it, with reduced motion and in print, everything is visible at once.
-- In a group the gaps get shorter: 90, 61, 54 ms. Equal gaps look mechanical.
-- Curves come from the design system tokens: `--ease-out` for enters, `--ease-in-out` for the marks, `--ease-drawer` for the resume and the phone bar, `ease` for color and opacity. No `ease-in`, so `--ease-exit` is not used.
-- The intro does not play again after the back button of the browser. With reduced motion only fades are left.
-- Only opacity, translate and scale move. Exceptions: the mark (background), the color of the strike line, and the height of an opened question.
+**Icons:** only the part that means the action moves. `icon()` takes a list for this: the outline, the moving part and its class (`i-up`, `i-plus`). The arrow goes up and the plus turns, once on arrival and again on hover. Undo turns back on hover. The section icons in the demo stay still: they label a list that people read.
+
+- `assets/motion.js` hides only parts that are still below the screen, and the examples each time they are fully off screen. Without it, with reduced motion and in print, everything is visible at once.
+- In a group the gaps get shorter, for example 140, 95, 84 ms. Equal gaps look mechanical.
+- Curves come from the design system tokens: `--ease-out` for enters, `--ease-in-out` for the marks and drawn lines, `--ease-drawer` for the resume and the phone bar, `ease` for color and opacity. No `ease-in`, so `--ease-exit` is not used.
+- The intro does not play again after the back button of the browser. With reduced motion, only fades are left. Actions in the demo made with a key have no movement.
+- Besides opacity, translate, scale and rotate, these change: the size of the marks and strike lines (background), the clip of the checks, a short blur on new words, and the height of an opened question.
 
 ## Design system
 
@@ -138,5 +141,7 @@ On purpose different from the system:
 | Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
 
 ## Not done
+
+**Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
 
 Other brands, translations, a keyboard and screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.
