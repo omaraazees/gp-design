@@ -27,7 +27,7 @@ Mirrors the two real funnels: **Improve my CV** (upload, keep or enhance with AI
 - Hover (fine pointer only): zone fill `#FFF8F3`, soft orange shadow, folder rises 4px and scales 1.04. Primary hover `#E0652A`, pressed `#CB642C` at scale 0.97.
 - State changes fade up 4px in 200ms `cubic-bezier(0.32, 0.72, 0, 1)`. Reduced motion keeps the fade only and stops the spinner.
 - Focus ring: 2px `#1D2C43`, offset 2px. Progress is a `role="progressbar"` with `aria-valuenow`; the error text is `role="alert"`.
-- Below 980px the landing shows no upload at all (dev rule for every Great Ponton landing): the hero keeps only Create a new CV, plus a sticky bottom CTA once the hero CTA scrolls out.
+- Below 980px the landing shows no upload at all (dev rule for Great Ponton landings, two exceptions in the system README under Upload on landings): the hero keeps only Create a new CV, plus a sticky bottom CTA once the hero CTA scrolls out.
 - Translated into the 54 live languages; Arabic, Persian and Hebrew switch to right-to-left.
 
 ## Contrast

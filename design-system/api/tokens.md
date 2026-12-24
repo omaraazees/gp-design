@@ -24,7 +24,7 @@ color: #33334f;
 | `--text-tertiary` | #7e8592 | Meta and captions. 3.7:1 on white: use at 18px+ or for non-essential text only. |
 | `--text-tertiary_alt` | #7e8489 | Alternate tertiary grey. Same contrast limits as text-tertiary. |
 | `--text-placeholder` | #bfc5d6 | Input placeholders. 1.7:1 on white: fails WCAG, kept as in the source. |
-| `--text-brand-primary` | #1688fe | Links, dropdown hover/selected text, banner info title. 3.5:1 on white: passes only at 18px+ or 14px bold. |
+| `--text-brand-primary` | #1688fe | Links, dropdown hover/selected text, banner info title. 3.5:1 on white: passes AA only as large text (24px, or 18.66px bold). |
 | `--text-error-primary` | #dc2626 | Error messages and error badge text. |
 | `--text-success-primary` | #14a483 | Success badge and banner title. |
 | `--text-warning-primary` | #b45309 | Warning badge and banner title. |
@@ -265,7 +265,7 @@ font-family: var(--font-sans);   /* the family alone */
 | `button` | `.button`, `--text-button` | 16px / 18px | 700 | `sans` | Primary buttons and text links. |
 | `step-label` | `.step-label`, `--text-step-label` | 12px / 16px, letter-spacing 0.05em | 500 | `sans` | Stepper labels, uppercase. Below 560px only the current step shows its label. |
 | `field-label` | `.field-label`, `--text-field-label` | 11px / 20px, letter-spacing 0.04em | 600 | `sans` | Floating label chip on the field border, uppercase, colour field-label. |
-| `landing-display` | `.landing-display`, `--text-landing-display` | 52px / 57px | 700 | `sans` | Hero H1 of a landing page, one per page. Highlight the first words in text-brand-primary. Colour wordmark (#1D2C43). Drop to 36px under 640px wide. |
+| `landing-display` | `.landing-display`, `--text-landing-display` | 64px / 72px, letter-spacing -0.02em | 700 | `sans` | Hero H1 of a landing page, one per page. Highlight the first words in text-brand-primary. Colour wordmark (#1D2C43). Desktop size: step to 52px/60px on tablet and 36px/44px on mobile. |
 | `landing-title` | `.landing-title`, `--text-landing-title` | 40px / 46px | 700 | `sans` | H2 section title on landing pages. Colour wordmark. Drop to 30px under 640px wide. |
 | `landing-subtitle` | `.landing-subtitle`, `--text-landing-subtitle` | 22px / 28px | 700 | `sans` | H3 in landing cards and feature blocks; same size as the TemplateCard name. |
 | `landing-lead` | `.landing-lead`, `--text-landing-lead` | 18px / 28px | 500 | `sans` | Lead under a hero or section title. Colour text-secondary; on dashboard-bg it drops below 4.5:1, so keep it on white or at 18px+. |
