@@ -19,7 +19,7 @@
   "Brunei": "A band of color behind your name, repeated in the side column.",
   "Vladivostok": "The photo fills the top of a tall black column.",
   "Shanghai": "Contact details run along the top, icons lead the narrow column.",
-  "Rotterdam": "An oversized name, a round photo and a pale side column.",
+  "Rotterdam": "An oversized name, a round photo and a dark side column.",
   "Gibraltar": "Photo and name side by side, then one column from top to bottom.",
   "Napoli": "A centered name in a serif font, laid out like a classic letter.",
   "Berlin": "Navy header with a photo, skill ratings on the right.",
@@ -27,7 +27,7 @@
  },
  "countries": {
   "uk": {
-   "title": "UK CV Templates: Write Once, Switch Design Any Time",
+   "title": "UK CV Templates: Write Once, Switch Any Time",
    "description": "Fill in your UK CV one time, then try it in 24 templates and change the colour until it looks right. Your text stays. Save as PDF or Word.",
    "h1a": "Write It Once.",
    "h1b": "Try 24 UK CV Templates.",
@@ -45,13 +45,13 @@
    ],
    "recLabel": "Good first pick",
    "galH": "Which CV template looks like you?",
-   "galP": "Start with the first four if you do not want to look at all 24. Picked the wrong one? Swap it later, you will not have to type anything again.",
+   "galP": "No time for all 24? The first four leave the headshot out, as UK employers expect. Changed your mind? Swap it, your text comes along.",
    "stepsH": "Words first, looks later",
-   "stepsP": "Or the other way round. The design and the text do not depend on each other.",
+   "stepsP": "Start with your profile or start with a design. Neither one locks the other.",
    "steps": [
     [
      "Pick a look",
-     "Any template will do for now. This is the one decision you can change as often as you want."
+     "Start with any template you like. It is still easy to swap once your profile and jobs are in."
     ],
     [
      "Put your words in",
@@ -59,7 +59,7 @@
     ],
     [
      "Take it with you",
-     "Save it as an A4 PDF. With 16 of the templates you can take a Word file too. Both need a subscription."
+     "Check that it fits on two sides of A4, then save the PDF. Word works for sixteen templates. Both need a subscription."
     ]
    ],
    "kindsH": "What does your CV have to do?",
@@ -69,7 +69,7 @@
    "faq": [
     [
      "Do I lose my text when I change the template?",
-     "No. Your words move into the new template and you carry on from there. Look at the last page after a switch, because some layouts hold more text than others."
+     "No. Your profile, jobs and education move along. Check afterwards that you are still within two pages."
     ],
     [
      "Can I change the colour of a template?",
@@ -77,7 +77,7 @@
     ],
     [
      "What does it cost?",
-     "You need a subscription for the PDF and Word files. The price is on the screen before you pay."
+     "You need a subscription for the PDF and Word files. The price comes first, the payment after."
     ],
     [
      "How do I write a CV with no experience?",
@@ -219,7 +219,7 @@
    }
   },
   "ae": {
-   "title": "UAE CV Templates: Write Once, Switch Design Any Time",
+   "title": "UAE CV Templates: Write Once, Switch Any Time",
    "description": "Fill in your UAE CV one time, visa status included, then try it in 24 templates with or without a photo. Change the colour, keep the text.",
    "h1a": "Write It Once.",
    "h1b": "Try 24 UAE CV Templates.",
@@ -237,31 +237,31 @@
    ],
    "recLabel": "Good first pick",
    "galH": "Which CV template looks like you?",
-   "galP": "Start with the first four if you do not want to look at all 24. A headshot fits in 20 of them. Tokyo, Sydney, Prague and Chicago have no place for one.",
+   "galP": "The first four suit most UAE applications. A headshot fits in 20 of the 24. Tokyo, Sydney, Prague and Chicago have no place for one.",
    "stepsH": "Words first, looks later",
    "stepsP": "Have your visa status and start date at hand. A headshot is up to you.",
    "steps": [
     [
      "Pick a look",
-     "Any template will do for now. This is the one decision you can change as often as you want."
+     "Headshot or no headshot is the only thing to decide now. Everything else can change later."
     ],
     [
      "Put your words in",
-     "Answer the builder one section at a time, or upload your old CV. Then add your visa status and the date you can start."
+     "Answer the builder one section at a time, or upload your old CV. Next come your visa line and your start date."
     ],
     [
      "Take it with you",
-     "Save it as an A4 PDF. With 16 of the templates you can take a Word file too. Both need a subscription."
+     "Save an A4 PDF for email and portals. Sixteen templates also give you a Word file. Both need a subscription."
     ]
    ],
    "kindsH": "What does your CV have to do?",
    "glanceH": "UAE CV rules, the short version",
-   "glanceP": "Nobody publishes an official CV format for the UAE, so treat this as local habit. One or two pages is normal. Near the top, say where you live, what your visa status is and when you can start. After that come your jobs, your education and your languages. A headshot and your nationality are common, not compulsory.",
+   "glanceP": "Nobody publishes an official CV format for the UAE, so treat this as local habit. One or two pages is normal. City, visa line, start date: put those three near the top. After that come your jobs, your education and your languages. A headshot and your nationality are common, not compulsory.",
    "faqH": "UAE CV questions, short answers",
    "faq": [
     [
      "Do I lose my text when I change the template?",
-     "No. Your words move into the new template and you carry on from there. Look at the last page after a switch, because some layouts hold more text than others."
+     "No. Your words, visa line and start date move into the new template. Add the headshot again if the old design had no place for it."
     ],
     [
      "Where does my visa status go?",
@@ -273,23 +273,23 @@
     ],
     [
      "Can I change the colour of a template?",
-     "Yes, in most of them. Vienna and Oslo each come in six colours. Click the dots beside the template at the top of this page to see how that looks."
+     "Yes, in most of them. Vienna and Oslo each come in six colours. Try the dots next to the template at the top of this page."
     ],
     [
      "What does it cost?",
-     "You need a subscription for the PDF and Word files. The price is on the screen before you pay."
+     "You need a subscription for the PDF and Word files. The price comes first, the payment after."
     ],
     [
      "I need my CV in Arabic too. What do I do?",
-     "Write it in English first. The AI CV translator then makes an Arabic version in the same template, and you can edit it before you download."
+     "Write it in English first. The AI CV translator gives you an Arabic copy in the same design, and you can still change every word."
     ],
     [
      "Should I write my expected salary on my CV?",
-     "Only if the ad asks for it. Otherwise keep it for the first call, when you know more about the job."
+     "Not unless the ad brings it up. Otherwise keep it for the first call, when you know more about the job."
     ]
    ],
    "ctaH": "Write it once. Change your mind later.",
-   "ctaP": "Bring the CV you have, or start with an empty page.",
+   "ctaP": "Bring your current CV and add your visa line, or start with an empty page.",
    "moreH": "Try another look",
    "linksH": "Keep looking",
    "source": [
@@ -359,7 +359,7 @@
      [
       "Nationality, if you want to",
       "Common",
-      "Local recruiters often look for it. International companies often do not, so skipping it is fine.",
+      "Recruiters there tend to look for it. International companies often do not, so skipping it is fine.",
       "Nationality: Jordanian",
       "id",
       "bayt"
@@ -392,7 +392,7 @@
       "Write your number with the country code, so a recruiter can message you."
      ],
      [
-      "Someone asks you to pay for a job or a visa? Walk away. Under UAE law the employer covers recruitment costs.",
+      "Someone asks you to pay for a job or a visa? Walk away. By UAE law your employer pays for recruitment, not you.",
       null,
       "uae"
      ]
@@ -418,7 +418,7 @@
    }
   },
   "us": {
-   "title": "Resume Templates: Write Once, Switch Design Any Time",
+   "title": "Resume Templates: Write Once, Switch Any Time",
    "description": "Fill in your resume one time, then try it in 24 templates and change the color until it looks right. Your text stays. Save as PDF or Word.",
    "h1a": "Write It Once.",
    "h1b": "Try 24 Resume Templates.",
@@ -445,7 +445,7 @@
     ],
     [
      "Take it with you",
-     "Choose your page size in the builder and save a PDF. With 16 of the templates you can take a Word file too. Both need a subscription."
+     "Set the page size in the builder, then save a PDF. With 16 of the templates you can take a Word file too. Both need a subscription."
     ]
    ],
    "kindsH": "What does your resume have to do?",
@@ -463,7 +463,7 @@
     ],
     [
      "What does it cost?",
-     "You need a subscription for the PDF and Word files. The price is on the screen before you pay."
+     "You need a subscription for the PDF and Word files. The price comes first, the payment after."
     ],
     [
      "How do I write a resume with no experience?",
@@ -493,7 +493,7 @@
    ],
    "choose": {
     "h": "Can't decide? Take one of these",
-    "answer": "Tokyo first. It has one column, no photo, and it saves as PDF and Word.",
+    "answer": "Tokyo first. One plain column, no headshot, and you get both PDF and Word.",
     "rows": [
      [
       "Tokyo",
@@ -646,7 +646,7 @@
      ],
      [
       "p",
-      "A PDF looks the same everywhere. Word files can move a line on another computer. These eight save as PDF only: Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin and Boston."
+      "A PDF stays put on any screen. Word files can move a line on another computer. These eight save as PDF only: Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin and Boston."
      ]
     ],
     "tableH": "All 24, side by side"
@@ -658,7 +658,7 @@
    "hub": "Resume templates",
    "doc": "resume",
    "ctaUpload": "Upload my resume",
-   "title": "Australian Resume Templates: Write Once, Switch Any Time",
+   "title": "Australian Resume Templates: Write It Once",
    "description": "Type your Australian resume one time, referees included, and try it in 24 templates. Change the colour, keep your words, save as PDF or Word.",
    "h1a": "Write It Once.",
    "h1b": "Try 24 Australian Resume Templates.",
@@ -678,7 +678,7 @@
    "galH": "Which resume template looks like you?",
    "galP": "The first four never had a photo. In the others you can skip that step.",
    "stepsH": "Words first, looks later",
-   "stepsP": "Or the other way round. The design and the text do not depend on each other.",
+   "stepsP": "Pick a look now or after your referees are in. The order does not matter.",
    "steps": [
     [
      "Pick a look",
@@ -690,7 +690,7 @@
     ],
     [
      "Take it with you",
-     "Save an A4 PDF, or Word with 16 of the templates. Both need a subscription."
+     "Keep it as an A4 PDF. With 16 templates you can have Word too. Both need a subscription."
     ]
    ],
    "kindsH": "What does your resume have to do?",
@@ -702,7 +702,7 @@
    ],
    "choose": {
     "h": "Can't decide? Take one of these",
-    "answer": "Tokyo suits most online applications. It has one column and saves as PDF and Word.",
+    "answer": "Tokyo suits most online applications. A single column that you can keep as PDF or Word.",
     "rows": [
      [
       "Tokyo",
@@ -821,7 +821,7 @@
    "faq": [
     [
      "Do I lose my text when I change the template?",
-     "No. Your words move into the new template and you carry on from there. Check where the page breaks after a switch, above all if you have two or three pages."
+     "No. Everything you typed moves along, referees included. Check where the page breaks after a switch, above all if you have two or three pages."
     ],
     [
      "Can I change the colour of a template?",
@@ -837,7 +837,7 @@
     ],
     [
      "What does it cost?",
-     "You need a subscription for the PDF and Word files. The price is on the screen before you pay."
+     "You need a subscription for the PDF and Word files. The price comes first, the payment after."
     ],
     [
      "Should I list my licences?",
@@ -845,7 +845,7 @@
     ]
    ],
    "ctaH": "Write it once. Change your mind later.",
-   "ctaP": "Bring the resume you have, or start with an empty page.",
+   "ctaP": "Bring your old resume and your referees, or start with an empty page.",
    "linksH": "Keep looking"
   }
  },
@@ -854,9 +854,9 @@
    "uk": {
     "card": [
      "Get past the portal",
-     "Five templates with usual headings and real text for application portals."
+     "Five templates with usual headings and real text, for the portals of larger UK employers."
     ],
-    "title": "ATS-Friendly CV Templates That Still Look Good (UK)",
+    "title": "ATS-Friendly CV Templates UK That Still Look Good",
     "description": "Five ATS-friendly CV templates for UK applications, four of them with one column. Includes a quick copy-and-paste check to run before you apply.",
     "h1a": "ATS-Friendly CV Templates",
     "h1b": "That Still Look Good",
@@ -895,7 +895,7 @@
      ],
      [
       "Which of the five can I edit in Word?",
-      "Tokyo and Budapest. Oslo, Gibraltar and Napoli save as PDF only."
+      "Tokyo and Budapest. For Oslo, Gibraltar and Napoli there is only a PDF."
      ]
     ],
     "chooseH": "Four with a single column",
@@ -907,7 +907,7 @@
      "Get past the portal",
      "Five templates with usual headings and real text. Four of them have a place for your headshot."
     ],
-    "title": "ATS-Friendly CV Templates for the UAE, Photo Optional",
+    "title": "ATS-Friendly CV Templates UAE, Photo Optional",
     "description": "Five ATS-friendly CV templates for Dubai and Abu Dhabi. Write your visa status as text and check the file before you upload it.",
     "h1a": "ATS-Friendly CV Templates",
     "h1b": "With or Without a Headshot",
@@ -938,7 +938,7 @@
      ],
      [
       "Which of the five should I use in Dubai?",
-      "Gibraltar, Oslo or Napoli if you want a headshot and one column. Tokyo if you do not use a photo."
+      "Gibraltar, Oslo or Napoli if you want a headshot and one column. No headshot? Take Tokyo."
      ],
      [
       "Should the file name mean something?",
@@ -997,7 +997,7 @@
      ],
      [
       "Which of the five can I edit in Word?",
-      "Tokyo and Budapest. Oslo, Gibraltar and Napoli save as PDF only."
+      "Tokyo and Budapest. For Oslo, Gibraltar and Napoli there is only a PDF."
      ]
     ],
     "chooseH": "Four with a single column",
@@ -1030,7 +1030,7 @@
      "Get past the portal",
      "Five templates with usual headings and real text for job boards and council websites."
     ],
-    "title": "ATS-Friendly Resume Templates for Australia That Look Good",
+    "title": "ATS-Friendly Resume Templates for Australia",
     "description": "Five ATS-friendly resume templates for Australian job boards, four with one column. With a paste test you can run in one minute.",
     "h1a": "ATS-Friendly Resume Templates",
     "h1b": "for Australian Job Boards",
@@ -1065,7 +1065,7 @@
      ],
      [
       "Which of the five can I edit in Word?",
-      "Tokyo and Budapest. Oslo, Gibraltar and Napoli save as PDF only."
+      "Tokyo and Budapest. For Oslo, Gibraltar and Napoli there is only a PDF."
      ],
      [
       "The site only takes Word. What now?",
@@ -1078,7 +1078,7 @@
    "uk": {
     "card": [
      "Look up to date",
-     "Ten templates with a dark header or a side column."
+     "Ten templates that put colour in the header or down the side."
     ],
     "title": "Modern CV Templates UK with One Strong Colour",
     "description": "Ten modern, professional CV templates. Choose a dark header or a side column, set one colour and save your CV as a PDF.",
@@ -1128,7 +1128,7 @@
      "Look up to date",
      "Ten templates with a dark header or a side column, all with a place for your headshot."
     ],
-    "title": "Modern CV Templates for the UAE with Colour and Photo",
+    "title": "Modern CV Templates UAE with Colour and Photo",
     "description": "Ten modern, professional CV templates for Dubai and Abu Dhabi, each with a place for a headshot. Choose a dark header or a side column and save a PDF.",
     "h1a": "Modern CV Templates",
     "h1b": "with One Strong Colour",
@@ -1174,7 +1174,7 @@
    "us": {
     "card": [
      "Look up to date",
-     "Ten templates with a dark header or a side column."
+     "Ten templates that are not all white: a dark top or a strip down the side."
     ],
     "title": "Modern Resume Templates with One Strong Color",
     "description": "Ten modern, professional resume templates. Choose a dark header or a side column, set one color and save your resume as a PDF.",
@@ -1222,7 +1222,7 @@
    "au": {
     "card": [
      "Look up to date",
-     "Ten templates with a dark header or a side column."
+     "Ten templates that use colour as a frame, on top or along the side."
     ]
    }
   },
@@ -1230,7 +1230,7 @@
    "uk": {
     "card": [
      "Show some character",
-     "Six templates with an unusual shape, for design, photo and fashion work."
+     "Six templates with an unusual shape, for portfolios and studio jobs."
     ],
     "title": "Creative CV Templates for UK Designers and Makers",
     "description": "Six creative CV templates for designers, photographers and stylists. Each one saves as Word and PDF, with space for your portfolio link.",
@@ -1278,7 +1278,7 @@
    "ae": {
     "card": [
      "Show some character",
-     "Six templates with an unusual shape, for design, photo and fashion work."
+     "Six templates that look different at once, for events, interiors and fashion."
     ],
     "title": "Creative CV Templates for UAE Designers",
     "description": "Six creative CV templates for designers, photographers and stylists in Dubai and Abu Dhabi. Each one saves as Word and PDF, with space for your portfolio link.",
@@ -1374,7 +1374,7 @@
    "au": {
     "card": [
      "Show some character",
-     "Six templates with an unusual shape, for design, photo and fashion work."
+     "Six templates that break the usual grid, for agencies and makers."
     ]
    }
   },
@@ -1382,7 +1382,7 @@
    "uk": {
     "card": [
      "Send a Word file",
-     "Sixteen templates you can save as DOCX and keep editing on your own computer."
+     "Sixteen templates you can save as DOCX when an agency wants to edit your CV."
     ],
     "title": "Editable CV Templates in Word (DOCX) for the UK",
     "description": "Sixteen CV templates you can edit in Microsoft Word. Fill one in online, save the DOCX and change it on your own computer. The same CV saves as a PDF too.",
@@ -1414,8 +1414,8 @@
       "You can open a DOCX there, but fonts and columns may shift. Word keeps the layout closest to the preview."
      ],
      [
-      "What does the Word file cost?",
-      "The DOCX needs a subscription. You see the price on the screen before you pay."
+      "Do I pay for the Word file?",
+      "The DOCX needs a subscription. Nothing is charged before the price is on your screen."
      ],
      [
       "Which Word template is the easiest to edit?",
@@ -1430,7 +1430,7 @@
    "ae": {
     "card": [
      "Send a Word file",
-     "Sixteen templates you can save as DOCX and keep editing on your own computer."
+     "Sixteen templates you can save as DOCX when a recruiter asks for Word."
     ],
     "title": "Editable CV Templates in Word (DOCX) for the UAE",
     "description": "Sixteen CV templates you can edit in Microsoft Word, twelve with a place for a headshot. Update your visa status in the DOCX and send it to UAE recruiters.",
@@ -1462,12 +1462,12 @@
       "You can open a DOCX there, but fonts and columns may shift. Word keeps the layout closest to the preview."
      ],
      [
-      "What does the Word file cost?",
-      "The DOCX needs a subscription. You see the price on the screen before you pay."
+      "Do I pay for the Word file?",
+      "The DOCX needs a subscription. Nothing is charged before the price is on your screen."
      ],
      [
       "Which Word template suits UAE jobs?",
-      "Lima, if you want a headshot and a side column for your visa details. Tokyo, if you do not use a photo."
+      "Lima, if you want a headshot and a side column for your visa details. No headshot? Take Tokyo."
      ],
      [
       "Why do recruiters in the UAE ask for Word?",
@@ -1510,8 +1510,8 @@
       "You can open a DOCX there, but fonts and columns may shift. Word keeps the layout closest to the preview."
      ],
      [
-      "What does the Word file cost?",
-      "The DOCX needs a subscription. You see the price on the screen before you pay."
+      "Do I pay for the Word file?",
+      "The DOCX needs a subscription. Nothing is charged before the price is on your screen."
      ],
      [
       "Which Word template is the easiest to edit?",
@@ -1526,7 +1526,7 @@
    "au": {
     "card": [
      "Send a Word file",
-     "Sixteen templates you can save as DOCX and keep editing on your own computer."
+     "Sixteen templates you can save as DOCX and adapt before each application."
     ]
    }
   },
@@ -1534,13 +1534,13 @@
    "uk": {
     "card": [
      "Keep it plain",
-     "Eight templates on white paper with little or no colour, for formal employers."
+     "Eight quiet templates, mostly black on white, for formal employers."
     ]
    },
    "ae": {
     "card": [
      "Keep it plain",
-     "Eight templates on white paper with little or no colour. Five have a place for your headshot."
+     "Eight quiet templates, mostly black on white. Five have a place for your headshot."
     ]
    },
    "us": {
@@ -1552,7 +1552,7 @@
    "au": {
     "card": [
      "Keep it plain",
-     "Eight templates on white paper with little or no colour, for formal employers."
+     "Eight plain templates on white paper, a calm choice for council and government jobs."
     ]
    }
   }
@@ -1621,5 +1621,79 @@
     "au": "A4"
    }
   ]
- ]
+ ],
+ "templatesByCountry": {
+  "uk": {
+   "Vienna": "The name goes on a solid bar. Skip the headshot, UK employers do not look for one.",
+   "Budapest": "Your profile and links in a dark strip, your jobs on a timeline beside it.",
+   "Riga": "Name, job title and phone number share one dark block, so nobody has to search.",
+   "Lima": "A calm side column for your profile, and small headings for each job.",
+   "Cali": "The side column takes the accent colour and holds your profile.",
+   "Cannes": "Your name in large letters on the left, your work on the right.",
+   "Madrid": "Your skills get their own dark column, away from the job descriptions.",
+   "Kiev": "A pastel frame around the page, with education ahead of work.",
+   "Monte Carlo": "Every section title has a small icon and a thin rule.",
+   "Oslo": "Dark bars tell you where work ends and education begins.",
+   "Perth": "Heavy letters for your surname, and a line that connects your jobs.",
+   "San Francisco": "A dark banner for your name, then a profile of a few lines.",
+   "Brunei": "A band of colour behind your name and bars that repeat it.",
+   "Vladivostok": "A tall black column with a big photo, for performers and models.",
+   "Shanghai": "Contact details at the top right, your profile in the narrow column.",
+   "Rotterdam": "An oversized name in a serif font, white on almost black.",
+   "Gibraltar": "Name first, then one column from your profile down to your hobbies.",
+   "Napoli": "A centred name in a serif font, set like a printed letterhead.",
+   "Berlin": "Navy header, with skills and languages listed on the right.",
+   "Boston": "A slim column for the short facts, the rest is for your jobs.",
+   "Chicago": "Wide letters, thin lines and your initials in a round stamp.",
+   "Sydney": "Thin lettering, one yellow bar for your website and a lot of empty space."
+  },
+  "ae": {
+   "Vienna": "Your headshot under a solid name bar, personal details in the same column.",
+   "Budapest": "Headshot, visa status and languages run down one dark strip.",
+   "Riga": "One dark block for name and phone, then a headshot on pale grey.",
+   "Lima": "A round headshot over your visa line, for jobs where you meet customers.",
+   "Cali": "The side column takes the accent colour, from your headshot to your licence.",
+   "Cannes": "Headshot and name on the left, with your visa line further down.",
+   "Madrid": "Languages sit in a dark column on the right, each with a score in dots.",
+   "Kiev": "A pastel panel holds your headshot, phone number and visa line.",
+   "Monte Carlo": "A small framed headshot, with an icon next to every section title.",
+   "Oslo": "Name, headshot and visa line share the dark block at the top.",
+   "Perth": "A round headshot at the top right, across from a very bold name.",
+   "San Francisco": "Headshot on white under a dark banner, visa line in the grey column.",
+   "Brunei": "A big headshot over a band of colour, friendly enough for a school.",
+   "Vladivostok": "The headshot fills the top of a tall black column. Hard to miss.",
+   "Shanghai": "Contact details across the top, headshot and visa line in the narrow column.",
+   "Rotterdam": "A dark side with your headshot and visa line, next to an oversized name.",
+   "Gibraltar": "Headshot and name side by side, visa line below, then one column.",
+   "Napoli": "Visa line on top, small headshot in the middle, like a classic letter.",
+   "Berlin": "Navy header with a headshot, and your visa line on the right.",
+   "Boston": "A slim column with a headshot in the middle and your start date below.",
+   "Chicago": "No headshot here: your initials go in a round stamp instead.",
+   "Sydney": "One yellow accent, no headshot, and a visa line next to your education."
+  },
+  "au": {
+   "Vienna": "Your name on a solid bar, with links and hobbies in the narrow column.",
+   "Budapest": "A dark strip with your links and a referee, your jobs on a timeline.",
+   "Riga": "A dark block on top and space for two referees near the bottom.",
+   "Lima": "A quiet side column with a referee, a licence and your languages.",
+   "Cali": "The accent colour runs down the side, past your links and your referee.",
+   "Cannes": "Contact details and languages on the left, longer job descriptions on the right.",
+   "Madrid": "Skills in a dark column, plus a corner for start date and relocation.",
+   "Kiev": "A pastel side panel, and study before work for people who just graduated.",
+   "Monte Carlo": "Thin blue rules and small icons, good for a long list of tools.",
+   "Oslo": "Dark section bars that repeat when your resume needs another page.",
+   "Perth": "A heavy surname and a line of dots that follows you from job to job.",
+   "San Francisco": "A grey column with contact details on top and referees at the end.",
+   "Brunei": "A band of colour for your name, and a referee listed like any other section.",
+   "Vladivostok": "A tall black column that ends with the name of your referee.",
+   "Shanghai": "Small plus signs mark the sections, referees come last on the left.",
+   "Rotterdam": "Your licence, start date and referees on dark, your jobs on white.",
+   "Gibraltar": "Everything in one column, easy to extend when you have more to tell.",
+   "Napoli": "A centred name in a serif font and double rules between sections.",
+   "Berlin": "Navy header, short lists on the right and your jobs on the left.",
+   "Boston": "A slim column for the basics, and room for courses under your skills.",
+   "Chicago": "Wide letters, a round stamp with initials and two referees on the left.",
+   "Sydney": "Thin lettering and one yellow accent, for people with a website to show."
+  }
+ }
 }

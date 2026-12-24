@@ -52,19 +52,19 @@
    "galH": "Layouts for a UK CV",
    "galP": "The first four do not have a place for a photo. In the others, skip that step for a UK job.",
    "stepsH": "From rough notes to a finished CV",
-   "stepsP": "You bring the facts, the AI writer helps with the wording.",
+   "stepsP": "You bring the results, the AI writer helps you keep them short.",
    "steps": [
     [
      "Choose a layout",
-     "Start with the one that fits your field. Your text follows if you change it later."
+     "Tokyo for portals, Prague for traditional fields. Switch later, the text moves over."
     ],
     [
      "Write what you did",
-     "Type a few words about each job, or upload your CV. The AI writer suggests full lines and you keep the ones that are true."
+     "Give the AI writer a few words per job, or upload your CV. It suggests full lines, and you keep the true ones and stay within two pages."
     ],
     [
      "Save the file",
-     "Take an A4 PDF, or Word with 16 of the layouts. Downloads need a subscription."
+     "Download an A4 PDF, or pick one of 16 layouts for Word. Downloads need a subscription."
     ]
    ],
    "kindsH": "What is your CV for?",
@@ -76,7 +76,7 @@
    ],
    "choose": {
     "h": "Four layouts to start with",
-    "answer": "Portals first? Take Tokyo. It has one column and no photo, and you can save it as PDF or Word.",
+    "answer": "Portals first? Take Tokyo. One column without a photo, to save as PDF or Word.",
     "rows": [
      [
       "Tokyo",
@@ -260,16 +260,16 @@
     ],
     [
      "Write what you did",
-     "Type a few words about each job, or upload your CV. The AI writer suggests full lines and you keep the ones that are true."
+     "Note your duties and results, or upload your CV. The AI writer turns them into full lines, and you delete what is not true."
     ],
     [
      "Save the file",
-     "Take an A4 PDF, or Word with 16 of the layouts. Downloads need a subscription."
+     "Take an A4 PDF, or a Word file from one of 16 layouts when the recruiter asks for it. Downloads need a subscription."
     ]
    ],
    "kindsH": "What is your CV for?",
    "glanceH": "What UAE recruiters look for first",
-   "glanceP": "There is no official UAE rule for how a CV should look. Many recruiters in Dubai and Abu Dhabi first check your location, your visa and your start date, so answer those near your name. One to two pages is usual. A photo and your nationality are common additions, and you can skip both.",
+   "glanceP": "There is no official UAE rule for how a CV should look. Many recruiters in Dubai and Abu Dhabi first check your location, your visa and your start date, so answer those near your name. One to two pages is usual. Many people add a photo and a nationality, and you can skip both.",
    "source": [
     "Common practice, as described by",
     "gulftalent"
@@ -382,7 +382,7 @@
       "In Dubai now, visit visa until 20 June 2027."
      ],
      [
-      "A visit visa does not allow you to work. Wait until your work permit is issued.",
+      "A visit visa gives you no right to work. Wait until your work permit is issued.",
       null,
       "uae"
      ],
@@ -415,7 +415,7 @@
     ],
     [
      "Do I mention my salary?",
-     "Only when the ad asks for it."
+     "Save it for ads that ask."
     ],
     [
      "Do I have to pay?",
@@ -423,7 +423,7 @@
     ],
     [
      "Can I write my CV in Arabic?",
-     "Follow the language of the ad. For many private companies English is fine."
+     "Answer in the language of the ad. For many private companies English is fine."
     ]
    ],
    "ctaH": "Answer the first three questions at the top",
@@ -463,7 +463,7 @@
     ],
     [
      "Save the file",
-     "Choose A4 or US Letter in the builder, then take a PDF. 16 layouts also save as Word. Downloads need a subscription."
+     "Choose A4 or US Letter in the builder, then take a PDF. Word works with 16 layouts. Downloads need a subscription."
     ]
    ],
    "kindsH": "What is your CV for?",
@@ -483,7 +483,7 @@
      ],
      [
       "Prague",
-      "You work in law, finance or government"
+      "Your field is formal: law, finance, government"
      ],
      [
       "Chicago",
@@ -596,7 +596,7 @@
      "Yes, to download. PDF and Word files come with a subscription, and the price is shown before you pay."
     ]
    ],
-   "ctaH": "Start fresh or bring your old CV",
+   "ctaH": "Your next CV starts with a few words",
    "ctaP": "Create a new CV with help from the AI writer, or upload the one you have and give it a new layout.",
    "linksH": "More from CV Elevator",
    "faqH": "CV template FAQ"
@@ -607,7 +607,7 @@
    "hub": "CV templates",
    "doc": "resume",
    "ctaUpload": "Upload my resume",
-   "title": "Resume and CV Templates for Australia with an AI Writer",
+   "title": "Resume Templates Australia with an AI Writer",
    "description": "24 layouts for Australian resumes, and an AI writer that helps you say what you achieved. Room for a career summary and referees. PDF or Word.",
    "h1a": "Australian resume",
    "h1b": "templates that show what you achieved",
@@ -627,7 +627,7 @@
    "galH": "Layouts for an Australian resume",
    "galP": "The photo is optional, so skip it for an Australian job. Referees come at the end where the layout has room.",
    "stepsH": "From rough notes to a finished resume",
-   "stepsP": "You bring the facts, the AI writer helps with the wording.",
+   "stepsP": "Two or three pages go faster when the AI writer helps with the wording.",
    "steps": [
     [
      "Choose a layout",
@@ -635,11 +635,11 @@
     ],
     [
      "Write what you did",
-     "A few words per job will do, or upload your resume. The AI writer suggests full lines and you keep the ones that are true."
+     "A few words per job will do, or upload your resume. Keep only the lines of the AI writer that you could explain in an interview."
     ],
     [
      "Save the file",
-     "Take an A4 PDF, or Word with 16 of the layouts. Downloads need a subscription."
+     "Take an A4 PDF, or Word from 16 layouts for sites that ask for it. Downloads need a subscription."
     ]
    ],
    "kindsH": "What is your resume for?",
@@ -849,7 +849,7 @@
     "uk": "Not on the CV",
     "ae": "If the ad wants them",
     "us": "Not on the resume",
-    "au": "2 or 3, or on request"
+    "au": "2 or 3 names, or a line that you will share them"
    }
   ],
   [
@@ -885,7 +885,7 @@
    "uk": {
     "card": [
      "Let the software read every line",
-     "Five layouts with plain headings and real text for online portals."
+     "Five layouts with plain headings and real text for UK job portals."
     ],
     "title": "UK ATS CV Templates with Keyword Help",
     "description": "Five CV layouts for UK job portals, with plain headings and real text. The AI writer helps you use the words from the job ad where they are true.",
@@ -943,7 +943,7 @@
     "h1a": "ATS CV",
     "h1b": "templates for UAE portals",
     "lead": "Recruiters in the UAE often filter by location, visa and language. These layouts keep all three as text, so they can be found.",
-    "hint": "Tokyo has no photo slot. The other four do, and the photo is your choice.",
+    "hint": "Tokyo leaves out the photo. In the other four you decide.",
     "chooseH": "Which one for a portal?",
     "answer": "Tokyo without a photo, Gibraltar with one.",
     "tip": "Spell out your visa type in words. A flag, a stamp or an icon means nothing to the software.",
@@ -968,7 +968,7 @@
     "faq": [
      [
       "Can the software read a CV with a photo?",
-      "It skips the picture and reads the text around it. Do not put any details inside the image."
+      "The picture is passed over, the words next to it are read. Do not put any details inside the image."
      ],
      [
       "Which layout has a photo slot and one column?",
@@ -1004,7 +1004,7 @@
      "Let the software read every line",
      "Five layouts with plain headings for job boards and government sites."
     ],
-    "title": "Australian ATS Resume Templates with Keyword Help",
+    "title": "Australian ATS Resume Templates: Keyword Help",
     "description": "Five resume layouts for Australian job boards and government sites. Real text, plain headings and help with the words from the ad.",
     "h1a": "ATS resume",
     "h1b": "templates for Australian job boards",
@@ -1061,7 +1061,7 @@
    "ae": {
     "card": [
      "Let the words do the work",
-     "Eight plain layouts for law, finance and the public sector."
+     "Eight plain layouts for banks, law firms and government offices. A photo fits in five."
     ]
    },
    "us": {
@@ -1073,7 +1073,7 @@
    "au": {
     "card": [
      "Let the words do the work",
-     "Eight plain layouts for law, finance and the public sector."
+     "Eight plain layouts for government, finance and other formal employers."
     ]
    }
   },
@@ -1081,25 +1081,25 @@
    "uk": {
     "card": [
      "Stand out at first glance",
-     "Ten layouts with a bold header or a side column."
+     "Ten layouts that put your job title or skills on a block of colour."
     ]
    },
    "ae": {
     "card": [
      "Stand out at first glance",
-     "Ten layouts with a bold header or a side column, all with a photo slot."
+     "Ten layouts where a header or a side column does the talking, all with a photo slot."
     ]
    },
    "us": {
     "card": [
      "Stand out at first glance",
-     "Ten layouts with a bold header or a side column."
+     "Ten layouts where a header or a side column does the talking."
     ]
    },
    "au": {
     "card": [
      "Stand out at first glance",
-     "Ten layouts with a bold header or a side column."
+     "Ten layouts that use a header or side column to catch the eye."
     ]
    }
   },
@@ -1107,13 +1107,13 @@
    "uk": {
     "card": [
      "Show your eye for design",
-     "Six layouts with an unusual shape, for visual jobs."
+     "Six layouts for studios that judge your CV as a piece of design."
     ]
    },
    "ae": {
     "card": [
      "Show your eye for design",
-     "Six layouts with an unusual shape, for visual jobs."
+     "Six layouts with an unusual shape, for events, fashion and media."
     ]
    },
    "us": {
@@ -1125,7 +1125,7 @@
    "au": {
     "card": [
      "Show your eye for design",
-     "Six layouts with an unusual shape, for visual jobs."
+     "Six layouts away from the usual grid, for agency and studio roles."
     ]
    }
   },
@@ -1133,13 +1133,13 @@
    "uk": {
     "card": [
      "Keep editing in Word",
-     "Sixteen layouts that save as DOCX as well as PDF."
+     "Sixteen layouts save as DOCX, so an agency can edit your CV."
     ]
    },
    "ae": {
     "card": [
      "Keep editing in Word",
-     "Sixteen layouts that save as DOCX as well as PDF."
+     "Sixteen layouts save as DOCX, including Lima with a photo."
     ]
    },
    "us": {
@@ -1151,7 +1151,7 @@
    "au": {
     "card": [
      "Keep editing in Word",
-     "Sixteen layouts that save as DOCX as well as PDF."
+     "Sixteen layouts save as DOCX, handy when you tailor every application."
     ]
    }
   }
@@ -1177,5 +1177,70 @@
  "draft": [
   "trained new people, 12 in 2 yrs",
   "Trained [12 new team members] in two years."
- ]
+ ],
+ "templatesByCountry": {
+  "uk": {
+   "Budapest": "Puts your profile on dark, so your results have the white page to themselves.",
+   "Vienna": "A full-width name bar for UK roles where your job title opens doors.",
+   "Riga": "Name, title and phone in one dark block, then straight to your profile.",
+   "Madrid": "Your jobs come first and your skills wait on a dark strip.",
+   "Cannes": "A big name on the left, short results on the right.",
+   "Monte Carlo": "Icons lead a quick reader from your degree to your latest job.",
+   "San Francisco": "A dark band with your name and a summary right below it.",
+   "Brunei": "One colour for your name and for the title of each section.",
+   "Vladivostok": "Built around a photo, so keep it for casting calls and portfolios.",
+   "Shanghai": "Contact on top, and every job starts with the employer.",
+   "Rotterdam": "A strong name on dark for people others already know.",
+   "Napoli": "Centred and classic, for chambers, colleges and other formal places.",
+   "Boston": "A narrow side for your details, and three or four lines per job.",
+   "Perth": "A strong name and a timeline without a single box.",
+   "Chicago": "Your initials do the work of a photo, which a UK CV leaves out.",
+   "Kiev": "Puts your degree on top, for a first job after university.",
+   "Sydney": "A good fit when you have a few short, strong results.",
+   "Lima": "Your profile on the side, your promotions on a line.",
+   "Cali": "Colour down the side, plain white behind your results."
+  },
+  "ae": {
+   "Budapest": "Photo, visa status and languages on dark, work history on white.",
+   "Vienna": "A full-width name bar with your photo and visa status below it.",
+   "Riga": "Name, city and phone in one dark block, photo just underneath.",
+   "Madrid": "Your languages sit on a dark strip where the eye ends up.",
+   "Cannes": "A photo and a big name first, visa status a little lower.",
+   "Monte Carlo": "Photo in a frame, small icons to find visa and skills fast.",
+   "San Francisco": "A dark band with your name, a photo and your visa details on grey.",
+   "Brunei": "One colour behind your name and photo, good for schools and clinics.",
+   "Vladivostok": "For cabin crew, hosts and models, where your face is part of the work.",
+   "Shanghai": "Contact on top, then a photo and your visa status on the left.",
+   "Rotterdam": "Photo, start date and licence on dark, next to a strong name.",
+   "Napoli": "Your visa status is the first line a recruiter reads.",
+   "Boston": "Photo, contact and start date on a narrow side, results on the wide one.",
+   "Perth": "A strong name, a round photo and your visa status in the left column.",
+   "Chicago": "Your initials take the corner where others place a photo.",
+   "Kiev": "A soft frame for your photo, contact details and three languages.",
+   "Sydney": "No photo, and your visa status right under your education.",
+   "Lima": "A photo and visa status on the side, for sales and guest relations.",
+   "Cali": "Colour on the side that carries your photo, visa status and licence."
+  },
+  "au": {
+   "Budapest": "Your profile and a referee on dark, your results beside them.",
+   "Vienna": "A full-width name bar for a resume that lists many projects.",
+   "Riga": "One dark block on top, two referees near the end of the page.",
+   "Madrid": "A dark strip for skills and a short block for relocation.",
+   "Cannes": "A big name, then a wide column with four lines for each job.",
+   "Monte Carlo": "Small icons to find tools, training and jobs fast.",
+   "San Francisco": "A dark band on top and your referees at the bottom left.",
+   "Brunei": "One colour that marks each section, your referees included.",
+   "Vladivostok": "A black column for your details, so leave the photo for creative work.",
+   "Shanghai": "Contact on top, referees last, results in between.",
+   "Rotterdam": "Licence and referees on the side, for shift work and site jobs.",
+   "Napoli": "Centred and classic, for people who write in full sentences.",
+   "Boston": "A narrow side for your details, with your courses under your skills.",
+   "Perth": "A strong name and a timeline that carries on over two pages.",
+   "Chicago": "Your initials on the right, both of your referees on the left.",
+   "Kiev": "Your education comes first, which helps after a change of career.",
+   "Sydney": "A good fit when you want a link to your work near the top.",
+   "Lima": "A referee and your licence on the side, jobs on a line.",
+   "Cali": "Colour on the side, with a referee under your links."
+  }
+ }
 }

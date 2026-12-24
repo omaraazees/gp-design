@@ -293,7 +293,7 @@
    "word": true,
    "ats": false,
    "badge": "",
-   "description": "A large name beside a round photo, with personal details in a light side column.",
+   "description": "A large name beside a round photo, with personal details in a dark side column.",
    "builder": [
     "rotterdam",
     "rotterdamGray"
@@ -466,7 +466,7 @@
    },
    "start": {
     "h": "The top of your CV",
-    "p": "The first lines decide whether someone reads on.",
+    "p": "A recruiter reads these three lines first, so leave out what they do not need.",
     "good": [
      "<b>Grace Whitmore</b>, Graphic Designer",
      "Manchester, 07700 900123, grace@example.com, LinkedIn",
@@ -560,7 +560,21 @@
     "h": "UK, UAE, US and Australia compared"
    },
    "title": "CV Templates UK: 24 Designs in PDF and Word",
-   "description": "Pick a UK CV template, add your details and download a PDF or Word file. 24 designs for a CV of up to two pages, and the photo is optional in all of them."
+   "description": "Pick a UK CV template, add your details and download a PDF or Word file. 24 designs for a CV of up to two pages, and the photo is optional in all of them.",
+   "steps": [
+    [
+     "Pick a template",
+     "Tokyo and Prague are good first choices for UK jobs. You can change the template later and keep your text."
+    ],
+    [
+     "Add your details",
+     "Fill in the builder section by section, upload your current CV, or import your LinkedIn profile. Your profile and latest job come first."
+    ],
+    [
+     "Download it",
+     "Check that you are within two pages, then download an A4 PDF. 16 templates also save as Word. PDF and Word downloads need a subscription."
+    ]
+   ]
   },
   "ae": {
    "lang": "en-AE",
@@ -629,14 +643,13 @@
     ],
     [
      "Can I use the CV I already have?",
-     "Yes. Upload your current CV as a PDF, Word file or photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+     "Yes. Upload it as a PDF, Word file or photo (JPG, PNG or HEIC), then add your visa status and start date. You can also import your LinkedIn profile."
     ]
    ],
    "ctaH": "Start your UAE CV",
    "ctaP": "Upload the CV you have or create a new one, then pick a template and add your visa status.",
    "title": "UAE CV Templates for Dubai and Abu Dhabi Jobs",
    "description": "Pick a UAE CV template with or without a photo, add your visa status and the date you can start, and download a PDF or Word file.",
-   "stepsText": "Fill in each section in the builder or upload your current CV. Then add your visa status, the date you can start and, if you want one, a photo.",
    "source": [
     "The habits come from local job sites such as",
     "gulftalent"
@@ -760,7 +773,21 @@
    },
    "compare": {
     "h": "UAE, UK, US and Australia compared"
-   }
+   },
+   "steps": [
+    [
+     "Pick a template",
+     "Decide first whether you want a photo: 20 templates have a slot, four do not. Your text stays if you switch."
+    ],
+    [
+     "Add your details",
+     "Fill in each section in the builder or upload your current CV. Then add your visa status, the date you can start and, if you want one, a photo."
+    ],
+    [
+     "Download it",
+     "Save an A4 PDF, or a Word file if the recruiter asks for one and the template supports it. PDF and Word downloads need a subscription."
+    ]
+   ]
   },
   "us": {
    "lang": "en-US",
@@ -983,7 +1010,7 @@
    },
    "start": {
     "h": "The top of your resume",
-    "p": "The first lines decide whether someone reads on.",
+    "p": "Your city, your field and your best result belong in the first three lines.",
     "good": [
      "<b>Matilda Greene</b>, Graphic Designer",
      "Brisbane QLD, 0491 570 157, matilda@example.com, LinkedIn",
@@ -1054,7 +1081,7 @@
      ],
      [
       "Explain employers that nobody knows in Australia.",
-      "Harbour Print Co, UK print company with 30 stores."
+      "Corniche Print House, Dubai print company with 40 staff."
      ]
     ],
     "arrived": [
@@ -1081,7 +1108,7 @@
    "faq": [
     [
      "Which resume template is best for Australian jobs?",
-     "Start with Tokyo if you apply online. It has one column, no photo and downloads as PDF and Word. Prague holds a longer work history well."
+     "Start with Tokyo if you apply online. It is a one-column layout without a photo, in PDF and Word. Prague holds a longer work history well."
     ],
     [
      "How long should a resume be in Australia?",
@@ -1105,7 +1132,7 @@
     ],
     [
      "Should I send a PDF or a Word file?",
-     "Send the format in the ad. If it does not say, a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
+     "Send the format in the ad. If it does not say, a PDF looks the same on every screen. Tokyo, Prague and 14 other templates also download as Word."
     ],
     [
      "What does it cost to download my resume?",
@@ -1118,7 +1145,21 @@
    ],
    "ctaH": "Start your Australian resume",
    "ctaP": "Upload the resume you have or create a new one, then pick a template and download a PDF or Word file.",
-   "faqH": "Australian resume questions"
+   "faqH": "Australian resume questions",
+   "steps": [
+    [
+     "Pick a template",
+     "Think about length: Tokyo and Prague work well for two or three pages. Switching later keeps what you typed."
+    ],
+    [
+     "Add your experience",
+     "Enter your jobs in the builder, upload your current resume, or import your LinkedIn profile. Add your referees at the end."
+    ],
+    [
+     "Download it",
+     "Download an A4 PDF, or Word with 16 of the templates if the employer asks for it. PDF and Word downloads need a subscription."
+    ]
+   ]
   }
  },
  "compareRows": [
@@ -1185,5 +1226,76 @@
     "au": "A4"
    }
   ]
- ]
+ ],
+ "templatesByCountry": {
+  "uk": {
+   "Budapest": "Your profile sits in the dark sidebar, so your latest job opens the main column.",
+   "Vienna": "Bold header over two columns. For a UK job, lead with your profile, not a photo.",
+   "Riga": "Your job title and contact details stand out in a dark header.",
+   "Sydney": "Thin lettering and one yellow accent, with your profile above your jobs.",
+   "Lima": "A side column for your profile and links, and a timeline for your jobs.",
+   "Cali": "A coloured side column for your profile and languages, your jobs beside it.",
+   "Cannes": "A narrow column for contact details and profile, a wide one for your jobs.",
+   "Madrid": "Your jobs run down the left, your skills stand out in a dark column.",
+   "Kiev": "Education comes before work here, which suits a recent graduate.",
+   "Monte Carlo": "Small icons mark each section, and your degree is read before your jobs.",
+   "Oslo": "Dark bars divide one column into profile, work, education and skills.",
+   "Perth": "A wide, bold name and a timeline that shows your career step by step.",
+   "San Francisco": "A dark name banner, then your profile and your jobs in short, dated blocks.",
+   "Brunei": "A coloured band for your name and matching bars above every section.",
+   "Vladivostok": "For acting or modelling, the UK jobs where an ad may ask for a photo.",
+   "Shanghai": "Name and contact across the top, your profile in the narrow left column.",
+   "Rotterdam": "A large serif name on dark, with contact details in the side column.",
+   "Gibraltar": "One column that goes from profile to jobs to education, then skills.",
+   "Napoli": "A centred serif name and ruled headings, at home in law or academia.",
+   "Berlin": "A navy header, then skills in their own column next to your work.",
+   "Boston": "A slim column for contact and profile leaves most of the page to your jobs."
+  },
+  "ae": {
+   "Budapest": "Nationality, visa status and start date share the dark sidebar with your languages.",
+   "Vienna": "Your photo sits below a bold header, with your visa status in the same column.",
+   "Riga": "A dark header for name, city and phone, with a photo just below it.",
+   "Sydney": "No photo slot. Visa status and languages go in the left column.",
+   "Lima": "A photo on top of the sidebar, good for hotels, sales and other client work.",
+   "Cali": "A coloured sidebar with room for your photo, visa status and driving licence.",
+   "Cannes": "Photo, phone number and visa status in one pale column on the left.",
+   "Madrid": "Languages get a rating in the dark column, your visa status closes the page.",
+   "Kiev": "A framed panel for your photo, visa status and up to three languages.",
+   "Monte Carlo": "A small square photo in the corner and icons that mark every section.",
+   "Oslo": "Visa status, start date and languages fit in the dark header, next to your photo.",
+   "Perth": "A round photo beside a bold name, with personal details on the left.",
+   "San Francisco": "A dark name banner, then your photo above contact and visa details.",
+   "Brunei": "A large photo that overlaps a coloured band, a warm start for customer roles.",
+   "Vladivostok": "Your photo fills the top of a black column, above your visa details.",
+   "Shanghai": "A name on the left, contact on the right and a photo in the column below.",
+   "Rotterdam": "A round photo and visa details on dark, your work history on white.",
+   "Gibraltar": "A photo beside your name, with visa status and start date right under it.",
+   "Napoli": "Visa status and languages come first, above a centred name and small photo.",
+   "Berlin": "A navy header with your photo, and visa status in the right column.",
+   "Boston": "Name, photo and visa status in a slim left column, jobs on the right."
+  },
+  "au": {
+   "Budapest": "A dark sidebar with room for your profile, links and a referee.",
+   "Vienna": "Bold header over two columns, with languages and publications on the left.",
+   "Riga": "Two referees fit side by side under your work experience.",
+   "Sydney": "A lot of white space, and dates that line up on the right.",
+   "Lima": "Your profile and a referee in the sidebar, your jobs on a timeline.",
+   "Cali": "A coloured sidebar that keeps your referee and driving licence easy to find.",
+   "Cannes": "A pale column for contact details and links, a wide one for your jobs.",
+   "Madrid": "A dark column for skills, and a line at the end for when you can start.",
+   "Kiev": "Your training comes before your jobs, useful if you have just finished a course.",
+   "Monte Carlo": "Icons mark the sections, with your expertise listed down the left side.",
+   "Oslo": "Dark section bars make it easy to find your place on page two.",
+   "Perth": "A bold name and a timeline that suits a long run of projects.",
+   "San Francisco": "A dark name banner, with awards and two referees in the left column.",
+   "Brunei": "A coloured band for your name and a bar above your referees.",
+   "Vladivostok": "A tall dark column for contact details, skills and one referee.",
+   "Shanghai": "Name and contact on top, two referees at the foot of the left column.",
+   "Rotterdam": "Start date, licence and two referees sit together in the side column.",
+   "Gibraltar": "One plain column that runs on to a second page without changes.",
+   "Napoli": "A centred serif name over a traditional column, for formal employers.",
+   "Berlin": "A navy header, and a right column that lists skills, languages and links.",
+   "Boston": "A slim left column for contact details, with space for short courses on the right."
+  }
+ }
 }

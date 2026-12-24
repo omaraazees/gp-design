@@ -3,7 +3,7 @@
 import { sectionIcon } from "./section-icons.mjs";
 import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
-const { templates, countries, compareRows } = read("content.json");
+const { templates, templatesByCountry, countries, compareRows } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
 const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
 const live = read("live.json"); // articles and answers of the live pages, kept word for word
@@ -38,18 +38,22 @@ const LOOK = {
   resumedone: {
     top: ["Good start", "Weak start"], place: ["I'm still abroad", "I just arrived"], heads: ["Template", "Choose it if...", "Columns", "Photo", "Download"], takeaways: "Key takeaways", line: "Line to copy", start: "The top of your",
     swap: ["Which country is your {doc} from?", "changes", "Already right", "Show all four countries in a table"],
+    follow: "If the job ad asks for something different, follow the ad.", visaNote: "Visa rules change. Check the official site before you apply.", parse: "Photos, columns, text boxes and headers can cause parsing errors, according to {src}. Check the text of your file before you send it.", atsTable: "ATS {doc} templates with one column", picksTable: "{Doc} templates for {jobs}", habits: "{Doc} habits in the", allRows: "Show the table with all {n} templates", more: "More {doc} templates by category", faq: "{x} FAQ",
   },
   "cv-lite": {
     top: ["Write this", "Not this"], place: ["Not there yet", "Already there"], heads: ["Template", "Take it when", "Layout", "Headshot", "Files"], takeaways: "The short version", line: "Copy this line",
     swap: ["Your {doc} was made for", "to fix", "Leave as it is", "See the full table"],
+    follow: "Does the ad ask for something else? Then do what the ad says.", visaNote: "Visa rules can change, so look at the government site first.", parse: "{src} says that photos, columns, text boxes and headers can trip up a parser. Copy the text out of your file once and see what is left.", atsTable: "{Doc} templates for an ATS, compared", picksTable: "First picks for {jobs}", habits: "What goes on a {doc} in the", allRows: "All {n} templates in one table", more: "Other {doc} looks to try", faq: "Quick answers about {x}",
   },
   "cv-elevator": {
-    top: ["Rewritten", "First draft"], place: ["Before you move", "After you land"], heads: ["Layout", "Pick it when", "Columns", "Photo slot", "Saves as"], takeaways: "Key takeaways", line: "Use this line",
+    top: ["Rewritten", "First draft"], place: ["Before you move", "After you land"], heads: ["Layout", "Pick it when", "Columns", "Photo slot", "Saves as"], takeaways: "In short", line: "Use this line",
     swap: ["Where did you apply before?", "edits", "No edits", "Open the full table"],
+    follow: "The job ad always wins. If it names other sections, use those.", visaNote: "Rules for visas move. Read the government page before you send anything.", parse: "Parsing errors can start with photos, columns, text boxes or headers, says {src}. Paste your file into a plain text editor and read it.", atsTable: "ATS {doc} layouts side by side", picksTable: "{Doc} layouts for {jobs}", habits: "{Doc} differences between the", allRows: "Compare all {n} layouts in a table", more: "Need another kind of {doc} layout?", faq: "Your questions on {x}",
   },
   "elegant-cv": {
-    top: ["Composed", "Cluttered"], place: ["Still abroad", "Newly arrived"], heads: ["Design", "It suits you if", "Columns", "Portrait", "Formats"], takeaways: "Key takeaways", line: "A line to use",
+    top: ["Composed", "Cluttered"], place: ["Still abroad", "Newly arrived"], heads: ["Design", "It suits you if", "Columns", "Portrait", "Formats"], takeaways: "The essentials", line: "A line to use",
     swap: ["Your present {doc} follows", "to adjust", "May stay", "View the complete table"],
+    follow: "Where the advertisement asks for more, let it guide you.", visaNote: "Immigration rules are revised from time to time. Please read the official page first.", parse: "According to {src}, a photograph, a column, a text box or a header can disturb the parsing. Read the plain text of your file once before it leaves.", atsTable: "{Doc} designs an ATS can read", picksTable: "{Doc} designs for {jobs}", habits: "How a {doc} is read in the", allRows: "View all {n} designs side by side", more: "Other styles of {doc} design", faq: "Good to know about {x}",
   },
 };
 // The page drawn next to "What a UK CV looks like". It shows what the paragraph of that brand says: length, order and photo.
@@ -173,9 +177,12 @@ export function render(id, brand) {
   const g = { ...main, ...(filter && { ...filterCopy(filter) }) };
   g.faq = (liveText?.faq || (filter ? filterCopy(filter).faq : main.faq)).concat((!filter && (own ? ownMain.moreFaq : main.moreFaq)) || []);
   const article = isUS ? liveText || (!filter && g.article) : null;
-  const about = (n) => { const text = own?.templates[n] || bySlug[n].description; return isUS ? text : text.replace(/\b([Cc])olor/g, "$1olour").replace(/\b([Cc])entered\b/g, "$1entred"); };
+  // What a layout means for a reader of this country. A template without a line for the country keeps the general one.
+  const byCountry = (own || { templatesByCountry }).templatesByCountry?.[geo] || {};
+  const about = (n) => { const text = byCountry[n] || own?.templates[n] || bySlug[n].description; return isUS ? text : text.replace(/\b([Cc])olor/g, "$1olour").replace(/\b([Cc])entered\b/g, "$1entred"); };
   const hub = routeOf(geo, brand), p = { ...PAGES[geo], route: filter ? `${hub}/${filter}` : hub };
   const SITE = brand.site, url = SITE + p.route, doc = g.doc;
+  const say = (text, words = {}) => Object.entries({ doc, Doc: doc === "CV" ? "CV" : "Resume", ...words }).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, v), text); // fills {doc}, {n} and the like in the words of LOOK
   const title = `${g.title} | ${brand.name}`, description = g.description;
   // Every sample shows a photo where the template has a slot. US Letter on the page with the US section.
   const pics = geo, askPhoto = geo === "ae" || geo === "us", letter = pics === "us", SIZE = `width="720" height="${letter ? 931 : 1018}"`;
@@ -237,13 +244,13 @@ export function render(id, brand) {
     ["Pick a template", "Start with one of the templates above. You can switch to another one later without retyping anything.",
       `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(pair[0])}" alt="" ${SIZE} loading="lazy" decoding="async"><img class="rd-dimB" src="${img(pair[1])}" alt="" ${SIZE} loading="lazy" decoding="async"><span class="rd-sel"></span><span class="rd-cursor"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5h6.3z" fill="currentColor" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
     [isUS || geo === "au" ? "Add your experience" : "Add your details",
-      g.stepsText ? g.stepsText : `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
+      `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
       `<div class="rd-mock rd-mock-form">${field("is-ok", "Job title", "Marketing manager")}${field("is-focus", ...second)}<span class="rd-mock-upload">${icon("uploadSmall", 14)}Upload my ${g.doc}</span></div>`],
     ["Download it", `${isUS ? "Choose your page size in the builder, then download a PDF" : "Download an A4 PDF"}, or a Word file if the template supports it. PDF and Word downloads need a subscription.`,
       `<div class="rd-mock"><div class="rd-dl"><span class="rd-dl-icon rd-dl-pdf">${icon("pdf")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.pdf</span><span class="rd-dl-state"><span class="rd-ready">${icon("ready", 14)}Ready</span><span class="rd-bar"><span class="rd-fill"></span></span></span></span><span class="rd-dl-go rd-ping">${icon("download", 16)}</span></div><div class="rd-dl rd-dl-line"><span class="rd-dl-icon rd-dl-word">${icon("word")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.docx</span><span class="rd-dl-meta">Word</span></span><span class="rd-dl-go rd-dl-go-idle">${icon("download", 16)}</span></div></div>`],
   ];
 
-  ownMain?.steps.forEach((text, i) => steps[i].splice(0, 2, ...text));
+  main.steps?.forEach((text, i) => steps[i].splice(0, 2, ...text));
 
   const tint = (key) => ` style="--tone:#${colors.stages[key]}"`;
   // A swatch rail in the hero, and pictures of real templates for the steps and categories.
@@ -333,7 +340,7 @@ ${order.length > PER_VIEW ? `      <p class="rd-more-row" data-gallery-more><spa
   const choose = (level) => {
     const rows = chooseRows.map(([n, why]) => { const t = bySlug[n]; return [`<a href="#t-${t.slug}" class="rd-pickname">${n}</a>`, esc(why), t.columns, yes(t.photo), t.word ? "PDF, Word" : "PDF"]; });
     const pickName = chooseRows[0][0]; // the template the answer names first
-    const caption = filter ? `ATS ${doc} templates with one column` : `${doc === "CV" ? "CV" : "Resume"} templates for ${isUS ? "US jobs" : g.country === "United Kingdom" ? "UK jobs" : geo === "ae" ? "UAE jobs" : "jobs in Australia"}`;
+    const caption = filter ? say(look.atsTable) : say(look.picksTable, { jobs: `${isUS ? "US jobs" : g.country === "United Kingdom" ? "UK jobs" : geo === "ae" ? "UAE jobs" : "jobs in Australia"}` });
     return `<div class="rd-choose">
         <div class="rd-answer" data-answer>
           <div class="rd-headline">${head(level, filter ? g.chooseH : g.choose.h, level === 2 ? "rd-choose" : "")}<p>${esc(filter ? g.answer : g.choose.answer)}</p></div>
@@ -342,7 +349,7 @@ ${order.length > PER_VIEW ? `      <p class="rd-more-row" data-gallery-more><spa
           ${table(caption, look.heads, rows, " rd-table-pick", (i) => ` data-use="${useUrl(bySlug[chooseRows[i][0]])}"${i ? "" : ` class="is-on"`}`)}
         </div>
         ${filter ? `<div class="rd-tip" data-play>${sectionIcon("tag")}<p>${esc(g.tip)}</p></div>
-        <p class="rd-note">Photos, columns, text boxes and headers can cause parsing errors, according to ${cite("greenhouse")}. Check the text of your file before you send it.</p>` : `<p class="rd-note"><a href="#templates" data-gallery-all>See all templates</a></p>`}
+        <p class="rd-note">${say(look.parse, { src: cite("greenhouse") })}</p>` : `<p class="rd-note"><a href="#templates" data-gallery-all>See all templates</a></p>`}
       </div>`;
   };
   const mark = (name) => icon(name === "good" ? "check" : "cross", 18);
@@ -364,7 +371,7 @@ ${each(g.start.good, (good, i) => `            <li style="--i:${i}"><p class="rd
         <ol class="rd-three rd-five">
 ${each(g.five.items, ([h, tier, text, example, pic, src]) => `          <li data-play>${sectionIcon(pic)}<div class="rd-five-head"><span class="rd-level rd-level-${LEVEL(tier)}">${esc(tier)}</span><h${level + 1}>${esc(h)}</h${level + 1}></div><p>${esc(text)}</p><p class="rd-eg"><span>Example</span>${esc(example)}</p>${src ? `<p class="rd-src">Source: ${cite(src)}</p>` : ""}</li>`)}
         </ol>
-        <p class="rd-note rd-follow">If the job ad asks for something different, follow the ad.</p>
+        <p class="rd-note rd-follow">${look.follow}</p>
       </div>`;
   const drawing = () => {
     const { photo, lines, pages } = PLAN[geo], word = PLAN_PHOTO[brand.slug], bars = (n) => `<i class="rd-plan-bars">${"<i></i>".repeat(n)}</i>`;
@@ -379,7 +386,7 @@ ${each(g.five.items, ([h, tier, text, example, pic, src]) => `          <li data
         <div class="rd-places">
 ${each([["abroad", "send"], ["arrived", "stamp"]], ([key, pic], i) => `          <div class="rd-place" data-play><div class="rd-place-head">${sectionIcon(pic)}<h${level + 1}>${esc(look.place[i])}</h${level + 1}></div><ul>${g.moving[key].map(point).join("")}</ul></div>`)}
         </div>
-        <div class="rd-moving-end"><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="moving_upload">${ctaIcon.upload}Upload my ${isUS ? "resume" : doc}</a><p class="rd-note">Visa rules change. Check the official site before you apply.</p></div>
+        <div class="rd-moving-end"><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="moving_upload">${ctaIcon.upload}Upload my ${isUS ? "resume" : doc}</a><p class="rd-note">${look.visaNote}</p></div>
       </div>`;
   };
   const rowsOf = own?.compareRows || compareRows, columns = [geo, ...GEOS.filter((x) => x !== geo)];
@@ -403,7 +410,7 @@ ${each(from, ({ x, name, change, same }) => `          <div class="rd-swap-list"
         </div>
       </div>`;
   };
-  const longTable = ([top, ...rows]) => `<details class="rd-more-table"><summary>${icon("caret", 18)}${rows.length > 12 ? `Show the table with all ${rows.length} templates` : "Show the table"}</summary>${table(`All ${rows.length} templates compared`, top, rows.map(([n, ...rest]) => [esc(n), ...rest.map(esc)]))}</details>`;
+  const longTable = ([top, ...rows]) => `<details class="rd-more-table"><summary>${icon("caret", 18)}${rows.length > 12 ? say(look.allRows, { n: rows.length }) : "Show the table"}</summary>${table(`All ${rows.length} templates compared`, top, rows.map(([n, ...rest]) => [esc(n), ...rest.map(esc)]))}</details>`;
   const block = ([kind, x]) => (kind === "table" ? (x.length > 12 ? longTable(x) : table(kind === "table" && filter === "ats" ? "The ATS templates compared" : filter === "word" ? "PDF and Word compared" : "Photo habits by country", x[0], x.slice(1).map((r) => r.map(esc)))) : kind === "ul" || kind === "ol" ? `<${kind}>${x.map((li) => `<li>${esc(li)}</li>`).join("")}</${kind}>` : `<${kind}>${esc(x)}</${kind}>`);
   const ownTable = () => `<h2>${esc(article.tableH)}</h2>${longTable([["Template", "Layout", "Headshot", "Files"], ...ALL.map((n) => { const t = bySlug[n]; return [n, t.columns === 1 ? "One column" : "Two columns", t.photo ? "Has a place" : "No place", t.word ? "PDF, Word" : "PDF"]; })])}`;
 
@@ -420,7 +427,7 @@ ${each(steps, ([h, text, mock, tone = ""], i) => `        <li>
           <div class="rd-step-art rd-loop" data-scene="${scene[i]}"${tone} aria-hidden="true">${mock}</div>
         </li>`)}
       </ol>`],
-    kinds: () => cols && ["rd-pick", `<h2 id="rd-pick">${filter ? g.moreH || `More ${doc} templates by category` : g.kindsH || `Browse ${doc} templates by category`}</h2>
+    kinds: () => cols && ["rd-pick", `<h2 id="rd-pick">${filter ? g.moreH || say(look.more) : g.kindsH || `Browse ${doc} templates by category`}</h2>
       <ul class="rd-kinds rd-kinds-${cols}" style="--cols:${cols}">
 ${each(kinds.filter(([k]) => k !== filter), ([k]) => { const [h, text] = filterCopy(k).card, n = templates.filter(MATCH[k]).length; return `        <li><a ${kindLink(k)} class="rd-kind" data-cta="category_${k}"><div class="rd-pick-stage rd-loop"${stage[k] || ""} aria-hidden="true">${art[k]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p><span class="rd-kind-go">See ${n} ${grid(k)}${icon("arrow", 18)}</span></div></a></li>`; })}
       </ul>`],
@@ -438,7 +445,7 @@ ${each(g.guide, ([h, text, pic]) => `        <li data-play>${sectionIcon(pic)}<h
     moving: () => ["rd-moving", moving(2)],
     compare: () => ["rd-compare", `<div class="rd-headline"><h2 id="rd-compare">${esc(g.compare.h)}</h2></div>
       ${swap()}
-      <details class="rd-more-table"><summary>${icon("caret", 18)}${look.swap[3]}</summary>${table(`${doc === "CV" ? "CV" : "Resume"} habits in the ${columns.slice(0, -1).map((x) => PAGES[x].short).join(", ").replace("the Australia", "Australia")} and ${PAGES[columns.at(-1)].short}`.replace("in the Australia", "in Australia"), ["", ...columns.map((x) => PAGES[x].short)], rowsOf.map(([label, by]) => [esc(label), ...columns.map((x) => esc(by[x]))]), " rd-table-compare")}</details>`],
+      <details class="rd-more-table"><summary>${icon("caret", 18)}${look.swap[3]}</summary>${table(`${say(look.habits)} ${columns.slice(0, -1).map((x) => PAGES[x].short).join(", ").replace("the Australia", "Australia")} and ${PAGES[columns.at(-1)].short}`.replace("the Australia", "Australia"), ["", ...columns.map((x) => PAGES[x].short)], rowsOf.map(([label, by]) => [esc(label), ...columns.map((x) => esc(by[x]))]), " rd-table-compare")}</details>`],
     article: () => article && ["rd-article", `<div class="rd-article-in">
         <div class="rd-takeaways"><h2 id="rd-article">${look.takeaways}</h2><ul>${article.takeaways.map((x) => `<li>${icon("check", 18)}<span>${esc(x)}</span></li>`).join("")}</ul></div>
         <div class="rd-prose">
@@ -457,7 +464,7 @@ ${article.tableH ? ownTable() : ""}
         <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>
       </div>`],
     faq: () => ["rd-faqs", `<div class="rd-faq">
-        <h2 id="rd-faqs">${filter ? (own ? `Quick answers about ${grid(filter)}` : `${filters[filter].label} ${doc} template FAQ`) : g.faqH || `${doc === "CV" ? "CV" : "Resume"} questions`}</h2>
+        <h2 id="rd-faqs">${filter ? (own ? say(look.faq, { x: grid(filter) }) : `${filters[filter].label} ${doc} template FAQ`) : g.faqH || `${doc === "CV" ? "CV" : "Resume"} questions`}</h2>
         <div class="rd-faq-list">
 ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${linked(a)}</p></details>`)}
         </div>

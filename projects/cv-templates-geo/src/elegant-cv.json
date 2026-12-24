@@ -52,7 +52,7 @@
    "galH": "Designs for a UK CV",
    "galP": "The portraits show the layout. In the UK a CV has none, and the first four designs rely on type alone.",
    "stepsH": "Three quiet steps",
-   "stepsP": "The design takes care of itself while you write.",
+   "stepsP": "You write two pages, the design takes care of the spacing.",
    "steps": [
     [
      "Choose a design",
@@ -60,7 +60,7 @@
     ],
     [
      "Add your details",
-     "Fill in the sections one by one, or upload the CV you have. The spacing adjusts as you go."
+     "Begin with the profile, or upload the CV you have. The spacing adjusts as you go."
     ],
     [
      "Download",
@@ -76,7 +76,7 @@
    ],
    "choose": {
     "h": "Four designs that suit the UK",
-    "answer": "Tokyo is the simplest place to begin. It has one column and no portrait, and exports to PDF and Word.",
+    "answer": "Tokyo is the simplest place to begin. A single column without a portrait, exported to PDF or Word.",
     "rows": [
      [
       "Tokyo",
@@ -98,7 +98,7 @@
    },
    "start": {
     "h": "A first impression, before and after",
-    "p": "The better version is shorter, and it says more.",
+    "p": "Fewer words, and each of them tells the reader something.",
     "good": [
      "<b>Rosalind Pryce</b>, HR Manager",
      "Bath, 07700 900274, rosalind@example.com",
@@ -228,7 +228,7 @@
    "hub": "CV templates",
    "doc": "CV",
    "ctaUpload": "Upload my CV",
-   "title": "Elegant UAE CV Templates, with or without a Portrait",
+   "title": "Elegant UAE CV Templates, Portrait Optional",
    "description": "Refined CV templates for Dubai and Abu Dhabi. A place for your visa status and start date, and a portrait only if you want one. PDF and Word.",
    "h1a": "Elegant CV templates",
    "h1b": "for the UAE",
@@ -260,12 +260,12 @@
     ],
     [
      "Download",
-     "An A4 PDF keeps the type exactly as you see it. Sixteen designs also export to Word. A subscription is needed."
+     "The A4 PDF keeps your portrait and your type in place. Sixteen designs also export to Word. A subscription is needed."
     ]
    ],
    "kindsH": "Find a design by purpose",
    "glanceH": "The shape of a UAE CV",
-   "glanceP": "The UAE has no official CV format, only habits that recruiters share. One or two pages is customary. Beside your name, give your city, your visa status and your start date. Many people add a portrait and a nationality. Either can be left out without explanation.",
+   "glanceP": "The UAE has no official CV format, only habits that recruiters share. Two pages at most is customary. Beside your name, give your city, your visa status and your start date. Many people add a portrait and a nationality. Either can be left out without explanation.",
    "source": [
     "These habits are described by",
     "bayt"
@@ -587,7 +587,7 @@
      "A subscription covers PDF and Word downloads. The price appears before you confirm."
     ]
    ],
-   "ctaH": "Start fresh or bring your old CV",
+   "ctaH": "Begin anew, or with the CV you have",
    "ctaP": "Start from any of 24 elegant designs, or upload your current CV and restyle it.",
    "linksH": "Continue with",
    "faqH": "Questions about elegant CVs"
@@ -618,7 +618,7 @@
    "galH": "Designs for longer resumes",
    "galP": "The portrait is optional in every design. The headings and margins repeat from page to page, so a longer resume stays in order.",
    "stepsH": "Three quiet steps",
-   "stepsP": "The design takes care of itself while you write.",
+   "stepsP": "A longer resume stays calm when every page shares one layout.",
    "steps": [
     [
      "Choose a design",
@@ -630,12 +630,12 @@
     ],
     [
      "Download",
-     "An A4 PDF keeps the type exactly as you see it. Sixteen designs also export to Word. A subscription is needed."
+     "The A4 PDF looks the same on every page and every screen. Sixteen designs also export to Word. A subscription is needed."
     ]
    ],
    "kindsH": "Find a design by purpose",
    "glanceH": "The shape of an Australian resume",
-   "glanceP": "One to three A4 pages, with two the most familiar length. It opens with your name, telephone, email and city, then a career summary. Your positions follow, newest first. A portrait, a date of birth and a nationality are not needed. Two or three referees complete the last page, or a note that they are available on request.",
+   "glanceP": "One to three A4 pages, with two the most familiar length. It opens with your name, telephone, email and city, then a career summary. Your positions follow, newest first. Omit the portrait, date of birth and nationality. Two or three referees complete the last page, or a note that they are available on request.",
    "source": [
     "Follows the career advice of the",
     "sydney"
@@ -706,7 +706,7 @@
      [
       "Referees, given with permission",
       "Expected",
-      "Two or three, preferably people who managed you. Or note that they are available on request.",
+      "Preferably two or three former managers. Or note that they are available on request.",
       "Mei Tanaka, General Manager, Ashdown Group",
       "chat",
       "anu"
@@ -781,7 +781,7 @@
     ],
     [
      "May I bring my existing resume?",
-     "Yes. Upload it and your details move into the new design."
+     "Yes. Upload it, then check the referees and the page breaks in the new design."
     ]
    ],
    "ctaH": "Two pages that look like one hand made them",
@@ -841,7 +841,7 @@
     "uk": "Omit",
     "ae": "When requested",
     "us": "Omit",
-    "au": "Two or three, or on request"
+    "au": "Two or three, or a note that they will follow"
    }
   ],
   [
@@ -877,7 +877,7 @@
    "uk": {
     "card": [
      "Refined, and still readable by software",
-     "Five designs that keep every word as text for online applications."
+     "Five designs that keep every word as text for UK application portals."
     ],
     "title": "Elegant ATS CV Templates for UK Applications",
     "description": "Five refined CV designs for UK job portals. Style lives in type and spacing, and every word stays as text. Four have a single column.",
@@ -1053,7 +1053,7 @@
    "ae": {
     "card": [
      "Quiet on the page",
-     "Eight designs that rely on type and white space."
+     "Eight quiet designs on white, five of them with a portrait slot."
     ]
    },
    "us": {
@@ -1065,7 +1065,7 @@
    "au": {
     "card": [
      "Quiet on the page",
-     "Eight designs that rely on type and white space."
+     "Eight designs with little ornament, easy to continue on a second page."
     ]
    }
   },
@@ -1073,25 +1073,25 @@
    "uk": {
     "card": [
      "A measured touch of colour",
-     "Ten designs with a strong header or side column."
+     "Ten designs where one colour marks the header or the side."
     ]
    },
    "ae": {
     "card": [
      "A measured touch of colour",
-     "Ten designs with a strong header or side column, all with a portrait slot."
+     "Ten designs that place one area of colour above or beside your text, all with a portrait slot."
     ]
    },
    "us": {
     "card": [
      "A measured touch of color",
-     "Ten designs with a strong header or side column."
+     "Ten designs that place one area of colour above or beside your text."
     ]
    },
    "au": {
     "card": [
      "A measured touch of colour",
-     "Ten designs with a strong header or side column."
+     "Ten designs built around one strong element."
     ]
    }
   },
@@ -1099,13 +1099,13 @@
    "uk": {
     "card": [
      "For work that is seen",
-     "Six designs with an unusual composition, for visual professions."
+     "Six designs with an unusual composition, for galleries, studios and publishers."
     ]
    },
    "ae": {
     "card": [
      "For work that is seen",
-     "Six designs with an unusual composition, for visual professions."
+     "Six designs with a freer composition, for fashion, interiors and events."
     ]
    },
    "us": {
@@ -1117,7 +1117,7 @@
    "au": {
     "card": [
      "For work that is seen",
-     "Six designs with an unusual composition, for visual professions."
+     "Six designs that leave the usual grid, for architects and makers."
     ]
    }
   },
@@ -1125,27 +1125,71 @@
    "uk": {
     "card": [
      "Yours to edit in Word",
-     "Sixteen designs that export to DOCX as well as PDF."
+     "Sixteen designs also export to DOCX, for agencies that work in Word."
     ]
    },
    "ae": {
     "card": [
      "Yours to edit in Word",
-     "Sixteen designs that export to DOCX as well as PDF."
+     "Sixteen designs export to DOCX, for recruiters who ask for Word."
     ]
    },
    "us": {
     "card": [
      "Yours to edit in Word",
-     "Sixteen designs that export to DOCX as well as PDF."
+     "Sixteen designs for those who need a DOCX file."
     ]
    },
    "au": {
     "card": [
      "Yours to edit in Word",
-     "Sixteen designs that export to DOCX as well as PDF."
+     "Sixteen designs export to DOCX, so each application can be adjusted."
     ]
    }
+  }
+ },
+ "templatesByCountry": {
+  "uk": {
+   "Prague": "Two columns set like a printed page, with your profile at the top right.",
+   "Budapest": "A dark column for your profile, a light one for your work.",
+   "Sydney": "Fine lines and a single yellow note beside a short profile.",
+   "Shanghai": "Small crosses mark the sections, and the profile stays in a narrow column.",
+   "Rotterdam": "A large serif name, white on charcoal, with calm text below.",
+   "Berlin": "Navy above, and a tidy column of skills on the right.",
+   "Boston": "A slim column for facts, a wide one for two or three positions.",
+   "Perth": "Strong weight for your surname, light lines for the rest of the page.",
+   "Madrid": "A deep blue column of skills closes the page on the right side.",
+   "Cannes": "A generous name, a pale column, calm text beside it.",
+   "Napoli": "A centred serif name between fine rules, like the first page of a book.",
+   "Vienna": "A quiet band of colour carries your name and profession."
+  },
+  "ae": {
+   "Prague": "No portrait. Visa status and languages rest in a narrow left column.",
+   "Budapest": "A dark column for your portrait, visa status and languages.",
+   "Sydney": "Wide margins and no portrait, with your visa status in small type.",
+   "Shanghai": "A round portrait above your profile, with visa status a little lower.",
+   "Rotterdam": "A round portrait on charcoal beside a large serif name.",
+   "Berlin": "A small portrait in the navy header, gold accents in the languages.",
+   "Boston": "A light name, a round portrait and your visa status in one slim column.",
+   "Perth": "A letterspaced name on the left, balanced by a round portrait.",
+   "Madrid": "A deep blue column where each language has a row of gold dots.",
+   "Cannes": "A portrait above a generous name, visa status in the same pale column.",
+   "Napoli": "A small portrait above a serif name, with visa status in the top line.",
+   "Vienna": "Portrait and visa status under a quiet band of colour."
+  },
+  "au": {
+   "Prague": "Two columns with almost no ornament, steady over several pages.",
+   "Budapest": "A dark column with room for a referee, a light one for your career.",
+   "Sydney": "Wide margins, fine lines and dates set apart on the right.",
+   "Shanghai": "Small crosses keep a narrow column in order, down to the referees.",
+   "Rotterdam": "A large serif name, with referees listed on charcoal at the side.",
+   "Berlin": "Navy above and a tidy column of languages, links and skills.",
+   "Boston": "A slim column for facts, a wide one that ends with your courses.",
+   "Perth": "Strong weight for the surname and one fine line through your career.",
+   "Madrid": "A deep blue column for skills, and your availability in the last lines.",
+   "Cannes": "A pale column for contact details, and long descriptions in calm type.",
+   "Napoli": "A serif name in the centre and double rules, for a formal application.",
+   "Vienna": "A quiet band of colour above a long, orderly list of positions."
   }
  }
 }
