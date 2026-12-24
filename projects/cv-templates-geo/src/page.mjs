@@ -375,7 +375,7 @@ ${each(g.five.items, ([h, tier, text, example, pic, src]) => `          <li data
         <div class="rd-places">
 ${each([["abroad", "send"], ["arrived", "stamp"]], ([key, pic], i) => `          <div class="rd-place" data-play><div class="rd-place-head">${sectionIcon(pic)}<h${level + 1}>${esc(look.place[i])}</h${level + 1}></div><ul>${g.moving[key].map(point).join("")}</ul></div>`)}
         </div>
-        <div class="rd-moving-end"><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="moving_upload">${ctaIcon.upload}Update my ${isUS ? "resume" : doc}</a><p class="rd-note">Visa rules change. Check the official site before you apply.</p></div>
+        <div class="rd-moving-end"><a href="${SITE}/upload-resume" class="rd-btn rd-cta" data-cta="moving_upload">${ctaIcon.upload}Upload my ${isUS ? "resume" : doc}</a><p class="rd-note">Visa rules change. Check the official site before you apply.</p></div>
       </div>`;
   };
   const rowsOf = own?.compareRows || compareRows, columns = [geo, ...GEOS.filter((x) => x !== geo)];

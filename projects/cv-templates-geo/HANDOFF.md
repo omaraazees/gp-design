@@ -148,7 +148,7 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 
 ## Behavior
 
-- **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. The header has "Create new CV". The US page says resume. Template cards keep "Use template".
+- **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. "From abroad" has the Upload button only. The header has "Create new CV". The US page says resume. Template cards keep "Use template".
 - **Hero templates**: the popular ones, chosen by the client: Budapest, Riga, Vienna, Tokyo. Same order for every brand and country, `hero` in `src/samples.json`.
 - **Table links**: a template name goes to its card. If that card is still folded away, the list opens first. "See all templates" opens the whole list.
 - **Copy buttons** in "from abroad": the icon turns into a check for 1.5 seconds.
