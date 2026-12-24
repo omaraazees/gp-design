@@ -30,7 +30,7 @@ Local: http://localhost:4810/resume-samples/resumedone/resume-samples/full-stack
 - Colours are tokens from `design-system/tokens.css`. Six were added for these pages: `--samples-chip-bg`, `--samples-chip-fg`, `--samples-card-bg`, `--samples-card-label`, `--samples-step-bg` and `--footer-divider`, all values from the live page.
 - Links to other sample pages go to resumedone.co; only the Full Stack Developer page is in this project.
 
-Review without the repo: https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v has the three pages at full width, desktop, tablet and phone.
+Review without the repo: https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v has the three pages, with a small bar at the top to move between them. The bar is not part of the design. Resize the window to see the other widths.
 
 ## Change on 24 Dec 2026: CTA banner under the sample
 
