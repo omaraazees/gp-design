@@ -7,7 +7,7 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": 
 const build = () => spawnSync(process.execPath, [path.join(HERE, "build.mjs")], { stdio: "inherit" });
 build();
 let timer;
-for (const dir of ["projects", "shared", "preview"]) fs.watch(path.join(HERE, dir), { recursive: true }, () => { clearTimeout(timer); timer = setTimeout(build, 80); });
+for (const dir of ["projects", "shared", "preview", "design-system"]) fs.watch(path.join(HERE, dir), { recursive: true }, () => { clearTimeout(timer); timer = setTimeout(build, 80); });
 http.createServer((req, res) => {
   let rel; try { rel = decodeURIComponent(new URL(req.url, "http://x").pathname); } catch { return res.writeHead(400).end(); }
   if (rel === "/") rel = "/index";

@@ -1,7 +1,7 @@
-// Keeps projects on the design system. Runs in every build: stops on raw colors and unknown tokens, warns when shared/ is out of date.
+// Keeps projects on the design system. Runs in every build: stops on raw colors and unknown tokens, warns when the copied files are out of date.
 import fs from "node:fs";
 import path from "node:path";
-import { outdated } from "./sync-tokens.mjs";
+import { outdated } from "./sync.mjs";
 
 const HERE = import.meta.dirname;
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
@@ -9,7 +9,8 @@ const defined = (css) => [...css.matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]);
 
 export function check() {
   const stale = outdated();
-  if (stale.length) console.warn(`WARNING: ${stale.join(", ")} differ from the design system. Run: node sync-tokens.mjs`);
+  const count = stale.write.length + stale.remove.length;
+  if (count) console.warn(`WARNING: ${count} files differ from the design system. Run: node sync.mjs`);
 
   const shared = ["tokens.css", "brands.css"].flatMap((f) => defined(fs.readFileSync(path.join(HERE, "shared", f), "utf8")));
   const problems = [];

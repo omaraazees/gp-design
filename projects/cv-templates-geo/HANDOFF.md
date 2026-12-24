@@ -15,22 +15,21 @@ Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sit
 | Brand | Status |
 | --- | --- |
 | Resumedone | Final design |
-| CV Lite | Brand check, not requested for launch |
-| Dream Resume | Brand check, not requested for launch |
+| CV Lite | Design ready, open points below |
 
-A brand changes the logo, name, domain in the metadata, CTA colors, headline color and badge color. Layout and copy stay the same. Open points before CV Lite or Dream Resume could go live:
+A brand changes the logo, name, domain in the metadata, CTA colors, headline color and badge color. Layout and copy stay the same. Open points before CV Lite can go live:
 
-- **Contrast**: white on `#ff9900` and `#ff9900` on white are about 2.1:1 and fail WCAG AA. They follow the live dreamresume.app. Change `--cta-text` and `--headline-accent` in the design system's `brands.css` to fix it.
-- **Copy**: the same text on several domains competes for the same search. Each brand needs its own angle.
-- **Routes**: `/resume-options` and `/resume-templates` are Resumedone routes. Confirm them on the other domains.
+- **Copy**: the same text on both domains competes for the same search. CV Lite needs its own angle.
+- **Routes**: `/resume-options` and `/resume-templates` are Resumedone routes. Confirm them on cv-lite.com.
 - **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in.
 
 ## Files
 
 - `src/content.json`: all country copy and template data
 - `src/page.mjs`: the markup, metadata and structured data
-- `assets/styles.css`: layout, components, motion
-- `assets/main.js`: gallery filter, hero tabs, step loops, sticky bar
+- `assets/styles.css`: layout and components
+- `assets/motion.css`: everything that moves, with the two springs at the top
+- `assets/main.js`: gallery filter, hero pile, step scenes, sticky bar
 - `../../shared/tokens.css`: Great Ponton design system tokens
 - `../../shared/brands.css`: CTA, headline and badge colors per brand
 - `../../shared/brands/`: name, domain and mark per brand
@@ -49,11 +48,14 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 ## Behavior
 
 - **Gallery**: all 24 templates are in the HTML. A filter reorders and hides cards. Lists longer than 8 show "See all" and "Show fewer".
-- **Hero preview**: loops through four templates, 3 seconds each, in CSS. Clicking a tab stops the loop on that template.
-- **Steps**: the mockups switch state every 3.2 seconds, only while on screen.
+- **Gallery motion**: cards that stay slide to their new place in 380ms, new cards fade in 30ms apart.
+- **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.
+- **How to choose**: the scan ticks each row as it passes, the page writes itself, the two files fan out once.
+- **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
+- **Closing pages**: rise once when the band comes into view.
 - **FAQ**: native `details` with a shared `name`, so one answer is open at a time.
 - **Sticky Upload bar**: phones only, appears once the hero buttons scroll out of view. It is `inert` while hidden.
-- **Reduced motion**: loops stop and the page shows a still state.
+- **Reduced motion**: nothing travels or loops, fades and colors stay, and every mockup shows its finished state. The page looks the same without JavaScript.
 - **Tracking hooks**: every main button has a `data-cta` value.
 
 ## Final

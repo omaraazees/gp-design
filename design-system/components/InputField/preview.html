@@ -1,0 +1,14 @@
+<!-- @dsCard group="Forms" height=300 subtitle="empty, focus, valid, error" -->
+<!doctype html>
+<html><head></head>
+<body style="margin:0;background:var(--bg-secondary)">
+<div class="fef" style="padding:24px">
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 30px;max-width:760px;padding-top:10px">
+<div><div class="fef-field"><label class="fef-field__label" for="a">First name (required)</label><input class="fef-input is-focus" id="a" placeholder="Budi"></div></div>
+<div><div class="fef-field"><label class="fef-field__label" for="b">Last name (required)</label><input class="fef-input" id="b" placeholder="Santoso"></div></div>
+<div><div class="fef-field"><label class="fef-field__label" for="c">Email (required)</label><input class="fef-input" id="c" placeholder="" value="budi.test@example.com"><span class="fef-field__valid" aria-label="Valid"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div></div>
+<div><div class="fef-field"><label class="fef-field__label" for="d">Email (required)</label><input class="fef-input" id="d" placeholder="budi.santoso@example.com" aria-invalid="true" aria-describedby="de"><span class="fef-field__icon"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M12 6.5v7M12 17h.01" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span></div><span class="fef-field__error" id="de">This field is required</span></div>
+</div>
+</div>
+<script></script>
+</body></html>

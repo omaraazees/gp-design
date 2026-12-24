@@ -11,5 +11,4 @@ const brand = (slug, name, site, markSize = 24) => {
 export const BRANDS = Object.fromEntries([
   brand("resumedone", "Resumedone", "https://resumedone.co"),
   brand("cv-lite", "CV Lite", "https://cv-lite.com", 30),
-  brand("dream-resume", "Dream Resume", "https://dreamresume.app"),
 ].map((b) => [b.slug, b]));

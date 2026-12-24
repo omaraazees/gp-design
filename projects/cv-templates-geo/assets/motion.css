@@ -1,0 +1,418 @@
+/* Motion for the CV templates landing. Works together with main.js.
+   Springs are for things that behave like paper or a press. Everything else uses the design system curves.
+   Without main.js, and with reduced motion, every mockup shows its finished state. */
+:root {
+  --spring-soft: linear(0, 0.022, 0.079, 0.156, 0.244, 0.335, 0.425, 0.511, 0.589, 0.659, 0.722, 0.775, 0.821, 0.86, 0.892, 0.919, 0.94, 0.957, 0.97, 0.98, 0.988, 0.994, 0.998, 1.001, 1.003, 1.004, 1.005, 1.005, 1.005, 1.005, 1.004, 1.004, 1.003, 1.003, 1.003, 1.002, 1);
+  --spring-pop: linear(0, 0.046, 0.159, 0.309, 0.47, 0.624, 0.762, 0.875, 0.963, 1.026, 1.066, 1.088, 1.095, 1.091, 1.081, 1.067, 1.052, 1.037, 1.024, 1.013, 1.004, 0.998, 0.994, 0.992, 0.991, 0.991, 0.992, 0.993, 0.995, 0.996, 0.998, 0.999, 1, 1, 1.001, 1.001, 1);
+}
+.rd-off *,
+.rd-off *::before,
+.rd-off *::after {
+  animation-play-state: paused !important;
+}
+
+/* Hero: a pile of paper. main.js drops the next sheet on top and tilts the pile toward the pointer. */
+.rd-doc {
+  perspective: 1100px;
+}
+.rd-page.rd-deck {
+  overflow: visible;
+  background: none;
+  box-shadow: none;
+}
+.rd-sheet {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  visibility: hidden;
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  box-shadow:
+    0 0 0 1px rgb(29 44 67 / 0.06),
+    0 18px 40px -16px rgb(29 44 67 / 0.28);
+}
+.rd-sheet.is-on,
+.rd-sheet.is-under {
+  visibility: visible;
+}
+.rd-shade {
+  position: absolute;
+  z-index: 99;
+  inset: 0;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 250ms ease-out;
+}
+.rd-shade::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background: linear-gradient(
+    115deg,
+    transparent 45%,
+    rgb(29 44 67 / 0.09) 75%
+  );
+  transform: translate(var(--sx, 0), var(--sy, 0));
+}
+.is-tilting .rd-shade {
+  opacity: 1;
+}
+.rd-pill {
+  transition: transform 500ms var(--spring-soft);
+}
+.rd-tab {
+  transition:
+    color 200ms ease-out,
+    scale var(--duration-press) ease-out;
+}
+.rd-tab:active {
+  scale: 0.97;
+}
+
+/* Buttons and cards */
+.rd-btn svg {
+  transition: translate 200ms var(--ease-out);
+}
+.rd-more svg {
+  transition: rotate var(--duration-expand) var(--ease-out);
+}
+.rd-card .rd-prev img {
+  transition:
+    translate 250ms var(--ease-out),
+    scale 250ms var(--ease-out),
+    box-shadow 250ms ease-out;
+}
+@media (hover: hover) and (pointer: fine) {
+  .rd-cta:hover svg {
+    translate: 0 -2px;
+  }
+  .rd-card:hover .rd-prev img {
+    translate: 0 -8px;
+    scale: 1.025;
+    box-shadow:
+      0 0 0 1px rgb(29 44 67 / 0.06),
+      0 4px 8px rgb(29 44 67 / 0.06),
+      0 28px 44px -16px rgb(29 44 67 / 0.36);
+    transition-duration: 500ms, 500ms, 250ms;
+    transition-timing-function: var(--spring-soft), var(--spring-soft), ease-out;
+  }
+}
+
+/* How to choose, 1: the line reads the page at a constant speed and each tick lands as it passes the row. */
+.rd-ats-scan {
+  animation: rd-scan 5s linear infinite;
+}
+.rd-ats-scan::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 13px;
+  height: 1px;
+  background: var(--border-brand);
+  opacity: 0.5;
+}
+.rd-ats-ok {
+  animation: rd-tick 5s linear infinite backwards;
+}
+@keyframes rd-scan {
+  0% {
+    transform: translateY(-28px);
+    opacity: 1;
+  }
+  44% {
+    transform: translateY(190px);
+    opacity: 1;
+  }
+  44.1%,
+  100% {
+    transform: translateY(190px);
+    opacity: 0;
+  }
+}
+@keyframes rd-tick {
+  0% {
+    opacity: 0.18;
+    scale: 0.7;
+    animation-timing-function: var(--spring-pop);
+  }
+  9%,
+  64% {
+    opacity: 1;
+    scale: 1;
+  }
+  68%,
+  100% {
+    opacity: 0.18;
+    scale: 0.7;
+  }
+}
+
+/* 2: the page writes itself line by line. --n is the line. */
+.rd-pv .rd-sk {
+  transform-origin: left center;
+  animation: rd-draw 6s var(--ease-drawer) calc(var(--n) * 110ms) infinite backwards;
+}
+@keyframes rd-draw {
+  0% {
+    transform: scaleX(0);
+  }
+  10%,
+  78% {
+    transform: scaleX(1);
+    opacity: var(--o, 1);
+  }
+  82%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+.rd-pv .rd-sk-h {
+  --o: 0.55;
+}
+
+/* 3: two files fan out when they come into view, and a little more under the pointer. */
+.rd-file {
+  --fan: -3deg;
+  --away: 0px;
+  transform-origin: 50% 120%;
+  transform: translateX(var(--away)) rotate(var(--fan));
+  transition: transform 700ms var(--spring-soft);
+}
+.rd-file + .rd-file {
+  --fan: 3deg;
+}
+.rd-wait .rd-file {
+  --fan: 0deg;
+  --away: 60px;
+}
+.rd-wait .rd-file + .rd-file {
+  --away: -60px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .rd-pick li:hover .rd-file {
+    --fan: -7deg;
+    --away: -4px;
+  }
+  .rd-pick li:hover .rd-file + .rd-file {
+    --fan: 7deg;
+    --away: 4px;
+  }
+}
+
+/* Steps, 1: a pointer moves over, presses, and the selection follows. */
+.rd-sel {
+  transition: transform 450ms var(--spring-soft);
+}
+.is-b .rd-sel,
+.to-b .rd-cursor {
+  transform: translateX(calc(100% + 10px));
+}
+[dir="rtl"] .is-b .rd-sel,
+[dir="rtl"] .to-b .rd-cursor {
+  transform: translateX(calc(-100% - 10px));
+}
+.rd-dimA,
+.rd-dimB {
+  transition:
+    opacity 250ms ease-out,
+    scale var(--duration-press) ease-out;
+}
+.is-b .rd-dimA {
+  opacity: 0.55;
+}
+.is-b .rd-dimB {
+  opacity: 1;
+}
+.is-press:not(.to-b) .rd-dimA,
+.is-press.to-b .rd-dimB {
+  scale: 0.97;
+}
+/* The outer box moves sideways and the arrow moves up on another curve, so the path is an arc like a real hand. */
+.rd-cursor {
+  position: absolute;
+  z-index: 3;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: calc(50% - 5px);
+  opacity: 0;
+  transition:
+    transform 620ms cubic-bezier(0.645, 0.045, 0.355, 1),
+    opacity 200ms ease-out;
+}
+.is-live .rd-cursor {
+  opacity: 1;
+}
+.rd-cursor svg {
+  position: absolute;
+  left: 56%;
+  top: 58%;
+  color: var(--wordmark);
+  filter: drop-shadow(0 2px 3px rgb(29 44 67 / 0.3));
+  transform-origin: 20% 10%;
+  transition:
+    translate 620ms cubic-bezier(0.215, 0.61, 0.355, 1),
+    scale 110ms ease-out;
+}
+.to-b .rd-cursor svg {
+  translate: 6px -16px;
+}
+.is-press .rd-cursor svg {
+  scale: 0.85;
+}
+
+/* Steps, 2: main.js types the values. */
+.rd-type {
+  transition: opacity 150ms ease-out;
+}
+.is-clear .rd-type {
+  opacity: 0;
+}
+.rd-fld-ok svg {
+  transition: scale 450ms var(--spring-pop);
+}
+.rd-fld:not(.is-ok) .rd-fld-ok svg {
+  scale: 0.5;
+}
+.rd-fld-ok {
+  transition-duration: 150ms;
+}
+.is-focus .rd-caret {
+  animation: rd-blink 1.06s step-end infinite;
+}
+.is-typing .rd-caret {
+  animation: none;
+}
+@keyframes rd-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* Steps, 3: press, an uneven download, then the check lands. */
+.rd-bar,
+.rd-ready {
+  transition: opacity 200ms ease-out;
+}
+.is-loading .rd-bar {
+  opacity: 1;
+}
+.is-loading .rd-ready {
+  opacity: 0;
+}
+.rd-ready svg {
+  transition: scale 450ms var(--spring-pop);
+}
+.is-loading .rd-ready svg {
+  scale: 0.4;
+}
+.rd-fill {
+  transform-origin: left center;
+}
+[dir="rtl"] .rd-fill {
+  transform-origin: right center;
+}
+.is-loading .rd-fill {
+  animation: rd-load 2300ms linear(0, 0.2 12%, 0.26 26%, 0.31 34%, 0.63 52%, 0.68 68%, 0.74 76%, 1) both;
+}
+@keyframes rd-load {
+  from {
+    transform: scaleX(0);
+  }
+}
+.rd-dl-go {
+  transition: scale var(--duration-press) ease-out;
+}
+.is-press .rd-ping {
+  scale: 0.88;
+}
+.rd-ping::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 50%;
+  background: var(--bg-brand-solid);
+  opacity: 0;
+}
+.is-done .rd-ping::after {
+  animation: rd-ping 700ms ease-out both;
+}
+@keyframes rd-ping {
+  from {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  to {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* Closing band: the pages rise from the edge once, middle first. */
+.rd-foot .rd-page {
+  transition: transform 900ms var(--spring-soft);
+}
+.rd-foot .rd-page:nth-child(2),
+.rd-foot .rd-page:nth-child(4) {
+  transition-delay: 70ms;
+}
+.rd-foot .rd-page:nth-child(1),
+.rd-foot .rd-page:nth-child(5) {
+  transition-delay: 140ms;
+}
+.rd-foot.rd-wait .rd-page {
+  transform: translateY(55%) rotate(var(--lean, 0deg));
+}
+.rd-wait .rd-page:nth-child(1) {
+  --lean: -8deg;
+}
+.rd-wait .rd-page:nth-child(2) {
+  --lean: -4deg;
+}
+.rd-wait .rd-page:nth-child(4) {
+  --lean: 4deg;
+}
+.rd-wait .rd-page:nth-child(5) {
+  --lean: 8deg;
+}
+
+/* Reduced motion: nothing travels or loops, fades and colors stay. */
+@media (prefers-reduced-motion: reduce) {
+  .rd-ats-scan,
+  .rd-cursor {
+    display: none;
+  }
+  .rd-ats-ok,
+  .rd-pv .rd-sk,
+  .is-focus .rd-caret {
+    animation: none;
+  }
+  .rd-pill,
+  .rd-file,
+  .rd-foot .rd-page {
+    transition: none;
+  }
+  .rd-btn svg,
+  .rd-more svg,
+  .rd-card .rd-prev img {
+    transition: box-shadow 150ms ease-out;
+  }
+  .rd-cta:hover svg,
+  .rd-card:hover .rd-prev img {
+    translate: none;
+    scale: none;
+  }
+  .rd-pick li:hover .rd-file {
+    --fan: -3deg;
+    --away: 0px;
+  }
+  .rd-pick li:hover .rd-file + .rd-file {
+    --fan: 3deg;
+    --away: 0px;
+  }
+  .rd-tab:active {
+    scale: 1;
+  }
+}

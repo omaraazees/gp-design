@@ -1,0 +1,35 @@
+<!-- @dsCard group="Foundations" height=420 width=760 subtitle="press, menu, modal, tooltip, banner, tick. Click Replay" -->
+<!doctype html>
+<html><head></head>
+<body style="margin:0;background:var(--bg-secondary)">
+<div class="fef" style="padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;font-family:var(--font-sans)">
+<div style="display:flex;flex-direction:column;gap:12px">
+ <div style="font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--text-secondary)">Press and hover</div>
+ <div style="display:flex;gap:12px;align-items:center"><button class="fef-btn fef-btn--primary" type="button">Next: Education</button><span class="fef-chip">Leadership</span></div>
+ <label class="fef-check" style="display:flex;gap:8px;align-items:center;min-height:40px;font-size:15px"><input type="checkbox"> Currently work here</label>
+ <div style="font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--text-secondary);margin-top:8px">Enter, then exit</div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap">
+  <button class="fef-btn fef-btn--outline" type="button" data-show="menu" style="height:40px">Replay menu</button>
+  <button class="fef-btn fef-btn--outline" type="button" data-show="modal" style="height:40px">Replay modal</button>
+  <button class="fef-btn fef-btn--outline" type="button" data-show="tip" style="height:40px">Replay tooltip</button>
+  <button class="fef-btn fef-btn--outline" type="button" data-show="banner" style="height:40px">Replay banner</button>
+ </div>
+ <p style="margin:0;font-size:13px;line-height:18px;color:var(--text-secondary)">Each replays its enter, holds for a second, then plays its exit (<code>data-closing</code>). Turn on Reduce motion in system settings to see the fade-only path.</p>
+</div>
+<div id="stage" style="position:relative;min-height:340px;border:1px dashed var(--border-primary);border-radius:8px;display:grid;place-items:center;overflow:hidden">
+ <span id="hint" style="font-size:13px;color:var(--text-secondary)">Pick a Replay button</span>
+</div>
+</div>
+<template id="t-menu"><div class="fef-menu" role="listbox" style="width:240px"><div class="fef-option" role="option">Full-time</div><div class="fef-option" role="option">Part-time</div><div class="fef-option" role="option">Freelance</div><div class="fef-option" role="option">Internship</div></div></template>
+<template id="t-modal"><div class="fef-modal" role="dialog" aria-label="Delete entry" style="box-sizing:border-box;width:280px;padding:24px;background:var(--bg-primary);border-radius:8px;box-shadow:var(--shadow-xl);font-size:15px;line-height:22px">Delete this work experience entry? This cannot be undone.</div></template>
+<template id="t-tip"><div class="fef-tooltip" role="tooltip" style="max-width:260px">Add numbers to show impact, like "cut onboarding time by 30%".</div></template>
+<template id="t-banner"><div class="fef-banner" data-enter style="width:300px;border-color:var(--border-primary);background:var(--bg-primary)">Saved. Your changes are in your CV.</div></template>
+<script>
+const stage=document.getElementById('stage'),hint=document.getElementById('hint');let timer;
+document.querySelectorAll('[data-show]').forEach(b=>b.addEventListener('click',()=>{
+ clearTimeout(timer);stage.querySelectorAll(':scope>:not(#hint)').forEach(n=>n.remove());hint.hidden=true;
+ const n=document.getElementById('t-'+b.dataset.show).content.firstElementChild.cloneNode(true);stage.appendChild(n);
+ timer=setTimeout(()=>{n.setAttribute('data-closing','');timer=setTimeout(()=>{n.remove();hint.hidden=false},160)},1200);
+}));
+</script>
+</body></html>

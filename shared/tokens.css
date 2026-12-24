@@ -1,4 +1,4 @@
-/* Copied from the Great Ponton design system by sync-tokens.mjs. Do not edit here. */
+/* Copied from the Great Ponton design system by sync.mjs. Do not edit here. */
 :root {
   --text-primary: #33334f;
   --text-primary_alt: #282b32;
@@ -163,6 +163,7 @@
   --success-text-strong: #0b7a62;
   --on-dark-muted: #a3a3b5;
   --tint-coral-fg: #c8412c;
+  --linkedin: #0a66c2;
   --shadow-xs: 0 1px 2px #0000000d;
   --shadow-sm: 0 1px 2px #00000026;
   --shadow-md: 0 0 0 1px rgb(29 44 67 / .06), 0 1px 2px rgb(29 44 67 / .06), 0 4px 12px -4px rgb(29 44 67 / .08);

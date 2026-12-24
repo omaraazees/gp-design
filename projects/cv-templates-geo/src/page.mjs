@@ -27,7 +27,9 @@ const PAGES = {
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const each = (list, fn) => list.map(fn).join("\n");
 const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
-const bones = (...w) => w.map((x) => (x === "h" ? `<i class="rd-sk rd-sk-h"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="width:${x}%"></i>`)).join("");
+// The official LinkedIn logo, not a Phosphor icon.
+const linkedin = `<svg class="rd-linkedin" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>`;
+const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" style="--n:${i}"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="--n:${i};width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="--n:${i};width:${x}%"></i>`)).join("");
 
 function jsonLd(geo, g, p, order, SITE, title) {
   const url = SITE + p.route;
@@ -43,7 +45,7 @@ function jsonLd(geo, g, p, order, SITE, title) {
 }
 
 const ctas = (g, where) => `<a href="#" class="rd-btn rd-cta" data-cta="${where}_upload">${icon("upload")}${esc(g.ctaUpload)}</a>
-            <a href="#" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${icon("linkedin")}Start with LinkedIn</a>`;
+            <a href="#" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${linkedin}Start with LinkedIn</a>`;
 
 const layoutMock = {
   uk: `<div>${bones("n56", 70, "h", 100, 92, 96, 60, "h", 100, 88, 94, 72)}</div>`,
@@ -80,19 +82,19 @@ export function render(geo, brand) {
 
   const atsRows = geo === "ae" ? ["Photo", "Contact", "Experience", "Skills"] : ["Contact", isUS ? "Summary" : "Profile", "Experience", "Skills"];
   const pickArt = [
-    `<div class="rd-ats"><span class="rd-ats-scan"></span><span class="rd-ats-h">ATS read</span>${atsRows.map((x, i) => `<span class="rd-ats-row"><span>${x}</span><svg class="rd-ats-ok" style="animation-delay:${i * 700 + 300}ms" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="${icons.atsOk}"/></svg></span>`).join("")}</div>`,
+    `<div class="rd-ats"><span class="rd-ats-scan"></span><span class="rd-ats-h">ATS read</span>${atsRows.map((x, i) => `<span class="rd-ats-row"><span>${x}</span><svg class="rd-ats-ok" style="animation-delay:${i * 350 + 460}ms" width="18" height="18" viewBox="0 0 256 256" fill="currentColor"><path d="${icons.atsOk}"/></svg></span>`).join("")}</div>`,
     `<div class="rd-pv">${layoutMock[geo]}</div>`,
-    `<div class="rd-files"><span class="rd-file"><span class="rd-file-b rd-file-b-doc">DOCX</span><span class="rd-file-n">My-${g.doc}.docx</span></span><span class="rd-file"><span class="rd-file-b rd-file-b-pdf">PDF</span><span class="rd-file-n">My-${g.doc}.pdf</span></span></div>`,
+    `<div class="rd-files" data-enter><span class="rd-file"><span class="rd-file-b rd-file-b-doc">DOCX</span><span class="rd-file-n">My-${g.doc}.docx</span></span><span class="rd-file"><span class="rd-file-b rd-file-b-pdf">PDF</span><span class="rd-file-n">My-${g.doc}.pdf</span></span></div>`,
   ];
 
-  const field = (cls, caret, label, value) => `<div class="rd-fld ${cls}"><span class="rd-fld-label">${label}</span><span class="rd-fld-box">${value}<span class="${caret}"><span class="rd-caret"></span></span></span><span class="rd-fld-ok">${icon("fieldOk", 16)}</span></div>`;
+  const field = (cls, label, value) => `<div class="rd-fld ${cls}"><span class="rd-fld-label">${label}</span><span class="rd-fld-box"><span class="rd-type">${value}</span><span class="rd-caret"></span></span><span class="rd-fld-ok">${icon("fieldOk", 16)}</span></div>`;
   const second = { uk: ["Location", "Manchester"], ae: ["Visa status", "Employment visa"], us: ["Location", "Austin, TX"] }[geo];
   const steps = [
     ["Pick a template", "Start with one of the templates above. You can switch to another one later without retyping anything.",
-      `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(g.rec[0])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><img class="rd-dimB" src="${img(g.rec[1])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-sel"></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
+      `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(g.rec[0])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><img class="rd-dimB" src="${img(g.rec[1])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-sel"></span><span class="rd-cursor"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5h6.3z" fill="currentColor" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
     [isUS ? "Add your experience" : "Add your details",
       geo === "ae" ? "Fill in each section in the builder, add your photo, nationality and visa status, or upload your current CV." : `Fill in each section in the builder, upload your current ${g.doc}, or import your LinkedIn profile. Your content moves into the template you picked.`,
-      `<div class="rd-mock rd-mock-form">${field("rd-f1", "rd-c1", "Job title", "Marketing manager")}${field("rd-f2", "rd-c2", ...second)}<span class="rd-mock-upload">${icon("uploadSmall", 14)}Upload my ${g.doc}</span></div>`],
+      `<div class="rd-mock rd-mock-form">${field("is-ok", "Job title", "Marketing manager")}${field("is-focus", ...second)}<span class="rd-mock-upload">${icon("uploadSmall", 14)}Upload my ${g.doc}</span></div>`],
     ["Download it", `Download ${isUS ? "a US Letter" : "an A4"} PDF, or a Word file if the template supports it. PDF and Word downloads need a subscription.`,
       `<div class="rd-mock"><div class="rd-dl"><span class="rd-dl-icon rd-dl-pdf">${icon("pdf")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.pdf</span><span class="rd-dl-state"><span class="rd-ready">${icon("ready", 14)}Ready</span><span class="rd-bar"><span class="rd-fill"></span></span></span></span><span class="rd-dl-go rd-ping">${icon("download", 16)}</span></div><div class="rd-dl rd-dl-line"><span class="rd-dl-icon rd-dl-word">${icon("word")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.docx</span><span class="rd-dl-meta">Word</span></span><span class="rd-dl-go rd-dl-go-idle">${icon("download", 16)}</span></div></div>`],
   ];
@@ -139,6 +141,7 @@ export function render(geo, brand) {
 <link rel="stylesheet" href="/shared/tokens.css">
 <link rel="stylesheet" href="/shared/brands.css">
 <link rel="stylesheet" href="${ASSETS}/styles.css">
+<link rel="stylesheet" href="${ASSETS}/motion.css">
 <script src="${ASSETS}/main.js" defer></script>
 <script type="application/ld+json">
 ${JSON.stringify(jsonLd(geo, g, p, order, SITE, title), null, 2).replace(/</g, "\\u003c")}
@@ -165,8 +168,8 @@ ${JSON.stringify(jsonLd(geo, g, p, order, SITE, title), null, 2).replace(/</g, "
       </div>
       <div class="rd-hero-art">
         <div class="rd-tbx rd-loop" data-hero-tabs>
-          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page">${hero.map((n, i) => `<img class="rd-sync" style="--i:${i}" src="${img(n)}" alt="" width="720" height="1018" decoding="async">`).join("")}</span></div>
-          <div class="rd-tabs" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" style="--i:${i}" aria-pressed="false">${n}</button>`).join("")}</div>
+          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page rd-deck">${hero.map((n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"><img src="${img(n)}" alt="" width="720" height="1018" decoding="async"></span>`).join("")}<span class="rd-shade"></span></span></div>
+          <div class="rd-tabs" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
         </div>
       </div>
       <ul class="rd-proof">${g.proof.map((x) => `<li>${icon("check", 18)}${esc(x)}</li>`).join("")}</ul>
@@ -187,7 +190,7 @@ ${each(order, card)}
     <section class="rd-section rd-pick" aria-labelledby="rd-pick">
       <h2 id="rd-pick">${g.pickH}</h2>
       <ul class="rd-three">
-${each(g.pick, ([h, text], i) => `        <li><div class="rd-pick-stage" aria-hidden="true">${pickArt[i]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p></div></li>`)}
+${each(g.pick, ([h, text], i) => `        <li><div class="rd-pick-stage rd-loop" aria-hidden="true">${pickArt[i]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p></div></li>`)}
       </ul>
     </section>
 
@@ -213,7 +216,7 @@ ${each(g.facts, ([k, v]) => `          <div><dt>${k}</dt><dd>${esc(v)}</dd></div
 ${each(steps, ([h, text, mock], i) => `        <li>
           <div class="rd-step-head"><h3>${h}</h3><span class="rd-tnum">Step ${i + 1}</span></div>
           <p>${esc(text)}</p>
-          <div class="rd-step-art rd-loop rd-st rd-s1" aria-hidden="true">${mock}</div>
+          <div class="rd-step-art rd-loop" data-scene="${["pick", "form", "download"][i]}" aria-hidden="true">${mock}</div>
         </li>`)}
       </ol>
     </section>
@@ -236,7 +239,7 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
             ${ctas(g, "footer")}
           </div>
         </div>
-        <div class="rd-foot" aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" width="720" height="1018" loading="lazy" decoding="async"></span>`).join("")}</div>
+        <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" width="720" height="1018" loading="lazy" decoding="async"></span>`).join("")}</div>
       </div>
     </section>
   </main>

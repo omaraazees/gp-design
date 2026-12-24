@@ -4,7 +4,7 @@ Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript
 
 | Project | Brands | Handoff |
 | --- | --- | --- |
-| [CV templates by country](projects/cv-templates-geo/) | Resumedone; CV Lite and Dream Resume as a brand check | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) |
+| [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) |
 
 ## Run
 
@@ -17,6 +17,7 @@ node build.mjs   # only checks and writes the static pages into dist/
 
 - `/` lists every page
 - `/preview` shows one page at 390, 768 and 1440 side by side, for each brand
+- `/design-system` shows the components
 - `/<project>/<brand>/<page>` is the page itself
 
 ## Structure
@@ -24,6 +25,7 @@ node build.mjs   # only checks and writes the static pages into dist/
 ```text
 projects/<project>/   one folder per project: HANDOFF.md, project.mjs, src/, assets/
 shared/               tokens, brands and fonts used by every project
+design-system/        general components and icons, copied from the Great Ponton design system
 preview/              the width and brand check
 dist/                 built, not in git
 ```
@@ -34,8 +36,8 @@ dist/                 built, not in git
 
 ## Consistency
 
-`shared/tokens.css` and `shared/brands.css` are copies from the Great Ponton design system. Do not edit them here: change the design system, then run `node sync-tokens.mjs`.
+`shared/tokens.css`, `shared/brands.css` and `design-system/` are copies from the Great Ponton design system. Do not edit them here: change the design system, then run `node sync.mjs`.
 
 Every build checks the CSS and page source of each project. It stops on a raw color such as `#1688fe` or a token that does not exist, so a new color goes into the design system first. Logos and other artwork belong in files, and translucent `rgb()` shadows are allowed.
 
-Gilroy is a licensed font and is not in this repo, see [shared/fonts](shared/fonts/README.md). Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.
+**Add Gilroy before you judge the layout.** It is a licensed font and is not in this repo. Without it line breaks and heights differ, and the build and `/preview` say so. See [shared/fonts](shared/fonts/README.md). Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.
