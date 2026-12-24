@@ -883,26 +883,28 @@
     "description": "Five refined CV designs for UK job portals. Style lives in type and spacing, and every word stays as text. Four have a single column.",
     "h1a": "ATS CV templates",
     "h1b": "for the UK, quietly styled",
-    "lead": "Software ignores fonts, margins and colour. It reads words in order. These five designs put the style where the software does not look.",
-    "hint": "Gibraltar, Napoli, Oslo and Tokyo have a single column. Budapest has two, so check its text order first.",
+    "lead": "A British portal takes your words and leaves the design behind. These five are composed for both readers: orderly text for the software, a graceful page for the person after it.",
+    "hint": "Budapest alone has two columns. Read its plain text before you apply.",
     "chooseH": "Which design for a portal?",
-    "answer": "Gibraltar is the most refined, Tokyo the safest. Only Tokyo and Budapest export to Word.",
+    "answer": "Gibraltar if you want grace, Tokyo if you want simplicity. Only Tokyo and Budapest export to Word.",
     "tip": "Where a form repeats your CV, let the two agree: the same titles, the same months.",
-    "guideH": "Style that software does not mind",
+    "guideH": "Three kinds of British application",
     "guide": [
      [
-      "Conventional headings",
-      "Experience, Education, Skills. Save originality for the sentences.",
-      "read"
+      "A form in place of a CV",
+      "NHS Jobs accepts no CV file. Compose your text here, then carry it over field by field.",
+      "write",
+      "nhs"
      ],
      [
-      "Real text everywhere",
-      "No words inside a logo, a photograph or an icon.",
-      "image"
+      "A CV without a name",
+      "The Home Office asks you to leave out your name, your age and links to online profiles. Keep a second version for this.",
+      "id",
+      "homeoffice"
      ],
      [
-      "A sober file name",
-      "Rosalind-Pryce-CV.pdf is all it needs.",
+      "A file with a sober name",
+      "Where an upload is welcome, Rosalind-Pryce-CV.pdf says all it needs to.",
       "tag"
      ]
     ],

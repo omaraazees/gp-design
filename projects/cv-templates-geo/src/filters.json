@@ -423,42 +423,43 @@
    "description": "10 modern CV templates for UK jobs, with a bold header or side column. Change the colour and download your CV as a PDF.",
    "h1a": "Modern CV Templates",
    "h1b": "for UK Jobs",
-   "lead": "Ten layouts with a bold header or side column. The colour frames your name and contact details, and your experience stays on white.",
+   "lead": "Ten layouts that add colour and keep UK habits: two pages at most, no photo, latest job first. The colour sits in the header or in one side column.",
    "hint": "All ten have a photo slot. For a UK job, skip the photo step.",
    "guideH": "How to use colour on a UK CV",
    "guide": [
     [
-     "Stay with one colour",
-     "Pick it once in the builder and it carries through the whole page. A second colour gives the reader nothing new.",
+     "Match the field",
+     "Marketing, sales and media can take a strong header such as Riga. For an office job, a dark side column like Budapest is calmer.",
      "drop"
     ],
     [
-     "Print one page before you apply",
-     "Some interviewers print your CV in black and white. Check that light text on a dark column is still easy to read.",
+     "Print it once without colour",
+     "Your CV may end up on paper in the interview. Check that white text on the dark part is still easy to read.",
      "print"
     ],
     [
      "Take the photo out",
-     "Most UK employers do not expect one. Skip the photo step in the builder and check the page before you download.",
-     "nophoto"
+     "UK employers avoid photos, because they can lead to discrimination claims. Skip the photo step and check the top of the page.",
+     "nophoto",
+     "bath"
     ]
    ],
    "faq": [
     [
-     "What is a modern CV template?",
-     "A layout that uses a block of colour to separate your name and contact details from your experience. The ten here do that with a header or a side column."
+     "What makes a CV template modern?",
+     "One block of colour that sets your name and contact details apart from your jobs. Older styles do that with lines and headings only."
     ],
     [
-     "Can I change the colour?",
-     "Yes, in most of them. Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin each have at least six colours. San Francisco comes in one."
+     "Which one works for a graduate scheme?",
+     "Oslo, if you can upload a file. It has one column and standard headings. Many schemes use a form instead, and there only your text counts."
     ],
     [
-     "Which modern template works with an ATS?",
-     "Oslo has one column and standard headings, which makes it the safer choice. Budapest has two columns."
+     "Which of these have the most colours?",
+     "Budapest, Vienna, Oslo, Madrid, Rotterdam and Berlin, with six or more each. San Francisco has one."
     ],
     [
-     "Which modern templates download as Word?",
-     "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
+     "Can I send one to an agency in Word?",
+     "Yes, with six of the ten: Budapest, Cali, Lima, Riga, Rotterdam and San Francisco. The other four are PDF only."
     ]
    ]
   },
@@ -592,42 +593,45 @@
    "description": "6 creative CV templates for UK jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
    "h1a": "Creative CV Templates",
    "h1b": "for UK Jobs",
-   "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft colour, and Vladivostok has a tall dark column.",
-   "hint": "All of them except Sydney have a photo slot. The photo is optional.",
-   "guideH": "When to send a creative CV",
+   "lead": "Six layouts for UK jobs where you show your work: design, film, fashion and media. Go quiet with Sydney or bold with Vladivostok.",
+   "hint": "Sydney has no photo slot. In the other five, skip the photo for a UK job.",
+   "guideH": "How to use a creative CV in the UK",
    "guide": [
     [
-     "Send it to a person",
-     "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
-     "send"
+     "Read the job ad first",
+     "If it asks for a designed CV, send one. Business, finance, healthcare, engineering and law expect a traditional layout.",
+     "read",
+     "creative"
     ],
     [
-     "Put your portfolio link at the top",
-     "For visual work the link matters more than the layout. Place it next to your email address.",
-     "link"
+     "Film and TV: lead with your role",
+     "Write it next to your name. Then list each credit with the project, your role, the production company and the dates.",
+     "image",
+     "film"
     ],
     [
-     "Let the work do the talking",
-     "The template already has a strong shape. Skip extra icons, borders and a second colour.",
-     "image"
+     "Keep a plain version ready",
+     "Creative layouts can trip up the software behind job portals. Switch to Tokyo for those and keep your text.",
+     "send",
+     "creative"
     ]
    ],
    "faq": [
     [
-     "Which jobs suit a creative CV?",
-     "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
+     "What goes at the top of a creative CV?",
+     "Your name, your role and a portfolio link that works. Add your city, and say if you can travel for work."
     ],
     [
-     "Can an ATS read a creative CV template?",
-     "These six are not part of our ATS set. If the ad sends you to an online portal, use Tokyo instead."
+     "Is one page enough for a design job?",
+     "Yes, if your portfolio carries the detail. Two pages are fine in the UK, so do not cut a relevant job to save space."
     ],
     [
-     "Do creative templates download as Word?",
-     "Yes, all six download as an editable Word file and as a PDF."
+     "Can I edit these templates in Word?",
+     "Yes. Each of the six downloads as a Word file and as a PDF."
     ],
     [
-     "Can I change the colours?",
-     "Kiev, Brunei, Shanghai and Vladivostok have at least five colours each. Sydney and Perth come in one."
+     "Which creative templates come in several colours?",
+     "Brunei, Kiev, Shanghai and Vladivostok, with five or more each. Perth and Sydney have one."
     ]
    ]
   },
@@ -640,42 +644,43 @@
    "description": "6 creative CV templates for UAE jobs in design, media and fashion. All of them download as an editable Word file and as a PDF.",
    "h1a": "Creative CV Templates",
    "h1b": "for UAE Jobs",
-   "lead": "Six layouts for design, media and fashion jobs. Sydney has a yellow accent, Kiev sits on soft colour, and Vladivostok has a tall dark column.",
-   "hint": "All six except Sydney have a photo slot.",
-   "guideH": "When to send a creative CV",
+   "lead": "Six layouts for designers, stylists, photographers and media people in Dubai and Abu Dhabi. Add your visa status and your portfolio link at the top.",
+   "hint": "Vladivostok gives your photo the most space. Sydney has no photo slot.",
+   "guideH": "What a creative CV needs in the UAE",
    "guide": [
     [
-     "Send it to a person",
-     "A creative layout works best by email or in an interview. For an online portal, use one of the ATS templates.",
-     "send"
+     "Say if you can freelance",
+     "Dubai issues a freelance licence for media, design and tech work. If you have one, write it next to your visa status.",
+     "stamp",
+     "freelance"
     ],
     [
-     "Put your portfolio link at the top",
-     "For visual work the link matters more than the layout. Place it next to your email address.",
+     "Explain names nobody knows here",
+     "Add a few words to your old agency. For example: “Studio Nord, branding agency with 12 people.”",
+     "work"
+    ],
+    [
+     "Show five projects, not fifty",
+     "Put the best ones first in your portfolio, and open the link once before each application.",
      "link"
-    ],
-    [
-     "Let the work do the talking",
-     "The template already has a strong shape. Skip extra icons, borders and a second colour.",
-     "image"
     ]
    ],
    "faq": [
     [
-     "Which jobs suit a creative CV?",
-     "Design, photography, fashion, media and other jobs where you show visual work. For finance, law or the public sector, choose a simple layout."
+     "Do I need a photo on a creative CV in the UAE?",
+     "No, but many employers like one. It helps most where you meet customers, such as beauty, retail and events."
     ],
     [
-     "Can an ATS read a creative CV template?",
-     "These six are not part of our ATS set. If the ad sends you to an online portal, use Tokyo instead."
+     "Which template suits fashion or interiors?",
+     "Kiev or Brunei. Both use soft colour, so your portfolio stays the louder part."
     ],
     [
-     "Do creative templates download as Word?",
+     "Can I send a creative CV to an online job site?",
+     "Choose Tokyo for that. It has one column, which is easier for software to read than the six layouts here."
+    ],
+    [
+     "Do I get a Word file as well?",
      "Yes, all six download as an editable Word file and as a PDF."
-    ],
-    [
-     "Can I change the colours?",
-     "Kiev, Brunei, Shanghai and Vladivostok have at least five colours each. Sydney and Perth come in one."
     ]
    ]
   },

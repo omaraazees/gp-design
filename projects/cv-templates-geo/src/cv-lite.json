@@ -857,50 +857,52 @@
      "Five templates with usual headings and real text, for the portals of larger UK employers."
     ],
     "title": "ATS-Friendly CV Templates UK That Still Look Good",
-    "description": "Five ATS-friendly CV templates for UK applications, four of them with one column. Includes a quick copy-and-paste check to run before you apply.",
+    "description": "Five ATS-friendly CV templates for UK applications, four of them with one column. Plus what to do on NHS Jobs, at the Home Office and on company portals.",
     "h1a": "ATS-Friendly CV Templates",
     "h1b": "That Still Look Good",
-    "lead": "Two readers open your CV: first the software, then a person. These five use usual headings and real text for the software, and give the person a page worth looking at.",
-    "hint": "Four have one column. Budapest has two, so run the paste test below before you upload it.",
-    "guideH": "The one-minute paste test",
+    "lead": "On a UK portal your CV often goes through software before a recruiter opens it. These five keep to plain headings and real text, and they still look good on a desk.",
+    "hint": "Only Budapest has a second column. Check how its text comes out before you use it on a portal.",
+    "guideH": "UK portals do not all want a file",
     "guide": [
      [
-      "Copy, paste, read",
-      "Open the PDF, select all the text and paste it into an empty note. If your name, headings and dates come out in the right order, the software can read them too.",
+      "NHS Jobs has no CV upload",
+      "You type your jobs and training into its form. Keep your CV open next to it and copy the dates exactly.",
+      "write",
+      "nhs"
+     ],
+     [
+      "The Home Office wants no name",
+      "Take out your name, your age and links to your profiles before you hand in a CV there.",
+      "id",
+      "homeoffice"
+     ],
+     [
+      "Company portals read your file",
+      "Many fill in the form from your CV. Go through every box before you press send, dates above all.",
       "read"
-     ],
-     [
-      "Write dates the same way",
-      "Pick one style, such as March 2021 to June 2024, and use it for every job. Mixed styles are harder to sort.",
-      "write"
-     ],
-     [
-      "Spell out short forms once",
-      "Write search engine optimisation (SEO) the first time. A recruiter may search for either one.",
-      "chat"
      ]
     ],
     "faq": [
      [
-      "How do I know if my CV is ATS-friendly?",
-      "Do the paste test. Copy all the text from your PDF into an empty note. If the order is right and nothing is missing, the file is readable."
+      "What happens to my CV inside an ATS?",
+      "It stores your application, pulls out details such as job titles and dates, and lets recruiters search. The decision is still made by people."
      ],
      [
-      "Does an ATS reject CVs on its own?",
-      "Its main job is to store and sort applications. Some employers add screening questions that can rule you out, so read those with care."
+      "How can I test my CV before I apply?",
+      "Copy everything from the PDF into an email to yourself. Names, job titles and dates should arrive in the order you wrote them."
      ],
      [
-      "Can I use colour in an ATS-friendly CV?",
-      "Yes. Colour does not get in the way as long as the words are real text. Oslo has dark section bars and is one of the five."
+      "How do I write A levels and GCSEs?",
+      "Give the subject and the grade, for example GCSE Maths, grade 6. If you went to school abroad, add the UK level next to yours."
      ],
      [
-      "Which of the five can I edit in Word?",
-      "Tokyo and Budapest. For Oslo, Gibraltar and Napoli there is only a PDF."
+      "Which of these save as Word?",
+      "Tokyo and Budapest do. The other three are PDF only."
      ]
     ],
-    "chooseH": "Four with a single column",
-    "answer": "Go for Tokyo if you have to pick now. It also saves as Word.",
-    "tip": "Many big employers make you type your jobs again in a form. Keep your CV open next to it and copy the dates exactly."
+    "chooseH": "Start with a single column",
+    "answer": "Tokyo is the plainest of the five, and the one we would send to a UK portal. It saves as Word too.",
+    "tip": "Use the words of the ad. If it says stock control, do not write inventory management."
    },
    "ae": {
     "card": [
@@ -1084,42 +1086,42 @@
     "description": "Ten modern, professional CV templates. Choose a dark header or a side column, set one colour and save your CV as a PDF.",
     "h1a": "Modern CV Templates",
     "h1b": "with One Strong Colour",
-    "lead": "One dark header or side column does the work. The rest of the page stays black on white, so your jobs are easy to read.",
+    "lead": "Most UK CVs follow the same habits: two pages at most, no photo, latest job first. These ten keep to that and add one block of colour, in the header or down the side.",
     "hint": "All ten have a place for a headshot. Skip it for a UK job.",
-    "guideH": "Header or side column?",
+    "guideH": "Which one for which job?",
     "guide": [
      [
-      "A header for a strong name",
-      "Vienna, Riga, Oslo, Berlin and San Francisco put your name on a dark bar. Good when your job title says enough by itself.",
+      "Sales, marketing and media",
+      "Riga and San Francisco put your name on a dark bar. That suits work where people should remember who you are.",
       "tag"
      ],
      [
-      "A side column for many details",
-      "Budapest, Lima, Cali and Madrid keep contact details, skills and languages in one strip. Good when you have a lot of them.",
+      "Office and admin",
+      "Budapest and Lima keep software, languages and certificates in a side column, away from your jobs.",
       "pages"
      ],
      [
-      "One dark area is enough",
-      "The template already has its block of colour. A second one, or a coloured heading, pulls the eye away from your jobs.",
-      "drop"
+      "Your first job after university",
+      "Use the side column for your degree, your grade and two modules. The page looks complete without a long list of jobs.",
+      "study"
      ]
     ],
     "faq": [
      [
-      "Is a modern CV right for a formal job?",
-      "For law, finance or government, choose Prague or Tokyo instead. For most other offices one of these ten is fine."
+      "Can I send a colourful CV to a law firm or a council?",
+      "Better not. Prague and Tokyo are plain and suit both."
      ],
      [
-      "Which colours can I choose?",
-      "Budapest, Oslo and Vienna each come in six, mostly dark colours such as navy, green and burgundy. San Francisco has one."
+      "What if the interviewer prints it in black and white?",
+      "Dark bars turn grey and white text can get hard to read. Print one page at home, or pick a pale colour in Rotterdam."
      ],
      [
-      "Will a dark column waste ink?",
-      "It uses more than a white page. If you expect to hand out paper copies, print one first or choose a lighter colour in Rotterdam."
+      "How many colours are there?",
+      "It depends on the template. Vienna, Budapest and Oslo have six, San Francisco has one."
      ],
      [
-      "Which modern template has one column?",
-      "Oslo. The other nine have two columns."
+      "Is there a modern one with a single column?",
+      "Only Oslo. It is also in our ATS set, so take that one for portals."
      ]
     ]
    },
@@ -1132,38 +1134,39 @@
     "description": "Ten modern, professional CV templates for Dubai and Abu Dhabi, each with a place for a headshot. Choose a dark header or a side column and save a PDF.",
     "h1a": "Modern CV Templates",
     "h1b": "with One Strong Colour",
-    "lead": "One dark header or side column does the work. The rest of the page stays black on white, so your jobs are easy to read. Your headshot and contact details sit inside the dark part.",
-    "hint": "Every one of the ten can show a headshot.",
-    "guideH": "Header or side column?",
+    "lead": "A UAE CV carries a few extra lines: visa status, start date, languages and often a headshot. A coloured header or side column keeps them together, apart from your jobs.",
+    "hint": "All ten can show a headshot. That is common in the UAE, and up to you.",
+    "guideH": "Where the extra lines go",
     "guide": [
      [
-      "A header for a strong name",
-      "Vienna, Riga, Oslo, Berlin and San Francisco put your name on a dark bar. Good when your job title says enough by itself.",
-      "tag"
-     ],
-     [
-      "A side column for many details",
-      "Budapest, Lima, Cali and Madrid keep contact details, skills and languages in one strip. Good when you have a lot of them.",
-      "pages"
+      "Visa status and start date",
+      "Put them next to your phone number. If you are already in Dubai, say which visa you are on.",
+      "stamp",
+      "gulftalent"
      ],
      [
       "Check the headshot on dark",
       "Use a photo with a light, plain wall behind you. Dark hair on a dark background disappears.",
       "photo"
+     ],
+     [
+      "Languages down the side",
+      "Lima, Cali and Madrid have a side column for Arabic, English and any others, each with a level.",
+      "chat"
      ]
     ],
     "faq": [
      [
-      "Is a modern CV right for a formal job?",
-      "For law, finance or government, choose Prague or Tokyo instead. For most other offices one of these ten is fine."
+      "Which one suits a hotel or an airline?",
+      "Lima or Oslo. Both give your face a clear place, and employers with many customers often expect a photo."
      ],
      [
-      "Which colours can I choose?",
-      "Budapest, Oslo and Vienna each come in six, mostly dark colours such as navy, green and burgundy. San Francisco has one."
+      "And a bank or a ministry?",
+      "A plain one, such as Prague or Tokyo. Neither has a place for a headshot."
      ],
      [
-      "Will a dark column waste ink?",
-      "It uses more than a white page. If you expect to hand out paper copies, print one first or choose a lighter colour in Rotterdam."
+      "Can I change the colour?",
+      "In most of them. Oslo, Vienna and Budapest come in six colours, San Francisco in one."
      ],
      [
       "Can I leave the headshot out?",
@@ -1233,45 +1236,48 @@
      "Six templates with an unusual shape, for portfolios and studio jobs."
     ],
     "title": "Creative CV Templates for UK Designers and Makers",
-    "description": "Six creative CV templates for designers, photographers and stylists. Each one saves as Word and PDF, with space for your portfolio link.",
+    "description": "Six creative CV templates for UK designers, photographers and stylists. Each one saves as Word and PDF, with space for your portfolio link.",
     "h1a": "Creative CV Templates",
     "h1b": "with Some Character",
-    "lead": "Your portfolio shows what you can do. The CV beside it can look like it came from the same person. These six help, and a studio can still see where you worked and when.",
-    "hint": "Sydney is the only one without a place for a headshot. The others work without one too.",
-    "guideH": "Which one goes with your work?",
+    "lead": "Your portfolio gets a studio interested. Your CV answers the practical questions: what you did, for whom, and when you can come in. These six do that with some character.",
+    "hint": "Skip the headshot for a UK job. Sydney has no place for one anyway.",
+    "guideH": "What to put on it for UK creative jobs",
     "guide": [
      [
-      "Photography and film",
-      "Vladivostok has a tall dark column with a portrait at the top. Without one, your name takes that place.",
-      "image"
+      "Film and TV: your credits",
+      "Put your role under your name, such as production runner. Give each credit a title, your role, the company and the dates.",
+      "image",
+      "film"
      ],
      [
-      "Fashion, beauty and interiors",
-      "Kiev and Brunei work with soft, flat colour. Choose the shade closest to your portfolio.",
-      "drop"
+      "Design and fashion: one link",
+      "Your portfolio link goes where nobody can miss it. Try it on a phone first.",
+      "link",
+      "creative"
      ],
      [
-      "Product and UX design",
-      "Sydney is mostly white space and thin type. It shows that you know what to leave out.",
-      "trim"
+      "Law, finance or health: go plain",
+      "A creative page does not suit every job. For these fields, pick one of the simple templates.",
+      "trim",
+      "creative"
      ]
     ],
     "faq": [
      [
-      "Where do I put my portfolio link?",
-      "Next to your email address, as a short address without https. Check that it opens on a phone."
+      "Which of the six fits my work?",
+      "Vladivostok has the boldest shape, Kiev and Brunei the softest colour, and Sydney the most empty space. Take the one closest to your portfolio."
      ],
      [
-      "Should I design my own CV instead?",
-      "Only if you have the time to test it. A template already handles page breaks, long job titles and the Word version."
+      "Can I upload a creative CV to a UK job site?",
+      "We would not. The design can confuse the software behind it. Use Tokyo there and keep this one for email."
      ],
      [
-      "Can I send one of these through a job portal?",
-      "Better not. Their columns can come out in the wrong order. Send Tokyo to the portal, and one of these to the person."
+      "Do I mention my driving licence?",
+      "For film and TV work, yes. Say if you have a car as well, and if you can travel to other parts of the UK."
      ],
      [
-      "Which creative template changes colour?",
-      "Kiev, Brunei, Shanghai and Vladivostok have five or more. Sydney and Perth have one."
+      "Which ones come in more than one colour?",
+      "Four do: Kiev, Brunei, Shanghai and Vladivostok, each with at least five. Sydney and Perth have a single colour."
      ]
     ]
    },
@@ -1284,42 +1290,43 @@
     "description": "Six creative CV templates for designers, photographers and stylists in Dubai and Abu Dhabi. Each one saves as Word and PDF, with space for your portfolio link.",
     "h1a": "Creative CV Templates",
     "h1b": "with Some Character",
-    "lead": "Your portfolio shows what you can do. The CV beside it can look like it came from the same person. These six help, and a studio can still see where you worked and when.",
+    "lead": "Do you want a staff job in the UAE, or freelance projects? Say so in your first lines. Then let one of these six layouts show your style.",
     "hint": "Five of the six can show a headshot. Sydney cannot.",
-    "guideH": "Which one goes with your work?",
+    "guideH": "What a studio in the UAE wants to know",
     "guide": [
      [
-      "Photography and film",
-      "Vladivostok has a tall dark column for your name. In countries where a portrait is common, it takes the whole top.",
+      "Your licence, if you freelance",
+      "Dubai has a freelance licence for design and media work. If you hold one, name it next to your visa status.",
+      "stamp",
+      "freelance"
+     ],
+     [
+      "Your best project, explained",
+      "Name the client, the city and what you made. A reader in Dubai may never have heard of your old studio.",
       "image"
      ],
      [
-      "Fashion, beauty and interiors",
-      "Kiev and Brunei work with soft, flat colour. Choose the shade closest to your portfolio.",
-      "drop"
-     ],
-     [
-      "Product and UX design",
-      "Sydney is mostly white space and thin type. It shows that you know what to leave out.",
-      "trim"
+      "Your languages, with a level",
+      "Some projects need both Arabic and English. Say which one you can write in, not only speak.",
+      "chat"
      ]
     ],
     "faq": [
      [
-      "Where do I put my portfolio link?",
-      "Next to your email address, as a short address without https. Check that it opens on a phone."
+      "Which of the six is best with a photo?",
+      "Vladivostok. The portrait fills the top of its dark column. Kiev, Perth, Brunei and Shanghai have a place for one too."
      ],
      [
-      "Should I design my own CV instead?",
-      "Only if you have the time to test it. A template already handles page breaks, long job titles and the Word version."
+      "Do I send my portfolio as a file or a link?",
+      "A link. A large attachment can bounce, and a link still works when your CV is forwarded."
      ],
      [
-      "Can I send one of these through a job portal?",
-      "Better not. Their columns can come out in the wrong order. Send Tokyo to the portal, and one of these to the person."
+      "Can I use these on a job site?",
+      "Take Tokyo for job sites, it has one column. Keep the creative version for studios you write to yourself."
      ],
      [
-      "Which creative template changes colour?",
-      "Kiev, Brunei, Shanghai and Vladivostok have five or more. Sydney and Perth have one."
+      "Can I match the colour to my portfolio?",
+      "In four of them. Brunei, Kiev, Shanghai and Vladivostok give you five or more to choose from. Perth and Sydney have one."
      ]
     ]
    },
@@ -1388,42 +1395,42 @@
     "description": "Sixteen CV templates you can edit in Microsoft Word. Fill one in online, save the DOCX and change it on your own computer. The same CV saves as a PDF too.",
     "h1a": "Editable CV Templates",
     "h1b": "You Can Finish in Word",
-    "lead": "Write your CV in the builder, save it as a DOCX and change it in Word whenever you like. All sixteen also save as a PDF.",
-    "hint": "Tokyo is the easiest one to edit, it has a single column.",
-    "guideH": "Edit it without breaking it",
+    "lead": "Recruitment agencies in the UK often ask for a CV in Word. Write yours in the builder, save the DOCX and send it, or go on editing in Word.",
+    "hint": "Start with Tokyo. A single column is the easiest to edit.",
+    "guideH": "Before it goes to an agency",
     "guide": [
      [
-      "Type over the text",
-      "Click a line and type. The font, size and spacing stay as they are.",
-      "write"
+      "Expect small changes",
+      "An agency may add its logo or take out your phone number. Keep your own copy of what you sent.",
+      "send"
      ],
      [
-      "Copy a whole job",
-      "To add a job, copy an existing one with its heading and change the words. It keeps the same spacing.",
-      "work"
-     ],
-     [
-      "Keep the first file",
-      "Save each version under a new name. You will want the original back when the next ad asks for something else.",
+      "Open it on a second device",
+      "Look for lines that have moved to a third page. Two pages is the limit for most UK jobs.",
       "pages"
+     ],
+     [
+      "Give the file your name",
+      "Chloe-Marsh-CV.docx is easy to find in a full inbox. CV-final-2.docx is not.",
+      "tag"
      ]
     ],
     "faq": [
      [
-      "Can I edit the template in Google Docs?",
-      "You can open a DOCX there, but fonts and columns may shift. Word keeps the layout closest to the preview."
+      "PDF or Word for a UK job?",
+      "Send what the ad asks for. If it says nothing, a PDF keeps your layout as it is."
+     ],
+     [
+      "Does it open in Google Docs or Pages?",
+      "Yes, but fonts and columns can move there. Microsoft Word stays closest to the preview."
      ],
      [
       "Do I pay for the Word file?",
       "The DOCX needs a subscription. Nothing is charged before the price is on your screen."
      ],
      [
-      "Which Word template is the easiest to edit?",
-      "Tokyo. With one column there is nothing beside your text that can move."
-     ],
-     [
-      "Why do agencies ask for Word?",
-      "Often to add their logo or remove your phone number before they send your CV to the employer."
+      "How do I add another job in Word?",
+      "Copy one you already have, heading included, paste it below and type over it. The spacing stays the same."
      ]
     ]
    },

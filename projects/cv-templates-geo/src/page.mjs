@@ -85,6 +85,12 @@ const SRC = {
   osu: ["Oregon State University", "https://blogs.oregonstate.edu/horizons/2025/06/03/resume-clean-up-8-things-to-take-off-your-resume-yes-off/"],
   eeoc: ["EEOC", "https://www.eeoc.gov/pre-employment-inquiries-and-citizenship"],
   uscis: ["USCIS", "https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub"],
+  nhs: ["NHS Jobs", "https://faq.nhsbsa.nhs.uk/knowledgebase/article/KA-25611/en-us"],
+  homeoffice: ["Home Office Careers", "https://careers.homeoffice.gov.uk/applying/your-application/"],
+  creative: ["Prospects", "https://www.prospects.ac.uk/careers-advice/cvs-and-cover-letters/creative-cvs"],
+  film: ["Filming in England", "https://www.filminginengland.co.uk/wp-content/uploads/2026/01/FIE-SOME-EXPERIENCE-CV_2026.pdf"],
+  bath: ["University of Bath", "https://blogs.bath.ac.uk/careers/2022/01/31/how-to-make-a-uk-recruiter-love-your-cv/"],
+  freelance: ["Dubai Media City", "https://www.dmc.ae/offerings/freelance-license"],
   greenhouse: ["Greenhouse", "https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse"],
   sydney: ["University of Sydney", "https://www.sydney.edu.au/careers/students/applying-for-jobs/how-to-write-a-resume.html"],
   uq: ["University of Queensland", "https://employability.uq.edu.au/files/179903/SEED-Careers-ResumeChecklist2022.pdf"],
@@ -433,7 +439,7 @@ ${each(kinds.filter(([k]) => k !== filter), ([k]) => { const [h, text] = filterC
       </ul>`],
     guide: () => (filter ? ["rd-guide", `<h2 id="rd-guide">${g.guideH}</h2>
       <ol class="rd-three">
-${each(g.guide, ([h, text, pic]) => `        <li data-play>${sectionIcon(pic)}<h3>${esc(h)}</h3><p>${esc(text)}</p></li>`)}
+${each(g.guide, ([h, text, pic, src]) => `        <li data-play>${sectionIcon(pic)}<h3>${esc(h)}</h3><p>${esc(text)}${src ? ` <span class="rd-src">(${cite(src)})</span>` : ""}</p></li>`)}
       </ol>`] : ["rd-advice", `${glance(2, g.glanceH, "rd-advice")}
       ${startBlock(2)}
       ${five(2)}`]),
