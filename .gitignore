@@ -4,7 +4,8 @@ node_modules/
 # Built by node build.mjs
 dist/
 dist-*/
-# Gilroy is a licensed font, never commit it
-shared/fonts/*
-!shared/fonts/README.md
-!shared/fonts/gilroy.css
+# Licensed fonts live in the private repos, never here
+*.otf
+*.ttf
+*.woff
+*.woff2

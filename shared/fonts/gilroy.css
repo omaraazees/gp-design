@@ -1,19 +1,19 @@
-/* Gilroy is a licensed font and is not in this repo. Put the three files next to this one, or point these at the product's own copies. */
+/* Gilroy is a licensed font. The files come from a private repo, see README.md in this folder. */
 @font-face {
   font-family: Gilroy;
-  src: url(gilroy-500.otf) format("opentype");
+  src: url(gilroy/gilroy-500.otf) format("opentype");
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: Gilroy;
-  src: url(gilroy-600.otf) format("opentype");
+  src: url(gilroy/gilroy-600.otf) format("opentype");
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
   font-family: Gilroy;
-  src: url(gilroy-700.otf) format("opentype");
+  src: url(gilroy/gilroy-700.otf) format("opentype");
   font-weight: 700;
   font-display: swap;
 }

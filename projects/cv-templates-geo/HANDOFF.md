@@ -68,7 +68,7 @@ Layout, copy, template order per country, breakpoints and motion.
 - Template cards link to `/resume-options`. Pass the chosen template in your own way.
 - Header, footer, prices and payment logos: use the product's own components
 - Share images are in `assets/og/`. The metadata expects them at `/og/` on the live site.
-- Gilroy font files are not in the repo, see `shared/fonts/README.md`
+- Gilroy font files come from a private repo, see `shared/fonts/README.md`
 
 ## Prototype only
 

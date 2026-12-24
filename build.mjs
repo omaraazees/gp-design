@@ -17,7 +17,7 @@ const write = (rel, text) => {
 };
 
 check();
-const noFont = [500, 600, 700].some((w) => !fs.existsSync(path.join(ROOT, `shared/fonts/gilroy-${w}.otf`)));
+const noFont = [500, 600, 700].some((w) => !fs.existsSync(path.join(ROOT, `shared/fonts/gilroy/gilroy-${w}.otf`)));
 if (noFont) console.warn("WARNING: Gilroy is missing, so pages use another font and line breaks and heights will differ. See shared/fonts/README.md");
 const manifest = [];
 for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
@@ -33,7 +33,7 @@ for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
   manifest.push({ slug, title: project.title, brands: brands.map(({ slug, name }) => ({ slug, name })), pages: project.pages.map(({ route, label }) => ({ route, label })) });
   console.log(`${slug}: ${brands.length} brands x ${project.pages.length} pages`);
 }
-fs.cpSync(path.join(ROOT, "shared"), path.join(DIST, "shared"), { recursive: true, filter: (f) => !/\.(mjs|md)$/.test(f) });
+fs.cpSync(path.join(ROOT, "shared"), path.join(DIST, "shared"), { recursive: true, filter: (f) => !/(\.mjs|\.md|[\\/]\.git)$/.test(f) });
 // Design system page: every component in its own frame, with the shared tokens.
 const DSYS = path.join(ROOT, "design-system");
 fs.cpSync(DSYS, path.join(DIST, "design-system"), { recursive: true, filter: (f) => !f.endsWith(".md") });

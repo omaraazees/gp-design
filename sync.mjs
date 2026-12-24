@@ -2,13 +2,13 @@
 //   shared/tokens.css, shared/brands.css   design tokens and brand colors, used by every project
 //   design-system/                         general components and icons, see /design-system
 // This repo is public, so only what is listed here is copied. Font files and product screens never are.
-// The design system sits next to this repo; set GP_DS to use another folder.
+// The full design system is the private submodule design-system-full/; set GP_DS to use another folder.
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
 const HERE = import.meta.dirname;
-const DS = process.env.GP_DS || path.join(HERE, "../great-ponton-design-system/design-system");
+const DS = process.env.GP_DS || path.join(HERE, "design-system-full/design-system");
 const NOTE = "/* Copied from the Great Ponton design system by sync.mjs. Do not edit here. */\n";
 
 export const COMPONENTS = {
