@@ -15,15 +15,15 @@ const PAGES = {
   uk: { route: "/cv-templates-uk", og: "cv-templates-uk.png", locale: "en_GB",
     title: "CV Templates UK: 24 Designs in PDF and Word",
     description: "Pick a UK CV template, add your details and download a PDF or Word file. 24 designs, including layouts with no photo for the 2-page UK format.",
-    ogAlt: "Three CV templates without a photo, set for UK applications" },
+    ogAlt: "{brand} CV template for UK jobs with no photo, the name and work experience lifted off the page" },
   ae: { route: "/cv-templates-uae", og: "cv-templates-uae.png", locale: "en_AE",
     title: "UAE CV Templates for Dubai and Gulf Jobs",
     description: "Pick a UAE CV template with a photo slot, add your nationality and visa status, and download a PDF or Word file for jobs in Dubai and Abu Dhabi.",
-    ogAlt: "Three CV templates with a photo, set for UAE applications" },
+    ogAlt: "{brand} CV template for UAE jobs, the photo and work experience lifted off the page" },
   us: { route: "/resume-templates", og: "resume-templates-us.png", locale: "en_US",
     title: "Resume Templates for US Jobs: PDF and Word",
     description: "Pick a resume template, add your experience and download a PDF or Word file. 24 designs, including one-page layouts with no photo for US jobs.",
-    ogAlt: "Three resume templates without a photo, set for US applications" },
+    ogAlt: "{brand} resume template for US jobs with no photo, the name and work experience lifted off the page" },
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -167,7 +167,7 @@ ${alternates(geo, brand)}
 <meta property="og:image" content="${SITE}/og/${p.og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(p.ogAlt.replace("Three ", `Three ${brand.name} `))}">
+<meta property="og:image:alt" content="${esc(p.ogAlt.replace("{brand}", brand.name))}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
 <link rel="preload" as="image" href="${img(hero[0])}" fetchpriority="high">

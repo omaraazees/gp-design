@@ -98,7 +98,7 @@ All links point to live pages, checked on 24 Dec 2026, except the new UK and UAE
 ## Placeholder or to connect
 
 - Header, footer, prices and payment logos: use the product's own components
-- Share images are in `assets/og/`. The metadata expects them at `/og/` on the live site.
+- Share images are in `assets/og/<brand>/`, 1200 x 630, one per country and brand. Upload each brand's files to `/og/` on its own domain; the metadata expects them there. They have no text besides the template, so they work in every language. The source is `og/og.html`; `node og/render.mjs` draws them again (needs Chrome).
 
 ## Prototype only
 

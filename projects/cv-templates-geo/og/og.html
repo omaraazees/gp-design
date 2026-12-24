@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Source of the share images. One real template, close to the viewer, with one main piece lifted off it and one supporting piece. No words outside the template, so it works in every language.
+     ?page=uk|ae|us&brand=resumedone|cv-lite. render.mjs turns it into the PNG files in assets/og. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Share image</title>
+<link rel="stylesheet" href="../../../design-system/tokens.css">
+<style>
+  :root { --field: var(--logo-coral); --shade: 29 44 67; --side: rgb(222 226 235); }
+  [data-brand="cv-lite"] { --field: var(--bg-brand-solid); }
+  body { margin: 0; width: 1200px; height: 630px; overflow: hidden; position: relative; background: var(--field); perspective: 1900px; }
+  .scene, .scene * { position: absolute; }
+  .scene { left: 262px; top: 92px; width: 720px; height: 1018px; transform-origin: 50% 30%; transform-style: preserve-3d; }
+  .slab { transform-style: preserve-3d; }
+  .slab > * { inset: 0; border-radius: 10px; }
+  .side { background: var(--side); }
+  .face { background-color: var(--bg-primary); background-size: 720px 1018px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.06); }
+  .cast { border-radius: 10px; background: rgb(var(--shade)); }
+</style>
+<body>
+<div class="scene"></div>
+<script>
+  const q = new URLSearchParams(location.search), page = q.get("page") || "uk", brand = q.get("brand") || "resumedone";
+  document.documentElement.dataset.brand = brand;
+  // parts: [x, y, width, height] on the 720 x 1018 template image, then how far the piece moves: right, down, toward the viewer. under: what the sheet shows below it.
+  const PAPER = "var(--bg-primary)", DARK = "rgb(66 66 68)";
+  const { template, parts } = {
+    uk: { template: "tokyo", parts: [
+      { at: [14, 254, 692, 162], to: [96, 6, 60], under: PAPER },
+      { at: [14, 20, 692, 124], to: [-70, 4, 190], under: PAPER }] },
+    ae: { template: "budapest", parts: [
+      { at: [240, 178, 470, 294], to: [96, 0, 70], under: PAPER },
+      { at: [14, 14, 202, 172], to: [6, 66, 300], under: DARK }] },
+    us: { template: "chicago", parts: [
+      { at: [214, 300, 492, 194], to: [96, 0, 70], under: PAPER },
+      { at: [14, 26, 692, 132], to: [-70, 4, 190], under: PAPER }] },
+  }[page];
+  const scene = document.querySelector(".scene"), image = `url(../assets/templates/${page}/${template}.webp)`;
+  scene.style.transform = "scale(1.04) rotateX(12deg) rotateY(-18deg) rotateZ(3deg)";
+  const add = (cls, css, parent = scene) => { const el = document.createElement("div"); el.className = cls; Object.assign(el.style, css); parent.append(el); return el; };
+  const slab = ([x, y, w, h], [dx, dy, z], thick) => {
+    const s = add("slab", { left: x + "px", top: y + "px", width: w + "px", height: h + "px", transform: `translate3d(${dx}px, ${dy}px, ${z}px)` });
+    for (let k = -thick; k < 0; k++) add("side", { transform: `translateZ(${k}px)` }, s);
+    add("face", { backgroundImage: image, backgroundPosition: `${-x}px ${-y}px` }, s);
+  };
+  add("cast", { inset: "0", transform: "translate3d(-46px, 60px, -90px)", filter: "blur(38px)", opacity: 0.4 });
+  slab([0, 0, 720, 1018], [0, 0, 0], 14);
+  parts.forEach(({ at: [x, y, w, h], to: [dx, dy, z], under }) => {
+    const box = { left: x + "px", top: y + "px", width: w + "px", height: h + "px" };
+    add("under", { ...box, background: under, transform: "translateZ(1px)" });
+    // Three soft layers: contact, body and ambient.
+    [[0.1, 3, 0.1], [0.28, 12, 0.13], [0.5, 30, 0.16]].forEach(([drop, blur, opacity]) => add("cast", { ...box, transform: `translate3d(${dx - z * drop * 0.3}px, ${dy + z * drop}px, 3px)`, filter: `blur(${blur}px)`, opacity }));
+  });
+  parts.forEach(({ at, to }) => slab(at, to, 12));
+</script>
+</body>
+</html>
