@@ -4,10 +4,10 @@ Landing page for the Proofread resume feature. Resumedone in English only, not f
 
 ## Get this project
 
-This clones only this project and the shared files it needs. Node is the only requirement, there is nothing to install.
+The page is on the branch `proofread-landing`, not merged into `main` yet. This clones only this project and the shared files it needs. Node is the only requirement, there is nothing to install.
 
 ```bash
-git clone --filter=blob:none --sparse https://github.com/omaraazees/gp-design.git proofread-landing
+git clone --filter=blob:none --sparse --branch proofread-landing https://github.com/omaraazees/gp-design.git proofread-landing
 cd proofread-landing
 git sparse-checkout set projects/proofread-landing shared design-system preview
 node serve.mjs   # http://localhost:4810/preview/proofread-landing
@@ -31,7 +31,7 @@ Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero i
 - `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
 - `assets/demo.js`: the demo. It has no text of its own
-- `assets/motion.js`: starts the motion of a section when it comes into view
+- `assets/motion.js`: starts the motion of a section when it comes into view, and shows the upload bar on phones
 - `og/render.mjs`: draws the share image from the demo
 - Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
 
