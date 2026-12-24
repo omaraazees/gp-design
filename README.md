@@ -20,7 +20,7 @@ node build.mjs   # only checks and writes the static pages into dist/
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
 
 - `/` lists every page
-- `/preview` shows one page per brand at 390, 768 and 1440 side by side, or at one width
+- `/preview` shows one page per brand at 390, 768 and 1440 side by side, or at one width. "Share image" shows the picture that appears when the page is shared
 - `/design-system` shows the components
 - `/<project>/<brand>/<page>` is the page itself
 

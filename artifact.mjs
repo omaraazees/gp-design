@@ -6,8 +6,8 @@ import path from "node:path";
 process.env.GP_OUT = "dist-artifact";
 await import("./build.mjs");
 const OUT = path.join(import.meta.dirname, "dist-artifact");
-// Not part of the review: the page list, the component page and the share images.
-for (const rel of ["design-system", "design-system.html", ...fs.readdirSync(OUT).map((p) => `${p}/assets/og`)]) fs.rmSync(path.join(OUT, rel), { recursive: true, force: true });
+// Not part of the review: the page list and the component page.
+for (const rel of ["design-system", "design-system.html"]) fs.rmSync(path.join(OUT, rel), { recursive: true, force: true });
 for (const rel of fs.readdirSync(OUT, { recursive: true }).filter((f) => f.endsWith(".html"))) {
   const file = path.join(OUT, rel), up = "../".repeat(rel.split(path.sep).length - 1);
   fs.writeFileSync(file, fs.readFileSync(file, "utf8").replace(/(["(,] ?)\/(?=[\w-]+\/(?:assets|fonts|brands)\/|shared\/)/g, `$1${up}`));
@@ -16,6 +16,7 @@ const swap = (text, from, to) => { if (!text.includes(from)) throw new Error(`pr
 let page = fs.readFileSync(path.join(OUT, "preview.html"), "utf8");
 page = swap(page, "</title>", `</title>\n<meta name="claude:search" content="Review page for the Great Ponton landing page designs. Pick a page and a brand, then look at it on a phone, a tablet, a desktop or side by side. Clickable HTML prototypes, not screenshots.">`);
 page = swap(page, "`/${slug}/${brand}/${route}`", "`${slug}/${brand}/${route}.html`");
+page = swap(page, "`/${slug}/assets/og/", "`${slug}/assets/og/");
 page = swap(page, '/*VIEW*/"all"', '"full"');
 page = swap(page, '  <a id="open" target="_blank" rel="noopener">Open page</a>\n', "");
 page = swap(page, '  $("open").href = url;\n', "");

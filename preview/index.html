@@ -21,7 +21,18 @@ main.full figcaption{display:none}
 main.full .box{border-radius:0}
 figcaption{font-size:12px;line-height:16px;color:#5f6675}
 .box{flex:1;min-height:0;overflow:hidden;border-radius:2px;background:#fff}
-@media (max-width:600px){#views,#zoom{display:none}}
+@media (max-width:600px){#zoom,#views button:not([data-view=full],[data-view=share]){display:none}}
+[hidden]{display:none!important}
+#share{flex:1;min-height:0;overflow:auto;display:flex;flex-wrap:wrap;justify-content:safe center;align-content:safe center;align-items:flex-start;gap:24px 32px;padding:24px 16px}
+#share figure{flex:0 1 auto;max-width:100%}
+#share img{display:block;width:100%;height:auto;aspect-ratio:1200/630}
+#share .large{width:min(1200px,100%,calc((100dvh - 150px)*1200/630))}
+#share .link{width:360px}
+@media (min-width:1000px){#share{flex-wrap:nowrap}#share .large{width:min(1200px,100% - 392px,(100dvh - 150px)*1200/630)}#share .link{flex:none}}
+.card{overflow:hidden;border-radius:12px;background:#fff;box-shadow:0 0 0 1px rgb(0 0 0/.08)}
+.card div{padding:12px 16px 16px}
+.card span{display:block;color:#5f6675;font-size:12px;line-height:16px}
+.card strong{display:block;margin:4px 0;font-weight:600}
 iframe{display:block;border:0;transform-origin:0 0}
 </style>
 </head>
@@ -35,28 +46,36 @@ iframe{display:block;border:0;transform-origin:0 0}
     <button type="button" data-view="768">Tablet</button>
     <button type="button" data-view="390">Phone</button>
     <button type="button" data-view="full">Your screen</button>
+    <button type="button" data-view="share">Share image</button>
   </div>
   <button type="button" id="zoom" aria-pressed="false">Actual size</button>
   <a id="open" target="_blank" rel="noopener">Open page</a>
 </header>
 <main id="frames"></main>
+<section id="share" aria-label="Share image" hidden>
+  <figure class="large"><figcaption>2400 x 1260px, shown at half size or less</figcaption><img></figure>
+  <figure class="link"><figcaption>As a shared link</figcaption><div class="card"><img alt=""><div><span id="host"></span><strong id="title"></strong><span id="text"></span></div></div></figure>
+</section>
 <script>
 const PROJECTS = /*MANIFEST*/[];
 const WIDTHS = [390, 768, 1440];
 const $ = (id) => document.getElementById(id);
 const main = $("frames");
 
-// The hash holds the page: #<project>--<brand>--<page>
+// The hash holds the page: #<project>--<brand>--<page>, with --share at the end for its share image
 const pageKeys = PROJECTS.flatMap((p) => p.pages.map((x) => p.slug + x.route));
-let slug, brand, route;
+let slug, brand, route, ending;
 function read() {
-  [slug, brand, route] = location.hash.slice(1).split(/--|\//);
+  [slug, brand, route, ending] = location.hash.slice(1).split(/--|\//);
   if (!pageKeys.includes(slug + "/" + route)) [slug, route] = pageKeys[0].split("/");
 }
 read();
 let actual = false, view = /*VIEW*/"all";
 if (innerWidth < 900) view = "full";
+if (ending === "share") view = "share";
 const pageUrl = () => `/${slug}/${brand}/${route}`;
+const shareUrl = (file) => `/${slug}/assets/og/${brand}/${file}`;
+const setHash = () => history.replaceState(null, "", `#${slug}--${brand}--${route}${view === "share" ? "--share" : ""}`);
 
 $("page").innerHTML = PROJECTS.map((p) => `<optgroup label="${p.title}">${p.pages.map((x) => `<option value="${p.slug + x.route}">${x.label}</option>`).join("")}</optgroup>`).join("");
 main.innerHTML = WIDTHS.map((w) => `<figure data-w="${w}"><figcaption>${w}px</figcaption><div class="box"><iframe title="${w}px wide" width="${w}"></iframe></div></figure>`).join("");
@@ -70,10 +89,14 @@ function load(top) {
   $("page").value = `${slug}/${route}`;
   $("brands").innerHTML = project.brands.map((b) => `<button type="button" data-brand="${b.slug}" aria-pressed="${b.slug === brand}">${b.name}</button>`).join("");
   $("open").href = url;
-  history.replaceState(null, "", `#${slug}--${brand}--${route}`);
+  setHash();
+  const { og } = project.pages.find((x) => x.route === "/" + route);
+  document.querySelector("[data-view=share]").hidden = !og;
+  if (!og && view === "share") { view = "full"; layout(); setHash(); }
+  if (og) document.querySelectorAll("#share img").forEach((img) => { img.src = shareUrl(og); });
   const at = top ? 0 : position(frames.find((f, i) => !figures[i].hidden));
   frames.forEach((f) => {
-    f.onload = () => { bars(f);
+    f.onload = () => { bars(f); if (f === frames.at(-1)) share(f.contentDocument);
       f.contentDocument.addEventListener("click", (e) => {
         const link = e.target.closest("a[href^=http]");
         if (!link) return;
@@ -87,14 +110,26 @@ function load(top) {
   });
 }
 
+// The title, text and address come from the page itself, as a chat app would read them.
+function share(doc) {
+  const meta = (name) => doc.querySelector(`meta[property="og:${name}"]`)?.content || "";
+  $("title").textContent = meta("title");
+  $("text").textContent = meta("description");
+  $("host").textContent = meta("url") && new URL(meta("url")).host;
+  document.querySelector("#share .large img").alt = meta("image:alt");
+}
+
 // A scrollbar would take 15px off a fixed width.
 const bars = (f) => { const root = f.contentDocument?.documentElement; if (root) root.style.scrollbarWidth = view === "full" ? "" : "none"; };
 function layout() {
+  document.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
+  $("share").hidden = view !== "share";
+  main.hidden = $("zoom").hidden = view === "share";
+  if (view === "share") return;
   // "Your screen" is the last frame without a fixed width.
   const full = view === "full", widths = full ? [main.clientWidth] : WIDTHS.filter((w) => view === "all" || w === +view);
   main.classList.toggle("full", full);
   figures.forEach((fig, i) => { fig.hidden = full ? i !== WIDTHS.length - 1 : !widths.includes(WIDTHS[i]); });
-  document.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
   $("zoom").hidden = full;
   const room = main.clientWidth - 32 - 16 * (widths.length - 1);
   const scale = actual || full ? 1 : Math.min(1, room / widths.reduce((a, b) => a + b));
@@ -138,14 +173,15 @@ $("zoom").addEventListener("click", (e) => { actual = !actual; e.target.setAttri
 $("views").addEventListener("click", (e) => {
   const next = e.target.closest("button")?.dataset.view;
   if (!next || next === view) return;
-  const at = position(frames.find((f, i) => !figures[i].hidden));
+  const at = view === "share" ? 0 : position(frames.find((f, i) => !figures[i].hidden));
   view = next;
+  setHash();
   lead = null;
   layout();
   if (at) requestAnimationFrame(() => frames.forEach((f, i) => figures[i].hidden || scrollTo(f, at)));
 });
 addEventListener("resize", layout);
-addEventListener("hashchange", () => { read(); load(); });
+addEventListener("hashchange", () => { read(); if ((ending === "share") !== (view === "share")) { view = ending === "share" ? "share" : "full"; layout(); } load(); });
 layout();
 load();
 </script>

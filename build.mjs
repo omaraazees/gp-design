@@ -28,7 +28,7 @@ for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
   });
   for (const brand of brands) for (const page of project.pages) write(`${slug}/${brand.slug}${page.route}.html`, project.render(page.id, brand));
   fs.cpSync(path.join(dir, "assets"), path.join(DIST, slug, "assets"), { recursive: true });
-  manifest.push({ slug, title: project.title, brands: brands.map(({ slug, name }) => ({ slug, name })), pages: project.pages.map(({ route, label }) => ({ route, label })) });
+  manifest.push({ slug, title: project.title, brands: brands.map(({ slug, name }) => ({ slug, name })), pages: project.pages.map(({ route, label, og }) => ({ route, label, og })) });
   console.log(`${slug}: ${brands.length} brands x ${project.pages.length} pages`);
 }
 fs.cpSync(path.join(ROOT, "shared"), path.join(DIST, "shared"), { recursive: true, filter: (f) => !f.endsWith(".mjs") });

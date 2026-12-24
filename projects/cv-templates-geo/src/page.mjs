@@ -12,15 +12,15 @@ const bySlug = Object.fromEntries(templates.map((t) => [t.name, t]));
 const ALL = templates.map((t) => t.name);
 
 const PAGES = {
-  uk: { route: "/cv-templates-uk", og: "cv-templates-uk.png", locale: "en_GB",
+  uk: { route: "/cv-templates-uk", og: "cv-templates-uk.jpg", locale: "en_GB",
     title: "CV Templates UK: 24 Designs in PDF and Word",
     description: "Pick a UK CV template, add your details and download a PDF or Word file. 24 designs, including layouts with no photo for the 2-page UK format.",
     ogAlt: "{brand} CV template for UK jobs with no photo, the name and work experience lifted off the page" },
-  ae: { route: "/cv-templates-uae", og: "cv-templates-uae.png", locale: "en_AE",
+  ae: { route: "/cv-templates-uae", og: "cv-templates-uae.jpg", locale: "en_AE",
     title: "UAE CV Templates for Dubai and Gulf Jobs",
     description: "Pick a UAE CV template with a photo slot, add your nationality and visa status, and download a PDF or Word file for jobs in Dubai and Abu Dhabi.",
     ogAlt: "{brand} CV template for UAE jobs, the photo and work experience lifted off the page" },
-  us: { route: "/resume-templates", og: "resume-templates-us.png", locale: "en_US",
+  us: { route: "/resume-templates", og: "resume-templates-us.jpg", locale: "en_US",
     title: "Resume Templates for US Jobs: PDF and Word",
     description: "Pick a resume template, add your experience and download a PDF or Word file. 24 designs, including one-page layouts with no photo for US jobs.",
     ogAlt: "{brand} resume template for US jobs with no photo, the name and work experience lifted off the page" },
@@ -47,7 +47,7 @@ function jsonLd(geo, g, p, order, brand, title, description) {
     { "@type": "Organization", ...org, name: brand.name, url: SITE + "/" },
     { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: brand.name, publisher: org },
     { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description, inLanguage: g.lang, dateModified: UPDATED[0],
-      isPartOf: { "@id": SITE + "/#website" }, publisher: org, primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/og/${p.og}`, width: 1200, height: 630 },
+      isPartOf: { "@id": SITE + "/#website" }, publisher: org, primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/og/${p.og}`, width: 2400, height: 1260 },
       breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
     { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
     { "@type": "ItemList", "@id": url + "#templates", name: g.h1a + " " + g.h1b, numberOfItems: order.length,
@@ -78,7 +78,7 @@ const layoutMock = {
   us: `<div>${bones("n62", 84)}<div class="rd-lc-cols"><div>${bones("h", 100, 76, 88, 64, 80)}</div><div>${bones("h", 100, 94, 88, 96, 70, 90)}</div></div></div>`,
 };
 
-export const pages = Object.entries(PAGES).map(([id, p]) => ({ id, route: p.route, label: countries[id].country }));
+export const pages = Object.entries(PAGES).map(([id, p]) => ({ id, route: p.route, label: countries[id].country, og: p.og }));
 
 export function render(geo, brand) {
   // A brand can replace any country text, so two domains do not compete with the same page.
@@ -165,8 +165,8 @@ ${alternates(geo, brand)}
 <meta property="og:site_name" content="${brand.name}">
 <meta property="og:locale" content="${p.locale}">
 <meta property="og:image" content="${SITE}/og/${p.og}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
 <meta property="og:image:alt" content="${esc(p.ogAlt.replace("{brand}", brand.name))}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
