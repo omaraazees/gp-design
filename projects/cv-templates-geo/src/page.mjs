@@ -37,15 +37,19 @@ const ORDER = {
 const LOOK = {
   resumedone: {
     top: ["Good start", "Weak start"], place: ["I'm still abroad", "I just arrived"], heads: ["Template", "Choose it if...", "Columns", "Photo", "Download"], takeaways: "Key takeaways", line: "Line to copy", start: "The top of your",
+    swap: ["Which country is your {doc} from?", "changes", "Already right", "Show all four countries in a table"],
   },
   "cv-lite": {
     top: ["Write this", "Not this"], place: ["Not there yet", "Already there"], heads: ["Template", "Take it when", "Layout", "Headshot", "Files"], takeaways: "The short version", line: "Copy this line",
+    swap: ["Your {doc} was made for", "to fix", "Leave as it is", "See the full table"],
   },
   "cv-elevator": {
     top: ["Rewritten", "First draft"], place: ["Before you move", "After you land"], heads: ["Layout", "Pick it when", "Columns", "Photo slot", "Saves as"], takeaways: "Key takeaways", line: "Use this line",
+    swap: ["Where did you apply before?", "edits", "No edits", "Open the full table"],
   },
   "elegant-cv": {
     top: ["Composed", "Cluttered"], place: ["Still abroad", "Newly arrived"], heads: ["Design", "It suits you if", "Columns", "Portrait", "Formats"], takeaways: "Key takeaways", line: "A line to use",
+    swap: ["Your present {doc} follows", "to adjust", "May stay", "View the complete table"],
   },
 };
 // The page drawn next to "What a UK CV looks like". It shows what the paragraph of that brand says: length, order and photo.
@@ -379,6 +383,26 @@ ${each([["abroad", "send"], ["arrived", "stamp"]], ([key, pic], i) => `         
       </div>`;
   };
   const rowsOf = own?.compareRows || compareRows, columns = [geo, ...GEOS.filter((x) => x !== geo)];
+  // What to change when a CV from another country goes to the country of this page. A row stays out when the two countries agree:
+  // the same words, a name that the new country uses too, or the length in the UK and the UAE (both one to two pages).
+  const agrees = ([, by], i, from) => {
+    const was = by[from].toLowerCase(), now = by[geo].toLowerCase();
+    if (i === 0) return now.includes(was);
+    if (i === 1 && [from, geo].every((x) => x === "uk" || x === "ae")) return true;
+    return was.replace("resume", "cv") === now.replace("resume", "cv");
+  };
+  const swap = () => {
+    const [ask, unit, keep] = look.swap, from = columns.slice(1).map((x) => ({ x, name: PAGES[x].short, change: rowsOf.filter((r, i) => !agrees(r, i, x)), same: rowsOf.filter((r, i) => agrees(r, i, x)) }));
+    return `<div class="rd-swap">
+        <fieldset class="rd-from">
+          <legend>${esc(ask.replace("{doc}", doc))}</legend>
+          <div>${from.map(({ x, name, change }, i) => `<label><input type="radio" name="rd-from" value="${x}"${i ? "" : " checked"}><span>${name}</span><small>${change.length} ${unit}</small></label>`).join("")}</div>
+        </fieldset>
+        <div class="rd-swap-card">
+${each(from, ({ x, name, change, same }) => `          <div class="rd-swap-list"><h3 class="rd-sr">From ${name} to ${PAGES[geo].short}</h3><ul>${change.map(([label, by], n) => `<li style="--n:${n}"><span class="rd-swap-row">${esc(label)}</span><del><span class="rd-sr">Now: </span>${esc(by[x])}</del>${icon("arrow", 20)}<ins><span class="rd-sr">Change to: </span>${esc(by[geo])}</ins></li>`).join("")}</ul>${same.length ? `<p><b>${esc(keep)}:</b> ${same.map(([label], i) => esc(i ? label.toLowerCase() : label)).join(", ")}</p>` : ""}</div>`)}
+        </div>
+      </div>`;
+  };
   const longTable = ([top, ...rows]) => `<details class="rd-more-table"><summary>${icon("caret", 18)}${rows.length > 12 ? `Show the table with all ${rows.length} templates` : "Show the table"}</summary>${table(`All ${rows.length} templates compared`, top, rows.map(([n, ...rest]) => [esc(n), ...rest.map(esc)]))}</details>`;
   const block = ([kind, x]) => (kind === "table" ? (x.length > 12 ? longTable(x) : table(kind === "table" && filter === "ats" ? "The ATS templates compared" : filter === "word" ? "PDF and Word compared" : "Photo habits by country", x[0], x.slice(1).map((r) => r.map(esc)))) : kind === "ul" || kind === "ol" ? `<${kind}>${x.map((li) => `<li>${esc(li)}</li>`).join("")}</${kind}>` : `<${kind}>${esc(x)}</${kind}>`);
   const ownTable = () => `<h2>${esc(article.tableH)}</h2>${longTable([["Template", "Layout", "Headshot", "Files"], ...ALL.map((n) => { const t = bySlug[n]; return [n, t.columns === 1 ? "One column" : "Two columns", t.photo ? "Has a place" : "No place", t.word ? "PDF, Word" : "PDF"]; })])}`;
@@ -413,7 +437,8 @@ ${each(g.guide, ([h, text, pic]) => `        <li data-play>${sectionIcon(pic)}<h
       ${moving(3)}`],
     moving: () => ["rd-moving", moving(2)],
     compare: () => ["rd-compare", `<div class="rd-headline"><h2 id="rd-compare">${esc(g.compare.h)}</h2></div>
-      ${table(`${doc === "CV" ? "CV" : "Resume"} habits in the ${columns.slice(0, -1).map((x) => PAGES[x].short).join(", ").replace("the Australia", "Australia")} and ${PAGES[columns.at(-1)].short}`.replace("in the Australia", "in Australia"), ["", ...columns.map((x) => PAGES[x].short)], rowsOf.map(([label, by]) => [esc(label), ...columns.map((x) => esc(by[x]))]), " rd-table-compare")}`],
+      ${swap()}
+      <details class="rd-more-table"><summary>${icon("caret", 18)}${look.swap[3]}</summary>${table(`${doc === "CV" ? "CV" : "Resume"} habits in the ${columns.slice(0, -1).map((x) => PAGES[x].short).join(", ").replace("the Australia", "Australia")} and ${PAGES[columns.at(-1)].short}`.replace("in the Australia", "in Australia"), ["", ...columns.map((x) => PAGES[x].short)], rowsOf.map(([label, by]) => [esc(label), ...columns.map((x) => esc(by[x]))]), " rd-table-compare")}</details>`],
     article: () => article && ["rd-article", `<div class="rd-article-in">
         <div class="rd-takeaways"><h2 id="rd-article">${look.takeaways}</h2><ul>${article.takeaways.map((x) => `<li>${icon("check", 18)}<span>${esc(x)}</span></li>`).join("")}</ul></div>
         <div class="rd-prose">

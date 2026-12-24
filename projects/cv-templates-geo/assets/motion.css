@@ -226,6 +226,27 @@
   }
 }
 
+/* Countries compared: the rows of the picked country come in one after the other. */
+@media (prefers-reduced-motion: no-preference) {
+  .rd-swap:has(label:nth-child(1) :checked) .rd-swap-list:nth-child(1) li,
+  .rd-swap:has(label:nth-child(2) :checked) .rd-swap-list:nth-child(2) li,
+  .rd-swap:has(label:nth-child(3) :checked) .rd-swap-list:nth-child(3) li {
+    animation: rd-swap-in 240ms var(--ease-out) backwards;
+    animation-delay: calc(var(--n) * 35ms);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rd-from label:active {
+    scale: none;
+  }
+}
+@keyframes rd-swap-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
 /* Which template: the picked page comes up over the first one. */
 .rd-answer-stage img {
   transition: transform 620ms var(--spring-soft);

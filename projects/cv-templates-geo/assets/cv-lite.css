@@ -881,6 +881,12 @@ body {
     scale: 1.05;
   }
 }
+/* Countries compared */
+.rd-swap {
+  --swap-r: 8px;
+  --swap-r-in: 4px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .rd-kind:hover .lt-photo img {
     scale: 1;

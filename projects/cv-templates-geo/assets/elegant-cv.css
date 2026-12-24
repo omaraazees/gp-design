@@ -180,6 +180,16 @@ h1 em {
     padding: 0;
   }
 }
+/* Countries compared */
+.rd-swap {
+  --swap-r: 5px;
+  --swap-r-in: 3px;
+}
+.rd-from label,
+.rd-swap-list ins {
+  font-weight: 600;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .rd-sheet {
     transition: opacity 180ms ease-out;

@@ -736,6 +736,13 @@ details[open] .rd-pm::after {
     line-height: 24px;
   }
 }
+/* Countries compared */
+.rd-swap {
+  --swap-r: 6px;
+  --swap-r-in: 4px;
+  --swap-on: var(--cvelevator-ink);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ce-line,
   .ce-draft-text > *,
