@@ -2,6 +2,17 @@
 
 One layout, three countries. Same HTML at every width; CSS does the rest.
 
+## Get this project
+
+This clones only this project and the shared files it needs. Node is the only requirement, there is nothing to install.
+
+```bash
+git clone --filter=blob:none --sparse https://github.com/omaraazees/great-ponton.git cv-templates
+cd cv-templates
+git sparse-checkout set projects/cv-templates-geo shared design-system preview
+node serve.mjs   # http://localhost:4810/preview
+```
+
 | Country | Page |
 | --- | --- |
 | United Kingdom | `cv-templates-uk` |

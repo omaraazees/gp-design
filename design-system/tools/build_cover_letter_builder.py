@@ -10,7 +10,7 @@ components/bundle.css. Run: python3 tools/build_cover_letter_builder.py
 """
 import os, re, html
 DS = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
-ROOT = os.path.dirname(DS)  # the great-ponton-projects repo
+ROOT = os.path.dirname(DS)  # the great-ponton repo
 ICD = os.path.join(DS, "icons", "resumedone-builder")
 
 def ic(name, size=None, label=None):
