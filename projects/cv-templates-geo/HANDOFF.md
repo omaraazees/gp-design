@@ -115,6 +115,7 @@ Open points before CV Lite can go live:
 - **Free downloads and prices**: the "Are the templates free?" answer follows the llms.txt of each site. Confirm it with product.
 - **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import.
 - **Header button**: 44px high on Resumedone, CV Lite and CV Elevator (Elegant CV has a text link only). `SiteHeader` in the design system says 40px, but on a phone 44px is the smallest comfortable target. The radius stays 4px as in `SiteHeader`.
+- **Tip on the ATS pages** (`.rd-tip`): as wide as the block above it, so both edges line up. At 1200px every tip fits on one line; keep a tip under 135 characters.
 - **Header**: this is the Resumedone version with the brand name swapped in. Footer links and prices follow the live site of each brand. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
 
 ## Files
