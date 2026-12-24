@@ -1,28 +1,27 @@
-// CV templates landing: one layout, three countries. Copy lives in content.json, styles in public/assets/cv-templates-geo/styles.css.
+// CV templates landing: one layout, three countries. Copy lives in content.json, styles in ../assets/styles.css. The brand comes in as an argument, see shared/brands/index.mjs.
 import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const { templates, countries } = read("content.json");
 const icons = read("icons.json");
 
-const SITE = "https://resumedone.co";
-const ASSETS = "/assets/cv-templates-geo";
+const ASSETS = "/cv-templates-geo/assets";
 const UPDATED = ["2026-12-17", "December 17, 2026"];
 const bySlug = Object.fromEntries(templates.map((t) => [t.name, t]));
 const ALL = templates.map((t) => t.name);
 
-export const PAGES = {
+const PAGES = {
   uk: { route: "/cv-templates-uk", og: "cv-templates-uk.png", locale: "en_GB",
-    title: "CV Templates UK: 24 Designs in PDF and Word | Resumedone",
+    title: "CV Templates UK: 24 Designs in PDF and Word",
     description: "Pick a UK CV template, add your details and download a PDF or Word file. 24 designs, including layouts with no photo for the 2-page UK format.",
-    ogAlt: "Three Resumedone CV templates without a photo, set for UK applications" },
+    ogAlt: "Three CV templates without a photo, set for UK applications" },
   ae: { route: "/cv-templates-uae", og: "cv-templates-uae.png", locale: "en_AE",
-    title: "UAE CV Templates for Dubai and Gulf Jobs | Resumedone",
+    title: "UAE CV Templates for Dubai and Gulf Jobs",
     description: "Pick a UAE CV template with a photo slot, add your nationality and visa status, and download a PDF or Word file for jobs in Dubai and Abu Dhabi.",
-    ogAlt: "Three Resumedone CV templates with a photo, set for UAE applications" },
+    ogAlt: "Three CV templates with a photo, set for UAE applications" },
   us: { route: "/resume-templates", og: "resume-templates-us.png", locale: "en_US",
-    title: "Resume Templates for US Jobs: PDF and Word | Resumedone",
+    title: "Resume Templates for US Jobs: PDF and Word",
     description: "Pick a resume template, add your experience and download a PDF or Word file. 24 designs, including one-page layouts with no photo for US jobs.",
-    ogAlt: "Three Resumedone resume templates without a photo, set for US applications" },
+    ogAlt: "Three resume templates without a photo, set for US applications" },
 };
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -30,11 +29,11 @@ const each = (list, fn) => list.map(fn).join("\n");
 const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
 const bones = (...w) => w.map((x) => (x === "h" ? `<i class="rd-sk rd-sk-h"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="width:${x}%"></i>`)).join("");
 
-function jsonLd(geo, g, p, order) {
+function jsonLd(geo, g, p, order, SITE, title) {
   const url = SITE + p.route;
   const crumbs = [["Home", SITE + "/"], [g.hub, SITE + "/resume-templates"]].concat(geo === "us" ? [] : [[g.country, url]]);
   return { "@context": "https://schema.org", "@graph": [
-    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: p.title, description: p.description, inLanguage: g.lang, dateModified: UPDATED[0],
+    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description: p.description, inLanguage: g.lang, dateModified: UPDATED[0],
       isPartOf: { "@id": SITE + "/#website" }, breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
     { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item })) },
     { "@type": "ItemList", "@id": url + "#templates", name: g.h1a + " " + g.h1b, numberOfItems: order.length,
@@ -43,8 +42,8 @@ function jsonLd(geo, g, p, order) {
   ] };
 }
 
-const ctas = (g, where) => `<a href="#" class="rd-btn rd-coral" data-cta="${where}_upload">${icon("upload")}${esc(g.ctaUpload)}</a>
-            <a href="#" class="rd-btn rd-blue" data-cta="${where}_linkedin">${icon("linkedin")}Start with LinkedIn</a>`;
+const ctas = (g, where) => `<a href="#" class="rd-btn rd-cta" data-cta="${where}_upload">${icon("upload")}${esc(g.ctaUpload)}</a>
+            <a href="#" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${icon("linkedin")}Start with LinkedIn</a>`;
 
 const layoutMock = {
   uk: `<div>${bones("n56", 70, "h", 100, 92, 96, 60, "h", 100, 88, 94, 72)}</div>`,
@@ -52,8 +51,10 @@ const layoutMock = {
   us: `<div>${bones("n62", 84)}<div class="rd-lc-cols"><div>${bones("h", 100, 76, 88, 64, 80)}</div><div>${bones("h", 100, 94, 88, 96, 70, 90)}</div></div></div>`,
 };
 
-export function render(geo) {
-  const g = countries[geo], p = PAGES[geo], url = SITE + p.route, isUS = geo === "us";
+export const pages = Object.entries(PAGES).map(([id, p]) => ({ id, route: p.route, label: countries[id].country }));
+
+export function render(geo, brand) {
+  const g = countries[geo], p = PAGES[geo], SITE = brand.site, url = SITE + p.route, title = `${p.title} | ${brand.name}`, isUS = geo === "us";
   const img = (n) => `${ASSETS}/templates/${geo}/${bySlug[n].slug}.webp`;
   const slugs = (list) => list.map((n) => bySlug[n].slug).join(" ");
   const order = g.rec.concat(ALL.filter((n) => !g.rec.includes(n)));
@@ -114,35 +115,37 @@ export function render(geo) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(p.title)}</title>
+<title>${esc(title)}</title>
 <meta name="description" content="${esc(p.description)}">
 <link rel="canonical" href="${url}">
 <link rel="alternate" hreflang="en-GB" href="${SITE}${PAGES.uk.route}">
 <link rel="alternate" hreflang="en-AE" href="${SITE}${PAGES.ae.route}">
 <link rel="alternate" hreflang="en-US" href="${SITE}${PAGES.us.route}">
 <link rel="alternate" hreflang="x-default" href="${SITE}${PAGES.us.route}">
-<meta property="og:title" content="${esc(p.title)}">
+<meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(p.description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Resumedone">
+<meta property="og:site_name" content="${brand.name}">
 <meta property="og:locale" content="${p.locale}">
 <meta property="og:image" content="${SITE}/og/${p.og}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${esc(p.ogAlt)}">
+<meta property="og:image:alt" content="${esc(p.ogAlt.replace("Three ", `Three ${brand.name} `))}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
 <link rel="preload" as="image" href="${img(hero[0])}">
+<link rel="stylesheet" href="/shared/tokens.css">${brand.css ? `
+<link rel="stylesheet" href="${brand.css}">` : ""}
 <link rel="stylesheet" href="${ASSETS}/styles.css">
 <script src="${ASSETS}/main.js" defer></script>
 <script type="application/ld+json">
-${JSON.stringify(jsonLd(geo, g, p, order), null, 2).replace(/</g, "\\u003c")}
+${JSON.stringify(jsonLd(geo, g, p, order, SITE, title), null, 2).replace(/</g, "\\u003c")}
 </script>
 </head>
 <body>
   <header class="rd-header">
-    <a href="${SITE}/" class="rd-logo" aria-label="Resumedone home"><svg width="24" height="24" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M0 33.23h29.538V48H6a6 6 0 0 1-6-6v-8.77z" fill="#FFC666"/><path d="M0 6a6 6 0 0 1 6-6h23.538v29.538H0V6z" fill="#FF6F5B"/><path d="M33.23 0C41.389 0 48 6.612 48 14.77c0 8.156-6.612 14.768-14.77 14.768V0z" fill="#855AEA"/><path d="M33.23 33.23c6.084 0 11.309 3.679 13.571 8.932C48.112 45.206 45.314 48 42 48h-8.77V33.23z" fill="#FF9CAE"/></svg><span>Resumedone</span></a>
+    <a href="${SITE}/" class="rd-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
     <nav class="rd-account" aria-label="Account">
       <a href="#" class="rd-crumb rd-lang" aria-label="Language: English">${icon("globe")}<span>English</span></a>
       <a href="#" class="rd-btn rd-start" data-cta="header_get_started">Get started</a>
@@ -253,7 +256,7 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
     </div>
   </footer>
 
-  <div class="rd-sticky" data-sticky inert><a href="#" class="rd-btn rd-coral" data-cta="sticky_upload">${icon("upload")}${esc(g.ctaUpload)}</a></div>
+  <div class="rd-sticky" data-sticky inert><a href="#" class="rd-btn rd-cta" data-cta="sticky_upload">${icon("upload")}${esc(g.ctaUpload)}</a></div>
 </body>
 </html>
 `;

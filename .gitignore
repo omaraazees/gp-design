@@ -1,6 +1,8 @@
 .DS_Store
 node_modules/
 .vercel/
+# Built by node build.mjs
+dist/
 # Gilroy is a licensed font, never commit it
-public/assets/fonts/*
-!public/assets/fonts/README.md
+shared/fonts/*
+!shared/fonts/README.md

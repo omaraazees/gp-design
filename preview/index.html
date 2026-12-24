@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview - Great Ponton Projects</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#eceef2;color:#1d2c43;font:500 14px/20px system-ui,sans-serif}
+header{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:8px 16px;background:#fff;border-bottom:1px solid #e3e3e4}
+select,button{height:32px;padding:0 10px;border:1px solid #d3d6de;border-radius:6px;background:#fff;color:inherit;font:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#1d2c43;border-color:#1d2c43;color:#fff}
+[role=group]{display:flex;flex-wrap:wrap;gap:4px}
+a{margin-left:auto;color:#0f73db}
+:focus-visible{outline:2px solid #1d2c43;outline-offset:2px}
+main{flex:1;min-height:0;display:flex;gap:16px;padding:12px 16px 16px;overflow-x:auto}
+figure{flex:none;margin:0;display:flex;flex-direction:column;gap:6px}
+figcaption{font-size:12px;line-height:16px;color:#5f6675}
+.box{flex:1;min-height:0;overflow:hidden;border-radius:2px;background:#fff}
+iframe{display:block;border:0;transform-origin:0 0}
+</style>
+</head>
+<body>
+<header>
+  <select id="page" aria-label="Page"></select>
+  <div id="brands" role="group" aria-label="Brand"></div>
+  <button type="button" id="zoom" aria-pressed="false">Actual size</button>
+  <a id="open" target="_blank" rel="noopener">Open page</a>
+</header>
+<main id="frames"></main>
+<script>
+const PROJECTS = /*MANIFEST*/[];
+const WIDTHS = [390, 768, 1440];
+const $ = (id) => document.getElementById(id);
+const main = $("frames");
+
+// The hash holds the whole state: #<project>/<brand>/<page>
+const pageKeys = PROJECTS.flatMap((p) => p.pages.map((x) => p.slug + x.route));
+let [slug, brand, route] = location.hash.slice(1).split("/");
+if (!pageKeys.includes(slug + "/" + route)) [slug, route] = pageKeys[0].split("/");
+let actual = false;
+
+$("page").innerHTML = PROJECTS.map((p) => `<optgroup label="${p.title}">${p.pages.map((x) => `<option value="${p.slug + x.route}">${x.label}</option>`).join("")}</optgroup>`).join("");
+main.innerHTML = WIDTHS.map((w) => `<figure data-w="${w}"><figcaption>${w}px</figcaption><div class="box"><iframe title="${w}px wide" width="${w}"></iframe></div></figure>`).join("");
+const figures = [...main.children];
+const frames = figures.map((f) => f.querySelector("iframe"));
+
+function load() {
+  const project = PROJECTS.find((p) => p.slug === slug);
+  if (!project.brands.some((b) => b.slug === brand)) brand = project.brands[0].slug;
+  const url = `/${slug}/${brand}/${route}`;
+  $("page").value = `${slug}/${route}`;
+  $("brands").innerHTML = project.brands.map((b) => `<button type="button" data-brand="${b.slug}" aria-pressed="${b.slug === brand}">${b.name}</button>`).join("");
+  $("open").href = url;
+  history.replaceState(null, "", `#${slug}/${brand}/${route}`);
+  const at = position(frames[0]);
+  frames.forEach((f) => {
+    f.onload = () => { if (at) scrollTo(f, at); f.contentWindow.addEventListener("scroll", () => sync(f), { passive: true }); };
+    f.contentWindow.location.replace(url);
+  });
+}
+
+function layout() {
+  const room = main.clientWidth - 32 - 16 * (WIDTHS.length - 1);
+  const scale = actual ? 1 : Math.min(1, room / WIDTHS.reduce((a, b) => a + b));
+  figures.forEach((fig, i) => {
+    const box = fig.querySelector(".box");
+    box.style.width = WIDTHS[i] * scale + "px";
+    frames[i].style.transform = `scale(${scale})`;
+    frames[i].style.height = box.clientHeight / scale + "px";
+  });
+}
+
+// Scroll one frame and the others follow by section, because the same section sits at a different height in each width.
+const stops = (f) => {
+  const d = f.contentDocument, y = f.contentWindow.scrollY;
+  return [0, ...[...d.querySelectorAll("main > section, body > footer")].slice(1).map((el) => el.getBoundingClientRect().top + y), d.documentElement.scrollHeight];
+};
+function position(f) {
+  if (!f.contentDocument?.querySelector("main")) return 0;
+  const s = stops(f), y = f.contentWindow.scrollY;
+  const i = Math.max(0, s.findLastIndex((top) => top <= y));
+  return i >= s.length - 1 ? i : i + (y - s[i]) / (s[i + 1] - s[i]);
+}
+function scrollTo(f, at) {
+  const s = stops(f), i = Math.min(Math.floor(at), s.length - 2);
+  f.contentWindow.scrollTo({ top: s[i] + (at - i) * (s[i + 1] - s[i]), behavior: "instant" });
+}
+let lead = null;
+figures.forEach((fig, i) => fig.addEventListener("pointerenter", () => { lead = frames[i]; }));
+function sync(f) {
+  if (f !== lead) return;
+  const at = position(f);
+  frames.forEach((other) => other !== f && other.contentDocument?.querySelector("main") && scrollTo(other, at));
+}
+
+$("page").addEventListener("change", (e) => { [slug, route] = e.target.value.split("/"); load(); });
+$("brands").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { brand = b.dataset.brand; load(); $("brands").querySelector("[aria-pressed=true]").focus(); } });
+$("zoom").addEventListener("click", (e) => { actual = !actual; e.target.setAttribute("aria-pressed", actual); layout(); });
+addEventListener("resize", layout);
+layout();
+load();
+</script>
+</body>
+</html>

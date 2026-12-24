@@ -1,0 +1,10 @@
+/* CV Lite: every CTA is brand blue, coral stays in the mark. */
+:root {
+  --cta-bg: var(--bg-brand-solid);
+  --cta-2-bg: var(--bg-primary);
+  --cta-2-bg-hover: var(--chip-active);
+  --cta-2-text: var(--link-hover);
+  --cta-2-ring: var(--border-brand);
+  --badge-bg: #fff1ee;
+  --badge-text: #b93a26;
+}

@@ -1,16 +1,35 @@
 # Great Ponton Projects
 
-Design prototypes in plain HTML, CSS and JavaScript. No framework and no dependencies.
+Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript. No framework and no dependencies.
 
-| Project | Pages | Source |
+| Project | Brands | Handoff |
 | --- | --- | --- |
-| Resumedone - CV templates by country | `/cv-templates-uk`, `/cv-templates-uae`, `/resume-templates` | `src/cv-templates-geo/`, `public/assets/cv-templates-geo/` |
+| [CV templates by country](projects/cv-templates-geo/) | Resumedone; CV Lite and Dream Resume as a brand check | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) |
 
 ## Run
 
 ```bash
-node build.mjs   # writes the pages into public/
 node serve.mjs   # http://localhost:4810, plus an address to open on a phone on the same Wi-Fi
+node build.mjs   # only writes the static pages into dist/
 ```
 
-Start with [HANDOFF.md](HANDOFF.md). Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.
+`serve.mjs` builds again when a file changes. Refresh the page to see it.
+
+- `/` lists every page
+- `/preview` shows one page at 390, 768 and 1440 side by side, for each brand
+- `/<project>/<brand>/<page>` is the page itself
+
+## Structure
+
+```text
+projects/<project>/   one folder per project: HANDOFF.md, project.mjs, src/, assets/
+shared/               tokens, brands and fonts used by every project
+preview/              the width and brand check
+dist/                 built, not in git
+```
+
+**Add a project**: create `projects/<name>/project.mjs` that exports `title`, `brands`, `pages` (`{ id, route, label }`) and `render(id, brand)`. Put its files in `assets/`, served at `/<name>/assets/`. Add a row to the table above.
+
+**Add a brand**: put `<slug>.svg` in `shared/brands/`, add a line in `index.mjs`, and add `<slug>.css` if its colors differ. Then list the slug in the project.
+
+Gilroy is a licensed font and is not in this repo, see [shared/fonts](shared/fonts/README.md). Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.

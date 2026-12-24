@@ -1,62 +1,4 @@
-/* Gilroy is a licensed font and is not in this repo. Put the three files in public/assets/fonts/, or point these at the product's own copies. */
-@font-face {
-  font-family: Gilroy;
-  src: url(/assets/fonts/gilroy-500.otf) format("opentype");
-  font-weight: 500;
-  font-display: swap;
-}
-@font-face {
-  font-family: Gilroy;
-  src: url(/assets/fonts/gilroy-600.otf) format("opentype");
-  font-weight: 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: Gilroy;
-  src: url(/assets/fonts/gilroy-700.otf) format("opentype");
-  font-weight: 700;
-  font-display: swap;
-}
-:root {
-  /* Great Ponton design system tokens */
-  --wordmark: #1d2c43;
-  --text-primary: #33334f;
-  --text-primary_alt: #282b32;
-  --text-secondary: #7171a6;
-  --text-disabled: #9c9cb5;
-  --text-brand-primary: #1688fe;
-  --text-white: #ffffff;
-  --link-hover: #0f73db;
-  --link-muted: #575e6f;
-  --bg-primary: #ffffff;
-  --dashboard-bg: #f5f8fc;
-  --bg-brand-solid: #1688fe;
-  --button-primary-bg_hover: #0f73db;
-  --chip-active: #e8f2ff;
-  --bg-success-subtle: #f1f8f7;
-  --border-primary: #e3e3e4;
-  --border-brand: #1688fe;
-  --logo-coral: #ff6f5b;
-  --checkout-footer: #14141f;
-  --focus-ring: #1d2c43;
-  --shadow-raised-hover:
-    0 0 0 1px rgb(29 44 67 / 0.08), 0 2px 4px rgb(29 44 67 / 0.08),
-    0 8px 20px -6px rgb(29 44 67 / 0.12);
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-full: 9999px;
-  --landing-cta-height: 52px;
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-  --duration-press: 150ms;
-  --duration-expand: 250ms;
-  --tint-blue: #e6f0ff;
-  --surface-soft: #f3f4f7;
-  --surface-soft-2: #e9ebf0;
-  --ink-muted: #5f6675;
-  --tint-coral: #ffece8;
-  --font-sans: Gilroy, "Plus Jakarta Sans", system-ui, sans-serif;
-}
+/* CV templates landing. Tokens: shared/tokens.css, then the brand file in shared/brands/. */
 /* Page scale: desktop 1100+, tablet 768 to 1099, phone under 768, small phone 380 and under. */
 :root {
   --gutter: max(var(--pad-x), calc((100% - 1200px) / 2));
@@ -151,8 +93,8 @@ h2,
 .rd-btn {
   text-decoration: none;
 }
-.rd-coral,
-.rd-blue {
+.rd-cta,
+.rd-cta-2 {
   min-width: 220px;
   min-height: var(--landing-cta-height);
   padding: 0 28px;
@@ -160,19 +102,20 @@ h2,
   align-items: center;
   justify-content: center;
   gap: 10px;
-  border-radius: var(--radius-lg);
+  border-radius: var(--cta-radius);
   font-size: 18px;
   font-weight: 700;
 }
-.rd-coral,
-.rd-coral:hover {
-  background: var(--logo-coral);
-  color: var(--text-white);
+.rd-cta,
+.rd-cta:hover {
+  background: var(--cta-bg);
+  color: var(--cta-text);
 }
-.rd-blue,
-.rd-blue:hover {
-  background: var(--bg-brand-solid);
-  color: var(--text-white);
+.rd-cta-2,
+.rd-cta-2:hover {
+  background: var(--cta-2-bg);
+  color: var(--cta-2-text);
+  box-shadow: inset 0 0 0 1px var(--cta-2-ring);
 }
 .rd-ctas {
   display: flex;
@@ -246,6 +189,7 @@ h2,
 @media (max-width: 767.98px) {
   .rd-header {
     padding-block: 20px 16px;
+    gap: 8px;
   }
   .rd-lang span {
     display: none;
@@ -265,6 +209,15 @@ h2,
   .rd-start {
     padding: 8px 14px;
     font-size: 14px;
+  }
+}
+@media (max-width: 340px) {
+  .rd-logo {
+    gap: 6px;
+    font-size: 16px;
+  }
+  .rd-start {
+    padding-inline: 10px;
   }
 }
 
@@ -337,7 +290,7 @@ h1 {
   letter-spacing: -0.02em;
 }
 h1 span {
-  color: var(--text-brand-primary);
+  color: var(--headline-accent);
 }
 .rd-lead {
   max-width: 560px;
@@ -576,8 +529,8 @@ h1 span {
   color: var(--ink-muted);
 }
 .rd-tag-badge {
-  background: var(--tint-coral);
-  color: #c8412c;
+  background: var(--badge-bg);
+  color: var(--badge-text);
 }
 .rd-more-row {
   text-align: center;
@@ -2225,10 +2178,10 @@ details[open] .rd-ans {
   display: none;
 }
 @media (hover: hover) and (pointer: fine) {
-  .rd-blue:hover {
-    background: var(--button-primary-bg_hover);
+  .rd-cta-2:hover {
+    background: var(--cta-2-bg-hover);
   }
-  .rd-coral:hover {
+  .rd-cta:hover {
     filter: brightness(0.95);
   }
   .rd-chip[aria-pressed="false"]:hover {
