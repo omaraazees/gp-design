@@ -7,7 +7,7 @@
   "description": "Upload your resume and check it for spelling, grammar, punctuation and repeated details. See each fix before and after, then apply it in the resume itself.",
   "crumb": "Resume proofreader",
   "h1": ["AI resume", "proofreader"],
-  "lead": "Upload your resume and get the mistakes listed by section, each with its correction. Apply them one by one or all at once.",
+  "lead": "See the mistakes in your resume listed by section, each with its correction. Apply them one by one or all at once.",
   "ctaUpload": "Upload my resume",
   "ctaCreate": "Create new resume",
   "ctaHeader": "Get started",
@@ -89,13 +89,15 @@
   ],
   "band": {
     "title": "Fix it before a recruiter sees it.",
-    "text": "Upload your resume, run the check and send the corrected version."
+    "text": "Run the check, apply the fixes and send the corrected version."
   },
   "ui": {
     "skip": "Skip to content",
     "home": "Home",
     "homeLabel": "{brand} home",
     "breadcrumb": "Breadcrumb",
+    "account": "Account",
+    "login": "Login",
     "updated": "Updated",
     "faq": "Questions about proofreading your resume",
     "imageAlt": "The Proofread panel with the mistakes in a resume, next to the resume",

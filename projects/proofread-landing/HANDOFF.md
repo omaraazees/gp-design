@@ -83,9 +83,33 @@ Every section has one, and each shows something about the feature. Titles and pa
 - `assets/motion.js` hides only parts that are still below the screen. Without it, with reduced motion and in print, everything is visible at once.
 - Only opacity, translate and scale move. Exceptions: the mark (background), the color of the strike line, and the height of an opened question.
 
+## Design system
+
+The page follows the Great Ponton Design System in `design-system/`.
+
+- **Type** uses "Landing type steps" (H1 64, 52, 36), not the older 52px `landing-display` token.
+- **Spacing** is 96, 80, 64 on white and 80, 64, 64 on `dashboard-bg`. White and tinted sections alternate.
+- **Components:** SiteHeader, Breadcrumb, CtaButtons, NumberedSteps, Faq, SiteFooter. The demo copies the live Proofread panel and keeps its own sizes.
+- **Text** is `text-secondary` on white. The hero and the tinted sections use `link-muted`, because `text-secondary` is below 4.5:1 there.
+
+On purpose different from the system:
+
+| Point | Here | Why |
+| --- | --- | --- |
+| Order of the two buttons | Upload first, create second | The page is for people who already have a resume |
+| Icons in the buttons | Yes | Design choice for this page |
+| NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
+| Language switch in the header | Left out | There is one language. Add it with the first translation |
+| SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
+| HeroUpload | Not used | It is the orange CV Elevator zone and would push the demo down |
+
 ## Buttons
 
-The pair is **CtaButtons** from the design system, through the brand slots: upload in blue, create in coral, both with an icon. Upload comes first, because the page is for people who already have a resume. The design system puts create first. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site. `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`.
+**CtaButtons** through the brand slots: upload in blue, create in coral. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site.
+
+- Below 980px upload is hidden, the rule for every landing. On this page that costs the most, because visitors come with a finished resume.
+- At 767px and below a bar with the create button shows once the hero button is out of view, and hides when the closing button is on screen.
+- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_create`.
 
 ## SEO and GEO
 
@@ -106,7 +130,7 @@ The pair is **CtaButtons** from the design system, through the brand slots: uplo
 | What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
 | Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
-| Upload on phones | Button links to `/upload-resume` | The design system says no upload below 980px, the CV templates pages do offer it. Pick one |
+| Upload below 980px | Hidden | The design system says so, but the CV templates pages do offer it there, and this page needs it most. Confirm the rule for this page |
 
 ## Not done
 

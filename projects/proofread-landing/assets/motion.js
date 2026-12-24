@@ -18,3 +18,14 @@ if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
   addEventListener("beforeprint", all);
   addEventListener("focusin", (e) => e.target.closest(".is-waiting")?.classList.remove("is-waiting"));
 }
+
+// Phones: the bar with the main button shows while neither the hero buttons nor the closing ones are on screen, and not above the hero.
+const sticky = document.querySelector("[data-sticky]"), pairs = [...document.querySelectorAll(".pr-ctas")];
+if (sticky && pairs.length) {
+  const visible = new Set();
+  const bar = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => visible[isIntersecting ? "add" : "delete"](target));
+    sticky.classList.toggle("is-on", !visible.size && pairs[0].getBoundingClientRect().bottom < 0);
+  });
+  pairs.forEach((el) => bar.observe(el));
+}

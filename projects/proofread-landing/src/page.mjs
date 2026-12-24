@@ -21,6 +21,10 @@ const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke
 
 const product = (name) => fs.readFileSync(new URL(`../../../design-system/icons/${name}.svg`, import.meta.url), "utf8").replace("<svg", '<svg aria-hidden="true"').trim();
 
+// SiteHeader has the full logo of Resumedone. The other brands use their mark and name.
+const LOGO = { resumedone: "5d30705645f492875b5af746312df6f3" };
+const logo = (brand) => (LOGO[brand.slug] ? fs.readFileSync(new URL(`../../../design-system/assets/Uploads/${LOGO[brand.slug]}.svg`, import.meta.url), "utf8").replace("<svg", '<svg aria-hidden="true"').trim() : `${brand.mark}<span>${brand.name}</span>`);
+
 // The sample resume with its issues. In the demo the page carries no marks, like the product. In the examples below it does.
 const words = (x) => `<span class="was">${esc(x.before)}</span><span class="now">${esc(x.after)}</span>`;
 const resume = (c, mark) => sheet({ fields: c.sample.fields, mark: (i) => mark(c.sample.issues[i], i) });
@@ -78,15 +82,19 @@ function jsonLd(c, brand, url) {
 }
 
 const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
+    <div>
     <p class="pr-footer-title">Advance your career with the best professional ${c.doc} tool</p>
     <p>Downloading a ${c.doc} in DOCX or PDF requires a subscription.</p>
     <div class="pr-plans">
       <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${c.doc}s as you want from multiple ${c.doc} templates in our ${c.doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
       ${brand.savings ? `<div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${c.doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>` : ""}
     </div>
-    <div class="pr-pay"><p>We accept these payments:</p>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div>
+    <div class="pr-pay"><p>We accept these payments:</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
+    </div>
+    <div>
     ${brand.footer.map((row, i) => `<nav aria-label="${["Footer", "Footer, continued"][i]}">${row.map(([x, to]) => `<a href="${SITE}${to}">${esc(x)}</a>`).join("")}</nav>`).join("\n    ")}
-    <p class="pr-legal">GREAT PONTON LIMITED<br>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p>
+    <p class="pr-legal"><b>GREAT PONTON LIMITED</b>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p>
+    </div>
   </footer>`;
 
 export function render(id, brand) {
@@ -131,8 +139,8 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 <body>
   <a href="#main" class="pr-skip">${esc(t.skip)}</a>
   <header class="pr-header">
-    <a href="${SITE}/" class="pr-logo" aria-label="${esc(fill(t.homeLabel, { brand: brand.name }))}">${brand.mark}<span>${brand.name}</span></a>
-    <a href="${SITE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a>
+    <a href="${SITE}/" class="pr-logo" aria-label="${esc(fill(t.homeLabel, { brand: brand.name }))}">${logo(brand)}</a>
+    <nav aria-label="${esc(t.account)}"><a href="${SITE}/login" class="pr-login">${esc(t.login)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a></nav>
   </header>
 
   <main id="main">
@@ -185,6 +193,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
   </main>
 
   ${footer(c, brand)}
+  <div class="pr-sticky" data-sticky><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="sticky_create">${icon(I.create, 22)}${esc(c.ctaCreate)}</a></div>
 </body>
 </html>
 `;
