@@ -20,9 +20,9 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 | [ATS Score](https://claude.ai/artifact/Wt9kac3qkrTkx9fUxv1vs8) | Resumedone | ATS components (see below) |
 | [AI Resume Translator](https://claude.ai/artifact/BU1fRAfJMRAbe4oRjDxSbk) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Tool landing per brand, OG image per brand |
 | [Resume Template Landing Page](https://claude.ai/artifact/Y8Jr6qpioNBSv5U5qS3caq) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Landing scale and breakpoints; four page types (Resume templates, With photo, Word, ATS) per brand at the full viewport set, OG image per brand |
-| [Resume Samples SEO rework](https://claude.ai/artifact/HmSS9BbudWzXayvJg1Th4Q) | Resumedone | Samples hub, category and sample pages |
+| [Resume Samples SEO rework](https://claude.ai/artifact/HmSS9BbudWzXayvJg1Th4Q) | Resumedone | Samples hub, category and sample pages. Link not found when checked on 25 Dec 2026 |
 | [Resumedone - Share feature](https://claude.ai/artifact/7PWjdN8irC9kzZoJ2poFVG) | Resumedone | Share group |
-| [Resumedone LinkedIn to Resume - Redesign](https://claude.ai/artifact/3cDMh3AoqpLfJb6aUSU38S) | Resumedone | In progress (14 Dec): URL import hero (**UrlImportField**), per-viewport landing type steps |
+| [Resumedone LinkedIn to Resume - Redesign](https://claude.ai/artifact/3cDMh3AoqpLfJb6aUSU38S) | Resumedone | In progress (14 Dec): URL import hero (**UrlImportField**), per-viewport landing type steps. Checked 25 Dec 2026: this canvas is now titled "Resumedone Resume to Website (.cv) - Redesign" |
 | [CV Elevator Landing - A/B Test](https://claude.ai/artifact/9D1ZjeDuWHfUXcGNFH9Cbe) | CV Elevator | Brand - CV Elevator group, upload dropzone with all states, landing spacing rules, 54-language check |
 | [CV-Lite Dashboard - Redesign](https://claude.ai/artifact/UGkNJQQozTjP9VRBXdbaPV) | CV-Lite | In progress (14 Dec): Brand - CV-Lite group, three dashboard directions, 54-language dashboard with RTL |
 | [AI Cover Letter landing - Prototype](https://claude.ai/artifact/868VKmSZq8AS751dkEtyiQ) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Landing ends in the live cover letter builder, copied 1:1 (LiveCoverLetterBuilder) |

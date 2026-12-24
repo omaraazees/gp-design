@@ -2,7 +2,7 @@
 
 The cover letter builder (`resumedone.co/cover-letter/<id>/finish`), copied 1:1 from the live app on 19 Dec 2026. This is where the AI Cover Letter landing hands people over after Generate. It replaces the redesign in the **Cover letter builder** group for that flow (Umar: the builder must not be redesigned, it has to match the product).
 
-- **How it was copied.** The rendered DOM and every CSS rule of the logged-in page, at three widths, are in `source/`. Nothing is redrawn: markup, class names, styles and inline SVG icons are the product's own. Built by `tools/build_live_cover_letter_builder.py`: change the script, not the HTML.
+- **How it was copied.** The rendered DOM and every CSS rule of the logged-in page, at three widths, are in `source/` (kept in the local project only, not in this repo or the artifact). Nothing is redrawn: markup, class names, styles and inline SVG icons are the product's own. Built by `tools/build_live_cover_letter_builder.py`: change the script, not the HTML.
 - **Three layouts, as React renders them live:**
   - 1200px and up: form column plus the live A4 preview (`source/finish-closed.html`).
   - 980 to 1199px: the form alone, the AI superpowers cards stacked (`source/finish-tablet.html`).
