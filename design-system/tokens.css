@@ -162,6 +162,12 @@
   --landing-header-button-fg: #4f5e75; /* Landing: label of the white Get started button in the header. 6.58:1 on white. */
   --success-text-strong: #0b7a62; /* Landing: green check marks and Ready labels on white. 5.28:1, passes at any size. */
   --on-dark-muted: #a3a3b5; /* Secondary text on checkout-footer. 7.36:1. */
+  --samples-chip-bg: #edf4ff; /* Resume samples hub: category chip fill (live resumedone.co/resume-samples). */
+  --samples-chip-fg: #000000; /* Resume samples hub: inactive category chip label. The active chip uses text-brand-primary with a border-brand outline. */
+  --samples-card-bg: #f6f6f6; /* Resume samples: thumbnail card fill behind the resume image (hub grid, related samples). */
+  --samples-card-label: #4c4c55; /* Resume samples: job title under a thumbnail card. 7.86:1 on samples-card-bg. */
+  --samples-step-bg: #5b9bf8; /* Resume sample page: numbered step tile in What to include, white bold number on it (2.8:1, below AA even for large text; kept as on the live page). */
+  --footer-divider: #3a3a43; /* Site footer: 1px line between the footer blocks on checkout-footer. */
   --tint-coral-fg: #c8412c; /* Text and icons on tint-coral. 4.33:1. */
   --linkedin: #0a66c2; /* LinkedIn logo in its official blue, on white or light fills only. On a coloured fill use the white logo. */
   --shadow-xs: 0 1px 2px #0000000d; /* Library inputs and web buttons. The live builder draws inputs and buttons flat, without it. */
