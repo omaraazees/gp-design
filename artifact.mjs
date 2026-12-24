@@ -18,7 +18,7 @@ page = swap(page, "</title>", `</title>\n<meta name="claude:search" content="Rev
 page = swap(page, "`/${slug}/${brand}/${route}`", "`${slug}/${brand}/${route}.html`");
 page = swap(page, "`/${slug}/assets/og/", "`${slug}/assets/og/");
 page = swap(page, '/*VIEW*/"all"', '"full"');
-page = swap(page, '  <a id="open" target="_blank" rel="noopener">Open page</a>\n', "");
+page = swap(page, page.match(/ *<a id="open".*\n/)[0], "");
 page = swap(page, '  $("open").href = url;\n', "");
 fs.writeFileSync(path.join(OUT, "index.html"), page);
 fs.rmSync(path.join(OUT, "preview.html"));
