@@ -1,0 +1,408 @@
+/* Great Ponton — generated from tokens.json */
+:root, [data-theme="light"] {
+  --text-primary: #33334f; /* Headings and titles (section titles, modal heading, field labels). 12:1 on bg-primary. */
+  --text-primary_alt: #282b32; /* Strong UI text: secondary button labels, section header titles. */
+  --text-secondary: #7171a6; /* Supporting text, helper text, modal supporting line. 4.6:1 on white: the lightest grey allowed for body-size text. Below AA on bg-secondary (4.26:1) and dashboard-bg (4.27:1); kept to match the live product. */
+  --text-tertiary: #7e8592; /* Meta and captions. 3.7:1 on white: use at 18px+ or for non-essential text only. */
+  --text-tertiary_alt: #7e8489; /* Alternate tertiary grey. Same contrast limits as text-tertiary. */
+  --text-placeholder: #bfc5d6; /* Input placeholders. 1.7:1 on white: fails WCAG, kept as in the source. */
+  --text-disabled: #9c9cb5; /* Disabled labels and close-button icons. */
+  --text-brand-primary: #1688fe; /* Links, dropdown hover/selected text, banner info title. 3.5:1 on white: passes only at 18px+ or 14px bold. */
+  --text-error-primary: #dc2626; /* Error messages and error badge text. */
+  --text-success-primary: #14a483; /* Success badge and banner title. */
+  --text-warning-primary: #b45309; /* Warning badge and banner title. */
+  --text-white: #ffffff; /* Text on brand-solid fills and on dark tooltips. */
+  --bg-primary: #ffffff; /* Cards, modals, inputs. The main surface. */
+  --bg-secondary: #f7f7fc; /* Page background and hover background for options. */
+  --bg-tertiary: #f8f8f9; /* Disabled field background, close-button hover. */
+  --bg-quaternary: #f0f0f2; /* Quiet fills. */
+  --bg-brand-solid: #1688fe; /* Brand fill (primary button, progress fill, active step). */
+  --bg-brand-subtle: #edf8ff; /* Brand badge background, tags. */
+  --bg-success-subtle: #f1f8f7; /* Success badge and banner background. */
+  --bg-warning-subtle: #fffbeb; /* Warning badge and banner background. */
+  --bg-error-subtle: #fef2f2; /* Error badge and banner background. */
+  --bg-disabled: #f0f0f2; /* Disabled surfaces. */
+  --bg-overlay: #14141f; /* Modal backdrop base colour (apply with opacity). */
+  --border-primary: #e3e3e4; /* Default border for inputs, secondary buttons, cards. */
+  --border-secondary: #bfc5d6; /* Stronger border, secondary button hover, tertiary button. */
+  --border-tertiary: #e6e6ff; /* Menu borders and the Divider. */
+  --border-brand: #1688fe; /* Brand outline (outline buttons, nav step dot). */
+  --border-focus: #428eff; /* Focus/active state of inputs and textareas. */
+  --border-error: #fc4f52; /* Error border (live builder). */
+  --border-disabled: #e6e6ff; /* Disabled borders. */
+  --button-primary-bg: #1688fe; /* Component token: button primary bg. */
+  --button-primary-bg_hover: #0f73db; /* Primary button hover (live builder). */
+  --button-primary-bg_active: #1057bd; /* Component token: button primary bg active. */
+  --button-primary-fg: #ffffff; /* Component token: button primary fg. */
+  --button-primary-border: #429ff0; /* Not used in the live builder (primary buttons have no border there). */
+  --button-secondary-border: #1688fe; /* Component token: button secondary border. */
+  --button-secondary-border_hover: #016fe0; /* Component token: button secondary border hover. */
+  --button-secondary-fg: #1688fe; /* Component token: button secondary fg. */
+  --button-tertiary-border: #bfc5d6; /* Component token: button tertiary border. */
+  --button-ai-fg: #0072e8; /* Component token: button ai fg. */
+  --button-disabled-bg: #dddde4; /* Component token: button disabled bg. */
+  --button-disabled-fg: #9c9cb5; /* Component token: button disabled fg. */
+  --field-bg: #ffffff; /* Component token: field bg. */
+  --field-bg_disabled: #f8f8f9; /* Component token: field bg disabled. */
+  --field-border: #e3e3e4; /* Component token: field border. */
+  --field-border_hover: #e3e3e4; /* Component token: field border hover. */
+  --field-border_focus: #428eff; /* Component token: field border focus. */
+  --field-border_error: #fc4f52; /* Input/select border in the error state (live builder). */
+  --field-text: #484870; /* Component token: field text. */
+  --field-placeholder: #bfc5d6; /* Component token: field placeholder. */
+  --field-label: #46466b; /* Component token: field label. */
+  --field-label-bg: #f7f7fc; /* Component token: field label bg. */
+  --field-valid-bg: #19cca3; /* Component token: field valid bg. */
+  --textarea-border: #e3e9ee; /* Component token: textarea border. */
+  --textarea-text: #50575d; /* Component token: textarea text. */
+  --textarea-placeholder: #bfc5d6; /* Component token: textarea placeholder. */
+  --switch-bg: #bfc5d6; /* Component token: switch bg. */
+  --switch-bg_hover: #b8bfd1; /* Component token: switch bg hover. */
+  --switch-bg_checked: #1688fe; /* Component token: switch bg checked. */
+  --switch-knob: #ffffff; /* Component token: switch knob. */
+  --radio-checked: #0075ff; /* Component token: radio checked. */
+  --radio-border: #767676; /* Component token: radio border. */
+  --checkbox-border: var(--radio-border); /* Border of an unchecked checkbox. Same grey as the radio border: 4.5:1 on white, so the empty box meets the 3:1 control-border minimum (border-tertiary was 1.15:1). */
+  --menu-border: #e6e6ff; /* Component token: menu border. */
+  --banner-info-bg: #f4f9ff; /* Component token: banner info bg. */
+  --banner-info-border: #69aaff; /* Component token: banner info border. */
+  --banner-success-bg: #f1f8f7; /* Component token: banner success bg. */
+  --banner-warning-bg: #fffbeb; /* Component token: banner warning bg. */
+  --banner-error-bg: #fef2f2; /* Component token: banner error bg. */
+  --icon-muted: #bfc5e0; /* Component token: icon muted. */
+  --step-active: #1688fe; /* Component token: step active. */
+  --inline-cta-bg: #f4f9ff; /* Component token: inline cta bg. */
+  --inline-cta-border: #69aaff; /* Component token: inline cta border. */
+  --inline-cta-accent: #378eff; /* Component token: inline cta accent. */
+  --inline-cta-text: #343741; /* Component token: inline cta text. */
+  --inline-cta-close: #4d515d; /* Component token: inline cta close. */
+  --progress-track-bg: #e0e2e7; /* Component token: progress track bg. */
+  --overlay: #343c4980; /* Scrim behind modals (50% alpha). */
+  --tooltip-bg: #000000; /* Info tooltip background (live builder). */
+  --header-dark: #0e121d; /* Dark app header. */
+  --success-solid: #19cca3; /* Validation badge fill and success dot. */
+  --resume-accent-1: #282b32; /* Resume template accent swatch 1. */
+  --resume-accent-2: #2c3a4b; /* Resume template accent swatch 2. */
+  --resume-accent-3: #583193; /* Resume template accent swatch 3. */
+  --resume-accent-4: #2c2e81; /* Resume template accent swatch 4. */
+  --resume-accent-5: #63a143; /* Resume template accent swatch 5. */
+  --resume-accent-6: #c0202b; /* Resume template accent swatch 6. */
+  --link-ai: #0072e8; /* AI feature links and AI button text. */
+  --chip-active: #e8f2ff; /* Active chip background. */
+  --tooltip-hint-bg: #27273a; /* Hint tooltip (wide) background. */
+  --banner-success-border: #70e6cb; /* Success banner border. */
+  --banner-warning-border: #fcd34d; /* Warning banner border. */
+  --banner-error-border: #fca5a5; /* Error banner border. */
+  --link-hover: #0f73db; /* Text link and primary button hover. */
+  --auth-title: #1d2c43; /* Auth card title. */
+  --field-error-text: #ff2d2d; /* 11px error message under a field. 3.6:1 on bg-secondary: below AA, as in production. */
+  --text-heading: #262b33; /* Section titles (H3) and card titles in the builder. */
+  --skill-level-fill: #2ba763; /* Active segment and label of the skill level bar. */
+  --skill-level-track: rgba(43, 167, 99, 0.1); /* Track of the skill level bar. */
+  --ai-button-disabled-bg: #dbdee9; /* "Improve with AI" button while the editor is empty. */
+  --ai-button-disabled-fg: #8d93a5; /* Label of the disabled AI button. */
+  --card-border: #f0f1f6; /* Border of grouped cards (AI superpowers). */
+  --status-pill-border: #e4e5e9; /* Border of the Saving / Saved pill. */
+  --text-body-strong: #14141f; /* Feature card descriptions. */
+  --logo-coral: #ff6f5b; /* Resumedone and Dream Resume mark; the check-arrow in the CV-Lite mark. */
+  --logo-yellow: #ffc666; /* Resumedone mark. */
+  --logo-purple: #855aea; /* Resumedone and Dream Resume mark. */
+  --logo-pink: #ff9cae; /* Resumedone and Dream Resume mark. */
+  --wordmark: #1d2c43; /* Product name next to the mark (Resumedone, Dream Resume, CV Elevator). */
+  --dashboard-bg: #f5f8fc; /* Background of the My resumes dashboard. */
+  --dreamresume-accent: #ff9900; /* Dream Resume: headline highlight word and main CTA ("Create my CV"). */
+  --cvelevator-accent: #f17634; /* CV Elevator: headline highlight word and main CTA. */
+  --cvelevator-mark-orange: #ffa41c; /* CV Elevator mark. */
+  --cvelevator-cta: #ffa41c; /* CV Elevator onboarding: Smart Choice chip, Use this template / Add Photo buttons, Skip for now text, completed picker step. White text on it is 1.99:1, and as text on white it is 1.99:1 too: both fail AA. Kept as the CV Elevator brand colour (cvelevator.app). */
+  --cvelevator-cta-tint: rgba(255, 164, 28, 0.1); /* CV Elevator Smart Choice modal: left pane fill. */
+  --picker-step-idle: #c4c4c7; /* CV Elevator / Elegant CV picker stepper: upcoming step circle (32px, white number). */
+  --link-muted: #575e6f; /* Secondary text link under a primary CTA (Browse other templates). */
+  --empty-text: #7e8592; /* Dashboard footer links (Terms, Privacy, FAQ). */
+  --elegantcv-primary: #0099da; /* Elegant CV: headline colour and primary button. */
+  --elegantcv-accent: #f37112; /* Elegant CV: highlight word, subheading and AI CTA. */
+  --elegantcv-link: #2274b0; /* Elegant CV: header links. */
+  --elegantcv-mark: #438ec0; /* Elegant CV mark. */
+  --upgrade-from: #fec344; /* Upgrade to Pro gradient start. */
+  --upgrade-to: #fe9e44; /* Upgrade to Pro gradient end (at 50%). */
+  --upgrade-end: #ff5100; /* Upgrade to Pro gradient third stop (at 97%), as on the live dashboard since Dec 2026. Gradient: upgrade-from 1.29%, upgrade-to 50.75%, upgrade-end 97.43%. */
+  --card-title: #141f1f; /* Resume card title on the dashboard. */
+  --meta-text: #989caf; /* "Updated …" meta line on resume cards. */
+  --picker-title: #202023; /* Template picker page title. */
+  --badge-popular: #37b982; /* "Most Popular" ribbon and accent word in the recommendation modal. */
+  --badge-recommended: #ffab00; /* "Recommended" ribbon in the template picker (Vienna). */
+  --badge-new: #1688fe; /* "New" ribbon in the template picker (Riga). Same value as the brand blue. */
+  --checkout-banner: #0099da; /* Checkout: top guarantee banner, Continue button, selected plan border, links. */
+  --checkout-dark: #0d1240; /* Checkout: header strip of the locked-file card. */
+  --checkout-footer: #14141f; /* Checkout: payment methods footer. */
+  --checkout-plan-border: #c4c4c7; /* Checkout: unselected plan option border. */
+  --checkout-popular: #fc8302; /* Checkout: MOST POPULAR pill on a plan. */
+  --checkout-guarantee-bg: #f4f9ff; /* Checkout: satisfaction-guarantee box. */
+  --checkout-guarantee-chip: #c8e0ff; /* Checkout: title chip in the guarantee box; text #0050c7. */
+  --checkout-guarantee-text: #0050c7; /* Checkout: guarantee chip title. */
+  --checkout-muted: #a4a4a4; /* Checkout: money-back fine print under the offer. */
+  --format-tag-bg: #f6f6f6; /* WORD / PDF format tags. */
+  --format-tag-fg: #595964; /* Text on format tags. */
+  --picker-select: #4c7cf7; /* Select button over a template card. */
+  --modal-title: #4c4c55; /* Recommendation modal title. */
+  --modal-text: #3a3a43; /* Recommendation modal points. */
+  --hero-from: #337ef3; /* Dream Resume recommendation modal gradient start. */
+  --hero-to: #1427af; /* Dream Resume recommendation modal gradient end. */
+  --start-cta: #385ef2; /* Dream Resume "Start with this template" button. */
+  --focus-ring: #1d2c43; /* Keyboard focus outline, 2px with 2px offset. Neutral navy, never the brand blue. */
+  --cvlite-grid-line: rgba(51, 51, 79, 0.03); /* CV-Lite grid canvas: 1px lines every 40px on bg-secondary behind support, help and dashboard pages. Decoration only. */
+  --cvlite-pro-bg: #fff1ee; /* Pro pill fill on locked tools and menu items (CV-Lite dashboard). */
+  --cvlite-pro-fg: #b93a26; /* Pro pill text on cvlite-pro-bg, 11px bold. 5.6:1. */
+  --cvlite-crown: #e8553f; /* Crown icon in the upgrade card and Pro modal. Icon only, not text. */
+  --tint-blue: #e6f0ff; /* Landing: soft blue pill and badge fill behind text-brand-primary labels (format tags, step chips). text-brand-primary on it is 3.05:1, below 4.5: passes only as large text (24px, or 19px bold); small chip labels use text-primary (10.6:1). */
+  --tint-coral: #ffece8; /* Landing: soft coral pill fill, pairs with logo-coral accents. Text on it stays wordmark or text-primary. */
+  --surface-soft: #f3f4f7; /* Landing: neutral pill fill and inactive filter chip background. */
+  --surface-soft-2: #e9ebf0; /* Landing: hover fill of surface-soft chips (fine pointers only). */
+  --ink-muted: #5f6675; /* Landing: muted UI marks (dots, small icons, meta text). 5.8:1 on white, so it can carry 13px+ text. */
+  --landing-header-bg: #fbfbfd; /* Landing: header fill and the top of the hero background. */
+  --landing-header-button-fg: #4f5e75; /* Landing: label of the white Get started button in the header. 6.58:1 on white. */
+  --success-text-strong: #0b7a62; /* Landing: green check marks and Ready labels on white. 5.28:1, passes at any size. */
+  --on-dark-muted: #a3a3b5; /* Secondary text on checkout-footer. 7.36:1. */
+  --tint-coral-fg: #c8412c; /* Text and icons on tint-coral. 4.33:1. */
+  --linkedin: #0a66c2; /* LinkedIn logo in its official blue, on white or light fills only. On a coloured fill use the white logo. */
+  --shadow-xs: 0 1px 2px #0000000d; /* Library inputs and web buttons. The live builder draws inputs and buttons flat, without it. */
+  --shadow-sm: 0 1px 2px #00000026; /* Small raised controls. */
+  --shadow-md: 0 0 0 1px rgb(29 44 67 / .06), 0 1px 2px rgb(29 44 67 / .06), 0 4px 12px -4px rgb(29 44 67 / .08); /* Raised: small icon buttons, floating controls, start cards. Three layers, one navy tint. */
+  --shadow-lg: 0 0 0 1px rgb(29 44 67 / .06), 0 4px 8px rgb(29 44 67 / .06), 0 16px 32px -8px rgb(29 44 67 / .16); /* Overlay: auth card, popovers. */
+  --shadow-xl: 0 0 0 1px rgb(29 44 67 / .05), 0 8px 16px rgb(29 44 67 / .08), 0 24px 56px -12px rgb(29 44 67 / .28); /* Modals. */
+  --shadow-menu: 0 0 0 1px rgb(29 44 67 / .06), 0 4px 8px rgb(29 44 67 / .06), 0 16px 32px -8px rgb(29 44 67 / .16); /* Open select menu (same as overlay). */
+  --shadow-ai: 0 5px 21px 0 #14141f1f; /* Improve with AI button. */
+  --shadow-modal: 0 0 0 1px rgb(29 44 67 / .05), 0 8px 16px rgb(29 44 67 / .08), 0 24px 56px -12px rgb(29 44 67 / .28); /* Template recommendation modal (same as xl). */
+  --shadow-raised-hover: 0 0 0 1px rgb(29 44 67 / .08), 0 2px 4px rgb(29 44 67 / .08), 0 8px 20px -6px rgb(29 44 67 / .12); /* Hover on feature, start and template cards (fine pointers only). */
+  --shadow-cvlite-card: 0 5px 15px rgba(0, 0, 0, 0.07), 0 15px 35px rgba(50, 50, 93, 0.1); /* CV-Lite contact card, empty-state card and Workspace hero, on the grid canvas. */
+}
+:root {
+  --spacing-none: 0px; /* Reset. */
+  --spacing-xxs: 2px; /* Hairline gaps. */
+  --spacing-xs: 4px; /* Icon-to-text in links. */
+  --spacing-sm: 6px; /* Label to field, button inner gap. */
+  --spacing-md: 8px; /* Small stacks, chip rows. */
+  --spacing-lg: 11px; /* Spacing step. */
+  --spacing-xl: 13px; /* Spacing step. */
+  --spacing-2xl: 16px; /* Input side padding, banner side padding. */
+  --spacing-3xl: 18px; /* Spacing step. */
+  --spacing-4xl: 20px; /* Spacing step. */
+  --spacing-5xl: 24px; /* Modal padding, card gaps. */
+  --spacing-6xl: 28px; /* Spacing step. */
+  --spacing-7xl: 32px; /* Section gaps. */
+  --spacing-8xl: 40px; /* Spacing step. */
+  --spacing-9xl: 48px; /* Auth card padding. */
+  --spacing-section-sm: 64px; /* Landing: top padding of the footer, CTA band inner padding. */
+  --spacing-section-md: 80px; /* Landing: vertical padding of sections on dashboard-bg (alternating bands). */
+  --spacing-section-lg: 96px; /* Landing: vertical padding of sections on white. */
+  --radius-none: 0px; /* Square. */
+  --radius-xs: 3px; /* Web buttons (3px). */
+  --radius-sm: 4px; /* Badges, small action buttons. */
+  --radius-md: 8px; /* Inputs, textareas, banners, close button. */
+  --radius-lg: 12px; /* Cards. */
+  --radius-full: 9999px; /* Pills, dots, swatches. */
+  --field-height: 48px; /* Inputs, selects, xl buttons. */
+  --button-height-lg: 44px; /* lg web button. */
+  --landing-container: 1200px; /* Landing: max content width for header, sections and CTA band. Side padding is max(16px, (100% - 1200px) / 2), so header and sections share one edge. */
+  --landing-container-narrow: 880px; /* Landing: max width of FAQ and other reading columns. */
+  --landing-cta-height: 52px; /* Landing CTA buttons (CtaButtons). */
+  --hairline: 1px; /* Entry dividers. Drops to 0.5px on 2x screens in bundle.css. */
+  --ease-out: cubic-bezier(.23,1,.32,1); /* Enters, hovers, presses. Fast start reads as an instant response. */
+  --ease-in-out: cubic-bezier(.77,0,.175,1); /* Something already on screen that moves or resizes. */
+  --ease-drawer: cubic-bezier(.32,.72,0,1); /* Modals, sheets, drawers. */
+  --ease-exit: cubic-bezier(.4,0,1,1); /* Exits of 150ms or less only. Never on an enter, hover or press. */
+  --duration-press: 150ms; /* Press scale, hover, colour and border changes. */
+  --duration-tooltip: 125ms; /* Tooltip enter. */
+  --duration-menu: 180ms; /* Select menu, dropdown, popover enter. */
+  --duration-modal: 220ms; /* Modal enter, banner enter. */
+  --duration-exit: 150ms; /* Every exit, about 30% faster than its enter. */
+  --duration-expand: 250ms; /* Accordion and entry open and close. */
+  --font-sans: Gilroy, "Plus Jakarta Sans", system-ui, sans-serif;
+  --text-page-title: 700 34px/44px var(--font-sans); /* Step title. Highlight the first words in text-brand-primary. */
+  --text-section-title: 600 18px/25px var(--font-sans); /* H3 section titles with an icon, card titles. Colour text-heading. */
+  --text-entry-title: 500 16px/20px var(--font-sans); /* Collapsible entry header, brand colour. */
+  --text-card-title: 600 15px/23px var(--font-sans); /* Feature card title, brand colour. */
+  --text-lead: 500 15px/22px var(--font-sans); /* Subheader under the page title. Colour text-secondary. */
+  --text-input: 600 15px/24px var(--font-sans); /* Input and select values and placeholders. */
+  --text-option: 500 15px/18px var(--font-sans); /* Dropdown options. */
+  --text-checkbox-label: 500 14px/17px var(--font-sans); /* Checkbox labels, colour text-secondary. */
+  --text-tooltip: 400 14px/19px var(--font-sans); /* Tooltip text. */
+  --text-small: 500 13px/20px var(--font-sans); /* Toggle labels, feature card descriptions, section notes. */
+  --text-error: 400 13px/18px var(--font-sans); /* Field error message, colour field-error-text, with a 14px warning icon before it (colour alone is not enough). Production draws 11px; 13px is the audited size. */
+  --text-button: 600 16px/18px var(--font-sans); /* Buttons. */
+  --text-step-label: 500 12px/16px var(--font-sans); /* Stepper labels, uppercase. Below 560px only the current step shows its label. */
+  --text-field-label: 600 11px/20px var(--font-sans); /* Floating label chip on the field border, uppercase, colour field-label. */
+  --text-landing-display: 700 52px/57px var(--font-sans); /* Hero H1 of a landing page, one per page. Highlight the first words in text-brand-primary. Colour wordmark (#1D2C43). Drop to 36px under 640px wide. */
+  --text-landing-title: 700 40px/46px var(--font-sans); /* H2 section title on landing pages. Colour wordmark. Drop to 30px under 640px wide. */
+  --text-landing-subtitle: 700 22px/28px var(--font-sans); /* H3 in landing cards and feature blocks; same size as the TemplateCard name. */
+  --text-landing-lead: 500 18px/28px var(--font-sans); /* Lead under a hero or section title. Colour text-secondary; on dashboard-bg it drops below 4.5:1, so keep it on white or at 18px+. */
+  --text-landing-body: 500 16px/25px var(--font-sans); /* Body text in landing cards, steps and FAQ answers. Colour text-secondary, on white. */
+  --text-landing-eyebrow: 700 14px/20px var(--font-sans); /* Small label above a landing title (step number, badge). Uppercase for step numbers; colour text-brand-primary, bold only. */
+}
+.page-title {
+  font-family: var(--font-sans);
+  font-size: 34px;
+  line-height: 44px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.section-title {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 25px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.entry-title {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.card-title {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 23px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.lead {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.input {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+.option {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.checkbox-label {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}
+.tooltip {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 19px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.small {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.error {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.button {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.step-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+.field-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.landing-display {
+  font-family: var(--font-sans);
+  font-size: 52px;
+  line-height: 57px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.landing-title {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 46px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.landing-subtitle {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.landing-lead {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.landing-body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 25px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.landing-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("fonts/Gilroy-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("fonts/Gilroy-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("fonts/Gilroy-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Gilroy";
+  src: url("fonts/Gilroy-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

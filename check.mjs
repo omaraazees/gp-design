@@ -1,18 +1,13 @@
-// Keeps projects on the design system. Runs in every build: stops on raw colors and unknown tokens, warns when the copied files are out of date.
+// Keeps projects on the design system. Runs in every build: stops on raw colors and unknown tokens.
 import fs from "node:fs";
 import path from "node:path";
-import { outdated } from "./sync.mjs";
 
 const HERE = import.meta.dirname;
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
 const defined = (css) => [...css.matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]);
 
 export function check() {
-  const stale = outdated();
-  const count = stale.write.length + stale.remove.length;
-  if (count) console.warn(`WARNING: ${count} files differ from the design system. Run: node sync.mjs`);
-
-  const shared = ["tokens.css", "brands.css"].flatMap((f) => defined(fs.readFileSync(path.join(HERE, "shared", f), "utf8")));
+  const shared = ["tokens.css", "brands.css"].flatMap((f) => defined(fs.readFileSync(path.join(HERE, "design-system", f), "utf8")));
   const problems = [];
   for (const project of fs.readdirSync(path.join(HERE, "projects"), { withFileTypes: true }).filter((e) => e.isDirectory())) {
     const sources = walk(path.join(HERE, "projects", project.name)).filter((f) => /\.(css|mjs|js|html)$/.test(f)).map((f) => [f, fs.readFileSync(f, "utf8")]);

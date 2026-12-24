@@ -1,0 +1,38 @@
+<!-- @dsCard group="Cover letter builder" height=110 subtitle="Letter, Details, Design" -->
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>BuilderTabs</title></head>
+<body style="margin:0;background:var(--bg-secondary)">
+<div class="fef fef-clb fef-clb--card" style="padding:24px"><div class="fef-tabs" role="tablist" aria-label="Cover letter builder"><button type="button" role="tab" class="fef-tabs__tab" id="tab-letter" aria-controls="panel-letter" aria-selected="true" data-tab="letter">Letter</button><button type="button" role="tab" class="fef-tabs__tab" id="tab-details" aria-controls="panel-details" aria-selected="false" data-tab="details">Details</button><button type="button" role="tab" class="fef-tabs__tab" id="tab-design" aria-controls="panel-design" aria-selected="false" data-tab="design">Design</button></div></div>
+<script>
+(function(){
+  const root=document.querySelector('.fef-clb');
+  root.addEventListener('click',e=>{
+    const t=e.target.closest('[data-tab]');
+    if(t){root.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b===t)));
+      root.querySelectorAll('[role=tabpanel]').forEach(p=>p.hidden=p.id!=='panel-'+t.dataset.tab);
+      const sc=root.querySelector('.fef-clform');if(sc)sc.scrollTop=0;return}
+    const c=e.target.closest('.fef-chip[data-phrase]');
+    if(c){const g=c.parentElement;g.querySelectorAll('.fef-chip').forEach(x=>x.setAttribute('aria-pressed',String(x===c)));
+      const f=g.closest('.fef-clsec').querySelector('.fef-input');if(f)f.value=c.dataset.phrase?c.dataset.phrase+',':'';return}
+    const s=e.target.closest('.fef-seg__opt');
+    if(s){const w=s.closest('.fef-sig');w.querySelectorAll('.fef-seg__opt').forEach(x=>x.setAttribute('aria-checked',String(x===s)));
+      w.querySelector('.fef-sig__type').hidden=s.dataset.mode!=='type';w.querySelector('.fef-sig__draw').hidden=s.dataset.mode!=='draw';return}
+    const a=e.target.closest('.fef-aibar__act');
+    if(a){const i=a.closest('.fef-aibar').querySelector('.fef-aibar__input');i.value=a.dataset.prompt;i.dispatchEvent(new Event('input',{bubbles:true}));i.focus();return}
+    if(e.target.closest('.fef-clmbar__pv')){root.classList.add('is-pv');fit&&setTimeout(fit);return}
+    if(e.target.closest('.fef-clpv__back')){root.classList.remove('is-pv');return}
+    if(e.target.closest('.fef-clpv__close')&&window.CLB_CLOSE){location.href=window.CLB_CLOSE;return}
+    const th=e.target.closest('.fef-tthumb');
+    if(th){root.querySelectorAll('.fef-tthumb').forEach(x=>x.setAttribute('aria-pressed',String(x===th)));
+      const f=root.querySelector('.fef-clpv__frame');if(f)f.src=th.dataset.src;return}
+  });
+  root.addEventListener('input',e=>{if(e.target.matches('.fef-aibar__input')){e.target.closest('form').querySelector('.fef-aibar__send').disabled=!e.target.value.trim()}});
+  root.addEventListener('change',e=>{if(e.target.matches('.fef-toggle input')){const w=e.target.closest('.fef-sig');w.classList.toggle('is-off',!e.target.checked)}});
+  // the Tokyo sample says "professional" where a job title belongs; show the form's job title instead
+  var fit;const fr=root.querySelector('.fef-clpv__frame');
+  fit=()=>{const sh=fr.parentElement;fr.style.transform='scale('+(sh.clientWidth/794)+')';sh.style.height=(1123*sh.clientWidth/794)+'px'};
+  if(fr){fit();addEventListener('resize',fit);fr.addEventListener('load',()=>{try{if(fr.dataset.css){const st=fr.contentDocument.createElement('style');st.textContent=fr.dataset.css;fr.contentDocument.head.appendChild(st)}}catch(e){}if(!fr.hasAttribute('data-patch'))return;try{const d=fr.contentDocument,w=d.createTreeWalker(d.body,NodeFilter.SHOW_TEXT);let n;
+    while(n=w.nextNode()){if(n.nodeValue.trim()==='professional')n.nodeValue='Operations Manager';n.nodeValue=n.nodeValue.replace('the professional position','the Operations Manager position')}}catch(e){}})}
+})();
+</script>
+</body></html>

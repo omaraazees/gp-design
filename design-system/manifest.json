@@ -1,0 +1,2938 @@
+{
+  "manifestVersion": 3,
+  "name": "Great Ponton",
+  "namespace": "FEF",
+  "files": [
+    "assets/Account/README.md",
+    "assets/Checkout/README.md",
+    "assets/Illustrations/README.md",
+    "assets/Logos/README.md",
+    "assets/Payment methods/README.md",
+    "assets/Template colour variants/README.md",
+    "assets/Template previews ES/README.md",
+    "assets/Template previews/README.md",
+    "brands.md",
+    "components/AddItem/README.md",
+    "components/AtsIntro/README.md",
+    "components/AtsScoreHeader/README.md",
+    "components/AtsSectionChips/README.md",
+    "components/AuthCard/README.md",
+    "components/Badge/README.md",
+    "components/Banner/README.md",
+    "components/Breadcrumb/README.md",
+    "components/BuilderTabs/README.md",
+    "components/Button/README.md",
+    "components/CategoryChips/README.md",
+    "components/Checkbox/README.md",
+    "components/Checkout/README.md",
+    "components/ColorSwatches/README.md",
+    "components/CopyLinkField/README.md",
+    "components/CoverLetterAiBar/README.md",
+    "components/CtaButtons/README.md",
+    "components/CveHeader/README.md",
+    "components/CvlActionMenu/README.md",
+    "components/CvlArticleList/README.md",
+    "components/CvlContactCard/README.md",
+    "components/CvlDeleteConfirm/README.md",
+    "components/CvlHelpHero/README.md",
+    "components/CvlResumeCard/README.md",
+    "components/CvlSideNav/README.md",
+    "components/CvlStillNeedHelp/README.md",
+    "components/CvlTopicAccordion/README.md",
+    "components/Dashboard/README.md",
+    "components/DetailChips/README.md",
+    "components/EmptyDashboard/README.md",
+    "components/Entry/README.md",
+    "components/Faq/README.md",
+    "components/FeatureCard/README.md",
+    "components/FilterChips/README.md",
+    "components/HelperText/README.md",
+    "components/HeroUpload/README.md",
+    "components/IconPack/README.md",
+    "components/Icons/README.md",
+    "components/IconsCoverLetterBuilder/README.md",
+    "components/InputField/README.md",
+    "components/LanguagePicker/README.md",
+    "components/LinkPreviewImage/README.md",
+    "components/LiveAddDetailsChips/README.md",
+    "components/LiveAiSuperpowers/README.md",
+    "components/LiveAppFooter/README.md",
+    "components/LiveBuilderStepper/README.md",
+    "components/LiveEmptyStateCta/README.md",
+    "components/LiveEntryList/README.md",
+    "components/LiveFieldValid/README.md",
+    "components/LiveMobileBottomBar/README.md",
+    "components/LiveMobileBuilderHeader/README.md",
+    "components/LiveMobileHeader/README.md",
+    "components/LiveMobileResumeCard/README.md",
+    "components/LiveMobileTabs/README.md",
+    "components/LivePreviewPane/README.md",
+    "components/LivePreviewTopBar/README.md",
+    "components/LiveResumeCard/README.md",
+    "components/LiveSideNav/README.md",
+    "components/LiveSkillList/README.md",
+    "components/LiveSkillSuggestions/README.md",
+    "components/LiveSkillToggles/README.md",
+    "components/LiveStepNav/README.md",
+    "components/LiveSummaryEditor/README.md",
+    "components/LiveTemplateSidebar/README.md",
+    "components/LiveTopBar/README.md",
+    "components/Modal/README.md",
+    "components/Motion/README.md",
+    "components/NumberedSteps/README.md",
+    "components/PageTitle/README.md",
+    "components/PhotoPrompt/README.md",
+    "components/PhrasePicker/README.md",
+    "components/PreviewPane/README.md",
+    "components/ProgressBar/README.md",
+    "components/PublicPageChrome/README.md",
+    "components/PublishSwitch/README.md",
+    "components/RecommendModal/README.md",
+    "components/RichTextEditor/README.md",
+    "components/SampleCard/README.md",
+    "components/SampleContent/README.md",
+    "components/SaveStatus/README.md",
+    "components/ScreenContact/README.md",
+    "components/ScreenContactMobile/README.md",
+    "components/ScreenCoverLetter/README.md",
+    "components/ScreenCoverLetterDesign/README.md",
+    "components/ScreenCoverLetterDetails/README.md",
+    "components/ScreenCoverLetterMobile/README.md",
+    "components/ScreenDashboard/README.md",
+    "components/ScreenDashboardMobile/README.md",
+    "components/ScreenEducation/README.md",
+    "components/ScreenEducationMobile/README.md",
+    "components/ScreenExperience/README.md",
+    "components/ScreenExperienceMobile/README.md",
+    "components/ScreenFinish/README.md",
+    "components/ScreenFinishMobile/README.md",
+    "components/ScreenPreview/README.md",
+    "components/ScreenPreviewMobile/README.md",
+    "components/ScreenSkills/README.md",
+    "components/ScreenSkillsMobile/README.md",
+    "components/ScreenSummary/README.md",
+    "components/ScreenSummaryMobile/README.md",
+    "components/SectionHeader/README.md",
+    "components/SectionResult/README.md",
+    "components/Select/README.md",
+    "components/ShareButton/README.md",
+    "components/ShareModal/README.md",
+    "components/SideCta/README.md",
+    "components/SignatureField/README.md",
+    "components/SiteFooter/README.md",
+    "components/SiteHeader/README.md",
+    "components/SkillLevel/README.md",
+    "components/SkillReview/README.md",
+    "components/Slider/README.md",
+    "components/SmallIconButton/README.md",
+    "components/SmartChoiceModal/README.md",
+    "components/StartOptions/README.md",
+    "components/StatusCard/README.md",
+    "components/Stepper/README.md",
+    "components/SuggestionCard/README.md",
+    "components/TemplateBrunei/README.md",
+    "components/TemplateBudapest/README.md",
+    "components/TemplateCali/README.md",
+    "components/TemplateCannes/README.md",
+    "components/TemplateCard/README.md",
+    "components/TemplateChicago/README.md",
+    "components/TemplateColours/README.md",
+    "components/TemplateGibraltar/README.md",
+    "components/TemplateKiev/README.md",
+    "components/TemplateLima/README.md",
+    "components/TemplateMadrid/README.md",
+    "components/TemplateMonteCarlo/README.md",
+    "components/TemplateNapoli/README.md",
+    "components/TemplateOslo/README.md",
+    "components/TemplatePerth/README.md",
+    "components/TemplatePicker/README.md",
+    "components/TemplatePrague/README.md",
+    "components/TemplateRiga/README.md",
+    "components/TemplateRotterdam/README.md",
+    "components/TemplateSanFrancisco/README.md",
+    "components/TemplateShanghai/README.md",
+    "components/TemplateSydney/README.md",
+    "components/TemplateTokyo/README.md",
+    "components/TemplateVienna/README.md",
+    "components/TemplateVladivostok/README.md",
+    "components/TextLink/README.md",
+    "components/Toggle/README.md",
+    "components/Tooltip/README.md",
+    "components/UrlImportField/README.md",
+    "components/UseSampleCard/README.md",
+    "components/VisualPanel/README.md",
+    "components/bundle.css",
+    "fonts/Gilroy-Bold.otf",
+    "fonts/Gilroy-Medium.otf",
+    "fonts/Gilroy-Regular.otf",
+    "fonts/Gilroy-SemiBold.otf",
+    "icons/achievements.svg",
+    "icons/ai-improve.svg",
+    "icons/ai-sparkle.svg",
+    "icons/align.svg",
+    "icons/arrow-back.svg",
+    "icons/arrow-left.svg",
+    "icons/arrow-right.svg",
+    "icons/bold.svg",
+    "icons/bookmark.svg",
+    "icons/check-circle-outline.svg",
+    "icons/check-circle.svg",
+    "icons/check-small.svg",
+    "icons/check-thin.svg",
+    "icons/check-tiny.svg",
+    "icons/check.svg",
+    "icons/chevron-down.svg",
+    "icons/chevron-up.svg",
+    "icons/clipboard.svg",
+    "icons/close-large.svg",
+    "icons/close-modal.svg",
+    "icons/close-small.svg",
+    "icons/close-white.svg",
+    "icons/close.svg",
+    "icons/color-picker.svg",
+    "icons/contact.svg",
+    "icons/courses.svg",
+    "icons/custom-section.svg",
+    "icons/custom-skills.svg",
+    "icons/declaration.svg",
+    "icons/delete.svg",
+    "icons/drag-handle.svg",
+    "icons/edit.svg",
+    "icons/education.svg",
+    "icons/employment.svg",
+    "icons/extracurricular.svg",
+    "icons/formatting.svg",
+    "icons/highlight.svg",
+    "icons/hobbies.svg",
+    "icons/image-large.svg",
+    "icons/image-small.svg",
+    "icons/info-circle.svg",
+    "icons/info-dot.svg",
+    "icons/internships.svg",
+    "icons/italic.svg",
+    "icons/languages.svg",
+    "icons/license.svg",
+    "icons/link.svg",
+    "icons/links.svg",
+    "icons/list-bulleted.svg",
+    "icons/list-numbered.svg",
+    "icons/logo.svg",
+    "icons/lucide/LICENSE.txt",
+    "icons/lucide/lucide.svg",
+    "icons/minus.svg",
+    "icons/move.svg",
+    "icons/personal.svg",
+    "icons/phosphor/LICENSE.txt",
+    "icons/phosphor/phosphor-bold.svg",
+    "icons/phosphor/phosphor-duotone.svg",
+    "icons/phosphor/phosphor-fill.svg",
+    "icons/phosphor/phosphor-light.svg",
+    "icons/phosphor/phosphor-regular.svg",
+    "icons/phosphor/phosphor-thin.svg",
+    "icons/phosphor/regular/address-book.svg",
+    "icons/phosphor/regular/airplane.svg",
+    "icons/phosphor/regular/arrow-counter-clockwise.svg",
+    "icons/phosphor/regular/arrow-down.svg",
+    "icons/phosphor/regular/arrow-left.svg",
+    "icons/phosphor/regular/arrow-right.svg",
+    "icons/phosphor/regular/arrow-up.svg",
+    "icons/phosphor/regular/arrows-clockwise.svg",
+    "icons/phosphor/regular/bell.svg",
+    "icons/phosphor/regular/book-open.svg",
+    "icons/phosphor/regular/briefcase.svg",
+    "icons/phosphor/regular/buildings.svg",
+    "icons/phosphor/regular/calendar-blank.svg",
+    "icons/phosphor/regular/camera.svg",
+    "icons/phosphor/regular/car.svg",
+    "icons/phosphor/regular/caret-down.svg",
+    "icons/phosphor/regular/caret-left.svg",
+    "icons/phosphor/regular/caret-right.svg",
+    "icons/phosphor/regular/caret-up.svg",
+    "icons/phosphor/regular/certificate.svg",
+    "icons/phosphor/regular/chart-line-up.svg",
+    "icons/phosphor/regular/chat-circle.svg",
+    "icons/phosphor/regular/chats-circle.svg",
+    "icons/phosphor/regular/check-circle.svg",
+    "icons/phosphor/regular/check.svg",
+    "icons/phosphor/regular/clock.svg",
+    "icons/phosphor/regular/code.svg",
+    "icons/phosphor/regular/copy.svg",
+    "icons/phosphor/regular/credit-card.svg",
+    "icons/phosphor/regular/crown-simple.svg",
+    "icons/phosphor/regular/crown.svg",
+    "icons/phosphor/regular/currency-dollar.svg",
+    "icons/phosphor/regular/door-open.svg",
+    "icons/phosphor/regular/dots-six-vertical.svg",
+    "icons/phosphor/regular/dots-three-vertical.svg",
+    "icons/phosphor/regular/dots-three.svg",
+    "icons/phosphor/regular/download-simple.svg",
+    "icons/phosphor/regular/envelope-simple-open.svg",
+    "icons/phosphor/regular/envelope-simple.svg",
+    "icons/phosphor/regular/eye-slash.svg",
+    "icons/phosphor/regular/eye.svg",
+    "icons/phosphor/regular/file-doc.svg",
+    "icons/phosphor/regular/file-pdf.svg",
+    "icons/phosphor/regular/file-text.svg",
+    "icons/phosphor/regular/files.svg",
+    "icons/phosphor/regular/flag.svg",
+    "icons/phosphor/regular/folder.svg",
+    "icons/phosphor/regular/funnel.svg",
+    "icons/phosphor/regular/game-controller.svg",
+    "icons/phosphor/regular/gear.svg",
+    "icons/phosphor/regular/globe.svg",
+    "icons/phosphor/regular/graduation-cap.svg",
+    "icons/phosphor/regular/hand-heart.svg",
+    "icons/phosphor/regular/handshake.svg",
+    "icons/phosphor/regular/heart.svg",
+    "icons/phosphor/regular/house.svg",
+    "icons/phosphor/regular/identification-card.svg",
+    "icons/phosphor/regular/image.svg",
+    "icons/phosphor/regular/info.svg",
+    "icons/phosphor/regular/layout.svg",
+    "icons/phosphor/regular/lightbulb.svg",
+    "icons/phosphor/regular/link-simple.svg",
+    "icons/phosphor/regular/link.svg",
+    "icons/phosphor/regular/list-bullets.svg",
+    "icons/phosphor/regular/list-numbers.svg",
+    "icons/phosphor/regular/list.svg",
+    "icons/phosphor/regular/lock-open.svg",
+    "icons/phosphor/regular/lock.svg",
+    "icons/phosphor/regular/magic-wand.svg",
+    "icons/phosphor/regular/magnifying-glass.svg",
+    "icons/phosphor/regular/map-pin.svg",
+    "icons/phosphor/regular/medal.svg",
+    "icons/phosphor/regular/minus.svg",
+    "icons/phosphor/regular/music-notes.svg",
+    "icons/phosphor/regular/newspaper.svg",
+    "icons/phosphor/regular/paint-brush.svg",
+    "icons/phosphor/regular/palette.svg",
+    "icons/phosphor/regular/paper-plane-tilt.svg",
+    "icons/phosphor/regular/pencil-simple.svg",
+    "icons/phosphor/regular/phone.svg",
+    "icons/phosphor/regular/plus.svg",
+    "icons/phosphor/regular/printer.svg",
+    "icons/phosphor/regular/puzzle-piece.svg",
+    "icons/phosphor/regular/question.svg",
+    "icons/phosphor/regular/quotes.svg",
+    "icons/phosphor/regular/receipt.svg",
+    "icons/phosphor/regular/robot.svg",
+    "icons/phosphor/regular/rocket.svg",
+    "icons/phosphor/regular/seal-check.svg",
+    "icons/phosphor/regular/share-network.svg",
+    "icons/phosphor/regular/shield-check.svg",
+    "icons/phosphor/regular/sign-in.svg",
+    "icons/phosphor/regular/sign-out.svg",
+    "icons/phosphor/regular/sliders.svg",
+    "icons/phosphor/regular/sparkle.svg",
+    "icons/phosphor/regular/squares-four.svg",
+    "icons/phosphor/regular/star.svg",
+    "icons/phosphor/regular/target.svg",
+    "icons/phosphor/regular/text-align-left.svg",
+    "icons/phosphor/regular/text-b.svg",
+    "icons/phosphor/regular/text-italic.svg",
+    "icons/phosphor/regular/text-strikethrough.svg",
+    "icons/phosphor/regular/text-underline.svg",
+    "icons/phosphor/regular/thumbs-up.svg",
+    "icons/phosphor/regular/translate.svg",
+    "icons/phosphor/regular/trash.svg",
+    "icons/phosphor/regular/trophy.svg",
+    "icons/phosphor/regular/upload-simple.svg",
+    "icons/phosphor/regular/user-circle.svg",
+    "icons/phosphor/regular/user-focus.svg",
+    "icons/phosphor/regular/user.svg",
+    "icons/phosphor/regular/users.svg",
+    "icons/phosphor/regular/warning-circle.svg",
+    "icons/phosphor/regular/warning.svg",
+    "icons/phosphor/regular/wrench.svg",
+    "icons/phosphor/regular/x.svg",
+    "icons/photo-delete.svg",
+    "icons/plus-circle-alt.svg",
+    "icons/plus-circle.svg",
+    "icons/plus-soft.svg",
+    "icons/plus.svg",
+    "icons/preview-close.svg",
+    "icons/preview-expand.svg",
+    "icons/proofread-outline.svg",
+    "icons/proofread.svg",
+    "icons/publications.svg",
+    "icons/references.svg",
+    "icons/reset.svg",
+    "icons/resumedone-builder/README.md",
+    "icons/resumedone-builder/ai-grammar.svg",
+    "icons/resumedone-builder/ai-improve.svg",
+    "icons/resumedone-builder/ai-keywords.svg",
+    "icons/resumedone-builder/ai-professional.svg",
+    "icons/resumedone-builder/ai-sparkle-sm.svg",
+    "icons/resumedone-builder/ai-sparkle.svg",
+    "icons/resumedone-builder/align-left.svg",
+    "icons/resumedone-builder/arrow-right-sm.svg",
+    "icons/resumedone-builder/arrow-right.svg",
+    "icons/resumedone-builder/at.svg",
+    "icons/resumedone-builder/bold.svg",
+    "icons/resumedone-builder/briefcase.svg",
+    "icons/resumedone-builder/caret-down.svg",
+    "icons/resumedone-builder/check-circle.svg",
+    "icons/resumedone-builder/check.svg",
+    "icons/resumedone-builder/close.svg",
+    "icons/resumedone-builder/expand.svg",
+    "icons/resumedone-builder/globe.svg",
+    "icons/resumedone-builder/highlight.svg",
+    "icons/resumedone-builder/italic.svg",
+    "icons/resumedone-builder/keyboard.svg",
+    "icons/resumedone-builder/link.svg",
+    "icons/resumedone-builder/list-bulleted.svg",
+    "icons/resumedone-builder/list-numbered.svg",
+    "icons/resumedone-builder/magic-wand.svg",
+    "icons/resumedone-builder/minus.svg",
+    "icons/resumedone-builder/no-greeting.svg",
+    "icons/resumedone-builder/pencil.svg",
+    "icons/resumedone-builder/photo-add.svg",
+    "icons/resumedone-builder/photo-placeholder.svg",
+    "icons/resumedone-builder/plus-circle.svg",
+    "icons/resumedone-builder/plus.svg",
+    "icons/resumedone-builder/redo.svg",
+    "icons/resumedone-builder/send.svg",
+    "icons/resumedone-builder/signature.svg",
+    "icons/resumedone-builder/spell-check.svg",
+    "icons/resumedone-builder/strikethrough.svg",
+    "icons/resumedone-builder/text-color.svg",
+    "icons/resumedone-builder/underline.svg",
+    "icons/rotate.svg",
+    "icons/section-add.svg",
+    "icons/section-rename.svg",
+    "icons/skills.svg",
+    "icons/slider-minus.svg",
+    "icons/slider-plus.svg",
+    "icons/spellcheck.svg",
+    "icons/strikethrough.svg",
+    "icons/summary.svg",
+    "icons/template-selected.svg",
+    "icons/text-color.svg",
+    "icons/title-edit.svg",
+    "icons/translate.svg",
+    "icons/trash.svg",
+    "icons/underline.svg",
+    "icons/upload.svg",
+    "lucide.md",
+    "phosphor.md",
+    "templates.md",
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [
+    {
+      "name": "AddItem",
+      "group": "Lists",
+      "summary": "Dashed row that adds an entry to a list section (employment, education, skill, link)."
+    },
+    {
+      "name": "AtsIntro",
+      "group": "ATS Score",
+      "summary": "Start card of the ATS Score tab (\"Let's check your CV\")."
+    },
+    {
+      "name": "AtsScoreHeader",
+      "group": "ATS Score",
+      "summary": "Score block at the top of the ATS Score tab in the builder form column."
+    },
+    {
+      "name": "AtsSectionChips",
+      "group": "ATS Score",
+      "summary": "Compact version of the score block for the 600px report panel and the 390px phone report."
+    },
+    {
+      "name": "AuthCard",
+      "group": "Library only",
+      "summary": "Sign-in card with a magic-link email field."
+    },
+    {
+      "name": "Badge",
+      "group": "Library only",
+      "summary": "Small status label."
+    },
+    {
+      "name": "Banner",
+      "group": "Library only",
+      "summary": "Inline message box."
+    },
+    {
+      "name": "Breadcrumb",
+      "group": "Navigation",
+      "summary": "Path above the H1 on every SEO page (resume samples hub, category, per-job sample)."
+    },
+    {
+      "name": "BuilderTabs",
+      "group": "Cover letter builder",
+      "summary": "Tab bar of the cover letter builder: Letter, Details, Design."
+    },
+    {
+      "name": "Button",
+      "group": "Actions",
+      "summary": "Buttons of the builder: Primary (next step, with arrow), Back, Outline (secondary action) and AI."
+    },
+    {
+      "name": "CategoryChips",
+      "group": "Landing",
+      "summary": "Large pill links to the template category pages (With photo, Word, ATS), each with a 24px line icon."
+    },
+    {
+      "name": "Checkbox",
+      "group": "Forms",
+      "summary": "Small 16px checkbox with a lilac border and a secondary-grey label."
+    },
+    {
+      "name": "Checkout",
+      "group": "Pages",
+      "summary": "The Download step's paywall (/checkout), measured on resumedone.co and dreamresume.app and checked on elegantcv.app and cvelevator.app."
+    },
+    {
+      "name": "ColorSwatches",
+      "group": "Forms",
+      "summary": "Row of 32px colour discs to pick the resume accent; the chosen one shows a white tick."
+    },
+    {
+      "name": "CopyLinkField",
+      "group": "Share",
+      "summary": "Read-only link field with Open and Copy, used twice in ShareModal (CV link and .cv website)."
+    },
+    {
+      "name": "CoverLetterAiBar",
+      "group": "Cover letter builder",
+      "summary": "AI edit bar under the letter editor: labelled quick actions, prompt and Send, with idle, typing, working and done states."
+    },
+    {
+      "name": "CtaButtons",
+      "group": "Landing",
+      "summary": "The pair of landing-page calls to action: Create my resume (coral) and Upload my resume (blue)."
+    },
+    {
+      "name": "CveHeader",
+      "group": "Brand - CV Elevator",
+      "summary": "CV Elevator site header, matched to the live cvelevator.app header."
+    },
+    {
+      "name": "CvlActionMenu",
+      "group": "Brand - CV-Lite",
+      "summary": "Actions for one resume, opened from the card or row kebab."
+    },
+    {
+      "name": "CvlArticleList",
+      "group": "Brand - CV-Lite",
+      "summary": "The \"Most popular articles\" card of the CV-Lite help center: a title, rows of article links with a right caret, and a \"Show all\" toggle."
+    },
+    {
+      "name": "CvlContactCard",
+      "group": "Brand - CV-Lite",
+      "summary": "The CV-Lite contact page pattern, and the grid canvas behind every CV-Lite support and account page (contact, help center, dashboard redesign)."
+    },
+    {
+      "name": "CvlDeleteConfirm",
+      "group": "Brand - CV-Lite",
+      "summary": "Confirmation before deleting a resume (or any document) from the dashboard."
+    },
+    {
+      "name": "CvlHelpHero",
+      "group": "Brand - CV-Lite",
+      "summary": "Help center hero from help.cv-lite.com: centred title with the last words in brand blue, a lead, a search field with its button inside, and popular topic chips."
+    },
+    {
+      "name": "CvlResumeCard",
+      "group": "Brand - CV-Lite",
+      "summary": "Resume card for the redesigned CV-Lite dashboard (Gallery idea)."
+    },
+    {
+      "name": "CvlSideNav",
+      "group": "Brand - CV-Lite",
+      "summary": "Dashboard side navigation for CV-Lite and the FEF dashboard redesign: the 9 tools from the Figma sidebar (Resumedone A/B test file, node 38865:33383), Pro pill…"
+    },
+    {
+      "name": "CvlStillNeedHelp",
+      "group": "Brand - CV-Lite",
+      "summary": "Closing band of the CV-Lite help center that sends people to the contact form."
+    },
+    {
+      "name": "CvlTopicAccordion",
+      "group": "Brand - CV-Lite",
+      "summary": "\"Browse by topic\" groups on the CV-Lite help center: each topic is a white card that opens to its article list."
+    },
+    {
+      "name": "Dashboard",
+      "group": "Pages",
+      "summary": "The \"My resumes\" dashboard: sidebar with Upgrade to Pro, the Create New button and one card per resume."
+    },
+    {
+      "name": "DetailChips",
+      "group": "Forms",
+      "summary": "\"Add more details\" under the contact fields (step 1 of the builder)."
+    },
+    {
+      "name": "EmptyDashboard",
+      "group": "Pages",
+      "summary": "The My resumes page when the account has no resume yet (seen on Dream Resume; Resumedone shows the resume grid of the Dashboard card instead once a resume exis…"
+    },
+    {
+      "name": "Entry",
+      "group": "Lists",
+      "summary": "Header row of a list entry (job, school, skill) that expands to its form."
+    },
+    {
+      "name": "Faq",
+      "group": "Landing",
+      "summary": "Question list on landing and sample pages, built on native details / summary so it works without JS and the answers stay in the HTML for SEO."
+    },
+    {
+      "name": "FeatureCard",
+      "group": "Content",
+      "summary": "White card grouping feature tiles (AI superpowers on the Finish step)."
+    },
+    {
+      "name": "FilterChips",
+      "group": "Landing",
+      "summary": "Filter row above the template list: one chip per category with its template count."
+    },
+    {
+      "name": "HelperText",
+      "group": "Library only",
+      "summary": "Guidance under a section title. .fef-helper 15px semibold text-secondary; .fef-helper--sm 13px medium for two-line notes."
+    },
+    {
+      "name": "HeroUpload",
+      "group": "Brand - CV Elevator",
+      "summary": "Upload dropzone that starts the CV Elevator landing V2 (variant B of an A/B test against the live page)."
+    },
+    {
+      "name": "IconPack",
+      "group": "Foundations",
+      "summary": "Two general-purpose icon packs for anything the FEF set in Icons does not cover:"
+    },
+    {
+      "name": "Icons",
+      "group": "Foundations",
+      "summary": "The 82 builder icons from the FEF library, shown in their original colours, grouped by use."
+    },
+    {
+      "name": "IconsCoverLetterBuilder",
+      "group": "Cover letter builder",
+      "summary": "The 39 icons of the live cover letter builder, scraped from resumedone.co on 19 Dec 2026."
+    },
+    {
+      "name": "InputField",
+      "group": "Forms",
+      "summary": "Text input with the label as a small chip sitting on the top border."
+    },
+    {
+      "name": "LanguagePicker",
+      "group": "Landing",
+      "summary": "Language choice shown in the AI Resume Translator hero visual and in the \"50+ languages\" section."
+    },
+    {
+      "name": "LinkPreviewImage",
+      "group": "Share",
+      "summary": "Open Graph image for shared CV links and .cv websites, 1200 x 630."
+    },
+    {
+      "name": "LiveAddDetailsChips",
+      "group": "Live app - builder",
+      "summary": "Add more details chips, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveAiSuperpowers",
+      "group": "Live app - builder",
+      "summary": "AI superpowers card, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveAppFooter",
+      "group": "Live app - dashboard",
+      "summary": "App footer, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveBuilderStepper",
+      "group": "Live app - builder",
+      "summary": "Builder stepper, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveCoverLetterBuilder",
+      "group": "Live app - builder",
+      "summary": "Cover letter builder, copied 1:1 from the live app at desktop, tablet and mobile widths (resumedone.co, 19 Dec 2026)."
+    },
+    {
+      "name": "LiveEmptyStateCta",
+      "group": "Live app - dashboard",
+      "summary": "Create new resume CTA, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveEntryList",
+      "group": "Live app - builder",
+      "summary": "Entry list with Add, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveFieldValid",
+      "group": "Live app - builder",
+      "summary": "Form field, valid, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveMobileBottomBar",
+      "group": "Live app - mobile",
+      "summary": "Mobile bottom bar, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveMobileBuilderHeader",
+      "group": "Live app - mobile",
+      "summary": "Mobile builder header, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveMobileHeader",
+      "group": "Live app - mobile",
+      "summary": "Mobile header, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveMobileResumeCard",
+      "group": "Live app - mobile",
+      "summary": "Mobile resume card, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveMobileTabs",
+      "group": "Live app - mobile",
+      "summary": "Mobile dashboard tabs, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LivePreviewPane",
+      "group": "Live app - builder",
+      "summary": "Resume preview pane, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LivePreviewTopBar",
+      "group": "Live app - preview",
+      "summary": "Preview top bar, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveResumeCard",
+      "group": "Live app - dashboard",
+      "summary": "Dashboard resume card, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveSideNav",
+      "group": "Live app - dashboard",
+      "summary": "Dashboard side navigation, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveSkillList",
+      "group": "Live app - builder",
+      "summary": "Skill list, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveSkillSuggestions",
+      "group": "Live app - builder",
+      "summary": "Skill suggestions, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveSkillToggles",
+      "group": "Live app - builder",
+      "summary": "Skill toggles, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveStepNav",
+      "group": "Live app - builder",
+      "summary": "Back and Next buttons, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveSummaryEditor",
+      "group": "Live app - builder",
+      "summary": "Summary editor with AI, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveTemplateSidebar",
+      "group": "Live app - preview",
+      "summary": "Template and font sidebar, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "LiveTopBar",
+      "group": "Live app - dashboard",
+      "summary": "App top bar, copied 1:1 from the live app (resumedone.co, 9 Dec 2026)."
+    },
+    {
+      "name": "Modal",
+      "group": "Library only",
+      "summary": "Dialog."
+    },
+    {
+      "name": "Motion",
+      "group": "Foundations",
+      "summary": "How things move in the Resumedone UI."
+    },
+    {
+      "name": "NumberedSteps",
+      "group": "Landing",
+      "summary": "\"How it works\" section on tool landings: a centered heading and three numbered cards that wrap."
+    },
+    {
+      "name": "PageTitle",
+      "group": "Layout",
+      "summary": "Step heading: a 34px bold title whose first words are brand blue, followed by a one-line lead."
+    },
+    {
+      "name": "PhotoPrompt",
+      "group": "Overlays",
+      "summary": "\"Add a photo to your CV?\" modal, shown after a template is chosen on Elegant CV (left, brand blue) and CV Elevator (right, orange)."
+    },
+    {
+      "name": "PhrasePicker",
+      "group": "Cover letter builder",
+      "summary": "Salutation and closing field with suggestion chips."
+    },
+    {
+      "name": "PreviewPane",
+      "group": "Layout",
+      "summary": "Right half of the builder: the live A4 resume on a grey backdrop, with a close button and a thin scrollbar."
+    },
+    {
+      "name": "ProgressBar",
+      "group": "Library only",
+      "summary": "4px progress track (progress-track-bg) with a brand fill."
+    },
+    {
+      "name": "PublicPageChrome",
+      "group": "Share",
+      "summary": "Header and footer of the public shared CV page and of the \"no longer available\" page."
+    },
+    {
+      "name": "PublishSwitch",
+      "group": "Share",
+      "summary": "On/off switch for \"Publish as a .cv website\" in ShareModal."
+    },
+    {
+      "name": "RecommendModal",
+      "group": "Overlays",
+      "summary": "Modal that recommends one template before the full picker."
+    },
+    {
+      "name": "RichTextEditor",
+      "group": "Forms",
+      "summary": "Multi-line editor for descriptions and the summary: floating label, a formatting toolbar along the bottom, and \"Improve with AI\" bottom-right."
+    },
+    {
+      "name": "SampleCard",
+      "group": "Resume Samples",
+      "summary": "Resume sample tile: grey card, preview image, job name."
+    },
+    {
+      "name": "SampleContent",
+      "group": "Resume Samples",
+      "summary": "Reading blocks of a per-job sample page, between the sample preview and the FAQ."
+    },
+    {
+      "name": "SaveStatus",
+      "group": "Feedback",
+      "summary": "Floating pill that shows autosave state (\"Saving…\", \"Saved\") near the bottom of the form."
+    },
+    {
+      "name": "ScreenContact",
+      "group": "Live screens - desktop",
+      "summary": "Builder - Contact details at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenContactMobile",
+      "group": "Live screens - mobile",
+      "summary": "Builder - Contact details at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenCoverLetter",
+      "group": "Cover letter builder",
+      "summary": "Cover letter builder redesign, Letter tab at 1440px (19 Dec 2026). Not used by the landing: it opens LiveCoverLetterBuilder."
+    },
+    {
+      "name": "ScreenCoverLetterDesign",
+      "group": "Cover letter builder",
+      "summary": "Cover letter builder redesign, Design tab at 1440px. Not used by the landing: it opens LiveCoverLetterBuilder."
+    },
+    {
+      "name": "ScreenCoverLetterDetails",
+      "group": "Cover letter builder",
+      "summary": "Cover letter builder redesign, Details tab at 1440px. Not used by the landing: it opens LiveCoverLetterBuilder."
+    },
+    {
+      "name": "ScreenCoverLetterMobile",
+      "group": "Cover letter builder",
+      "summary": "Cover letter builder redesign, Letter tab at 390px. Not used by the landing: it opens LiveCoverLetterBuilder."
+    },
+    {
+      "name": "ScreenDashboard",
+      "group": "Live screens - desktop",
+      "summary": "Dashboard - My resumes at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenDashboardMobile",
+      "group": "Live screens - mobile",
+      "summary": "Dashboard - My resumes at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenEducation",
+      "group": "Live screens - desktop",
+      "summary": "Builder - Education at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenEducationMobile",
+      "group": "Live screens - mobile",
+      "summary": "Builder - Education at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenExperience",
+      "group": "Live screens - desktop",
+      "summary": "Builder - Experience at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenExperienceMobile",
+      "group": "Live screens - mobile",
+      "summary": "Builder - Experience at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenFinish",
+      "group": "Live screens - desktop",
+      "summary": "Builder - Finish at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenFinishMobile",
+      "group": "Live screens - mobile",
+      "summary": "Builder - Finish at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenPreview",
+      "group": "Live screens - desktop",
+      "summary": "Preview - Template and download at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenPreviewMobile",
+      "group": "Live screens - mobile",
+      "summary": "Preview - Template and download at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenSkills",
+      "group": "Live screens - desktop",
+      "summary": "Builder - Skills at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenSkillsMobile",
+      "group": "Live screens - mobile",
+      "summary": "Builder - Skills at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenSummary",
+      "group": "Live screens - desktop",
+      "summary": "Builder - Summary at 1440px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "ScreenSummaryMobile",
+      "group": "Live screens - mobile",
+      "summary": "Builder - Summary at 390px, copied 1:1 from the live app (resumedone.co, captured 9 Dec 2026, corrected 10 Dec 2026)."
+    },
+    {
+      "name": "SectionHeader",
+      "group": "Layout",
+      "summary": "Section title on the Finish step: a 22px brand outline icon, an 18px semibold title, and an optional pencil to rename the section."
+    },
+    {
+      "name": "SectionResult",
+      "group": "ATS Score",
+      "summary": "Shown after the user applies the changes for one section."
+    },
+    {
+      "name": "Select",
+      "group": "Forms",
+      "summary": "Dropdown with the same floating label and 48px box as the input, a brand chevron, and a menu that hangs from it."
+    },
+    {
+      "name": "ShareButton",
+      "group": "Share",
+      "summary": "Share action in the dark preview top bar (next to Download), from the Resumedone - Share feature project."
+    },
+    {
+      "name": "ShareModal",
+      "group": "Share",
+      "summary": "\"Share your resume\" panel, opened from ShareButton."
+    },
+    {
+      "name": "SideCta",
+      "group": "Landing",
+      "summary": "Sticky promo card in the landing-page sidebar: two tilted template previews with an \"AI tailoring\" tag, a heading, a line of copy and a full-width Create my re…"
+    },
+    {
+      "name": "SignatureField",
+      "group": "Cover letter builder",
+      "summary": "Signature block: show switch, Type or Draw, font, size."
+    },
+    {
+      "name": "SiteFooter",
+      "group": "Landing",
+      "summary": "Footer of the public landing pages: accepted payment methods, then account and legal links, then the company line."
+    },
+    {
+      "name": "SiteHeader",
+      "group": "Landing",
+      "summary": "Top bar of the public landing pages (Resume Template Landing Page): Resumedone logo on the left, language switch, Login and Get started on the right."
+    },
+    {
+      "name": "SkillLevel",
+      "group": "Forms",
+      "summary": "Five-segment bar to pick a skill level, green on a pale green track."
+    },
+    {
+      "name": "SkillReview",
+      "group": "ATS Score",
+      "summary": "Skills step of the ATS review."
+    },
+    {
+      "name": "Slider",
+      "group": "Library only",
+      "summary": "Font-size or spacing slider with minus/plus buttons (Finish step, font and size settings)."
+    },
+    {
+      "name": "SmallIconButton",
+      "group": "Library only",
+      "summary": "22px round icon button that floats on the resume preview (edit, move)."
+    },
+    {
+      "name": "SmartChoiceModal",
+      "group": "Overlays",
+      "summary": "CV Elevator's version of the template recommendation that opens over the picker (Resumedone, Dream Resume and Elegant CV use RecommendModal)."
+    },
+    {
+      "name": "StartOptions",
+      "group": "Pages",
+      "summary": "\"Choose how to start your resume\" step (seen on Dream Resume, same tokens as the builder)."
+    },
+    {
+      "name": "StatusCard",
+      "group": "Share",
+      "summary": "Shown at a shared link whose owner's membership has expired."
+    },
+    {
+      "name": "Stepper",
+      "group": "Navigation",
+      "summary": "Top progress bar of the builder: seven uppercase step labels over dots on a track."
+    },
+    {
+      "name": "SuggestionCard",
+      "group": "ATS Score",
+      "summary": "One AI suggestion for a CV section (Headline, Summary, Work Experience, Education)."
+    },
+    {
+      "name": "TemplateBrunei",
+      "group": "Resume templates",
+      "summary": "The Brunei resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateBudapest",
+      "group": "Resume templates",
+      "summary": "The Budapest resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateCali",
+      "group": "Resume templates",
+      "summary": "The Cali resume template as an editable A4 page (596×840px), in the template picker (from the Pencil library; not in the Finish-step menu)."
+    },
+    {
+      "name": "TemplateCannes",
+      "group": "Resume templates",
+      "summary": "The Cannes resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateCard",
+      "group": "Landing",
+      "summary": "One resume template in the landing-page grid: preview, colour dots, file formats, name, optional badge and a one-line description."
+    },
+    {
+      "name": "TemplateChicago",
+      "group": "Resume templates",
+      "summary": "The Chicago resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateColours",
+      "group": "Resume templates",
+      "summary": "Template card with a live accent switch: clicking a swatch swaps the preview to that colour's image from Template colour variants."
+    },
+    {
+      "name": "TemplateGibraltar",
+      "group": "Resume templates",
+      "summary": "The Gibraltar resume template as an editable A4 page (595×842px), in the live builder."
+    },
+    {
+      "name": "TemplateKiev",
+      "group": "Resume templates",
+      "summary": "The Kiev resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateLima",
+      "group": "Resume templates",
+      "summary": "The Lima resume template as an editable A4 page (596×840px), in the template picker (from the Pencil library; not in the Finish-step menu)."
+    },
+    {
+      "name": "TemplateMadrid",
+      "group": "Resume templates",
+      "summary": "The Madrid resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateMonteCarlo",
+      "group": "Resume templates",
+      "summary": "The Monte Carlo resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateNapoli",
+      "group": "Resume templates",
+      "summary": "The Napoli resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateOslo",
+      "group": "Resume templates",
+      "summary": "The Oslo resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplatePerth",
+      "group": "Resume templates",
+      "summary": "The Perth resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplatePicker",
+      "group": "Pages",
+      "summary": "Template picker (Create New): page title, a grid of template cards and a \"Skip this step\" link."
+    },
+    {
+      "name": "TemplatePrague",
+      "group": "Resume templates",
+      "summary": "The Prague resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateRiga",
+      "group": "Resume templates",
+      "summary": "The Riga resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateRotterdam",
+      "group": "Resume templates",
+      "summary": "The Rotterdam resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateSanFrancisco",
+      "group": "Resume templates",
+      "summary": "The San Francisco resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateShanghai",
+      "group": "Resume templates",
+      "summary": "The Shanghai resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateSydney",
+      "group": "Resume templates",
+      "summary": "The Sydney resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateTokyo",
+      "group": "Resume templates",
+      "summary": "The Tokyo resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateVienna",
+      "group": "Resume templates",
+      "summary": "The Vienna resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TemplateVladivostok",
+      "group": "Resume templates",
+      "summary": "The Vladivostok resume template as an editable A4 page (596×840px), in the live builder."
+    },
+    {
+      "name": "TextLink",
+      "group": "Actions",
+      "summary": "Inline action in brand blue: \"Add more details\", \"Hide details\", \"Show font and size settings\"."
+    },
+    {
+      "name": "Toggle",
+      "group": "Forms",
+      "summary": "35×20 switch for display options (skills as tags, show icons, hide level)."
+    },
+    {
+      "name": "Tooltip",
+      "group": "Overlays",
+      "summary": "Black tooltip opened from a small \"i\" icon next to a field label."
+    },
+    {
+      "name": "UrlImportField",
+      "group": "Landing",
+      "summary": "Hero field that imports a LinkedIn profile from its URL."
+    },
+    {
+      "name": "UseSampleCard",
+      "group": "Resume Samples",
+      "summary": "Sticky side card on a per-job sample page: the main action plus the sample facts."
+    },
+    {
+      "name": "VisualPanel",
+      "group": "Landing",
+      "summary": "Hero illustration of the landing page: three template previews fanned out (Tokyo, Budapest, Riga) over a soft coral glow, with a white feature strip at the bot…"
+    }
+  ],
+  "assetGroups": [
+    {
+      "name": "Logos",
+      "tile": "s",
+      "order": [
+        "resumedone-mark.svg",
+        "dreamresume-mark.svg",
+        "cvelevator-mark.svg",
+        "elegantcv-mark.svg",
+        "cvlite-mark.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Logos/resumedone-mark.svg",
+          "id": "c9c8237bfe23eae1209f389fe7e0b37a"
+        },
+        {
+          "path": "assets/Logos/dreamresume-mark.svg",
+          "id": "a2adce3c3ddf5b762ac5fa4b029a4189"
+        },
+        {
+          "path": "assets/Logos/cvelevator-mark.svg",
+          "id": "739a8515c1fc9fea3ac6fc17b496303b"
+        },
+        {
+          "path": "assets/Logos/elegantcv-mark.svg",
+          "id": "4866d7d89879c75b2b2c37d897780643"
+        },
+        {
+          "path": "assets/Logos/cvlite-mark.svg",
+          "id": "09209c537021b9da413906e5aeb679f4"
+        }
+      ]
+    },
+    {
+      "name": "Template previews",
+      "tile": "l",
+      "order": [
+        "budapest.jpg",
+        "vienna.jpg",
+        "riga.jpg",
+        "sydney.jpg",
+        "lima.jpg",
+        "tokyo.jpg",
+        "cali.jpg",
+        "prague.jpg",
+        "cannes.jpg",
+        "madrid.jpg",
+        "oslo.jpg",
+        "chicago.jpg",
+        "perth.jpg",
+        "brunei.jpg",
+        "rotterdam.jpg",
+        "kiev.jpg",
+        "monte-carlo.jpg",
+        "san-francisco.jpg",
+        "vladivostok.jpg",
+        "shanghai.jpg",
+        "gibraltar.jpg",
+        "napoli.jpg",
+        "berlin.jpg",
+        "boston.jpg",
+        "budapest-violet.jpg"
+      ],
+      "files": [
+        {
+          "path": "assets/Template previews/budapest.jpg",
+          "id": "77ae39460111dad12fc32ca259c5b414"
+        },
+        {
+          "path": "assets/Template previews/vienna.jpg",
+          "id": "c2946b90f89b8b429ab53d0bc654c6a3"
+        },
+        {
+          "path": "assets/Template previews/riga.jpg",
+          "id": "579583d8e5d12feafb9cfd5fdca816a6"
+        },
+        {
+          "path": "assets/Template previews/sydney.jpg",
+          "id": "a1e75ce6edcb117c2868b79343e31c1f"
+        },
+        {
+          "path": "assets/Template previews/lima.jpg",
+          "id": "f773e97345babc750b4fad6adc810e68"
+        },
+        {
+          "path": "assets/Template previews/tokyo.jpg",
+          "id": "3d1e9fa2cd9d689a11c24f980858aa2c"
+        },
+        {
+          "path": "assets/Template previews/cali.jpg",
+          "id": "79aa3dfd7f31b956e470bc55daec8526"
+        },
+        {
+          "path": "assets/Template previews/prague.jpg",
+          "id": "29c2838d22f59f817e9c0492b1253914"
+        },
+        {
+          "path": "assets/Template previews/cannes.jpg",
+          "id": "c134083883f84c8aac9f55cb7426b042"
+        },
+        {
+          "path": "assets/Template previews/madrid.jpg",
+          "id": "81d6e7b49a3391bd042166b22948f310"
+        },
+        {
+          "path": "assets/Template previews/oslo.jpg",
+          "id": "e73f14925a3293adfd3fa149e70e661a"
+        },
+        {
+          "path": "assets/Template previews/chicago.jpg",
+          "id": "14c810a47b775a9b2fb80a57fe31b4c5"
+        },
+        {
+          "path": "assets/Template previews/perth.jpg",
+          "id": "253e53c3cdb6241d335262fd25afa182"
+        },
+        {
+          "path": "assets/Template previews/brunei.jpg",
+          "id": "bf430a39dd8b9987abd2e7a48b9783b4"
+        },
+        {
+          "path": "assets/Template previews/rotterdam.jpg",
+          "id": "928b5e3f34ce94a9506522818b907667"
+        },
+        {
+          "path": "assets/Template previews/kiev.jpg",
+          "id": "5b34ff2b36d009ae03802efcac16277b"
+        },
+        {
+          "path": "assets/Template previews/monte-carlo.jpg",
+          "id": "56db64f73b07e47d12400dba954e677d"
+        },
+        {
+          "path": "assets/Template previews/san-francisco.jpg",
+          "id": "e6a7a0753a8b446b622b1868ffdb12a0"
+        },
+        {
+          "path": "assets/Template previews/vladivostok.jpg",
+          "id": "c4606e99150eed87008185994bb6c3c7"
+        },
+        {
+          "path": "assets/Template previews/shanghai.jpg",
+          "id": "b898091b15bc8288a11a9d21ca6efe9f"
+        },
+        {
+          "path": "assets/Template previews/gibraltar.jpg",
+          "id": "22842d87904fc5a46c889290777d7faa"
+        },
+        {
+          "path": "assets/Template previews/napoli.jpg",
+          "id": "bfbf14258584bd48227ec817a78c7782"
+        },
+        {
+          "path": "assets/Template previews/berlin.jpg",
+          "id": "c2cdb986e9b7e794ae38f1fbe0d57408"
+        },
+        {
+          "path": "assets/Template previews/boston.jpg",
+          "id": "32e8e520c38dbd9e16ea5918894f6b7e"
+        },
+        {
+          "path": "assets/Template previews/budapest-violet.jpg",
+          "id": "3d7e32c50c3c267de4f683c9b95deffa"
+        }
+      ]
+    },
+    {
+      "name": "Template colour variants",
+      "order": [
+        "budapest-1-282b32.jpg",
+        "budapest-2-2c3a4b.jpg",
+        "budapest-3-583193.jpg",
+        "budapest-4-2c2e81.jpg",
+        "budapest-5-63a143.jpg",
+        "budapest-6-c0202b.jpg",
+        "lima-1-282b32.jpg",
+        "lima-2-2c3a4b.jpg",
+        "lima-3-583193.jpg",
+        "lima-4-2c2e81.jpg",
+        "lima-5-63a143.jpg",
+        "lima-6-c0202b.jpg",
+        "cali-1-282b32.jpg",
+        "cali-2-2c3a4b.jpg",
+        "cali-3-583193.jpg",
+        "cali-4-2c2e81.jpg",
+        "cali-5-63a143.jpg",
+        "cali-6-c0202b.jpg",
+        "vienna-1-2e3d4f.jpg",
+        "vienna-2-2c2018.jpg",
+        "vienna-3-1e3038.jpg",
+        "vienna-4-1e3a2a.jpg",
+        "vienna-5-4a1c28.jpg",
+        "vienna-6-2b2b2b.jpg",
+        "riga-1-af9661.jpg",
+        "riga-2-282b32.jpg",
+        "tokyo-1-ecf3ff.jpg",
+        "tokyo-2-e8e8e4.jpg",
+        "tokyo-3-d8e2dc.jpg",
+        "tokyo-4-fff1e6.jpg",
+        "tokyo-5-e9edc9.jpg",
+        "tokyo-6-ffe5ec.jpg",
+        "cannes-1-f5f5f5.jpg",
+        "cannes-2-ebeae7.jpg",
+        "cannes-3-f3f3f3.jpg",
+        "cannes-4-f9eef1.jpg",
+        "cannes-5-edf2f7.jpg",
+        "cannes-6-eaf4f5.jpg",
+        "madrid-1-2c3a4b.jpg",
+        "madrid-2-2f6e6a.jpg",
+        "madrid-3-283665.jpg",
+        "madrid-4-2e2e2e.jpg",
+        "madrid-5-245a43.jpg",
+        "madrid-6-6e2233.jpg",
+        "oslo-1-222a35.jpg",
+        "oslo-2-583193.jpg",
+        "oslo-3-2b2e81.jpg",
+        "oslo-4-00695c.jpg",
+        "oslo-5-c0212b.jpg",
+        "oslo-6-880e4f.jpg",
+        "brunei-1-4e6693.jpg",
+        "brunei-2-ec83aa.jpg",
+        "brunei-3-9ea1d4.jpg",
+        "brunei-4-88a5a5.jpg",
+        "brunei-5-8d99ae.jpg",
+        "rotterdam-1-434244.jpg",
+        "rotterdam-2-c1e2e0.jpg",
+        "rotterdam-3-ead6db.jpg",
+        "rotterdam-4-d8d9ec.jpg",
+        "rotterdam-5-cddfc3.jpg",
+        "rotterdam-6-e2bfb0.jpg",
+        "rotterdam-7-000000.jpg",
+        "gibraltar-1-0a0a0a.jpg",
+        "gibraltar-2-4338ca.jpg",
+        "gibraltar-3-115e59.jpg",
+        "gibraltar-4-881337.jpg",
+        "gibraltar-5-4a4063.jpg",
+        "gibraltar-6-4a1e2c.jpg",
+        "berlin-1-283665.jpg",
+        "berlin-2-2c5e3b.jpg",
+        "berlin-3-ffe5ec.jpg",
+        "berlin-4-2e2e2e.jpg",
+        "berlin-5-0e6e7d.jpg",
+        "berlin-6-2e4e9e.jpg",
+        "berlin-7-6e655a.jpg",
+        "berlin-8-464c54.jpg",
+        "berlin-9-34506b.jpg",
+        "boston-1-2d2d2e.jpg",
+        "boston-2-1e3a5f.jpg",
+        "boston-3-14532d.jpg",
+        "boston-4-7f1d1d.jpg",
+        "boston-5-3b0764.jpg",
+        "boston-6-831843.jpg",
+        "boston-7-c9a86a.jpg",
+        "sydney-1-282b32.jpg",
+        "prague-1-282b32.jpg",
+        "chicago-1-282b32.jpg",
+        "perth-1-282b32.jpg",
+        "napoli-1-000000.jpg"
+      ],
+      "files": [
+        {
+          "path": "assets/Template colour variants/budapest-1-282b32.jpg",
+          "id": "e2079103398a76fce3d5c9454c5a73bc"
+        },
+        {
+          "path": "assets/Template colour variants/budapest-2-2c3a4b.jpg",
+          "id": "744eb3a824b9c94ec4820d15f697e646"
+        },
+        {
+          "path": "assets/Template colour variants/budapest-3-583193.jpg",
+          "id": "01a987a56ea588b83aab5b35f2e56b63"
+        },
+        {
+          "path": "assets/Template colour variants/budapest-4-2c2e81.jpg",
+          "id": "80042ab502af1368137ef674b81ddf8a"
+        },
+        {
+          "path": "assets/Template colour variants/budapest-5-63a143.jpg",
+          "id": "e61d1d6e06366c34b23ab10b88508856"
+        },
+        {
+          "path": "assets/Template colour variants/budapest-6-c0202b.jpg",
+          "id": "cf73ddfd930f1aea52398df30f2207e0"
+        },
+        {
+          "path": "assets/Template colour variants/lima-1-282b32.jpg",
+          "id": "ac87aca1cf1381663955477d4804188e"
+        },
+        {
+          "path": "assets/Template colour variants/lima-2-2c3a4b.jpg",
+          "id": "4d877aee119b947e7f57a8c9b324249a"
+        },
+        {
+          "path": "assets/Template colour variants/lima-3-583193.jpg",
+          "id": "90957f3ca3a5c4d2fa4a4f1b40412207"
+        },
+        {
+          "path": "assets/Template colour variants/lima-4-2c2e81.jpg",
+          "id": "d7536aea3315ab94dc47b16f0f254632"
+        },
+        {
+          "path": "assets/Template colour variants/lima-5-63a143.jpg",
+          "id": "08cf9244a9b246210308f1981061e6d5"
+        },
+        {
+          "path": "assets/Template colour variants/lima-6-c0202b.jpg",
+          "id": "076567976cc679f7de60ce8c88fda6ba"
+        },
+        {
+          "path": "assets/Template colour variants/cali-1-282b32.jpg",
+          "id": "d97905383d177edf4ae8a60e34e611ff"
+        },
+        {
+          "path": "assets/Template colour variants/cali-2-2c3a4b.jpg",
+          "id": "004dcee10352ebbf348f5d97d7a71c85"
+        },
+        {
+          "path": "assets/Template colour variants/cali-3-583193.jpg",
+          "id": "4103c1bd5b83d7903dee7031c87b011b"
+        },
+        {
+          "path": "assets/Template colour variants/cali-4-2c2e81.jpg",
+          "id": "ec440367571ffa9da6385da47c794c18"
+        },
+        {
+          "path": "assets/Template colour variants/cali-5-63a143.jpg",
+          "id": "d93426822b3871c5415df12a90f31250"
+        },
+        {
+          "path": "assets/Template colour variants/cali-6-c0202b.jpg",
+          "id": "5666d20a91ecd2b80cd67c8447285609"
+        },
+        {
+          "path": "assets/Template colour variants/vienna-1-2e3d4f.jpg",
+          "id": "6eff8e77b1b17f96a99a32f358b60cbd"
+        },
+        {
+          "path": "assets/Template colour variants/vienna-2-2c2018.jpg",
+          "id": "02b2bf25bd7cb45c5ce3dcbfbe549562"
+        },
+        {
+          "path": "assets/Template colour variants/vienna-3-1e3038.jpg",
+          "id": "0ed854a1d27b6a6a0c97c7514a1950cb"
+        },
+        {
+          "path": "assets/Template colour variants/vienna-4-1e3a2a.jpg",
+          "id": "7f38603d55b9c785941e190d7cd8e201"
+        },
+        {
+          "path": "assets/Template colour variants/vienna-5-4a1c28.jpg",
+          "id": "3d468acc3945fb4dbf52677f9140c527"
+        },
+        {
+          "path": "assets/Template colour variants/vienna-6-2b2b2b.jpg",
+          "id": "6b62f752116092fe6c9c187891a0a5b9"
+        },
+        {
+          "path": "assets/Template colour variants/riga-1-af9661.jpg",
+          "id": "b23618ac540b245d70bdadbb985c492d"
+        },
+        {
+          "path": "assets/Template colour variants/riga-2-282b32.jpg",
+          "id": "29bec5dc5f664430c5f8ca2cc402c6b4"
+        },
+        {
+          "path": "assets/Template colour variants/tokyo-1-ecf3ff.jpg",
+          "id": "df0e37bc335c8b47b549ee7c66d0d4d0"
+        },
+        {
+          "path": "assets/Template colour variants/tokyo-2-e8e8e4.jpg",
+          "id": "3d786855c2baf0029fc03a85331d1ee7"
+        },
+        {
+          "path": "assets/Template colour variants/tokyo-3-d8e2dc.jpg",
+          "id": "f49e440c2d184929d1cd9b7c687c061a"
+        },
+        {
+          "path": "assets/Template colour variants/tokyo-4-fff1e6.jpg",
+          "id": "6f1b9c924a00d6b150ed69545f13a8ef"
+        },
+        {
+          "path": "assets/Template colour variants/tokyo-5-e9edc9.jpg",
+          "id": "c228b521a06764461c2ab2ad5dabc374"
+        },
+        {
+          "path": "assets/Template colour variants/tokyo-6-ffe5ec.jpg",
+          "id": "27c62946d1eca4996b533ab36ba963f3"
+        },
+        {
+          "path": "assets/Template colour variants/cannes-1-f5f5f5.jpg",
+          "id": "ee767fc9bb0f0a486cb85bba589136c7"
+        },
+        {
+          "path": "assets/Template colour variants/cannes-2-ebeae7.jpg",
+          "id": "46ebb0ea91f3799edebfeb6533e5f479"
+        },
+        {
+          "path": "assets/Template colour variants/cannes-3-f3f3f3.jpg",
+          "id": "d30a004b5c9a554e7cba8eb8f5d00c76"
+        },
+        {
+          "path": "assets/Template colour variants/cannes-4-f9eef1.jpg",
+          "id": "f8dd9bede9887e575941f2b030286295"
+        },
+        {
+          "path": "assets/Template colour variants/cannes-5-edf2f7.jpg",
+          "id": "34bc235a1046ea09a4cbe8d3cede8f6b"
+        },
+        {
+          "path": "assets/Template colour variants/cannes-6-eaf4f5.jpg",
+          "id": "41d09e3fa2e80d99abb6575e17a098d9"
+        },
+        {
+          "path": "assets/Template colour variants/madrid-1-2c3a4b.jpg",
+          "id": "c32e2c0bad02e3f1a7dc0f4adf536f21"
+        },
+        {
+          "path": "assets/Template colour variants/madrid-2-2f6e6a.jpg",
+          "id": "ee36bdf4d8b4cbd18b2d699cd134158f"
+        },
+        {
+          "path": "assets/Template colour variants/madrid-3-283665.jpg",
+          "id": "d316fa7592b7898ea4e305ad92e6c7f9"
+        },
+        {
+          "path": "assets/Template colour variants/madrid-4-2e2e2e.jpg",
+          "id": "0620e2fe3269a3bd6e45fd32009ed387"
+        },
+        {
+          "path": "assets/Template colour variants/madrid-5-245a43.jpg",
+          "id": "af7fbf020eb37498746e20148ef29526"
+        },
+        {
+          "path": "assets/Template colour variants/madrid-6-6e2233.jpg",
+          "id": "caead19a04928d0545f4c770343ef7f1"
+        },
+        {
+          "path": "assets/Template colour variants/oslo-1-222a35.jpg",
+          "id": "8d8816f4e760738f765e778a4f27357e"
+        },
+        {
+          "path": "assets/Template colour variants/oslo-2-583193.jpg",
+          "id": "51e00100bc0665f272082aab0f1bd7b4"
+        },
+        {
+          "path": "assets/Template colour variants/oslo-3-2b2e81.jpg",
+          "id": "6c3094d768c8afcbb1b00fb0ff8164fa"
+        },
+        {
+          "path": "assets/Template colour variants/oslo-4-00695c.jpg",
+          "id": "cc208bf727b06b554607596f65237c30"
+        },
+        {
+          "path": "assets/Template colour variants/oslo-5-c0212b.jpg",
+          "id": "d75520a3c0e4a9a5c1f5bd7c3869a6a4"
+        },
+        {
+          "path": "assets/Template colour variants/oslo-6-880e4f.jpg",
+          "id": "90168efed02c564de329448022423256"
+        },
+        {
+          "path": "assets/Template colour variants/brunei-1-4e6693.jpg",
+          "id": "8ba903dd106739ae22d01b02a0052742"
+        },
+        {
+          "path": "assets/Template colour variants/brunei-2-ec83aa.jpg",
+          "id": "78c332b7677a0ec55d3d7e53ba9e3974"
+        },
+        {
+          "path": "assets/Template colour variants/brunei-3-9ea1d4.jpg",
+          "id": "7eabd8732139e1f958d8a818380672e6"
+        },
+        {
+          "path": "assets/Template colour variants/brunei-4-88a5a5.jpg",
+          "id": "0208b4aa5e5cec19cf6f9877be5e12ac"
+        },
+        {
+          "path": "assets/Template colour variants/brunei-5-8d99ae.jpg",
+          "id": "9bf16637e8d9199dc249e984e23a200d"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-1-434244.jpg",
+          "id": "2f2067055799020ad5ea7207abe4a361"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-2-c1e2e0.jpg",
+          "id": "95d4d8017c63f773a0066791594649fe"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-3-ead6db.jpg",
+          "id": "0a9efa46527b95a3d5be5821022bdd1e"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-4-d8d9ec.jpg",
+          "id": "4e77dcd28fb9a7469eba40763daaa11c"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-5-cddfc3.jpg",
+          "id": "b22512805babdc2daeb3caf583e25bef"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-6-e2bfb0.jpg",
+          "id": "17c68bda30dd6664bb9306b29d4a8993"
+        },
+        {
+          "path": "assets/Template colour variants/rotterdam-7-000000.jpg",
+          "id": "b3283fe7e99fe93a9409227491eeab22"
+        },
+        {
+          "path": "assets/Template colour variants/gibraltar-1-0a0a0a.jpg",
+          "id": "85f805a53bc24bc9bf0f75548b50840e"
+        },
+        {
+          "path": "assets/Template colour variants/gibraltar-2-4338ca.jpg",
+          "id": "a8e3c7409a488bb9ac9177f7ca9e4a87"
+        },
+        {
+          "path": "assets/Template colour variants/gibraltar-3-115e59.jpg",
+          "id": "4b59a28010b3f95bd188958a59852318"
+        },
+        {
+          "path": "assets/Template colour variants/gibraltar-4-881337.jpg",
+          "id": "4428ff18d3a4825f1f07a7010a5054ba"
+        },
+        {
+          "path": "assets/Template colour variants/gibraltar-5-4a4063.jpg",
+          "id": "76ce5647aa0ef8822686815b9e0a36bd"
+        },
+        {
+          "path": "assets/Template colour variants/gibraltar-6-4a1e2c.jpg",
+          "id": "af5c40cd41e8a89c397f7569311028fd"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-1-283665.jpg",
+          "id": "ea35316fb2f1872395d14153ab65f21a"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-2-2c5e3b.jpg",
+          "id": "cf5ded6143a8d85ba0db25d286ef7d1c"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-3-ffe5ec.jpg",
+          "id": "fae82e62815a760c2326f7f4497d359e"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-4-2e2e2e.jpg",
+          "id": "e0ef33e8bc6fab1e6f8ac36a6d32b0c5"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-5-0e6e7d.jpg",
+          "id": "3845a8ff50b69d749d82f8a37c2c5a17"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-6-2e4e9e.jpg",
+          "id": "a3f715fe80b7f887151138d77a1da776"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-7-6e655a.jpg",
+          "id": "e597f42d108d0d52c33d957d601fa51f"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-8-464c54.jpg",
+          "id": "3ca5823685d6b78168632b608ef1726f"
+        },
+        {
+          "path": "assets/Template colour variants/berlin-9-34506b.jpg",
+          "id": "f50fc367b7c623f452d7748928814773"
+        },
+        {
+          "path": "assets/Template colour variants/boston-1-2d2d2e.jpg",
+          "id": "c739ff7a2722b36659f1cbaa699030ff"
+        },
+        {
+          "path": "assets/Template colour variants/boston-2-1e3a5f.jpg",
+          "id": "3a777a22a688927c396af9ce4cf3c8c1"
+        },
+        {
+          "path": "assets/Template colour variants/boston-3-14532d.jpg",
+          "id": "192d9d60f65078b2da8ccaab2a11fc68"
+        },
+        {
+          "path": "assets/Template colour variants/boston-4-7f1d1d.jpg",
+          "id": "7f5f7ebdc7bad3d835a68ede53d76e3f"
+        },
+        {
+          "path": "assets/Template colour variants/boston-5-3b0764.jpg",
+          "id": "3bd7f7ba0c00e6938a6de37ee4242791"
+        },
+        {
+          "path": "assets/Template colour variants/boston-6-831843.jpg",
+          "id": "a9b8e43c51ef717836d7504c1281754b"
+        },
+        {
+          "path": "assets/Template colour variants/boston-7-c9a86a.jpg",
+          "id": "895ba7fa6355ca42c601834b07d52e2b"
+        },
+        {
+          "path": "assets/Template colour variants/sydney-1-282b32.jpg",
+          "id": "eedfff63ecbbba3f768c7be6236f8a64"
+        },
+        {
+          "path": "assets/Template colour variants/prague-1-282b32.jpg",
+          "id": "848730dd9b825bd52e1bcf1ce0f82f27"
+        },
+        {
+          "path": "assets/Template colour variants/chicago-1-282b32.jpg",
+          "id": "464b94cc498e4eb0af8c9aa3d60a8961"
+        },
+        {
+          "path": "assets/Template colour variants/perth-1-282b32.jpg",
+          "id": "41e0b6abbf7f1cbc57203ff63323b692"
+        },
+        {
+          "path": "assets/Template colour variants/napoli-1-000000.jpg",
+          "id": "1f87c2f9fed48070ce165ac119166a0f"
+        }
+      ]
+    },
+    {
+      "name": "Template previews ES",
+      "tile": "l",
+      "order": [
+        "budapest.jpg",
+        "vienna.jpg",
+        "riga.jpg",
+        "sydney.jpg",
+        "lima.jpg",
+        "tokyo.jpg",
+        "cali.jpg",
+        "prague.jpg",
+        "cannes.jpg",
+        "madrid.jpg",
+        "oslo.jpg",
+        "chicago.jpg",
+        "perth.jpg",
+        "brunei.jpg",
+        "rotterdam.jpg"
+      ],
+      "files": [
+        {
+          "path": "assets/Template previews ES/budapest.jpg",
+          "id": "945f9f56a4d8f2e8fffbb2fd87966441"
+        },
+        {
+          "path": "assets/Template previews ES/vienna.jpg",
+          "id": "01a272c9371d10a489a860d83204ed7e"
+        },
+        {
+          "path": "assets/Template previews ES/riga.jpg",
+          "id": "4d9a774eeec405afba7310f1cc4ea6ac"
+        },
+        {
+          "path": "assets/Template previews ES/sydney.jpg",
+          "id": "d39a90282d3445be3a87ebfb67517474"
+        },
+        {
+          "path": "assets/Template previews ES/lima.jpg",
+          "id": "cc47c9ce0d14e4f238ec4343d5d492b7"
+        },
+        {
+          "path": "assets/Template previews ES/tokyo.jpg",
+          "id": "63633572f0e4f580c31aff64b37af61e"
+        },
+        {
+          "path": "assets/Template previews ES/cali.jpg",
+          "id": "924dff9ea3e7c2e4f197a9c2ae11c4e5"
+        },
+        {
+          "path": "assets/Template previews ES/prague.jpg",
+          "id": "cd6656f623b5f762b144b53ff22c4b22"
+        },
+        {
+          "path": "assets/Template previews ES/cannes.jpg",
+          "id": "cce6670b8d25d9da984d237720b2ef5d"
+        },
+        {
+          "path": "assets/Template previews ES/madrid.jpg",
+          "id": "8ee1d7ce2b19a6e382f923d24ff11193"
+        },
+        {
+          "path": "assets/Template previews ES/oslo.jpg",
+          "id": "6b74b354f34cb8697a8f30e7086d1fdb"
+        },
+        {
+          "path": "assets/Template previews ES/chicago.jpg",
+          "id": "5bb7c705dc0c24e88fdb4198183c7eb5"
+        },
+        {
+          "path": "assets/Template previews ES/perth.jpg",
+          "id": "53d270949e1ad08dcdd0d9710a337024"
+        },
+        {
+          "path": "assets/Template previews ES/brunei.jpg",
+          "id": "a4afebfbca14b68e4f197cdc4b9c1e7a"
+        },
+        {
+          "path": "assets/Template previews ES/rotterdam.jpg",
+          "id": "2eb91eccff826543a7b79e2d4271fc16"
+        }
+      ]
+    },
+    {
+      "name": "Checkout",
+      "tile": "s",
+      "order": [
+        "unlimited-cvs.svg",
+        "cover-letter.svg",
+        "multiple-formats.svg",
+        "ai-models.svg",
+        "cancel-anytime.svg",
+        "trial-calendar.svg",
+        "guarantee-badge.svg",
+        "check-ready.svg",
+        "lock.svg",
+        "trust-guarantee.svg",
+        "trust-cancel.svg",
+        "trust-instant.svg"
+      ],
+      "files": [
+        {
+          "path": "assets/Checkout/unlimited-cvs.svg",
+          "id": "223680152adc1544e15ec7386fb380c2"
+        },
+        {
+          "path": "assets/Checkout/cover-letter.svg",
+          "id": "eceafa1bcab1dc49619580f028e769e3"
+        },
+        {
+          "path": "assets/Checkout/multiple-formats.svg",
+          "id": "bcc3bea6b036ec4f5390a720f1b204bc"
+        },
+        {
+          "path": "assets/Checkout/ai-models.svg",
+          "id": "b4f8df7e58879c50b8d0920ab00b587f"
+        },
+        {
+          "path": "assets/Checkout/cancel-anytime.svg",
+          "id": "9f7efe9a381ec550a6baf03d2bb1314f"
+        },
+        {
+          "path": "assets/Checkout/trial-calendar.svg",
+          "id": "e33270166cbaf1073fe8ca6ac838feaa"
+        },
+        {
+          "path": "assets/Checkout/guarantee-badge.svg",
+          "id": "6905d216145cb05cda90156768066c7c"
+        },
+        {
+          "path": "assets/Checkout/check-ready.svg",
+          "id": "7cb7124bea7ee6b17f205d12bc8aebc5"
+        },
+        {
+          "path": "assets/Checkout/lock.svg",
+          "id": "b0462bad86c4ff10fed235ddabd9e2bb"
+        },
+        {
+          "path": "assets/Checkout/trust-guarantee.svg",
+          "id": "ce7e7090420a13fdf41d6938677d8996"
+        },
+        {
+          "path": "assets/Checkout/trust-cancel.svg",
+          "id": "5376f95e246b086899beef0cd7f30087"
+        },
+        {
+          "path": "assets/Checkout/trust-instant.svg",
+          "id": "9f401cb5d45328e251c98c0ca404a83d"
+        }
+      ]
+    },
+    {
+      "name": "Payment methods",
+      "tile": "s",
+      "order": [
+        "pay-cb.png",
+        "pay-mastercard.png",
+        "pay-visa.png",
+        "pay-amex.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Payment methods/pay-cb.png",
+          "id": "ba987d2a919b68c95633c8b5ad63d865"
+        },
+        {
+          "path": "assets/Payment methods/pay-mastercard.png",
+          "id": "d17c1e275de2292246480316db4d96a1"
+        },
+        {
+          "path": "assets/Payment methods/pay-visa.png",
+          "id": "194d8cfd4c163f250208a8dcb1aa6103"
+        },
+        {
+          "path": "assets/Payment methods/pay-amex.png",
+          "id": "3616212c13d45091eea8be3bcee1d724"
+        }
+      ]
+    },
+    {
+      "name": "Illustrations",
+      "tile": "l",
+      "order": [
+        "dreamresume-no-resume.jpg"
+      ],
+      "files": [
+        {
+          "path": "assets/Illustrations/dreamresume-no-resume.jpg",
+          "id": "db01d83dc3f07747580d67ee735003e4"
+        }
+      ]
+    },
+    {
+      "name": "Account",
+      "tile": "s",
+      "order": [
+        "avatar-sample.jpg",
+        "icon-glass-bell.png",
+        "icon-glass-help.png"
+      ],
+      "files": [
+        {
+          "path": "assets/Account/avatar-sample.jpg",
+          "id": "3b7fd0dd4c7486d8aa71c4ed5814d71b"
+        },
+        {
+          "path": "assets/Account/icon-glass-bell.png",
+          "id": "4ea18b6f0181e3fb140e64806d0631a9"
+        },
+        {
+          "path": "assets/Account/icon-glass-help.png",
+          "id": "5996cb56964089af4e6c53dd63f0cdd0"
+        }
+      ]
+    }
+  ],
+  "storage": {
+    "files": {
+      "assets/Account/avatar-sample.jpg": {
+        "store": "blob",
+        "id": "3b7fd0dd4c7486d8aa71c4ed5814d71b",
+        "bytes": 14019,
+        "type": "image/jpeg"
+      },
+      "assets/Account/icon-glass-bell.png": {
+        "store": "blob",
+        "id": "4ea18b6f0181e3fb140e64806d0631a9",
+        "bytes": 55233,
+        "type": "image/png"
+      },
+      "assets/Account/icon-glass-help.png": {
+        "store": "blob",
+        "id": "5996cb56964089af4e6c53dd63f0cdd0",
+        "bytes": 90574,
+        "type": "image/png"
+      },
+      "assets/Checkout/ai-models.svg": {
+        "store": "blob",
+        "id": "b4f8df7e58879c50b8d0920ab00b587f",
+        "bytes": 6201,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/cancel-anytime.svg": {
+        "store": "blob",
+        "id": "9f7efe9a381ec550a6baf03d2bb1314f",
+        "bytes": 3097,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/check-ready.svg": {
+        "store": "blob",
+        "id": "7cb7124bea7ee6b17f205d12bc8aebc5",
+        "bytes": 589,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/cover-letter.svg": {
+        "store": "blob",
+        "id": "eceafa1bcab1dc49619580f028e769e3",
+        "bytes": 3438,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/guarantee-badge.svg": {
+        "store": "blob",
+        "id": "6905d216145cb05cda90156768066c7c",
+        "bytes": 8023,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/lock.svg": {
+        "store": "blob",
+        "id": "b0462bad86c4ff10fed235ddabd9e2bb",
+        "bytes": 612,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/multiple-formats.svg": {
+        "store": "blob",
+        "id": "bcc3bea6b036ec4f5390a720f1b204bc",
+        "bytes": 1909,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/trial-calendar.svg": {
+        "store": "blob",
+        "id": "e33270166cbaf1073fe8ca6ac838feaa",
+        "bytes": 5063,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/trust-cancel.svg": {
+        "store": "blob",
+        "id": "5376f95e246b086899beef0cd7f30087",
+        "bytes": 1232,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/trust-guarantee.svg": {
+        "store": "blob",
+        "id": "ce7e7090420a13fdf41d6938677d8996",
+        "bytes": 2281,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/trust-instant.svg": {
+        "store": "blob",
+        "id": "9f401cb5d45328e251c98c0ca404a83d",
+        "bytes": 2589,
+        "type": "image/svg+xml"
+      },
+      "assets/Checkout/unlimited-cvs.svg": {
+        "store": "blob",
+        "id": "223680152adc1544e15ec7386fb380c2",
+        "bytes": 4425,
+        "type": "image/svg+xml"
+      },
+      "assets/Illustrations/dreamresume-no-resume.jpg": {
+        "store": "blob",
+        "id": "db01d83dc3f07747580d67ee735003e4",
+        "bytes": 84384,
+        "type": "image/jpeg"
+      },
+      "assets/Logos/cvelevator-mark.svg": {
+        "store": "blob",
+        "id": "739a8515c1fc9fea3ac6fc17b496303b",
+        "bytes": 3274,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/cvlite-mark.svg": {
+        "store": "blob",
+        "id": "09209c537021b9da413906e5aeb679f4",
+        "bytes": 1022,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/dreamresume-mark.svg": {
+        "store": "blob",
+        "id": "a2adce3c3ddf5b762ac5fa4b029a4189",
+        "bytes": 1829,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/elegantcv-mark.svg": {
+        "store": "blob",
+        "id": "4866d7d89879c75b2b2c37d897780643",
+        "bytes": 672,
+        "type": "image/svg+xml"
+      },
+      "assets/Logos/resumedone-mark.svg": {
+        "store": "blob",
+        "id": "c9c8237bfe23eae1209f389fe7e0b37a",
+        "bytes": 460,
+        "type": "image/svg+xml"
+      },
+      "assets/Payment methods/pay-amex.png": {
+        "store": "blob",
+        "id": "3616212c13d45091eea8be3bcee1d724",
+        "bytes": 1493,
+        "type": "image/png"
+      },
+      "assets/Payment methods/pay-cb.png": {
+        "store": "blob",
+        "id": "ba987d2a919b68c95633c8b5ad63d865",
+        "bytes": 1788,
+        "type": "image/png"
+      },
+      "assets/Payment methods/pay-mastercard.png": {
+        "store": "blob",
+        "id": "d17c1e275de2292246480316db4d96a1",
+        "bytes": 1565,
+        "type": "image/png"
+      },
+      "assets/Payment methods/pay-visa.png": {
+        "store": "blob",
+        "id": "194d8cfd4c163f250208a8dcb1aa6103",
+        "bytes": 1710,
+        "type": "image/png"
+      },
+      "assets/Template colour variants/berlin-1-283665.jpg": {
+        "store": "blob",
+        "id": "ea35316fb2f1872395d14153ab65f21a",
+        "bytes": 122703,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-2-2c5e3b.jpg": {
+        "store": "blob",
+        "id": "cf5ded6143a8d85ba0db25d286ef7d1c",
+        "bytes": 121951,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-3-ffe5ec.jpg": {
+        "store": "blob",
+        "id": "fae82e62815a760c2326f7f4497d359e",
+        "bytes": 122433,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-4-2e2e2e.jpg": {
+        "store": "blob",
+        "id": "e0ef33e8bc6fab1e6f8ac36a6d32b0c5",
+        "bytes": 121808,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-5-0e6e7d.jpg": {
+        "store": "blob",
+        "id": "3845a8ff50b69d749d82f8a37c2c5a17",
+        "bytes": 122927,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-6-2e4e9e.jpg": {
+        "store": "blob",
+        "id": "a3f715fe80b7f887151138d77a1da776",
+        "bytes": 122940,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-7-6e655a.jpg": {
+        "store": "blob",
+        "id": "e597f42d108d0d52c33d957d601fa51f",
+        "bytes": 120802,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-8-464c54.jpg": {
+        "store": "blob",
+        "id": "3ca5823685d6b78168632b608ef1726f",
+        "bytes": 121364,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/berlin-9-34506b.jpg": {
+        "store": "blob",
+        "id": "f50fc367b7c623f452d7748928814773",
+        "bytes": 122151,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-1-2d2d2e.jpg": {
+        "store": "blob",
+        "id": "c739ff7a2722b36659f1cbaa699030ff",
+        "bytes": 135655,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-2-1e3a5f.jpg": {
+        "store": "blob",
+        "id": "3a777a22a688927c396af9ce4cf3c8c1",
+        "bytes": 139393,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-3-14532d.jpg": {
+        "store": "blob",
+        "id": "192d9d60f65078b2da8ccaab2a11fc68",
+        "bytes": 138377,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-4-7f1d1d.jpg": {
+        "store": "blob",
+        "id": "7f5f7ebdc7bad3d835a68ede53d76e3f",
+        "bytes": 140175,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-5-3b0764.jpg": {
+        "store": "blob",
+        "id": "3bd7f7ba0c00e6938a6de37ee4242791",
+        "bytes": 140061,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-6-831843.jpg": {
+        "store": "blob",
+        "id": "a9b8e43c51ef717836d7504c1281754b",
+        "bytes": 139168,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/boston-7-c9a86a.jpg": {
+        "store": "blob",
+        "id": "895ba7fa6355ca42c601834b07d52e2b",
+        "bytes": 134338,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/brunei-1-4e6693.jpg": {
+        "store": "blob",
+        "id": "8ba903dd106739ae22d01b02a0052742",
+        "bytes": 118027,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/brunei-2-ec83aa.jpg": {
+        "store": "blob",
+        "id": "78c332b7677a0ec55d3d7e53ba9e3974",
+        "bytes": 113083,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/brunei-3-9ea1d4.jpg": {
+        "store": "blob",
+        "id": "7eabd8732139e1f958d8a818380672e6",
+        "bytes": 112099,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/brunei-4-88a5a5.jpg": {
+        "store": "blob",
+        "id": "0208b4aa5e5cec19cf6f9877be5e12ac",
+        "bytes": 111200,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/brunei-5-8d99ae.jpg": {
+        "store": "blob",
+        "id": "9bf16637e8d9199dc249e984e23a200d",
+        "bytes": 112141,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/budapest-1-282b32.jpg": {
+        "store": "blob",
+        "id": "e2079103398a76fce3d5c9454c5a73bc",
+        "bytes": 105228,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/budapest-2-2c3a4b.jpg": {
+        "store": "blob",
+        "id": "744eb3a824b9c94ec4820d15f697e646",
+        "bytes": 108800,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/budapest-3-583193.jpg": {
+        "store": "blob",
+        "id": "01a987a56ea588b83aab5b35f2e56b63",
+        "bytes": 110951,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/budapest-4-2c2e81.jpg": {
+        "store": "blob",
+        "id": "80042ab502af1368137ef674b81ddf8a",
+        "bytes": 112211,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/budapest-5-63a143.jpg": {
+        "store": "blob",
+        "id": "e61d1d6e06366c34b23ab10b88508856",
+        "bytes": 104086,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/budapest-6-c0202b.jpg": {
+        "store": "blob",
+        "id": "cf73ddfd930f1aea52398df30f2207e0",
+        "bytes": 113884,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cali-1-282b32.jpg": {
+        "store": "blob",
+        "id": "d97905383d177edf4ae8a60e34e611ff",
+        "bytes": 102648,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cali-2-2c3a4b.jpg": {
+        "store": "blob",
+        "id": "004dcee10352ebbf348f5d97d7a71c85",
+        "bytes": 114513,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cali-3-583193.jpg": {
+        "store": "blob",
+        "id": "4103c1bd5b83d7903dee7031c87b011b",
+        "bytes": 117001,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cali-4-2c2e81.jpg": {
+        "store": "blob",
+        "id": "ec440367571ffa9da6385da47c794c18",
+        "bytes": 118215,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cali-5-63a143.jpg": {
+        "store": "blob",
+        "id": "d93426822b3871c5415df12a90f31250",
+        "bytes": 110120,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cali-6-c0202b.jpg": {
+        "store": "blob",
+        "id": "5666d20a91ecd2b80cd67c8447285609",
+        "bytes": 120611,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cannes-1-f5f5f5.jpg": {
+        "store": "blob",
+        "id": "ee767fc9bb0f0a486cb85bba589136c7",
+        "bytes": 140814,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cannes-2-ebeae7.jpg": {
+        "store": "blob",
+        "id": "46ebb0ea91f3799edebfeb6533e5f479",
+        "bytes": 139627,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cannes-3-f3f3f3.jpg": {
+        "store": "blob",
+        "id": "d30a004b5c9a554e7cba8eb8f5d00c76",
+        "bytes": 136869,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cannes-4-f9eef1.jpg": {
+        "store": "blob",
+        "id": "f8dd9bede9887e575941f2b030286295",
+        "bytes": 141364,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cannes-5-edf2f7.jpg": {
+        "store": "blob",
+        "id": "34bc235a1046ea09a4cbe8d3cede8f6b",
+        "bytes": 148467,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/cannes-6-eaf4f5.jpg": {
+        "store": "blob",
+        "id": "41d09e3fa2e80d99abb6575e17a098d9",
+        "bytes": 143723,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/chicago-1-282b32.jpg": {
+        "store": "blob",
+        "id": "464b94cc498e4eb0af8c9aa3d60a8961",
+        "bytes": 102572,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/gibraltar-1-0a0a0a.jpg": {
+        "store": "blob",
+        "id": "85f805a53bc24bc9bf0f75548b50840e",
+        "bytes": 134865,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/gibraltar-2-4338ca.jpg": {
+        "store": "blob",
+        "id": "a8e3c7409a488bb9ac9177f7ca9e4a87",
+        "bytes": 136080,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/gibraltar-3-115e59.jpg": {
+        "store": "blob",
+        "id": "4b59a28010b3f95bd188958a59852318",
+        "bytes": 135720,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/gibraltar-4-881337.jpg": {
+        "store": "blob",
+        "id": "4428ff18d3a4825f1f07a7010a5054ba",
+        "bytes": 136049,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/gibraltar-5-4a4063.jpg": {
+        "store": "blob",
+        "id": "76ce5647aa0ef8822686815b9e0a36bd",
+        "bytes": 134374,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/gibraltar-6-4a1e2c.jpg": {
+        "store": "blob",
+        "id": "af5c40cd41e8a89c397f7569311028fd",
+        "bytes": 134854,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/lima-1-282b32.jpg": {
+        "store": "blob",
+        "id": "ac87aca1cf1381663955477d4804188e",
+        "bytes": 98115,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/lima-2-2c3a4b.jpg": {
+        "store": "blob",
+        "id": "4d877aee119b947e7f57a8c9b324249a",
+        "bytes": 99908,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/lima-3-583193.jpg": {
+        "store": "blob",
+        "id": "90957f3ca3a5c4d2fa4a4f1b40412207",
+        "bytes": 103577,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/lima-4-2c2e81.jpg": {
+        "store": "blob",
+        "id": "d7536aea3315ab94dc47b16f0f254632",
+        "bytes": 104670,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/lima-5-63a143.jpg": {
+        "store": "blob",
+        "id": "08cf9244a9b246210308f1981061e6d5",
+        "bytes": 97395,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/lima-6-c0202b.jpg": {
+        "store": "blob",
+        "id": "076567976cc679f7de60ce8c88fda6ba",
+        "bytes": 105130,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/madrid-1-2c3a4b.jpg": {
+        "store": "blob",
+        "id": "c32e2c0bad02e3f1a7dc0f4adf536f21",
+        "bytes": 131864,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/madrid-2-2f6e6a.jpg": {
+        "store": "blob",
+        "id": "ee36bdf4d8b4cbd18b2d699cd134158f",
+        "bytes": 131243,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/madrid-3-283665.jpg": {
+        "store": "blob",
+        "id": "d316fa7592b7898ea4e305ad92e6c7f9",
+        "bytes": 133892,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/madrid-4-2e2e2e.jpg": {
+        "store": "blob",
+        "id": "0620e2fe3269a3bd6e45fd32009ed387",
+        "bytes": 130119,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/madrid-5-245a43.jpg": {
+        "store": "blob",
+        "id": "af7fbf020eb37498746e20148ef29526",
+        "bytes": 131650,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/madrid-6-6e2233.jpg": {
+        "store": "blob",
+        "id": "caead19a04928d0545f4c770343ef7f1",
+        "bytes": 133699,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/napoli-1-000000.jpg": {
+        "store": "blob",
+        "id": "1f87c2f9fed48070ce165ac119166a0f",
+        "bytes": 120120,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/oslo-1-222a35.jpg": {
+        "store": "blob",
+        "id": "8d8816f4e760738f765e778a4f27357e",
+        "bytes": 145016,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/oslo-2-583193.jpg": {
+        "store": "blob",
+        "id": "51e00100bc0665f272082aab0f1bd7b4",
+        "bytes": 147143,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/oslo-3-2b2e81.jpg": {
+        "store": "blob",
+        "id": "6c3094d768c8afcbb1b00fb0ff8164fa",
+        "bytes": 147736,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/oslo-4-00695c.jpg": {
+        "store": "blob",
+        "id": "cc208bf727b06b554607596f65237c30",
+        "bytes": 147825,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/oslo-5-c0212b.jpg": {
+        "store": "blob",
+        "id": "d75520a3c0e4a9a5c1f5bd7c3869a6a4",
+        "bytes": 150277,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/oslo-6-880e4f.jpg": {
+        "store": "blob",
+        "id": "90168efed02c564de329448022423256",
+        "bytes": 149130,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/perth-1-282b32.jpg": {
+        "store": "blob",
+        "id": "41e0b6abbf7f1cbc57203ff63323b692",
+        "bytes": 97027,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/prague-1-282b32.jpg": {
+        "store": "blob",
+        "id": "848730dd9b825bd52e1bcf1ce0f82f27",
+        "bytes": 124037,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/riga-1-af9661.jpg": {
+        "store": "blob",
+        "id": "b23618ac540b245d70bdadbb985c492d",
+        "bytes": 116251,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/riga-2-282b32.jpg": {
+        "store": "blob",
+        "id": "29bec5dc5f664430c5f8ca2cc402c6b4",
+        "bytes": 115919,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-1-434244.jpg": {
+        "store": "blob",
+        "id": "2f2067055799020ad5ea7207abe4a361",
+        "bytes": 150440,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-2-c1e2e0.jpg": {
+        "store": "blob",
+        "id": "95d4d8017c63f773a0066791594649fe",
+        "bytes": 150953,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-3-ead6db.jpg": {
+        "store": "blob",
+        "id": "0a9efa46527b95a3d5be5821022bdd1e",
+        "bytes": 150847,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-4-d8d9ec.jpg": {
+        "store": "blob",
+        "id": "4e77dcd28fb9a7469eba40763daaa11c",
+        "bytes": 150656,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-5-cddfc3.jpg": {
+        "store": "blob",
+        "id": "b22512805babdc2daeb3caf583e25bef",
+        "bytes": 150803,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-6-e2bfb0.jpg": {
+        "store": "blob",
+        "id": "17c68bda30dd6664bb9306b29d4a8993",
+        "bytes": 150640,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/rotterdam-7-000000.jpg": {
+        "store": "blob",
+        "id": "b3283fe7e99fe93a9409227491eeab22",
+        "bytes": 151110,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/sydney-1-282b32.jpg": {
+        "store": "blob",
+        "id": "eedfff63ecbbba3f768c7be6236f8a64",
+        "bytes": 112062,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/tokyo-1-ecf3ff.jpg": {
+        "store": "blob",
+        "id": "df0e37bc335c8b47b549ee7c66d0d4d0",
+        "bytes": 140016,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/tokyo-2-e8e8e4.jpg": {
+        "store": "blob",
+        "id": "3d786855c2baf0029fc03a85331d1ee7",
+        "bytes": 139878,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/tokyo-3-d8e2dc.jpg": {
+        "store": "blob",
+        "id": "f49e440c2d184929d1cd9b7c687c061a",
+        "bytes": 141393,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/tokyo-4-fff1e6.jpg": {
+        "store": "blob",
+        "id": "6f1b9c924a00d6b150ed69545f13a8ef",
+        "bytes": 140666,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/tokyo-5-e9edc9.jpg": {
+        "store": "blob",
+        "id": "c228b521a06764461c2ab2ad5dabc374",
+        "bytes": 141861,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/tokyo-6-ffe5ec.jpg": {
+        "store": "blob",
+        "id": "27c62946d1eca4996b533ab36ba963f3",
+        "bytes": 141039,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/vienna-1-2e3d4f.jpg": {
+        "store": "blob",
+        "id": "6eff8e77b1b17f96a99a32f358b60cbd",
+        "bytes": 116396,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/vienna-2-2c2018.jpg": {
+        "store": "blob",
+        "id": "02b2bf25bd7cb45c5ce3dcbfbe549562",
+        "bytes": 116395,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/vienna-3-1e3038.jpg": {
+        "store": "blob",
+        "id": "0ed854a1d27b6a6a0c97c7514a1950cb",
+        "bytes": 116268,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/vienna-4-1e3a2a.jpg": {
+        "store": "blob",
+        "id": "7f38603d55b9c785941e190d7cd8e201",
+        "bytes": 116441,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/vienna-5-4a1c28.jpg": {
+        "store": "blob",
+        "id": "3d468acc3945fb4dbf52677f9140c527",
+        "bytes": 115448,
+        "type": "image/jpeg"
+      },
+      "assets/Template colour variants/vienna-6-2b2b2b.jpg": {
+        "store": "blob",
+        "id": "6b62f752116092fe6c9c187891a0a5b9",
+        "bytes": 115748,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/brunei.jpg": {
+        "store": "blob",
+        "id": "a4afebfbca14b68e4f197cdc4b9c1e7a",
+        "bytes": 77785,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/budapest.jpg": {
+        "store": "blob",
+        "id": "945f9f56a4d8f2e8fffbb2fd87966441",
+        "bytes": 75214,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/cali.jpg": {
+        "store": "blob",
+        "id": "924dff9ea3e7c2e4f197a9c2ae11c4e5",
+        "bytes": 245552,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/cannes.jpg": {
+        "store": "blob",
+        "id": "cce6670b8d25d9da984d237720b2ef5d",
+        "bytes": 258538,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/chicago.jpg": {
+        "store": "blob",
+        "id": "5bb7c705dc0c24e88fdb4198183c7eb5",
+        "bytes": 165285,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/lima.jpg": {
+        "store": "blob",
+        "id": "cc47c9ce0d14e4f238ec4343d5d492b7",
+        "bytes": 223989,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/madrid.jpg": {
+        "store": "blob",
+        "id": "8ee1d7ce2b19a6e382f923d24ff11193",
+        "bytes": 248565,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/oslo.jpg": {
+        "store": "blob",
+        "id": "6b74b354f34cb8697a8f30e7086d1fdb",
+        "bytes": 300522,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/perth.jpg": {
+        "store": "blob",
+        "id": "53d270949e1ad08dcdd0d9710a337024",
+        "bytes": 176239,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/prague.jpg": {
+        "store": "blob",
+        "id": "cd6656f623b5f762b144b53ff22c4b22",
+        "bytes": 220787,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/riga.jpg": {
+        "store": "blob",
+        "id": "4d9a774eeec405afba7310f1cc4ea6ac",
+        "bytes": 156591,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/rotterdam.jpg": {
+        "store": "blob",
+        "id": "2eb91eccff826543a7b79e2d4271fc16",
+        "bytes": 203724,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/sydney.jpg": {
+        "store": "blob",
+        "id": "d39a90282d3445be3a87ebfb67517474",
+        "bytes": 171646,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/tokyo.jpg": {
+        "store": "blob",
+        "id": "63633572f0e4f580c31aff64b37af61e",
+        "bytes": 201365,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews ES/vienna.jpg": {
+        "store": "blob",
+        "id": "01a272c9371d10a489a860d83204ed7e",
+        "bytes": 223200,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/berlin.jpg": {
+        "store": "blob",
+        "id": "c2cdb986e9b7e794ae38f1fbe0d57408",
+        "bytes": 164821,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/boston.jpg": {
+        "store": "blob",
+        "id": "32e8e520c38dbd9e16ea5918894f6b7e",
+        "bytes": 171074,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/brunei.jpg": {
+        "store": "blob",
+        "id": "bf430a39dd8b9987abd2e7a48b9783b4",
+        "bytes": 148978,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/budapest-violet.jpg": {
+        "store": "blob",
+        "id": "3d7e32c50c3c267de4f683c9b95deffa",
+        "bytes": 164318,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/budapest.jpg": {
+        "store": "blob",
+        "id": "77ae39460111dad12fc32ca259c5b414",
+        "bytes": 145014,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/cali.jpg": {
+        "store": "blob",
+        "id": "79aa3dfd7f31b956e470bc55daec8526",
+        "bytes": 151833,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/cannes.jpg": {
+        "store": "blob",
+        "id": "c134083883f84c8aac9f55cb7426b042",
+        "bytes": 166957,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/chicago.jpg": {
+        "store": "blob",
+        "id": "14c810a47b775a9b2fb80a57fe31b4c5",
+        "bytes": 127278,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/gibraltar.jpg": {
+        "store": "blob",
+        "id": "22842d87904fc5a46c889290777d7faa",
+        "bytes": 192953,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/kiev.jpg": {
+        "store": "blob",
+        "id": "5b34ff2b36d009ae03802efcac16277b",
+        "bytes": 154828,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/lima.jpg": {
+        "store": "blob",
+        "id": "f773e97345babc750b4fad6adc810e68",
+        "bytes": 135361,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/madrid.jpg": {
+        "store": "blob",
+        "id": "81d6e7b49a3391bd042166b22948f310",
+        "bytes": 157768,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/monte-carlo.jpg": {
+        "store": "blob",
+        "id": "56db64f73b07e47d12400dba954e677d",
+        "bytes": 173470,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/napoli.jpg": {
+        "store": "blob",
+        "id": "bfbf14258584bd48227ec817a78c7782",
+        "bytes": 175179,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/oslo.jpg": {
+        "store": "blob",
+        "id": "e73f14925a3293adfd3fa149e70e661a",
+        "bytes": 190769,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/perth.jpg": {
+        "store": "blob",
+        "id": "253e53c3cdb6241d335262fd25afa182",
+        "bytes": 117998,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/prague.jpg": {
+        "store": "blob",
+        "id": "29c2838d22f59f817e9c0492b1253914",
+        "bytes": 125286,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/riga.jpg": {
+        "store": "blob",
+        "id": "579583d8e5d12feafb9cfd5fdca816a6",
+        "bytes": 155077,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/rotterdam.jpg": {
+        "store": "blob",
+        "id": "928b5e3f34ce94a9506522818b907667",
+        "bytes": 198160,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/san-francisco.jpg": {
+        "store": "blob",
+        "id": "e6a7a0753a8b446b622b1868ffdb12a0",
+        "bytes": 153091,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/shanghai.jpg": {
+        "store": "blob",
+        "id": "b898091b15bc8288a11a9d21ca6efe9f",
+        "bytes": 156556,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/sydney.jpg": {
+        "store": "blob",
+        "id": "a1e75ce6edcb117c2868b79343e31c1f",
+        "bytes": 134235,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/tokyo.jpg": {
+        "store": "blob",
+        "id": "3d1e9fa2cd9d689a11c24f980858aa2c",
+        "bytes": 162677,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/vienna.jpg": {
+        "store": "blob",
+        "id": "c2946b90f89b8b429ab53d0bc654c6a3",
+        "bytes": 136268,
+        "type": "image/jpeg"
+      },
+      "assets/Template previews/vladivostok.jpg": {
+        "store": "blob",
+        "id": "c4606e99150eed87008185994bb6c3c7",
+        "bytes": 171911,
+        "type": "image/jpeg"
+      }
+    },
+    "blobBytesUsed": 18485589
+  }
+}

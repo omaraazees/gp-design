@@ -4,8 +4,7 @@ node_modules/
 # Built by node build.mjs
 dist/
 dist-*/
-# Licensed fonts live in the private repos, never here
-*.otf
-*.ttf
-*.woff
-*.woff2
+__pycache__/
+# Raw capture made with a test account, stays on the designer's machine
+design-system/components/LiveCoverLetterBuilder/source/
+design-system/tools/build_live_cover_letter_builder.py

@@ -1,0 +1,1390 @@
+{
+ "artifact": "70354e83-0af3-4d51-b6b2-fe781df5fac6",
+ "version": "1797508812-08a3",
+ "images": {
+  "004dcee10352ebbf348f5d97d7a71c85": {
+   "path": "design-system/assets/Template colour variants/cali-2-2c3a4b.jpg",
+   "type": "image/jpeg"
+  },
+  "01a987a56ea588b83aab5b35f2e56b63": {
+   "path": "design-system/assets/Template colour variants/budapest-3-583193.jpg",
+   "type": "image/jpeg"
+  },
+  "0208b4aa5e5cec19cf6f9877be5e12ac": {
+   "path": "design-system/assets/Template colour variants/brunei-4-88a5a5.jpg",
+   "type": "image/jpeg"
+  },
+  "02b2bf25bd7cb45c5ce3dcbfbe549562": {
+   "path": "design-system/assets/Template colour variants/vienna-2-2c2018.jpg",
+   "type": "image/jpeg"
+  },
+  "02b79d83d15045407533cee297cea463": {
+   "path": "design-system/assets/Uploads/02b79d83d15045407533cee297cea463.jpg",
+   "type": "image/jpeg"
+  },
+  "03659b974fa871937d701ccea65a09f6": {
+   "path": "design-system/assets/Uploads/03659b974fa871937d701ccea65a09f6.jpg",
+   "type": "image/jpeg"
+  },
+  "0620e2fe3269a3bd6e45fd32009ed387": {
+   "path": "design-system/assets/Template colour variants/madrid-4-2e2e2e.jpg",
+   "type": "image/jpeg"
+  },
+  "076567976cc679f7de60ce8c88fda6ba": {
+   "path": "design-system/assets/Template colour variants/lima-6-c0202b.jpg",
+   "type": "image/jpeg"
+  },
+  "08cf9244a9b246210308f1981061e6d5": {
+   "path": "design-system/assets/Template colour variants/lima-5-63a143.jpg",
+   "type": "image/jpeg"
+  },
+  "0a9efa46527b95a3d5be5821022bdd1e": {
+   "path": "design-system/assets/Template colour variants/rotterdam-3-ead6db.jpg",
+   "type": "image/jpeg"
+  },
+  "0ed854a1d27b6a6a0c97c7514a1950cb": {
+   "path": "design-system/assets/Template colour variants/vienna-3-1e3038.jpg",
+   "type": "image/jpeg"
+  },
+  "13d62744f4b70ed44cd0f3eb6370c3f9": {
+   "path": "design-system/assets/Uploads/13d62744f4b70ed44cd0f3eb6370c3f9.jpg",
+   "type": "image/jpeg"
+  },
+  "1457ac55b15f3647ef0d45341ce01e2f": {
+   "path": "design-system/assets/Uploads/1457ac55b15f3647ef0d45341ce01e2f.jpg",
+   "type": "image/jpeg"
+  },
+  "14c810a47b775a9b2fb80a57fe31b4c5": {
+   "path": "design-system/assets/Template previews/chicago.jpg",
+   "type": "image/jpeg"
+  },
+  "17c68bda30dd6664bb9306b29d4a8993": {
+   "path": "design-system/assets/Template colour variants/rotterdam-6-e2bfb0.jpg",
+   "type": "image/jpeg"
+  },
+  "192d9d60f65078b2da8ccaab2a11fc68": {
+   "path": "design-system/assets/Template colour variants/boston-3-14532d.jpg",
+   "type": "image/jpeg"
+  },
+  "194d8cfd4c163f250208a8dcb1aa6103": {
+   "path": "design-system/assets/Payment methods/pay-visa.png",
+   "type": "image/png"
+  },
+  "1c3232dd5030b8073a7626c0e4b7f9b7": {
+   "path": "design-system/assets/Uploads/1c3232dd5030b8073a7626c0e4b7f9b7.jpg",
+   "type": "image/jpeg"
+  },
+  "1f87c2f9fed48070ce165ac119166a0f": {
+   "path": "design-system/assets/Template colour variants/napoli-1-000000.jpg",
+   "type": "image/jpeg"
+  },
+  "223680152adc1544e15ec7386fb380c2": {
+   "path": "design-system/assets/Checkout/unlimited-cvs.svg",
+   "type": "image/svg+xml"
+  },
+  "22842d87904fc5a46c889290777d7faa": {
+   "path": "design-system/assets/Template previews/gibraltar.jpg",
+   "type": "image/jpeg"
+  },
+  "253e53c3cdb6241d335262fd25afa182": {
+   "path": "design-system/assets/Template previews/perth.jpg",
+   "type": "image/jpeg"
+  },
+  "27c62946d1eca4996b533ab36ba963f3": {
+   "path": "design-system/assets/Template colour variants/tokyo-6-ffe5ec.jpg",
+   "type": "image/jpeg"
+  },
+  "28996b1d135fde883213a8f0a9a2683b": {
+   "path": "design-system/assets/Uploads/28996b1d135fde883213a8f0a9a2683b.jpg",
+   "type": "image/jpeg"
+  },
+  "29bec5dc5f664430c5f8ca2cc402c6b4": {
+   "path": "design-system/assets/Template colour variants/riga-2-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "29c2838d22f59f817e9c0492b1253914": {
+   "path": "design-system/assets/Template previews/prague.jpg",
+   "type": "image/jpeg"
+  },
+  "2bd4bba201c88454a5048b84dc0d00a9": {
+   "path": "design-system/assets/Uploads/2bd4bba201c88454a5048b84dc0d00a9.jpg",
+   "type": "image/jpeg"
+  },
+  "2f2067055799020ad5ea7207abe4a361": {
+   "path": "design-system/assets/Template colour variants/rotterdam-1-434244.jpg",
+   "type": "image/jpeg"
+  },
+  "34bc235a1046ea09a4cbe8d3cede8f6b": {
+   "path": "design-system/assets/Template colour variants/cannes-5-edf2f7.jpg",
+   "type": "image/jpeg"
+  },
+  "3616212c13d45091eea8be3bcee1d724": {
+   "path": "design-system/assets/Payment methods/pay-amex.png",
+   "type": "image/png"
+  },
+  "36c172547b21058628c389eef9c55e23": {
+   "path": "design-system/assets/Uploads/36c172547b21058628c389eef9c55e23.jpg",
+   "type": "image/jpeg"
+  },
+  "371d66b13666c7d5b39bf7337a0cbc03": {
+   "path": "design-system/assets/Uploads/371d66b13666c7d5b39bf7337a0cbc03.jpg",
+   "type": "image/jpeg"
+  },
+  "3845a8ff50b69d749d82f8a37c2c5a17": {
+   "path": "design-system/assets/Template colour variants/berlin-5-0e6e7d.jpg",
+   "type": "image/jpeg"
+  },
+  "3a777a22a688927c396af9ce4cf3c8c1": {
+   "path": "design-system/assets/Template colour variants/boston-2-1e3a5f.jpg",
+   "type": "image/jpeg"
+  },
+  "3b7fd0dd4c7486d8aa71c4ed5814d71b": {
+   "path": "design-system/assets/Account/avatar-sample.jpg",
+   "type": "image/jpeg"
+  },
+  "3bd7f7ba0c00e6938a6de37ee4242791": {
+   "path": "design-system/assets/Template colour variants/boston-5-3b0764.jpg",
+   "type": "image/jpeg"
+  },
+  "3ca5823685d6b78168632b608ef1726f": {
+   "path": "design-system/assets/Template colour variants/berlin-8-464c54.jpg",
+   "type": "image/jpeg"
+  },
+  "3d1e9fa2cd9d689a11c24f980858aa2c": {
+   "path": "design-system/assets/Template previews/tokyo.jpg",
+   "type": "image/jpeg"
+  },
+  "3d468acc3945fb4dbf52677f9140c527": {
+   "path": "design-system/assets/Template colour variants/vienna-5-4a1c28.jpg",
+   "type": "image/jpeg"
+  },
+  "3d786855c2baf0029fc03a85331d1ee7": {
+   "path": "design-system/assets/Template colour variants/tokyo-2-e8e8e4.jpg",
+   "type": "image/jpeg"
+  },
+  "4103c1bd5b83d7903dee7031c87b011b": {
+   "path": "design-system/assets/Template colour variants/cali-3-583193.jpg",
+   "type": "image/jpeg"
+  },
+  "41d09e3fa2e80d99abb6575e17a098d9": {
+   "path": "design-system/assets/Template colour variants/cannes-6-eaf4f5.jpg",
+   "type": "image/jpeg"
+  },
+  "41d2a2ce537e717dbffdd8fa5288dcf8": {
+   "path": "design-system/assets/Uploads/41d2a2ce537e717dbffdd8fa5288dcf8.jpg",
+   "type": "image/jpeg"
+  },
+  "41e0b6abbf7f1cbc57203ff63323b692": {
+   "path": "design-system/assets/Template colour variants/perth-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "42a3ce7f846a5713625c731f4b576b6b": {
+   "path": "design-system/assets/Uploads/42a3ce7f846a5713625c731f4b576b6b.jpg",
+   "type": "image/jpeg"
+  },
+  "4428ff18d3a4825f1f07a7010a5054ba": {
+   "path": "design-system/assets/Template colour variants/gibraltar-4-881337.jpg",
+   "type": "image/jpeg"
+  },
+  "464b94cc498e4eb0af8c9aa3d60a8961": {
+   "path": "design-system/assets/Template colour variants/chicago-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "46ebb0ea91f3799edebfeb6533e5f479": {
+   "path": "design-system/assets/Template colour variants/cannes-2-ebeae7.jpg",
+   "type": "image/jpeg"
+  },
+  "48292520e0942cd8844e6139c501fead": {
+   "path": "design-system/assets/Uploads/48292520e0942cd8844e6139c501fead.jpg",
+   "type": "image/jpeg"
+  },
+  "4b59a28010b3f95bd188958a59852318": {
+   "path": "design-system/assets/Template colour variants/gibraltar-3-115e59.jpg",
+   "type": "image/jpeg"
+  },
+  "4d877aee119b947e7f57a8c9b324249a": {
+   "path": "design-system/assets/Template colour variants/lima-2-2c3a4b.jpg",
+   "type": "image/jpeg"
+  },
+  "4e77dcd28fb9a7469eba40763daaa11c": {
+   "path": "design-system/assets/Template colour variants/rotterdam-4-d8d9ec.jpg",
+   "type": "image/jpeg"
+  },
+  "51e00100bc0665f272082aab0f1bd7b4": {
+   "path": "design-system/assets/Template colour variants/oslo-2-583193.jpg",
+   "type": "image/jpeg"
+  },
+  "5376f95e246b086899beef0cd7f30087": {
+   "path": "design-system/assets/Checkout/trust-cancel.svg",
+   "type": "image/svg+xml"
+  },
+  "5666d20a91ecd2b80cd67c8447285609": {
+   "path": "design-system/assets/Template colour variants/cali-6-c0202b.jpg",
+   "type": "image/jpeg"
+  },
+  "56db64f73b07e47d12400dba954e677d": {
+   "path": "design-system/assets/Template previews/monte-carlo.jpg",
+   "type": "image/jpeg"
+  },
+  "579583d8e5d12feafb9cfd5fdca816a6": {
+   "path": "design-system/assets/Template previews/riga.jpg",
+   "type": "image/jpeg"
+  },
+  "58f3d087e56cf091e1c77f65e8f87376": {
+   "path": "design-system/assets/Uploads/58f3d087e56cf091e1c77f65e8f87376.jpg",
+   "type": "image/jpeg"
+  },
+  "593a4c68a6a4f934fd0bd3a07a1a5a7d": {
+   "path": "design-system/assets/Uploads/593a4c68a6a4f934fd0bd3a07a1a5a7d.jpg",
+   "type": "image/jpeg"
+  },
+  "5b34ff2b36d009ae03802efcac16277b": {
+   "path": "design-system/assets/Template previews/kiev.jpg",
+   "type": "image/jpeg"
+  },
+  "5bbf1f4f4ae567041c7fc6f0eb05833b": {
+   "path": "design-system/assets/Uploads/5bbf1f4f4ae567041c7fc6f0eb05833b.jpg",
+   "type": "image/jpeg"
+  },
+  "5d30705645f492875b5af746312df6f3": {
+   "path": "design-system/assets/Uploads/5d30705645f492875b5af746312df6f3.svg",
+   "type": "image/svg+xml"
+  },
+  "6905d216145cb05cda90156768066c7c": {
+   "path": "design-system/assets/Checkout/guarantee-badge.svg",
+   "type": "image/svg+xml"
+  },
+  "6b62f752116092fe6c9c187891a0a5b9": {
+   "path": "design-system/assets/Template colour variants/vienna-6-2b2b2b.jpg",
+   "type": "image/jpeg"
+  },
+  "6c3094d768c8afcbb1b00fb0ff8164fa": {
+   "path": "design-system/assets/Template colour variants/oslo-3-2b2e81.jpg",
+   "type": "image/jpeg"
+  },
+  "6eff8e77b1b17f96a99a32f358b60cbd": {
+   "path": "design-system/assets/Template colour variants/vienna-1-2e3d4f.jpg",
+   "type": "image/jpeg"
+  },
+  "6f1b9c924a00d6b150ed69545f13a8ef": {
+   "path": "design-system/assets/Template colour variants/tokyo-4-fff1e6.jpg",
+   "type": "image/jpeg"
+  },
+  "72312b2ac6a20ec67418247b6ded3ca8": {
+   "path": "design-system/assets/Uploads/72312b2ac6a20ec67418247b6ded3ca8.jpg",
+   "type": "image/jpeg"
+  },
+  "739a8515c1fc9fea3ac6fc17b496303b": {
+   "path": "design-system/assets/Logos/cvelevator-mark.svg",
+   "type": "image/svg+xml"
+  },
+  "744eb3a824b9c94ec4820d15f697e646": {
+   "path": "design-system/assets/Template colour variants/budapest-2-2c3a4b.jpg",
+   "type": "image/jpeg"
+  },
+  "7562d6c273fac0a0968da11e697a5a34": {
+   "path": "design-system/assets/Uploads/7562d6c273fac0a0968da11e697a5a34.jpg",
+   "type": "image/jpeg"
+  },
+  "76ce5647aa0ef8822686815b9e0a36bd": {
+   "path": "design-system/assets/Template colour variants/gibraltar-5-4a4063.jpg",
+   "type": "image/jpeg"
+  },
+  "76f1ac8109d71949cdc8ff5982d0dd91": {
+   "path": "design-system/assets/Uploads/76f1ac8109d71949cdc8ff5982d0dd91.jpg",
+   "type": "image/jpeg"
+  },
+  "77ae39460111dad12fc32ca259c5b414": {
+   "path": "design-system/assets/Template previews/budapest.jpg",
+   "type": "image/jpeg"
+  },
+  "78c332b7677a0ec55d3d7e53ba9e3974": {
+   "path": "design-system/assets/Template colour variants/brunei-2-ec83aa.jpg",
+   "type": "image/jpeg"
+  },
+  "79aa3dfd7f31b956e470bc55daec8526": {
+   "path": "design-system/assets/Template previews/cali.jpg",
+   "type": "image/jpeg"
+  },
+  "7cb7124bea7ee6b17f205d12bc8aebc5": {
+   "path": "design-system/assets/Checkout/check-ready.svg",
+   "type": "image/svg+xml"
+  },
+  "7eabd8732139e1f958d8a818380672e6": {
+   "path": "design-system/assets/Template colour variants/brunei-3-9ea1d4.jpg",
+   "type": "image/jpeg"
+  },
+  "7f38603d55b9c785941e190d7cd8e201": {
+   "path": "design-system/assets/Template colour variants/vienna-4-1e3a2a.jpg",
+   "type": "image/jpeg"
+  },
+  "7f5f7ebdc7bad3d835a68ede53d76e3f": {
+   "path": "design-system/assets/Template colour variants/boston-4-7f1d1d.jpg",
+   "type": "image/jpeg"
+  },
+  "80042ab502af1368137ef674b81ddf8a": {
+   "path": "design-system/assets/Template colour variants/budapest-4-2c2e81.jpg",
+   "type": "image/jpeg"
+  },
+  "81d6e7b49a3391bd042166b22948f310": {
+   "path": "design-system/assets/Template previews/madrid.jpg",
+   "type": "image/jpeg"
+  },
+  "848730dd9b825bd52e1bcf1ce0f82f27": {
+   "path": "design-system/assets/Template colour variants/prague-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "85f805a53bc24bc9bf0f75548b50840e": {
+   "path": "design-system/assets/Template colour variants/gibraltar-1-0a0a0a.jpg",
+   "type": "image/jpeg"
+  },
+  "895ba7fa6355ca42c601834b07d52e2b": {
+   "path": "design-system/assets/Template colour variants/boston-7-c9a86a.jpg",
+   "type": "image/jpeg"
+  },
+  "8a36ca1746cc99972560e695fb50d830": {
+   "path": "design-system/assets/Uploads/8a36ca1746cc99972560e695fb50d830.jpg",
+   "type": "image/jpeg"
+  },
+  "8ba903dd106739ae22d01b02a0052742": {
+   "path": "design-system/assets/Template colour variants/brunei-1-4e6693.jpg",
+   "type": "image/jpeg"
+  },
+  "8d8816f4e760738f765e778a4f27357e": {
+   "path": "design-system/assets/Template colour variants/oslo-1-222a35.jpg",
+   "type": "image/jpeg"
+  },
+  "90168efed02c564de329448022423256": {
+   "path": "design-system/assets/Template colour variants/oslo-6-880e4f.jpg",
+   "type": "image/jpeg"
+  },
+  "90957f3ca3a5c4d2fa4a4f1b40412207": {
+   "path": "design-system/assets/Template colour variants/lima-3-583193.jpg",
+   "type": "image/jpeg"
+  },
+  "9280cde2e4775994166e55001355a1cd": {
+   "path": "design-system/assets/Uploads/9280cde2e4775994166e55001355a1cd.jpg",
+   "type": "image/jpeg"
+  },
+  "928b5e3f34ce94a9506522818b907667": {
+   "path": "design-system/assets/Template previews/rotterdam.jpg",
+   "type": "image/jpeg"
+  },
+  "95d4d8017c63f773a0066791594649fe": {
+   "path": "design-system/assets/Template colour variants/rotterdam-2-c1e2e0.jpg",
+   "type": "image/jpeg"
+  },
+  "9bc29c1e990613e7303500b0af250537": {
+   "path": "design-system/assets/Uploads/9bc29c1e990613e7303500b0af250537.png",
+   "type": "image/png"
+  },
+  "9bf16637e8d9199dc249e984e23a200d": {
+   "path": "design-system/assets/Template colour variants/brunei-5-8d99ae.jpg",
+   "type": "image/jpeg"
+  },
+  "9cbcf91ae4daa24146135f678db70faa": {
+   "path": "design-system/assets/Uploads/9cbcf91ae4daa24146135f678db70faa.jpg",
+   "type": "image/jpeg"
+  },
+  "9f2af607ab4fb3901602a2d6412fc038": {
+   "path": "design-system/assets/Uploads/9f2af607ab4fb3901602a2d6412fc038.jpg",
+   "type": "image/jpeg"
+  },
+  "9f401cb5d45328e251c98c0ca404a83d": {
+   "path": "design-system/assets/Checkout/trust-instant.svg",
+   "type": "image/svg+xml"
+  },
+  "9f7efe9a381ec550a6baf03d2bb1314f": {
+   "path": "design-system/assets/Checkout/cancel-anytime.svg",
+   "type": "image/svg+xml"
+  },
+  "a1968c76974a970365497aebbfe067a4": {
+   "path": "design-system/assets/Uploads/a1968c76974a970365497aebbfe067a4.jpg",
+   "type": "image/jpeg"
+  },
+  "a1e75ce6edcb117c2868b79343e31c1f": {
+   "path": "design-system/assets/Template previews/sydney.jpg",
+   "type": "image/jpeg"
+  },
+  "a3f715fe80b7f887151138d77a1da776": {
+   "path": "design-system/assets/Template colour variants/berlin-6-2e4e9e.jpg",
+   "type": "image/jpeg"
+  },
+  "a7fd4163d5acad2f96be9769ca43f907": {
+   "path": "design-system/assets/Uploads/a7fd4163d5acad2f96be9769ca43f907.jpg",
+   "type": "image/jpeg"
+  },
+  "a8e3c7409a488bb9ac9177f7ca9e4a87": {
+   "path": "design-system/assets/Template colour variants/gibraltar-2-4338ca.jpg",
+   "type": "image/jpeg"
+  },
+  "a9b8e43c51ef717836d7504c1281754b": {
+   "path": "design-system/assets/Template colour variants/boston-6-831843.jpg",
+   "type": "image/jpeg"
+  },
+  "abfcdff9824a9de7f8b4d7579b6f6b2b": {
+   "path": "design-system/assets/Uploads/abfcdff9824a9de7f8b4d7579b6f6b2b.jpg",
+   "type": "image/jpeg"
+  },
+  "ac87aca1cf1381663955477d4804188e": {
+   "path": "design-system/assets/Template colour variants/lima-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "af5c40cd41e8a89c397f7569311028fd": {
+   "path": "design-system/assets/Template colour variants/gibraltar-6-4a1e2c.jpg",
+   "type": "image/jpeg"
+  },
+  "af7fbf020eb37498746e20148ef29526": {
+   "path": "design-system/assets/Template colour variants/madrid-5-245a43.jpg",
+   "type": "image/jpeg"
+  },
+  "b0462bad86c4ff10fed235ddabd9e2bb": {
+   "path": "design-system/assets/Checkout/lock.svg",
+   "type": "image/svg+xml"
+  },
+  "b167a6028ed11a4d2377638a3b1f7385": {
+   "path": "design-system/assets/Uploads/b167a6028ed11a4d2377638a3b1f7385.svg",
+   "type": "image/svg+xml"
+  },
+  "b22512805babdc2daeb3caf583e25bef": {
+   "path": "design-system/assets/Template colour variants/rotterdam-5-cddfc3.jpg",
+   "type": "image/jpeg"
+  },
+  "b23618ac540b245d70bdadbb985c492d": {
+   "path": "design-system/assets/Template colour variants/riga-1-af9661.jpg",
+   "type": "image/jpeg"
+  },
+  "b321b951c849ee4c01189f61ef4471df": {
+   "path": "design-system/assets/Uploads/b321b951c849ee4c01189f61ef4471df.jpg",
+   "type": "image/jpeg"
+  },
+  "b3283fe7e99fe93a9409227491eeab22": {
+   "path": "design-system/assets/Template colour variants/rotterdam-7-000000.jpg",
+   "type": "image/jpeg"
+  },
+  "b4f8df7e58879c50b8d0920ab00b587f": {
+   "path": "design-system/assets/Checkout/ai-models.svg",
+   "type": "image/svg+xml"
+  },
+  "b898091b15bc8288a11a9d21ca6efe9f": {
+   "path": "design-system/assets/Template previews/shanghai.jpg",
+   "type": "image/jpeg"
+  },
+  "ba987d2a919b68c95633c8b5ad63d865": {
+   "path": "design-system/assets/Payment methods/pay-cb.png",
+   "type": "image/png"
+  },
+  "bcc3bea6b036ec4f5390a720f1b204bc": {
+   "path": "design-system/assets/Checkout/multiple-formats.svg",
+   "type": "image/svg+xml"
+  },
+  "bf430a39dd8b9987abd2e7a48b9783b4": {
+   "path": "design-system/assets/Template previews/brunei.jpg",
+   "type": "image/jpeg"
+  },
+  "bfbf14258584bd48227ec817a78c7782": {
+   "path": "design-system/assets/Template previews/napoli.jpg",
+   "type": "image/jpeg"
+  },
+  "c134083883f84c8aac9f55cb7426b042": {
+   "path": "design-system/assets/Template previews/cannes.jpg",
+   "type": "image/jpeg"
+  },
+  "c228b521a06764461c2ab2ad5dabc374": {
+   "path": "design-system/assets/Template colour variants/tokyo-5-e9edc9.jpg",
+   "type": "image/jpeg"
+  },
+  "c2946b90f89b8b429ab53d0bc654c6a3": {
+   "path": "design-system/assets/Template previews/vienna.jpg",
+   "type": "image/jpeg"
+  },
+  "c32e2c0bad02e3f1a7dc0f4adf536f21": {
+   "path": "design-system/assets/Template colour variants/madrid-1-2c3a4b.jpg",
+   "type": "image/jpeg"
+  },
+  "c4606e99150eed87008185994bb6c3c7": {
+   "path": "design-system/assets/Template previews/vladivostok.jpg",
+   "type": "image/jpeg"
+  },
+  "c739ff7a2722b36659f1cbaa699030ff": {
+   "path": "design-system/assets/Template colour variants/boston-1-2d2d2e.jpg",
+   "type": "image/jpeg"
+  },
+  "c7b8e1ab438ce6d09639151afb3b4a45": {
+   "path": "design-system/assets/Uploads/c7b8e1ab438ce6d09639151afb3b4a45.jpg",
+   "type": "image/jpeg"
+  },
+  "caead19a04928d0545f4c770343ef7f1": {
+   "path": "design-system/assets/Template colour variants/madrid-6-6e2233.jpg",
+   "type": "image/jpeg"
+  },
+  "cc208bf727b06b554607596f65237c30": {
+   "path": "design-system/assets/Template colour variants/oslo-4-00695c.jpg",
+   "type": "image/jpeg"
+  },
+  "ce7e7090420a13fdf41d6938677d8996": {
+   "path": "design-system/assets/Checkout/trust-guarantee.svg",
+   "type": "image/svg+xml"
+  },
+  "cefb3244c82c92179ad830c014e2fafc": {
+   "path": "design-system/assets/Uploads/cefb3244c82c92179ad830c014e2fafc.jpg",
+   "type": "image/jpeg"
+  },
+  "cf5ded6143a8d85ba0db25d286ef7d1c": {
+   "path": "design-system/assets/Template colour variants/berlin-2-2c5e3b.jpg",
+   "type": "image/jpeg"
+  },
+  "cf73ddfd930f1aea52398df30f2207e0": {
+   "path": "design-system/assets/Template colour variants/budapest-6-c0202b.jpg",
+   "type": "image/jpeg"
+  },
+  "d0fd7033eea6fb26bc4ec1bc6679b0c3": {
+   "path": "design-system/assets/Uploads/d0fd7033eea6fb26bc4ec1bc6679b0c3.jpg",
+   "type": "image/jpeg"
+  },
+  "d17c1e275de2292246480316db4d96a1": {
+   "path": "design-system/assets/Payment methods/pay-mastercard.png",
+   "type": "image/png"
+  },
+  "d30a004b5c9a554e7cba8eb8f5d00c76": {
+   "path": "design-system/assets/Template colour variants/cannes-3-f3f3f3.jpg",
+   "type": "image/jpeg"
+  },
+  "d316fa7592b7898ea4e305ad92e6c7f9": {
+   "path": "design-system/assets/Template colour variants/madrid-3-283665.jpg",
+   "type": "image/jpeg"
+  },
+  "d686c68d93c9cf554f7e8920c4fd91bb": {
+   "path": "design-system/assets/Uploads/d686c68d93c9cf554f7e8920c4fd91bb.jpg",
+   "type": "image/jpeg"
+  },
+  "d7536aea3315ab94dc47b16f0f254632": {
+   "path": "design-system/assets/Template colour variants/lima-4-2c2e81.jpg",
+   "type": "image/jpeg"
+  },
+  "d75520a3c0e4a9a5c1f5bd7c3869a6a4": {
+   "path": "design-system/assets/Template colour variants/oslo-5-c0212b.jpg",
+   "type": "image/jpeg"
+  },
+  "d93426822b3871c5415df12a90f31250": {
+   "path": "design-system/assets/Template colour variants/cali-5-63a143.jpg",
+   "type": "image/jpeg"
+  },
+  "d97905383d177edf4ae8a60e34e611ff": {
+   "path": "design-system/assets/Template colour variants/cali-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "db01d83dc3f07747580d67ee735003e4": {
+   "path": "design-system/assets/Illustrations/dreamresume-no-resume.jpg",
+   "type": "image/jpeg"
+  },
+  "dc8c2ba66b8764ac6cc35ccafe27a66d": {
+   "path": "design-system/assets/Uploads/dc8c2ba66b8764ac6cc35ccafe27a66d.jpg",
+   "type": "image/jpeg"
+  },
+  "df0e37bc335c8b47b549ee7c66d0d4d0": {
+   "path": "design-system/assets/Template colour variants/tokyo-1-ecf3ff.jpg",
+   "type": "image/jpeg"
+  },
+  "e0ef33e8bc6fab1e6f8ac36a6d32b0c5": {
+   "path": "design-system/assets/Template colour variants/berlin-4-2e2e2e.jpg",
+   "type": "image/jpeg"
+  },
+  "e2079103398a76fce3d5c9454c5a73bc": {
+   "path": "design-system/assets/Template colour variants/budapest-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "e33270166cbaf1073fe8ca6ac838feaa": {
+   "path": "design-system/assets/Checkout/trial-calendar.svg",
+   "type": "image/svg+xml"
+  },
+  "e597f42d108d0d52c33d957d601fa51f": {
+   "path": "design-system/assets/Template colour variants/berlin-7-6e655a.jpg",
+   "type": "image/jpeg"
+  },
+  "e61d1d6e06366c34b23ab10b88508856": {
+   "path": "design-system/assets/Template colour variants/budapest-5-63a143.jpg",
+   "type": "image/jpeg"
+  },
+  "e6a7a0753a8b446b622b1868ffdb12a0": {
+   "path": "design-system/assets/Template previews/san-francisco.jpg",
+   "type": "image/jpeg"
+  },
+  "e73f14925a3293adfd3fa149e70e661a": {
+   "path": "design-system/assets/Template previews/oslo.jpg",
+   "type": "image/jpeg"
+  },
+  "ea35316fb2f1872395d14153ab65f21a": {
+   "path": "design-system/assets/Template colour variants/berlin-1-283665.jpg",
+   "type": "image/jpeg"
+  },
+  "ec440367571ffa9da6385da47c794c18": {
+   "path": "design-system/assets/Template colour variants/cali-4-2c2e81.jpg",
+   "type": "image/jpeg"
+  },
+  "eceafa1bcab1dc49619580f028e769e3": {
+   "path": "design-system/assets/Checkout/cover-letter.svg",
+   "type": "image/svg+xml"
+  },
+  "ee36bdf4d8b4cbd18b2d699cd134158f": {
+   "path": "design-system/assets/Template colour variants/madrid-2-2f6e6a.jpg",
+   "type": "image/jpeg"
+  },
+  "ee767fc9bb0f0a486cb85bba589136c7": {
+   "path": "design-system/assets/Template colour variants/cannes-1-f5f5f5.jpg",
+   "type": "image/jpeg"
+  },
+  "eedfff63ecbbba3f768c7be6236f8a64": {
+   "path": "design-system/assets/Template colour variants/sydney-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "efdeeac276389c18e02761b9856f0c73": {
+   "path": "design-system/assets/Uploads/efdeeac276389c18e02761b9856f0c73.jpg",
+   "type": "image/jpeg"
+  },
+  "f49e440c2d184929d1cd9b7c687c061a": {
+   "path": "design-system/assets/Template colour variants/tokyo-3-d8e2dc.jpg",
+   "type": "image/jpeg"
+  },
+  "f50fc367b7c623f452d7748928814773": {
+   "path": "design-system/assets/Template colour variants/berlin-9-34506b.jpg",
+   "type": "image/jpeg"
+  },
+  "f773e97345babc750b4fad6adc810e68": {
+   "path": "design-system/assets/Template previews/lima.jpg",
+   "type": "image/jpeg"
+  },
+  "f8dd9bede9887e575941f2b030286295": {
+   "path": "design-system/assets/Template colour variants/cannes-4-f9eef1.jpg",
+   "type": "image/jpeg"
+  },
+  "fae82e62815a760c2326f7f4497d359e": {
+   "path": "design-system/assets/Template colour variants/berlin-3-ffe5ec.jpg",
+   "type": "image/jpeg"
+  },
+  "fe845860136e66ed4a7c6f3a42c8e9f2": {
+   "path": "design-system/assets/Uploads/fe845860136e66ed4a7c6f3a42c8e9f2.jpg",
+   "type": "image/jpeg"
+  },
+  "aac3a44a4c0d32bab0d7e6a68ca86843": {
+   "path": "design-system/assets/Cover letter colour variants/budapest-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "1820d7a91b2255b97536e42176199e2c": {
+   "path": "design-system/assets/Cover letter colour variants/chicago-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "090d119a8d721f44d3a1a669e2b7112b": {
+   "path": "design-system/assets/Cover letter colour variants/kiev-1-f2e1d9.jpg",
+   "type": "image/jpeg"
+  },
+  "e3b14fc950b1f59b0129e16d61b4548d": {
+   "path": "design-system/assets/Cover letter colour variants/monte-carlo-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "174af284c1c3ae663a48499e5495a695": {
+   "path": "design-system/assets/Cover letter colour variants/perth-1-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "529cce69241608cebb07af3a680f7d25": {
+   "path": "design-system/assets/Cover letter colour variants/riga-1-af9661.jpg",
+   "type": "image/jpeg"
+  },
+  "2ec031fb743fe7d24ce6c90a4d974dd0": {
+   "path": "design-system/assets/Cover letter colour variants/tokyo-1-ecf3ff.jpg",
+   "type": "image/jpeg"
+  },
+  "a9e26f47570f78530d53dba0312a3d1f": {
+   "path": "design-system/assets/Cover letter states/budapest-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "5a2ec8325250aeb8cf32cb3827b0c811": {
+   "path": "design-system/assets/Cover letter states/budapest-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "4562dc0900a4c3a2be764d4b30f0612a": {
+   "path": "design-system/assets/Cover letter states/budapest-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "59e14268bfd5af08a551e969545166e8": {
+   "path": "design-system/assets/Cover letter states/chicago-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "63ab10f36cd4256a5d1dd05e68a286b0": {
+   "path": "design-system/assets/Cover letter states/chicago-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "2b0575ae133e8ce1af63d074488db653": {
+   "path": "design-system/assets/Cover letter states/chicago-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "0fb3ebaa56b1869df1001b6d2e5a3a11": {
+   "path": "design-system/assets/Cover letter states/kiev-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "60ba9bdf1bb1a0452e4b96bbb7f3036e": {
+   "path": "design-system/assets/Cover letter states/kiev-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "1bec3e9713a345fc94b2e94035ee9174": {
+   "path": "design-system/assets/Cover letter states/kiev-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "15bcee43810fd0c417a6d8567de7c022": {
+   "path": "design-system/assets/Cover letter states/monte-carlo-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "97728761bfea727a47b502759dac60d4": {
+   "path": "design-system/assets/Cover letter states/monte-carlo-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "90fba776526a80a15500be41bc41d8b2": {
+   "path": "design-system/assets/Cover letter states/monte-carlo-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "dfeedf168fbac3604aa1295f607c74b9": {
+   "path": "design-system/assets/Cover letter states/perth-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "59f3fe943f4c55e8f4d53bf6932f9736": {
+   "path": "design-system/assets/Cover letter states/perth-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "a953ae8332aae2828a5c365f02f3f31c": {
+   "path": "design-system/assets/Cover letter states/perth-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "54f30779c367ecc5ba72ad915088a527": {
+   "path": "design-system/assets/Cover letter states/riga-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "f4a6f99959dfa51cc1ddc0e3cd49c940": {
+   "path": "design-system/assets/Cover letter states/riga-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "581b427c723843a1404b27c8ed8a4477": {
+   "path": "design-system/assets/Cover letter states/riga-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "2eeb5ae8259cc631cbd7c180d2dd1bad": {
+   "path": "design-system/assets/Cover letter states/tokyo-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "f09c8103633a472094ad08b57e4a884e": {
+   "path": "design-system/assets/Cover letter states/tokyo-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "3e33a35e69746935124c6ea09eeeb74b": {
+   "path": "design-system/assets/Cover letter states/tokyo-no-photo-summary.jpg",
+   "type": "image/jpeg"
+  },
+  "dd3688fa35aeb37d4d0ed8b52705be68": {
+   "path": "design-system/assets/Cover letter colour variants/budapest-2-2c3a4b.jpg",
+   "type": "image/jpeg"
+  },
+  "57aa50cda622e62ad21b9458e352c6e7": {
+   "path": "design-system/assets/Cover letter colour variants/budapest-3-583193.jpg",
+   "type": "image/jpeg"
+  },
+  "242e6ee8317dbfffe294327646bd7936": {
+   "path": "design-system/assets/Cover letter colour variants/budapest-4-2c2e81.jpg",
+   "type": "image/jpeg"
+  },
+  "3fced9065f9992cca22b925128158060": {
+   "path": "design-system/assets/Cover letter colour variants/budapest-5-63a143.jpg",
+   "type": "image/jpeg"
+  },
+  "af805cc428726442a8abcc622878c6c5": {
+   "path": "design-system/assets/Cover letter colour variants/budapest-6-c0202b.jpg",
+   "type": "image/jpeg"
+  },
+  "deddfee1cf9ce5803a7374021df0fbc4": {
+   "path": "design-system/assets/Cover letter colour variants/kiev-2-d6d6d6.jpg",
+   "type": "image/jpeg"
+  },
+  "2965190d8952cb8a76d5aabb77bb5feb": {
+   "path": "design-system/assets/Cover letter colour variants/kiev-3-484848.jpg",
+   "type": "image/jpeg"
+  },
+  "93cf863c604b2042d0c70864b9a08f38": {
+   "path": "design-system/assets/Cover letter colour variants/kiev-4-b0d1d7.jpg",
+   "type": "image/jpeg"
+  },
+  "79952f6e83d87134ccd81d7542162bfa": {
+   "path": "design-system/assets/Cover letter colour variants/kiev-5-065154.jpg",
+   "type": "image/jpeg"
+  },
+  "3e22f5186b7bb3f4bae4828cd19b8cfd": {
+   "path": "design-system/assets/Cover letter colour variants/riga-2-282b32.jpg",
+   "type": "image/jpeg"
+  },
+  "7baa934269cf7a6a1f618f2d1a7fa1c0": {
+   "path": "design-system/assets/Cover letter colour variants/tokyo-2-e8e8e4.jpg",
+   "type": "image/jpeg"
+  },
+  "506d8463a03ba660acfb828f756ea82c": {
+   "path": "design-system/assets/Cover letter colour variants/tokyo-3-d8e2dc.jpg",
+   "type": "image/jpeg"
+  },
+  "173f2dbbf101a214507e7465b8405890": {
+   "path": "design-system/assets/Cover letter colour variants/tokyo-4-fff1e6.jpg",
+   "type": "image/jpeg"
+  },
+  "afdf5a123c85cf33de709d27855d7f17": {
+   "path": "design-system/assets/Cover letter colour variants/tokyo-5-e9edc9.jpg",
+   "type": "image/jpeg"
+  },
+  "2e5ac017792e52904130124b2a5eb6aa": {
+   "path": "design-system/assets/Cover letter colour variants/tokyo-6-ffe5ec.jpg",
+   "type": "image/jpeg"
+  },
+  "5463343df66515fda17c2c41d58ced4c": {
+   "path": "design-system/assets/Template states/berlin-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "55d44589f522962765a8b5e33e10e722": {
+   "path": "design-system/assets/Template states/berlin-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "85eeaad64b37f8be673851e300391bab": {
+   "path": "design-system/assets/Template states/berlin-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "31f10a7329c83ea34de30b34ba0a73cf": {
+   "path": "design-system/assets/Template states/berlin-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "db249d8d6e292d2a1eea2c38b75da905": {
+   "path": "design-system/assets/Template states/boston-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "d8b6e2f4a19c42ed4b58c1ef378ed87c": {
+   "path": "design-system/assets/Template states/boston-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "6edac41d468b979b6387149967136bbe": {
+   "path": "design-system/assets/Template states/boston-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "b883702bf26f23baebcaced75da53a3a": {
+   "path": "design-system/assets/Template states/boston-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "e3a02cdb5e6085297dac334773f23181": {
+   "path": "design-system/assets/Template states/brunei-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "5b980b32a4ebeacf98c68540fe67af9f": {
+   "path": "design-system/assets/Template states/brunei-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "8d09f1849b1fafb2b367ee517279023f": {
+   "path": "design-system/assets/Template states/brunei-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "dfe78427467ebed6bd00d8da8710fa5e": {
+   "path": "design-system/assets/Template states/brunei-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "e8c3a77cd2e51a93d37949eae071bd1d": {
+   "path": "design-system/assets/Template states/budapest-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "81b1ac95970861cc996349e0876d57b1": {
+   "path": "design-system/assets/Template states/budapest-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "50c9cd7a8f2d78655a610e7ba5f7b185": {
+   "path": "design-system/assets/Template states/budapest-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "564e5edcfce7845b38e5bc6fc43726ee": {
+   "path": "design-system/assets/Template states/budapest-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "adf6e0cb92eed38ae9ecef0858da6804": {
+   "path": "design-system/assets/Template states/cannes-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "287594b429873a75dfeec32d1f9f8d43": {
+   "path": "design-system/assets/Template states/cannes-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "960682ca607c9289c33e9fe7988dae17": {
+   "path": "design-system/assets/Template states/cannes-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "0c5c148b2920df83a387ea0a0b3382d8": {
+   "path": "design-system/assets/Template states/cannes-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "91305d36f825d20ed52fc558f6d69bc8": {
+   "path": "design-system/assets/Template states/chicago-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "bf39c37b025ca2d526178265a2ed752c": {
+   "path": "design-system/assets/Template states/chicago-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "0cd2d852e8effbbf718b1990e854b376": {
+   "path": "design-system/assets/Template states/chicago-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "813cf35bbc0a0ebe1712c4886b90cf8e": {
+   "path": "design-system/assets/Template states/chicago-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "fa4729cd450321ce28973057f065a408": {
+   "path": "design-system/assets/Template colour variants/geneva-1-2b2b2b.jpg",
+   "type": "image/jpeg"
+  },
+  "f3c6970a6b4942675c9d3fcf4e916ba1": {
+   "path": "design-system/assets/Template states/geneva-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "eee3d10267e97e1b621e1c44900ad104": {
+   "path": "design-system/assets/Template states/geneva-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "ac5beb3a3ece74f8000f9e2e6861c8ce": {
+   "path": "design-system/assets/Template states/geneva-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "5a3f2333a3b599efc2f641e86d20cc05": {
+   "path": "design-system/assets/Template states/gibraltar-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "aa1b9df64133ef5779f97fdc39f580fb": {
+   "path": "design-system/assets/Template states/gibraltar-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "29a75993c0e85c3d5e2249b3aaa89b8a": {
+   "path": "design-system/assets/Template states/gibraltar-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "f29f01dcc15ce477444a2a86f966c99e": {
+   "path": "design-system/assets/Template states/gibraltar-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "2cfc87b5937d36b3d7aba8ab1f47f4f8": {
+   "path": "design-system/assets/Template colour variants/kiev-1-f2e1d9.jpg",
+   "type": "image/jpeg"
+  },
+  "05aeff3426070f48e504d774ee99ff90": {
+   "path": "design-system/assets/Template states/kiev-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "1dd3e3261750a2a408d2e01567839f01": {
+   "path": "design-system/assets/Template states/kiev-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "ebff2a8100bec3a5ceb345de9f52ae08": {
+   "path": "design-system/assets/Template states/kiev-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "f98576734a1b662400f183d614a47002": {
+   "path": "design-system/assets/Template states/madrid-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "b8901096dd563f6b0626df8514b1b50b": {
+   "path": "design-system/assets/Template states/madrid-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "17af8f52546abdb5a5e793a57bbcd9ca": {
+   "path": "design-system/assets/Template states/madrid-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "65c27a34b1b97a5efcb6f4c238e64265": {
+   "path": "design-system/assets/Template states/madrid-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "067b483021e70f0f61d5f384801affd3": {
+   "path": "design-system/assets/Template states/monte-carlo-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "a17172db1b63fdad2dcfa6f5c22251ec": {
+   "path": "design-system/assets/Template states/monte-carlo-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "b785dcf9ef0c19d9053befdb26c53922": {
+   "path": "design-system/assets/Template states/monte-carlo-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "15a62c1c44bd9a24f1b3106e091c93e5": {
+   "path": "design-system/assets/Template states/monte-carlo-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "d095b45e64698ce1ebcd2d18f66ffb35": {
+   "path": "design-system/assets/Template states/napoli-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "5935ad1c97d16afe122994b1dee14f50": {
+   "path": "design-system/assets/Template states/napoli-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "15ebbfd4b8daef62677f169a935e9000": {
+   "path": "design-system/assets/Template states/napoli-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "389b52053f9b52111406079be195fcce": {
+   "path": "design-system/assets/Template states/napoli-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "fd4a0f6e897faf2db0513e1a77e2e7c1": {
+   "path": "design-system/assets/Template states/oslo-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "0146a5e1d93d3460eafecf417b8cfc94": {
+   "path": "design-system/assets/Template states/oslo-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "220ac9da4e98ad18aae9ef5d157b3040": {
+   "path": "design-system/assets/Template states/oslo-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "bbde95c3f158fa799443b4f298fcfbde": {
+   "path": "design-system/assets/Template states/oslo-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "961246d7bb731cf5b1fa011688a4cad2": {
+   "path": "design-system/assets/Template states/perth-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "bdf90b2ec924f5d678a124c5b2b64223": {
+   "path": "design-system/assets/Template states/perth-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "2bbe7f3e5ea5795eac5b735132e1df2d": {
+   "path": "design-system/assets/Template states/perth-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "34c0cd7c232d4fc4cf48be1e3cbb3b48": {
+   "path": "design-system/assets/Template states/perth-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "77fb3f79d1386c44aa3b8cab81bf3da9": {
+   "path": "design-system/assets/Template states/prague-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "0ca01d4c6a42003590c692044141a65e": {
+   "path": "design-system/assets/Template states/prague-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "6d03200a1b13c76b95310d1bb9f74cf0": {
+   "path": "design-system/assets/Template states/riga-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "69e757733934c8df4f9c9edc31a093bc": {
+   "path": "design-system/assets/Template states/riga-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "69897d037e5fc5f69bb3fe480729c13d": {
+   "path": "design-system/assets/Template states/riga-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "b541fe9acfbb263e29dadb0c7f71c510": {
+   "path": "design-system/assets/Template states/riga-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "49640c0ca854605722f1ec2048b9b106": {
+   "path": "design-system/assets/Template states/rotterdam-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "03b48a6d4701f9176310be5dcfb9cf8c": {
+   "path": "design-system/assets/Template states/rotterdam-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "147274d537e63c89d2fce88484451ee2": {
+   "path": "design-system/assets/Template states/rotterdam-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "797a01b1e3bc755f26c21813d4f04d48": {
+   "path": "design-system/assets/Template states/rotterdam-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "8597472edeeb48cecb979f40882ffd89": {
+   "path": "design-system/assets/Template states/san-francisco-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "39338a61ce05b48bb5275bd78a9e15b4": {
+   "path": "design-system/assets/Template states/san-francisco-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "bdf9feecba897b47f8856141dde54f09": {
+   "path": "design-system/assets/Template states/san-francisco-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "91c2d5f60d8d825c6edb78febca9e68c": {
+   "path": "design-system/assets/Template states/san-francisco-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "1dacf75adfb26c12c1f6244f101563a1": {
+   "path": "design-system/assets/Template colour variants/shanghai-1-414042.jpg",
+   "type": "image/jpeg"
+  },
+  "d7a927536b238ff470c23b248e57d0f0": {
+   "path": "design-system/assets/Template states/shanghai-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "a256a92bd1f4cc49236021d7f5a2dc54": {
+   "path": "design-system/assets/Template states/shanghai-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "3d7734714a73536c079a464e4147c326": {
+   "path": "design-system/assets/Template states/shanghai-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "5ebb4fd48623d3b2c3ca8145786eeda3": {
+   "path": "design-system/assets/Template states/sydney-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "0ff585b7d5804542df8e8e906aff6f8e": {
+   "path": "design-system/assets/Template states/sydney-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "37f69d081d58c8713e8ed6a64fca318f": {
+   "path": "design-system/assets/Template states/tokyo-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "922d8bc34161c11de36a41d66cce0c46": {
+   "path": "design-system/assets/Template states/tokyo-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "1248677fbf54c712c94edbc4dfff8610": {
+   "path": "design-system/assets/Template states/tokyo-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "d59055272216bafaa4ff2ed6bcd0afc8": {
+   "path": "design-system/assets/Template states/tokyo-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "052bdd604f9b09b385caada28c77fff7": {
+   "path": "design-system/assets/Template states/vienna-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "e5a97bf3af745199b195404469590cdf": {
+   "path": "design-system/assets/Template states/vienna-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "b63d9c3076225034817acec0a1c1c003": {
+   "path": "design-system/assets/Template states/vienna-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "82c618a771e05f1fb2a57b1e99cc6a63": {
+   "path": "design-system/assets/Template states/vienna-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "7e3383366a99d191c8148abac036cdf6": {
+   "path": "design-system/assets/Template colour variants/vladivostok-1-1a1a19.jpg",
+   "type": "image/jpeg"
+  },
+  "390e44c9c0f195a6246bb03aa411cb39": {
+   "path": "design-system/assets/Template states/vladivostok-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "b63ffee260b917ead3fbb7888e6fd7d1": {
+   "path": "design-system/assets/Template states/vladivostok-no-photo.jpg",
+   "type": "image/jpeg"
+  },
+  "d711cdeea475d4899d96dd0cd5687007": {
+   "path": "design-system/assets/Template states/vladivostok-no-photo-icons.jpg",
+   "type": "image/jpeg"
+  },
+  "aec8baf43fa2ebe46b65fa9f4f0cbf2d": {
+   "path": "design-system/assets/Template colour variants/geneva-2-1f3a5f.jpg",
+   "type": "image/jpeg"
+  },
+  "b31ed77de1c304e78d2adf58f8d452dc": {
+   "path": "design-system/assets/Template colour variants/geneva-3-7b2c3a.jpg",
+   "type": "image/jpeg"
+  },
+  "ebc43730b18e83563a36ea3e11847050": {
+   "path": "design-system/assets/Template colour variants/geneva-4-2f5d3a.jpg",
+   "type": "image/jpeg"
+  },
+  "8e132907ea7bc469983e8d7adc68dfbf": {
+   "path": "design-system/assets/Template colour variants/kiev-2-d6d6d6.jpg",
+   "type": "image/jpeg"
+  },
+  "0629d47caa0376b13b7b812321de6c44": {
+   "path": "design-system/assets/Template colour variants/kiev-3-484848.jpg",
+   "type": "image/jpeg"
+  },
+  "effeaf10a808f11e5e673b3d7b30b3af": {
+   "path": "design-system/assets/Template colour variants/kiev-4-b0d1d7.jpg",
+   "type": "image/jpeg"
+  },
+  "eb2f3029d4b8544563b16d0bfeb10ef2": {
+   "path": "design-system/assets/Template colour variants/kiev-5-065154.jpg",
+   "type": "image/jpeg"
+  },
+  "8e53f2952a10f548505dc8543daab236": {
+   "path": "design-system/assets/Template colour variants/shanghai-2-103e67.jpg",
+   "type": "image/jpeg"
+  },
+  "741acb805843ff2c225f009f1332c43b": {
+   "path": "design-system/assets/Template colour variants/shanghai-3-2068a2.jpg",
+   "type": "image/jpeg"
+  },
+  "6b246a724db88b0410a85ede7408a4d9": {
+   "path": "design-system/assets/Template colour variants/shanghai-4-2e996c.jpg",
+   "type": "image/jpeg"
+  },
+  "3e029dfc2413d04b524ebcc40ae6388e": {
+   "path": "design-system/assets/Template colour variants/shanghai-5-b9192f.jpg",
+   "type": "image/jpeg"
+  },
+  "0ac704dcf6ef5e131c1311163d43d021": {
+   "path": "design-system/assets/Template colour variants/shanghai-6-ce5e89.jpg",
+   "type": "image/jpeg"
+  },
+  "0a1f0ebcace709571d3cd73592a535df": {
+   "path": "design-system/assets/Template colour variants/vladivostok-2-d7d7d7.jpg",
+   "type": "image/jpeg"
+  },
+  "216d9e83facb5fc8e4bf5d4812f94827": {
+   "path": "design-system/assets/Template colour variants/vladivostok-3-b0d2d8.jpg",
+   "type": "image/jpeg"
+  },
+  "803b1c140311dd740391022a194eaf07": {
+   "path": "design-system/assets/Template colour variants/vladivostok-4-474646.jpg",
+   "type": "image/jpeg"
+  },
+  "52d8808bc3cea7b3ef53c5c456e8871a": {
+   "path": "design-system/assets/Template colour variants/vladivostok-5-f2dbe0.jpg",
+   "type": "image/jpeg"
+  },
+  "c6e61b0dc88434205c02d89f10659657": {
+   "path": "design-system/assets/Template colour variants/vladivostok-6-021924.jpg",
+   "type": "image/jpeg"
+  },
+  "d488c6ec0a4a49d3ea714a237372cdd7": {
+   "path": "design-system/fonts/templates/OpenSans-ed3fa9.woff2",
+   "type": "font/woff2"
+  },
+  "56aa3fa48e3c7e0ddba4de76280f53fe": {
+   "path": "design-system/fonts/templates/Geist-54c916.woff2",
+   "type": "font/woff2"
+  },
+  "b432a384fd5b26800b453652087a04c7": {
+   "path": "design-system/fonts/templates/Lato-a75407.woff2",
+   "type": "font/woff2"
+  },
+  "7f3d8acc3faf43172c7de253e348a9e8": {
+   "path": "design-system/fonts/templates/Lato-Bold-001a00.woff2",
+   "type": "font/woff2"
+  },
+  "623678117d43b408028e5a1ff76e90f9": {
+   "path": "design-system/fonts/templates/Raleway-SemiBold-d56f32.woff2",
+   "type": "font/woff2"
+  },
+  "d532b2da53d6846969c9c8d6ee760ec9": {
+   "path": "design-system/fonts/templates/CrimsonText-Bold-cf4ae5.woff2",
+   "type": "font/woff2"
+  },
+  "7180d56f27138ad4adeb472a1b73419d": {
+   "path": "design-system/fonts/templates/Raleway-Bold-c13628.woff2",
+   "type": "font/woff2"
+  },
+  "b77a49caa00335c4f6d6fd0e18ec6ab3": {
+   "path": "design-system/fonts/templates/Raleway-646258.woff2",
+   "type": "font/woff2"
+  },
+  "4a9234e65484b0cd616e890b7a02523a": {
+   "path": "design-system/fonts/templates/OpenSans-SemiBold-6ccf6d.woff2",
+   "type": "font/woff2"
+  },
+  "a6e24c156420a106174dff754683f8eb": {
+   "path": "design-system/fonts/templates/Rubik-Medium-b407d1.woff2",
+   "type": "font/woff2"
+  },
+  "255011148888872922a15463ebd9b346": {
+   "path": "design-system/fonts/templates/Lato-SemiBold-30a5e3.woff2",
+   "type": "font/woff2"
+  },
+  "ec7c154152dddcc42893229a560dc17f": {
+   "path": "design-system/fonts/templates/CrimsonText-859008.woff2",
+   "type": "font/woff2"
+  },
+  "553884bb9c18461deb664ef0ba35f6fd": {
+   "path": "design-system/fonts/templates/Raleway-Medium-6e7d99.woff2",
+   "type": "font/woff2"
+  },
+  "303d620c701f48639afeea89a61dce42": {
+   "path": "design-system/fonts/templates/Montserrat-a80f20.woff2",
+   "type": "font/woff2"
+  },
+  "b4e6331b5a26ad87834a9c6d6532def0": {
+   "path": "design-system/fonts/templates/Alex-Brush-a0eda7.woff2",
+   "type": "font/woff2"
+  },
+  "d8997b114f213f03b1a09f356ff135b9": {
+   "path": "design-system/fonts/templates/BebasNeue-66a0b6.woff2",
+   "type": "font/woff2"
+  },
+  "36c963780afb6891722e0e4d8ad2c4bb": {
+   "path": "design-system/fonts/templates/Montserrat-759239.woff2",
+   "type": "font/woff2"
+  },
+  "3ba279e142bbe53fa30a6330a441e73e": {
+   "path": "design-system/fonts/templates/photo.webp",
+   "type": "image/webp"
+  },
+  "8912ecf503affbdaecb92c3b96b5dfa4": {
+   "path": "design-system/fonts/templates/IBMPlexSans-Bold-7224d3.woff2",
+   "type": "font/woff2"
+  },
+  "59c4fc61f3c00067663f08fcc217cb7d": {
+   "path": "design-system/fonts/templates/IBMPlexSans-ec85a6.woff2",
+   "type": "font/woff2"
+  },
+  "7a1aeb08ae612e29e232208ae04ebabd": {
+   "path": "design-system/fonts/templates/IBMPlexSans-SemiBold-d46761.woff2",
+   "type": "font/woff2"
+  },
+  "d669b6bd1e5018eba262cee630fdddd0": {
+   "path": "design-system/fonts/templates/Tinos-Italic-4aaa82.woff2",
+   "type": "font/woff2"
+  },
+  "84f721d99db1d448db06c182a73b63bf": {
+   "path": "design-system/fonts/templates/Tinos-b32bad.woff2",
+   "type": "font/woff2"
+  },
+  "1b9c443dc518cce9f0ea4daf907a0b67": {
+   "path": "design-system/fonts/templates/PlayfairDisplay-Bold-397f5e.woff2",
+   "type": "font/woff2"
+  },
+  "b4843a9a847b45f6d85c0ced321b8810": {
+   "path": "design-system/fonts/templates/PlayfairDisplay-SemiBold-160185.woff2",
+   "type": "font/woff2"
+  },
+  "5a5c2756e8796cef2f3f8111023cfe86": {
+   "path": "design-system/fonts/templates/Raleway-Light-3506c6.woff2",
+   "type": "font/woff2"
+  },
+  "173c80f32c89906bb4d4f80cfd19ede1": {
+   "path": "design-system/fonts/templates/Lato-Light-34bd5a.woff2",
+   "type": "font/woff2"
+  },
+  "0af57b6c9ebc6eec2f09596d55ad23d4": {
+   "path": "design-system/fonts/templates/Roboto-5fe082.woff2",
+   "type": "font/woff2"
+  },
+  "15462c26bd280a65feb66860de002e8a": {
+   "path": "design-system/fonts/templates/Roboto-Bold-3f6be9.woff2",
+   "type": "font/woff2"
+  },
+  "60bf2a0ddce420d469c804b4bc7c52a5": {
+   "path": "design-system/fonts/templates/KelsonSans-06b636.woff2",
+   "type": "font/woff2"
+  },
+  "4b6b568675d60764b7c4e9ac399f6ef6": {
+   "path": "design-system/fonts/templates/KelsonSans-Bold-979483.woff2",
+   "type": "font/woff2"
+  },
+  "bc136efb4c9f8f10dbe889b4c13017aa": {
+   "path": "design-system/fonts/templates/Raleway-Italic-235f16.woff2",
+   "type": "font/woff2"
+  }
+ }
+}

@@ -1,0 +1,2381 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "s",
+      "order": [
+        "resumedone-mark.svg",
+        "dreamresume-mark.svg",
+        "cvelevator-mark.svg",
+        "elegantcv-mark.svg",
+        "cvlite-mark.svg"
+      ],
+      "files": {
+        "resumedone-mark.svg": {
+          "name": "resumedone-mark.svg",
+          "blob": "c9c8237bfe23eae1209f389fe7e0b37a",
+          "size": 460,
+          "type": "image/svg+xml"
+        },
+        "dreamresume-mark.svg": {
+          "name": "dreamresume-mark.svg",
+          "blob": "a2adce3c3ddf5b762ac5fa4b029a4189",
+          "size": 1829,
+          "type": "image/svg+xml"
+        },
+        "cvelevator-mark.svg": {
+          "name": "cvelevator-mark.svg",
+          "blob": "739a8515c1fc9fea3ac6fc17b496303b",
+          "size": 3274,
+          "type": "image/svg+xml"
+        },
+        "elegantcv-mark.svg": {
+          "name": "elegantcv-mark.svg",
+          "blob": "4866d7d89879c75b2b2c37d897780643",
+          "size": 672,
+          "type": "image/svg+xml"
+        },
+        "cvlite-mark.svg": {
+          "name": "cvlite-mark.svg",
+          "blob": "09209c537021b9da413906e5aeb679f4",
+          "size": 1022,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Template previews": {
+      "name": "Template previews",
+      "tile": "l",
+      "order": [
+        "budapest.jpg",
+        "vienna.jpg",
+        "riga.jpg",
+        "sydney.jpg",
+        "lima.jpg",
+        "tokyo.jpg",
+        "cali.jpg",
+        "prague.jpg",
+        "cannes.jpg",
+        "madrid.jpg",
+        "oslo.jpg",
+        "chicago.jpg",
+        "perth.jpg",
+        "brunei.jpg",
+        "rotterdam.jpg",
+        "kiev.jpg",
+        "monte-carlo.jpg",
+        "san-francisco.jpg",
+        "vladivostok.jpg",
+        "shanghai.jpg",
+        "gibraltar.jpg",
+        "napoli.jpg",
+        "berlin.jpg",
+        "boston.jpg",
+        "budapest-violet.jpg",
+        "geneva.jpg"
+      ],
+      "files": {
+        "budapest.jpg": {
+          "name": "budapest.jpg",
+          "blob": "77ae39460111dad12fc32ca259c5b414",
+          "size": 145014,
+          "type": "image/jpeg"
+        },
+        "vienna.jpg": {
+          "name": "vienna.jpg",
+          "blob": "c2946b90f89b8b429ab53d0bc654c6a3",
+          "size": 136268,
+          "type": "image/jpeg"
+        },
+        "riga.jpg": {
+          "name": "riga.jpg",
+          "blob": "579583d8e5d12feafb9cfd5fdca816a6",
+          "size": 155077,
+          "type": "image/jpeg"
+        },
+        "sydney.jpg": {
+          "name": "sydney.jpg",
+          "blob": "a1e75ce6edcb117c2868b79343e31c1f",
+          "size": 134235,
+          "type": "image/jpeg"
+        },
+        "lima.jpg": {
+          "name": "lima.jpg",
+          "blob": "f773e97345babc750b4fad6adc810e68",
+          "size": 135361,
+          "type": "image/jpeg"
+        },
+        "tokyo.jpg": {
+          "name": "tokyo.jpg",
+          "blob": "3d1e9fa2cd9d689a11c24f980858aa2c",
+          "size": 162677,
+          "type": "image/jpeg"
+        },
+        "cali.jpg": {
+          "name": "cali.jpg",
+          "blob": "79aa3dfd7f31b956e470bc55daec8526",
+          "size": 151833,
+          "type": "image/jpeg"
+        },
+        "prague.jpg": {
+          "name": "prague.jpg",
+          "blob": "29c2838d22f59f817e9c0492b1253914",
+          "size": 125286,
+          "type": "image/jpeg"
+        },
+        "cannes.jpg": {
+          "name": "cannes.jpg",
+          "blob": "c134083883f84c8aac9f55cb7426b042",
+          "size": 166957,
+          "type": "image/jpeg"
+        },
+        "madrid.jpg": {
+          "name": "madrid.jpg",
+          "blob": "81d6e7b49a3391bd042166b22948f310",
+          "size": 157768,
+          "type": "image/jpeg"
+        },
+        "oslo.jpg": {
+          "name": "oslo.jpg",
+          "blob": "e73f14925a3293adfd3fa149e70e661a",
+          "size": 190769,
+          "type": "image/jpeg"
+        },
+        "chicago.jpg": {
+          "name": "chicago.jpg",
+          "blob": "14c810a47b775a9b2fb80a57fe31b4c5",
+          "size": 127278,
+          "type": "image/jpeg"
+        },
+        "perth.jpg": {
+          "name": "perth.jpg",
+          "blob": "253e53c3cdb6241d335262fd25afa182",
+          "size": 117998,
+          "type": "image/jpeg"
+        },
+        "brunei.jpg": {
+          "name": "brunei.jpg",
+          "blob": "bf430a39dd8b9987abd2e7a48b9783b4",
+          "size": 148978,
+          "type": "image/jpeg"
+        },
+        "rotterdam.jpg": {
+          "name": "rotterdam.jpg",
+          "blob": "928b5e3f34ce94a9506522818b907667",
+          "size": 198160,
+          "type": "image/jpeg"
+        },
+        "kiev.jpg": {
+          "name": "kiev.jpg",
+          "blob": "5b34ff2b36d009ae03802efcac16277b",
+          "size": 154828,
+          "type": "image/jpeg"
+        },
+        "monte-carlo.jpg": {
+          "name": "monte-carlo.jpg",
+          "blob": "56db64f73b07e47d12400dba954e677d",
+          "size": 173470,
+          "type": "image/jpeg"
+        },
+        "san-francisco.jpg": {
+          "name": "san-francisco.jpg",
+          "blob": "e6a7a0753a8b446b622b1868ffdb12a0",
+          "size": 153091,
+          "type": "image/jpeg"
+        },
+        "vladivostok.jpg": {
+          "name": "vladivostok.jpg",
+          "blob": "c4606e99150eed87008185994bb6c3c7",
+          "size": 171911,
+          "type": "image/jpeg"
+        },
+        "shanghai.jpg": {
+          "name": "shanghai.jpg",
+          "blob": "b898091b15bc8288a11a9d21ca6efe9f",
+          "size": 156556,
+          "type": "image/jpeg"
+        },
+        "gibraltar.jpg": {
+          "name": "gibraltar.jpg",
+          "blob": "22842d87904fc5a46c889290777d7faa",
+          "size": 192953,
+          "type": "image/jpeg"
+        },
+        "napoli.jpg": {
+          "name": "napoli.jpg",
+          "blob": "bfbf14258584bd48227ec817a78c7782",
+          "size": 175179,
+          "type": "image/jpeg"
+        },
+        "berlin.jpg": {
+          "name": "berlin.jpg",
+          "blob": "c2cdb986e9b7e794ae38f1fbe0d57408",
+          "size": 164821,
+          "type": "image/jpeg"
+        },
+        "boston.jpg": {
+          "name": "boston.jpg",
+          "blob": "32e8e520c38dbd9e16ea5918894f6b7e",
+          "size": 171074,
+          "type": "image/jpeg"
+        },
+        "budapest-violet.jpg": {
+          "name": "budapest-violet.jpg",
+          "blob": "3d7e32c50c3c267de4f683c9b95deffa",
+          "size": 164318,
+          "type": "image/jpeg"
+        },
+        "geneva.jpg": {
+          "name": "geneva.jpg",
+          "blob": "fa4729cd450321ce28973057f065a408",
+          "size": 114214,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Checkout": {
+      "name": "Checkout",
+      "tile": "s",
+      "order": [
+        "unlimited-cvs.svg",
+        "cover-letter.svg",
+        "multiple-formats.svg",
+        "ai-models.svg",
+        "cancel-anytime.svg",
+        "trial-calendar.svg",
+        "guarantee-badge.svg",
+        "check-ready.svg",
+        "lock.svg",
+        "trust-guarantee.svg",
+        "trust-cancel.svg",
+        "trust-instant.svg"
+      ],
+      "files": {
+        "unlimited-cvs.svg": {
+          "name": "unlimited-cvs.svg",
+          "blob": "223680152adc1544e15ec7386fb380c2",
+          "size": 4425,
+          "type": "image/svg+xml"
+        },
+        "cover-letter.svg": {
+          "name": "cover-letter.svg",
+          "blob": "eceafa1bcab1dc49619580f028e769e3",
+          "size": 3438,
+          "type": "image/svg+xml"
+        },
+        "multiple-formats.svg": {
+          "name": "multiple-formats.svg",
+          "blob": "bcc3bea6b036ec4f5390a720f1b204bc",
+          "size": 1909,
+          "type": "image/svg+xml"
+        },
+        "ai-models.svg": {
+          "name": "ai-models.svg",
+          "blob": "b4f8df7e58879c50b8d0920ab00b587f",
+          "size": 6201,
+          "type": "image/svg+xml"
+        },
+        "cancel-anytime.svg": {
+          "name": "cancel-anytime.svg",
+          "blob": "9f7efe9a381ec550a6baf03d2bb1314f",
+          "size": 3097,
+          "type": "image/svg+xml"
+        },
+        "trial-calendar.svg": {
+          "name": "trial-calendar.svg",
+          "blob": "e33270166cbaf1073fe8ca6ac838feaa",
+          "size": 5063,
+          "type": "image/svg+xml"
+        },
+        "guarantee-badge.svg": {
+          "name": "guarantee-badge.svg",
+          "blob": "6905d216145cb05cda90156768066c7c",
+          "size": 8023,
+          "type": "image/svg+xml"
+        },
+        "check-ready.svg": {
+          "name": "check-ready.svg",
+          "blob": "7cb7124bea7ee6b17f205d12bc8aebc5",
+          "size": 589,
+          "type": "image/svg+xml"
+        },
+        "lock.svg": {
+          "name": "lock.svg",
+          "blob": "b0462bad86c4ff10fed235ddabd9e2bb",
+          "size": 612,
+          "type": "image/svg+xml"
+        },
+        "trust-guarantee.svg": {
+          "name": "trust-guarantee.svg",
+          "blob": "ce7e7090420a13fdf41d6938677d8996",
+          "size": 2281,
+          "type": "image/svg+xml"
+        },
+        "trust-cancel.svg": {
+          "name": "trust-cancel.svg",
+          "blob": "5376f95e246b086899beef0cd7f30087",
+          "size": 1232,
+          "type": "image/svg+xml"
+        },
+        "trust-instant.svg": {
+          "name": "trust-instant.svg",
+          "blob": "9f401cb5d45328e251c98c0ca404a83d",
+          "size": 2589,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Payment methods": {
+      "name": "Payment methods",
+      "tile": "s",
+      "order": [
+        "pay-cb.png",
+        "pay-mastercard.png",
+        "pay-visa.png",
+        "pay-amex.png"
+      ],
+      "files": {
+        "pay-cb.png": {
+          "name": "pay-cb.png",
+          "blob": "ba987d2a919b68c95633c8b5ad63d865",
+          "size": 1788,
+          "type": "image/png"
+        },
+        "pay-mastercard.png": {
+          "name": "pay-mastercard.png",
+          "blob": "d17c1e275de2292246480316db4d96a1",
+          "size": 1565,
+          "type": "image/png"
+        },
+        "pay-visa.png": {
+          "name": "pay-visa.png",
+          "blob": "194d8cfd4c163f250208a8dcb1aa6103",
+          "size": 1710,
+          "type": "image/png"
+        },
+        "pay-amex.png": {
+          "name": "pay-amex.png",
+          "blob": "3616212c13d45091eea8be3bcee1d724",
+          "size": 1493,
+          "type": "image/png"
+        }
+      }
+    },
+    "Illustrations": {
+      "name": "Illustrations",
+      "tile": "l",
+      "order": [
+        "dreamresume-no-resume.jpg"
+      ],
+      "files": {
+        "dreamresume-no-resume.jpg": {
+          "name": "dreamresume-no-resume.jpg",
+          "blob": "db01d83dc3f07747580d67ee735003e4",
+          "size": 84384,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Account": {
+      "name": "Account",
+      "tile": "s",
+      "order": [
+        "avatar-sample.jpg",
+        "icon-glass-bell.png",
+        "icon-glass-help.png"
+      ],
+      "files": {
+        "avatar-sample.jpg": {
+          "name": "avatar-sample.jpg",
+          "blob": "3b7fd0dd4c7486d8aa71c4ed5814d71b",
+          "size": 14019,
+          "type": "image/jpeg"
+        },
+        "icon-glass-bell.png": {
+          "name": "icon-glass-bell.png",
+          "blob": "4ea18b6f0181e3fb140e64806d0631a9",
+          "size": 55233,
+          "type": "image/png"
+        },
+        "icon-glass-help.png": {
+          "name": "icon-glass-help.png",
+          "blob": "5996cb56964089af4e6c53dd63f0cdd0",
+          "size": 90574,
+          "type": "image/png"
+        }
+      }
+    },
+    "Template colour variants": {
+      "name": "Template colour variants",
+      "tile": "m",
+      "order": [
+        "budapest-1-282b32.jpg",
+        "budapest-2-2c3a4b.jpg",
+        "budapest-3-583193.jpg",
+        "budapest-4-2c2e81.jpg",
+        "budapest-5-63a143.jpg",
+        "budapest-6-c0202b.jpg",
+        "lima-1-282b32.jpg",
+        "lima-2-2c3a4b.jpg",
+        "lima-3-583193.jpg",
+        "lima-4-2c2e81.jpg",
+        "lima-5-63a143.jpg",
+        "lima-6-c0202b.jpg",
+        "cali-1-282b32.jpg",
+        "cali-2-2c3a4b.jpg",
+        "cali-3-583193.jpg",
+        "cali-4-2c2e81.jpg",
+        "cali-5-63a143.jpg",
+        "cali-6-c0202b.jpg",
+        "vienna-1-2e3d4f.jpg",
+        "vienna-2-2c2018.jpg",
+        "vienna-3-1e3038.jpg",
+        "vienna-4-1e3a2a.jpg",
+        "vienna-5-4a1c28.jpg",
+        "vienna-6-2b2b2b.jpg",
+        "riga-1-af9661.jpg",
+        "riga-2-282b32.jpg",
+        "tokyo-1-ecf3ff.jpg",
+        "tokyo-2-e8e8e4.jpg",
+        "tokyo-3-d8e2dc.jpg",
+        "tokyo-4-fff1e6.jpg",
+        "tokyo-5-e9edc9.jpg",
+        "tokyo-6-ffe5ec.jpg",
+        "cannes-1-f5f5f5.jpg",
+        "cannes-2-ebeae7.jpg",
+        "cannes-3-f3f3f3.jpg",
+        "cannes-4-f9eef1.jpg",
+        "cannes-5-edf2f7.jpg",
+        "cannes-6-eaf4f5.jpg",
+        "madrid-1-2c3a4b.jpg",
+        "madrid-2-2f6e6a.jpg",
+        "madrid-3-283665.jpg",
+        "madrid-4-2e2e2e.jpg",
+        "madrid-5-245a43.jpg",
+        "madrid-6-6e2233.jpg",
+        "oslo-1-222a35.jpg",
+        "oslo-2-583193.jpg",
+        "oslo-3-2b2e81.jpg",
+        "oslo-4-00695c.jpg",
+        "oslo-5-c0212b.jpg",
+        "oslo-6-880e4f.jpg",
+        "brunei-1-4e6693.jpg",
+        "brunei-2-ec83aa.jpg",
+        "brunei-3-9ea1d4.jpg",
+        "brunei-4-88a5a5.jpg",
+        "brunei-5-8d99ae.jpg",
+        "rotterdam-1-434244.jpg",
+        "rotterdam-2-c1e2e0.jpg",
+        "rotterdam-3-ead6db.jpg",
+        "rotterdam-4-d8d9ec.jpg",
+        "rotterdam-5-cddfc3.jpg",
+        "rotterdam-6-e2bfb0.jpg",
+        "rotterdam-7-000000.jpg",
+        "gibraltar-1-0a0a0a.jpg",
+        "gibraltar-2-4338ca.jpg",
+        "gibraltar-3-115e59.jpg",
+        "gibraltar-4-881337.jpg",
+        "gibraltar-5-4a4063.jpg",
+        "gibraltar-6-4a1e2c.jpg",
+        "berlin-1-283665.jpg",
+        "berlin-2-2c5e3b.jpg",
+        "berlin-3-ffe5ec.jpg",
+        "berlin-4-2e2e2e.jpg",
+        "berlin-5-0e6e7d.jpg",
+        "berlin-6-2e4e9e.jpg",
+        "berlin-7-6e655a.jpg",
+        "berlin-8-464c54.jpg",
+        "berlin-9-34506b.jpg",
+        "boston-1-2d2d2e.jpg",
+        "boston-2-1e3a5f.jpg",
+        "boston-3-14532d.jpg",
+        "boston-4-7f1d1d.jpg",
+        "boston-5-3b0764.jpg",
+        "boston-6-831843.jpg",
+        "boston-7-c9a86a.jpg",
+        "sydney-1-282b32.jpg",
+        "prague-1-282b32.jpg",
+        "chicago-1-282b32.jpg",
+        "perth-1-282b32.jpg",
+        "napoli-1-000000.jpg",
+        "geneva-1-2b2b2b.jpg",
+        "geneva-2-1f3a5f.jpg",
+        "geneva-3-7b2c3a.jpg",
+        "geneva-4-2f5d3a.jpg",
+        "kiev-1-f2e1d9.jpg",
+        "kiev-2-d6d6d6.jpg",
+        "kiev-3-484848.jpg",
+        "kiev-4-b0d1d7.jpg",
+        "kiev-5-065154.jpg",
+        "shanghai-1-414042.jpg",
+        "shanghai-2-103e67.jpg",
+        "shanghai-3-2068a2.jpg",
+        "shanghai-4-2e996c.jpg",
+        "shanghai-5-b9192f.jpg",
+        "shanghai-6-ce5e89.jpg",
+        "vladivostok-1-1a1a19.jpg",
+        "vladivostok-2-d7d7d7.jpg",
+        "vladivostok-3-b0d2d8.jpg",
+        "vladivostok-4-474646.jpg",
+        "vladivostok-5-f2dbe0.jpg",
+        "vladivostok-6-021924.jpg"
+      ],
+      "files": {
+        "budapest-1-282b32.jpg": {
+          "name": "budapest-1-282b32.jpg",
+          "blob": "e2079103398a76fce3d5c9454c5a73bc",
+          "size": 105228,
+          "type": "image/jpeg"
+        },
+        "budapest-2-2c3a4b.jpg": {
+          "name": "budapest-2-2c3a4b.jpg",
+          "blob": "744eb3a824b9c94ec4820d15f697e646",
+          "size": 108800,
+          "type": "image/jpeg"
+        },
+        "budapest-3-583193.jpg": {
+          "name": "budapest-3-583193.jpg",
+          "blob": "01a987a56ea588b83aab5b35f2e56b63",
+          "size": 110951,
+          "type": "image/jpeg"
+        },
+        "budapest-4-2c2e81.jpg": {
+          "name": "budapest-4-2c2e81.jpg",
+          "blob": "80042ab502af1368137ef674b81ddf8a",
+          "size": 112211,
+          "type": "image/jpeg"
+        },
+        "budapest-5-63a143.jpg": {
+          "name": "budapest-5-63a143.jpg",
+          "blob": "e61d1d6e06366c34b23ab10b88508856",
+          "size": 104086,
+          "type": "image/jpeg"
+        },
+        "budapest-6-c0202b.jpg": {
+          "name": "budapest-6-c0202b.jpg",
+          "blob": "cf73ddfd930f1aea52398df30f2207e0",
+          "size": 113884,
+          "type": "image/jpeg"
+        },
+        "lima-1-282b32.jpg": {
+          "name": "lima-1-282b32.jpg",
+          "blob": "ac87aca1cf1381663955477d4804188e",
+          "size": 98115,
+          "type": "image/jpeg"
+        },
+        "lima-2-2c3a4b.jpg": {
+          "name": "lima-2-2c3a4b.jpg",
+          "blob": "4d877aee119b947e7f57a8c9b324249a",
+          "size": 99908,
+          "type": "image/jpeg"
+        },
+        "lima-3-583193.jpg": {
+          "name": "lima-3-583193.jpg",
+          "blob": "90957f3ca3a5c4d2fa4a4f1b40412207",
+          "size": 103577,
+          "type": "image/jpeg"
+        },
+        "lima-4-2c2e81.jpg": {
+          "name": "lima-4-2c2e81.jpg",
+          "blob": "d7536aea3315ab94dc47b16f0f254632",
+          "size": 104670,
+          "type": "image/jpeg"
+        },
+        "lima-5-63a143.jpg": {
+          "name": "lima-5-63a143.jpg",
+          "blob": "08cf9244a9b246210308f1981061e6d5",
+          "size": 97395,
+          "type": "image/jpeg"
+        },
+        "lima-6-c0202b.jpg": {
+          "name": "lima-6-c0202b.jpg",
+          "blob": "076567976cc679f7de60ce8c88fda6ba",
+          "size": 105130,
+          "type": "image/jpeg"
+        },
+        "cali-1-282b32.jpg": {
+          "name": "cali-1-282b32.jpg",
+          "blob": "d97905383d177edf4ae8a60e34e611ff",
+          "size": 102648,
+          "type": "image/jpeg"
+        },
+        "cali-2-2c3a4b.jpg": {
+          "name": "cali-2-2c3a4b.jpg",
+          "blob": "004dcee10352ebbf348f5d97d7a71c85",
+          "size": 114513,
+          "type": "image/jpeg"
+        },
+        "cali-3-583193.jpg": {
+          "name": "cali-3-583193.jpg",
+          "blob": "4103c1bd5b83d7903dee7031c87b011b",
+          "size": 117001,
+          "type": "image/jpeg"
+        },
+        "cali-4-2c2e81.jpg": {
+          "name": "cali-4-2c2e81.jpg",
+          "blob": "ec440367571ffa9da6385da47c794c18",
+          "size": 118215,
+          "type": "image/jpeg"
+        },
+        "cali-5-63a143.jpg": {
+          "name": "cali-5-63a143.jpg",
+          "blob": "d93426822b3871c5415df12a90f31250",
+          "size": 110120,
+          "type": "image/jpeg"
+        },
+        "cali-6-c0202b.jpg": {
+          "name": "cali-6-c0202b.jpg",
+          "blob": "5666d20a91ecd2b80cd67c8447285609",
+          "size": 120611,
+          "type": "image/jpeg"
+        },
+        "vienna-1-2e3d4f.jpg": {
+          "name": "vienna-1-2e3d4f.jpg",
+          "blob": "6eff8e77b1b17f96a99a32f358b60cbd",
+          "size": 116396,
+          "type": "image/jpeg"
+        },
+        "vienna-2-2c2018.jpg": {
+          "name": "vienna-2-2c2018.jpg",
+          "blob": "02b2bf25bd7cb45c5ce3dcbfbe549562",
+          "size": 116395,
+          "type": "image/jpeg"
+        },
+        "vienna-3-1e3038.jpg": {
+          "name": "vienna-3-1e3038.jpg",
+          "blob": "0ed854a1d27b6a6a0c97c7514a1950cb",
+          "size": 116268,
+          "type": "image/jpeg"
+        },
+        "vienna-4-1e3a2a.jpg": {
+          "name": "vienna-4-1e3a2a.jpg",
+          "blob": "7f38603d55b9c785941e190d7cd8e201",
+          "size": 116441,
+          "type": "image/jpeg"
+        },
+        "vienna-5-4a1c28.jpg": {
+          "name": "vienna-5-4a1c28.jpg",
+          "blob": "3d468acc3945fb4dbf52677f9140c527",
+          "size": 115448,
+          "type": "image/jpeg"
+        },
+        "vienna-6-2b2b2b.jpg": {
+          "name": "vienna-6-2b2b2b.jpg",
+          "blob": "6b62f752116092fe6c9c187891a0a5b9",
+          "size": 115748,
+          "type": "image/jpeg"
+        },
+        "riga-1-af9661.jpg": {
+          "name": "riga-1-af9661.jpg",
+          "blob": "b23618ac540b245d70bdadbb985c492d",
+          "size": 116251,
+          "type": "image/jpeg"
+        },
+        "riga-2-282b32.jpg": {
+          "name": "riga-2-282b32.jpg",
+          "blob": "29bec5dc5f664430c5f8ca2cc402c6b4",
+          "size": 115919,
+          "type": "image/jpeg"
+        },
+        "tokyo-1-ecf3ff.jpg": {
+          "name": "tokyo-1-ecf3ff.jpg",
+          "blob": "df0e37bc335c8b47b549ee7c66d0d4d0",
+          "size": 140016,
+          "type": "image/jpeg"
+        },
+        "tokyo-2-e8e8e4.jpg": {
+          "name": "tokyo-2-e8e8e4.jpg",
+          "blob": "3d786855c2baf0029fc03a85331d1ee7",
+          "size": 139878,
+          "type": "image/jpeg"
+        },
+        "tokyo-3-d8e2dc.jpg": {
+          "name": "tokyo-3-d8e2dc.jpg",
+          "blob": "f49e440c2d184929d1cd9b7c687c061a",
+          "size": 141393,
+          "type": "image/jpeg"
+        },
+        "tokyo-4-fff1e6.jpg": {
+          "name": "tokyo-4-fff1e6.jpg",
+          "blob": "6f1b9c924a00d6b150ed69545f13a8ef",
+          "size": 140666,
+          "type": "image/jpeg"
+        },
+        "tokyo-5-e9edc9.jpg": {
+          "name": "tokyo-5-e9edc9.jpg",
+          "blob": "c228b521a06764461c2ab2ad5dabc374",
+          "size": 141861,
+          "type": "image/jpeg"
+        },
+        "tokyo-6-ffe5ec.jpg": {
+          "name": "tokyo-6-ffe5ec.jpg",
+          "blob": "27c62946d1eca4996b533ab36ba963f3",
+          "size": 141039,
+          "type": "image/jpeg"
+        },
+        "cannes-1-f5f5f5.jpg": {
+          "name": "cannes-1-f5f5f5.jpg",
+          "blob": "ee767fc9bb0f0a486cb85bba589136c7",
+          "size": 140814,
+          "type": "image/jpeg"
+        },
+        "cannes-2-ebeae7.jpg": {
+          "name": "cannes-2-ebeae7.jpg",
+          "blob": "46ebb0ea91f3799edebfeb6533e5f479",
+          "size": 139627,
+          "type": "image/jpeg"
+        },
+        "cannes-3-f3f3f3.jpg": {
+          "name": "cannes-3-f3f3f3.jpg",
+          "blob": "d30a004b5c9a554e7cba8eb8f5d00c76",
+          "size": 136869,
+          "type": "image/jpeg"
+        },
+        "cannes-4-f9eef1.jpg": {
+          "name": "cannes-4-f9eef1.jpg",
+          "blob": "f8dd9bede9887e575941f2b030286295",
+          "size": 141364,
+          "type": "image/jpeg"
+        },
+        "cannes-5-edf2f7.jpg": {
+          "name": "cannes-5-edf2f7.jpg",
+          "blob": "34bc235a1046ea09a4cbe8d3cede8f6b",
+          "size": 148467,
+          "type": "image/jpeg"
+        },
+        "cannes-6-eaf4f5.jpg": {
+          "name": "cannes-6-eaf4f5.jpg",
+          "blob": "41d09e3fa2e80d99abb6575e17a098d9",
+          "size": 143723,
+          "type": "image/jpeg"
+        },
+        "madrid-1-2c3a4b.jpg": {
+          "name": "madrid-1-2c3a4b.jpg",
+          "blob": "c32e2c0bad02e3f1a7dc0f4adf536f21",
+          "size": 131864,
+          "type": "image/jpeg"
+        },
+        "madrid-2-2f6e6a.jpg": {
+          "name": "madrid-2-2f6e6a.jpg",
+          "blob": "ee36bdf4d8b4cbd18b2d699cd134158f",
+          "size": 131243,
+          "type": "image/jpeg"
+        },
+        "madrid-3-283665.jpg": {
+          "name": "madrid-3-283665.jpg",
+          "blob": "d316fa7592b7898ea4e305ad92e6c7f9",
+          "size": 133892,
+          "type": "image/jpeg"
+        },
+        "madrid-4-2e2e2e.jpg": {
+          "name": "madrid-4-2e2e2e.jpg",
+          "blob": "0620e2fe3269a3bd6e45fd32009ed387",
+          "size": 130119,
+          "type": "image/jpeg"
+        },
+        "madrid-5-245a43.jpg": {
+          "name": "madrid-5-245a43.jpg",
+          "blob": "af7fbf020eb37498746e20148ef29526",
+          "size": 131650,
+          "type": "image/jpeg"
+        },
+        "madrid-6-6e2233.jpg": {
+          "name": "madrid-6-6e2233.jpg",
+          "blob": "caead19a04928d0545f4c770343ef7f1",
+          "size": 133699,
+          "type": "image/jpeg"
+        },
+        "oslo-1-222a35.jpg": {
+          "name": "oslo-1-222a35.jpg",
+          "blob": "8d8816f4e760738f765e778a4f27357e",
+          "size": 145016,
+          "type": "image/jpeg"
+        },
+        "oslo-2-583193.jpg": {
+          "name": "oslo-2-583193.jpg",
+          "blob": "51e00100bc0665f272082aab0f1bd7b4",
+          "size": 147143,
+          "type": "image/jpeg"
+        },
+        "oslo-3-2b2e81.jpg": {
+          "name": "oslo-3-2b2e81.jpg",
+          "blob": "6c3094d768c8afcbb1b00fb0ff8164fa",
+          "size": 147736,
+          "type": "image/jpeg"
+        },
+        "oslo-4-00695c.jpg": {
+          "name": "oslo-4-00695c.jpg",
+          "blob": "cc208bf727b06b554607596f65237c30",
+          "size": 147825,
+          "type": "image/jpeg"
+        },
+        "oslo-5-c0212b.jpg": {
+          "name": "oslo-5-c0212b.jpg",
+          "blob": "d75520a3c0e4a9a5c1f5bd7c3869a6a4",
+          "size": 150277,
+          "type": "image/jpeg"
+        },
+        "oslo-6-880e4f.jpg": {
+          "name": "oslo-6-880e4f.jpg",
+          "blob": "90168efed02c564de329448022423256",
+          "size": 149130,
+          "type": "image/jpeg"
+        },
+        "brunei-1-4e6693.jpg": {
+          "name": "brunei-1-4e6693.jpg",
+          "blob": "8ba903dd106739ae22d01b02a0052742",
+          "size": 118027,
+          "type": "image/jpeg"
+        },
+        "brunei-2-ec83aa.jpg": {
+          "name": "brunei-2-ec83aa.jpg",
+          "blob": "78c332b7677a0ec55d3d7e53ba9e3974",
+          "size": 113083,
+          "type": "image/jpeg"
+        },
+        "brunei-3-9ea1d4.jpg": {
+          "name": "brunei-3-9ea1d4.jpg",
+          "blob": "7eabd8732139e1f958d8a818380672e6",
+          "size": 112099,
+          "type": "image/jpeg"
+        },
+        "brunei-4-88a5a5.jpg": {
+          "name": "brunei-4-88a5a5.jpg",
+          "blob": "0208b4aa5e5cec19cf6f9877be5e12ac",
+          "size": 111200,
+          "type": "image/jpeg"
+        },
+        "brunei-5-8d99ae.jpg": {
+          "name": "brunei-5-8d99ae.jpg",
+          "blob": "9bf16637e8d9199dc249e984e23a200d",
+          "size": 112141,
+          "type": "image/jpeg"
+        },
+        "rotterdam-1-434244.jpg": {
+          "name": "rotterdam-1-434244.jpg",
+          "blob": "2f2067055799020ad5ea7207abe4a361",
+          "size": 150440,
+          "type": "image/jpeg"
+        },
+        "rotterdam-2-c1e2e0.jpg": {
+          "name": "rotterdam-2-c1e2e0.jpg",
+          "blob": "95d4d8017c63f773a0066791594649fe",
+          "size": 150953,
+          "type": "image/jpeg"
+        },
+        "rotterdam-3-ead6db.jpg": {
+          "name": "rotterdam-3-ead6db.jpg",
+          "blob": "0a9efa46527b95a3d5be5821022bdd1e",
+          "size": 150847,
+          "type": "image/jpeg"
+        },
+        "rotterdam-4-d8d9ec.jpg": {
+          "name": "rotterdam-4-d8d9ec.jpg",
+          "blob": "4e77dcd28fb9a7469eba40763daaa11c",
+          "size": 150656,
+          "type": "image/jpeg"
+        },
+        "rotterdam-5-cddfc3.jpg": {
+          "name": "rotterdam-5-cddfc3.jpg",
+          "blob": "b22512805babdc2daeb3caf583e25bef",
+          "size": 150803,
+          "type": "image/jpeg"
+        },
+        "rotterdam-6-e2bfb0.jpg": {
+          "name": "rotterdam-6-e2bfb0.jpg",
+          "blob": "17c68bda30dd6664bb9306b29d4a8993",
+          "size": 150640,
+          "type": "image/jpeg"
+        },
+        "rotterdam-7-000000.jpg": {
+          "name": "rotterdam-7-000000.jpg",
+          "blob": "b3283fe7e99fe93a9409227491eeab22",
+          "size": 151110,
+          "type": "image/jpeg"
+        },
+        "gibraltar-1-0a0a0a.jpg": {
+          "name": "gibraltar-1-0a0a0a.jpg",
+          "blob": "85f805a53bc24bc9bf0f75548b50840e",
+          "size": 134865,
+          "type": "image/jpeg"
+        },
+        "gibraltar-2-4338ca.jpg": {
+          "name": "gibraltar-2-4338ca.jpg",
+          "blob": "a8e3c7409a488bb9ac9177f7ca9e4a87",
+          "size": 136080,
+          "type": "image/jpeg"
+        },
+        "gibraltar-3-115e59.jpg": {
+          "name": "gibraltar-3-115e59.jpg",
+          "blob": "4b59a28010b3f95bd188958a59852318",
+          "size": 135720,
+          "type": "image/jpeg"
+        },
+        "gibraltar-4-881337.jpg": {
+          "name": "gibraltar-4-881337.jpg",
+          "blob": "4428ff18d3a4825f1f07a7010a5054ba",
+          "size": 136049,
+          "type": "image/jpeg"
+        },
+        "gibraltar-5-4a4063.jpg": {
+          "name": "gibraltar-5-4a4063.jpg",
+          "blob": "76ce5647aa0ef8822686815b9e0a36bd",
+          "size": 134374,
+          "type": "image/jpeg"
+        },
+        "gibraltar-6-4a1e2c.jpg": {
+          "name": "gibraltar-6-4a1e2c.jpg",
+          "blob": "af5c40cd41e8a89c397f7569311028fd",
+          "size": 134854,
+          "type": "image/jpeg"
+        },
+        "berlin-1-283665.jpg": {
+          "name": "berlin-1-283665.jpg",
+          "blob": "ea35316fb2f1872395d14153ab65f21a",
+          "size": 122703,
+          "type": "image/jpeg"
+        },
+        "berlin-2-2c5e3b.jpg": {
+          "name": "berlin-2-2c5e3b.jpg",
+          "blob": "cf5ded6143a8d85ba0db25d286ef7d1c",
+          "size": 121951,
+          "type": "image/jpeg"
+        },
+        "berlin-3-ffe5ec.jpg": {
+          "name": "berlin-3-ffe5ec.jpg",
+          "blob": "fae82e62815a760c2326f7f4497d359e",
+          "size": 122433,
+          "type": "image/jpeg"
+        },
+        "berlin-4-2e2e2e.jpg": {
+          "name": "berlin-4-2e2e2e.jpg",
+          "blob": "e0ef33e8bc6fab1e6f8ac36a6d32b0c5",
+          "size": 121808,
+          "type": "image/jpeg"
+        },
+        "berlin-5-0e6e7d.jpg": {
+          "name": "berlin-5-0e6e7d.jpg",
+          "blob": "3845a8ff50b69d749d82f8a37c2c5a17",
+          "size": 122927,
+          "type": "image/jpeg"
+        },
+        "berlin-6-2e4e9e.jpg": {
+          "name": "berlin-6-2e4e9e.jpg",
+          "blob": "a3f715fe80b7f887151138d77a1da776",
+          "size": 122940,
+          "type": "image/jpeg"
+        },
+        "berlin-7-6e655a.jpg": {
+          "name": "berlin-7-6e655a.jpg",
+          "blob": "e597f42d108d0d52c33d957d601fa51f",
+          "size": 120802,
+          "type": "image/jpeg"
+        },
+        "berlin-8-464c54.jpg": {
+          "name": "berlin-8-464c54.jpg",
+          "blob": "3ca5823685d6b78168632b608ef1726f",
+          "size": 121364,
+          "type": "image/jpeg"
+        },
+        "berlin-9-34506b.jpg": {
+          "name": "berlin-9-34506b.jpg",
+          "blob": "f50fc367b7c623f452d7748928814773",
+          "size": 122151,
+          "type": "image/jpeg"
+        },
+        "boston-1-2d2d2e.jpg": {
+          "name": "boston-1-2d2d2e.jpg",
+          "blob": "c739ff7a2722b36659f1cbaa699030ff",
+          "size": 135655,
+          "type": "image/jpeg"
+        },
+        "boston-2-1e3a5f.jpg": {
+          "name": "boston-2-1e3a5f.jpg",
+          "blob": "3a777a22a688927c396af9ce4cf3c8c1",
+          "size": 139393,
+          "type": "image/jpeg"
+        },
+        "boston-3-14532d.jpg": {
+          "name": "boston-3-14532d.jpg",
+          "blob": "192d9d60f65078b2da8ccaab2a11fc68",
+          "size": 138377,
+          "type": "image/jpeg"
+        },
+        "boston-4-7f1d1d.jpg": {
+          "name": "boston-4-7f1d1d.jpg",
+          "blob": "7f5f7ebdc7bad3d835a68ede53d76e3f",
+          "size": 140175,
+          "type": "image/jpeg"
+        },
+        "boston-5-3b0764.jpg": {
+          "name": "boston-5-3b0764.jpg",
+          "blob": "3bd7f7ba0c00e6938a6de37ee4242791",
+          "size": 140061,
+          "type": "image/jpeg"
+        },
+        "boston-6-831843.jpg": {
+          "name": "boston-6-831843.jpg",
+          "blob": "a9b8e43c51ef717836d7504c1281754b",
+          "size": 139168,
+          "type": "image/jpeg"
+        },
+        "boston-7-c9a86a.jpg": {
+          "name": "boston-7-c9a86a.jpg",
+          "blob": "895ba7fa6355ca42c601834b07d52e2b",
+          "size": 134338,
+          "type": "image/jpeg"
+        },
+        "sydney-1-282b32.jpg": {
+          "name": "sydney-1-282b32.jpg",
+          "blob": "eedfff63ecbbba3f768c7be6236f8a64",
+          "size": 112062,
+          "type": "image/jpeg"
+        },
+        "prague-1-282b32.jpg": {
+          "name": "prague-1-282b32.jpg",
+          "blob": "848730dd9b825bd52e1bcf1ce0f82f27",
+          "size": 124037,
+          "type": "image/jpeg"
+        },
+        "chicago-1-282b32.jpg": {
+          "name": "chicago-1-282b32.jpg",
+          "blob": "464b94cc498e4eb0af8c9aa3d60a8961",
+          "size": 102572,
+          "type": "image/jpeg"
+        },
+        "perth-1-282b32.jpg": {
+          "name": "perth-1-282b32.jpg",
+          "blob": "41e0b6abbf7f1cbc57203ff63323b692",
+          "size": 97027,
+          "type": "image/jpeg"
+        },
+        "napoli-1-000000.jpg": {
+          "name": "napoli-1-000000.jpg",
+          "blob": "1f87c2f9fed48070ce165ac119166a0f",
+          "size": 120120,
+          "type": "image/jpeg"
+        },
+        "geneva-1-2b2b2b.jpg": {
+          "name": "geneva-1-2b2b2b.jpg",
+          "blob": "fa4729cd450321ce28973057f065a408",
+          "size": 114214,
+          "type": "image/jpeg"
+        },
+        "geneva-2-1f3a5f.jpg": {
+          "name": "geneva-2-1f3a5f.jpg",
+          "blob": "aec8baf43fa2ebe46b65fa9f4f0cbf2d",
+          "size": 115531,
+          "type": "image/jpeg"
+        },
+        "geneva-3-7b2c3a.jpg": {
+          "name": "geneva-3-7b2c3a.jpg",
+          "blob": "b31ed77de1c304e78d2adf58f8d452dc",
+          "size": 115187,
+          "type": "image/jpeg"
+        },
+        "geneva-4-2f5d3a.jpg": {
+          "name": "geneva-4-2f5d3a.jpg",
+          "blob": "ebc43730b18e83563a36ea3e11847050",
+          "size": 114465,
+          "type": "image/jpeg"
+        },
+        "kiev-1-f2e1d9.jpg": {
+          "name": "kiev-1-f2e1d9.jpg",
+          "blob": "2cfc87b5937d36b3d7aba8ab1f47f4f8",
+          "size": 105401,
+          "type": "image/jpeg"
+        },
+        "kiev-2-d6d6d6.jpg": {
+          "name": "kiev-2-d6d6d6.jpg",
+          "blob": "8e132907ea7bc469983e8d7adc68dfbf",
+          "size": 101451,
+          "type": "image/jpeg"
+        },
+        "kiev-3-484848.jpg": {
+          "name": "kiev-3-484848.jpg",
+          "blob": "0629d47caa0376b13b7b812321de6c44",
+          "size": 107868,
+          "type": "image/jpeg"
+        },
+        "kiev-4-b0d1d7.jpg": {
+          "name": "kiev-4-b0d1d7.jpg",
+          "blob": "effeaf10a808f11e5e673b3d7b30b3af",
+          "size": 107560,
+          "type": "image/jpeg"
+        },
+        "kiev-5-065154.jpg": {
+          "name": "kiev-5-065154.jpg",
+          "blob": "eb2f3029d4b8544563b16d0bfeb10ef2",
+          "size": 114005,
+          "type": "image/jpeg"
+        },
+        "shanghai-1-414042.jpg": {
+          "name": "shanghai-1-414042.jpg",
+          "blob": "1dacf75adfb26c12c1f6244f101563a1",
+          "size": 97708,
+          "type": "image/jpeg"
+        },
+        "shanghai-2-103e67.jpg": {
+          "name": "shanghai-2-103e67.jpg",
+          "blob": "8e53f2952a10f548505dc8543daab236",
+          "size": 104104,
+          "type": "image/jpeg"
+        },
+        "shanghai-3-2068a2.jpg": {
+          "name": "shanghai-3-2068a2.jpg",
+          "blob": "741acb805843ff2c225f009f1332c43b",
+          "size": 103918,
+          "type": "image/jpeg"
+        },
+        "shanghai-4-2e996c.jpg": {
+          "name": "shanghai-4-2e996c.jpg",
+          "blob": "6b246a724db88b0410a85ede7408a4d9",
+          "size": 99832,
+          "type": "image/jpeg"
+        },
+        "shanghai-5-b9192f.jpg": {
+          "name": "shanghai-5-b9192f.jpg",
+          "blob": "3e029dfc2413d04b524ebcc40ae6388e",
+          "size": 105371,
+          "type": "image/jpeg"
+        },
+        "shanghai-6-ce5e89.jpg": {
+          "name": "shanghai-6-ce5e89.jpg",
+          "blob": "0ac704dcf6ef5e131c1311163d43d021",
+          "size": 98725,
+          "type": "image/jpeg"
+        },
+        "vladivostok-1-1a1a19.jpg": {
+          "name": "vladivostok-1-1a1a19.jpg",
+          "blob": "7e3383366a99d191c8148abac036cdf6",
+          "size": 141177,
+          "type": "image/jpeg"
+        },
+        "vladivostok-2-d7d7d7.jpg": {
+          "name": "vladivostok-2-d7d7d7.jpg",
+          "blob": "0a1f0ebcace709571d3cd73592a535df",
+          "size": 139684,
+          "type": "image/jpeg"
+        },
+        "vladivostok-3-b0d2d8.jpg": {
+          "name": "vladivostok-3-b0d2d8.jpg",
+          "blob": "216d9e83facb5fc8e4bf5d4812f94827",
+          "size": 130664,
+          "type": "image/jpeg"
+        },
+        "vladivostok-4-474646.jpg": {
+          "name": "vladivostok-4-474646.jpg",
+          "blob": "803b1c140311dd740391022a194eaf07",
+          "size": 138172,
+          "type": "image/jpeg"
+        },
+        "vladivostok-5-f2dbe0.jpg": {
+          "name": "vladivostok-5-f2dbe0.jpg",
+          "blob": "52d8808bc3cea7b3ef53c5c456e8871a",
+          "size": 137041,
+          "type": "image/jpeg"
+        },
+        "vladivostok-6-021924.jpg": {
+          "name": "vladivostok-6-021924.jpg",
+          "blob": "c6e61b0dc88434205c02d89f10659657",
+          "size": 144781,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Template previews ES": {
+      "name": "Template previews ES",
+      "tile": "l",
+      "order": [
+        "budapest.jpg",
+        "vienna.jpg",
+        "riga.jpg",
+        "sydney.jpg",
+        "lima.jpg",
+        "tokyo.jpg",
+        "cali.jpg",
+        "prague.jpg",
+        "cannes.jpg",
+        "madrid.jpg",
+        "oslo.jpg",
+        "chicago.jpg",
+        "perth.jpg",
+        "brunei.jpg",
+        "rotterdam.jpg"
+      ],
+      "files": {
+        "budapest.jpg": {
+          "name": "budapest.jpg",
+          "blob": "945f9f56a4d8f2e8fffbb2fd87966441",
+          "size": 75214,
+          "type": "image/jpeg"
+        },
+        "vienna.jpg": {
+          "name": "vienna.jpg",
+          "blob": "01a272c9371d10a489a860d83204ed7e",
+          "size": 223200,
+          "type": "image/jpeg"
+        },
+        "riga.jpg": {
+          "name": "riga.jpg",
+          "blob": "4d9a774eeec405afba7310f1cc4ea6ac",
+          "size": 156591,
+          "type": "image/jpeg"
+        },
+        "sydney.jpg": {
+          "name": "sydney.jpg",
+          "blob": "d39a90282d3445be3a87ebfb67517474",
+          "size": 171646,
+          "type": "image/jpeg"
+        },
+        "lima.jpg": {
+          "name": "lima.jpg",
+          "blob": "cc47c9ce0d14e4f238ec4343d5d492b7",
+          "size": 223989,
+          "type": "image/jpeg"
+        },
+        "tokyo.jpg": {
+          "name": "tokyo.jpg",
+          "blob": "63633572f0e4f580c31aff64b37af61e",
+          "size": 201365,
+          "type": "image/jpeg"
+        },
+        "cali.jpg": {
+          "name": "cali.jpg",
+          "blob": "924dff9ea3e7c2e4f197a9c2ae11c4e5",
+          "size": 245552,
+          "type": "image/jpeg"
+        },
+        "prague.jpg": {
+          "name": "prague.jpg",
+          "blob": "cd6656f623b5f762b144b53ff22c4b22",
+          "size": 220787,
+          "type": "image/jpeg"
+        },
+        "cannes.jpg": {
+          "name": "cannes.jpg",
+          "blob": "cce6670b8d25d9da984d237720b2ef5d",
+          "size": 258538,
+          "type": "image/jpeg"
+        },
+        "madrid.jpg": {
+          "name": "madrid.jpg",
+          "blob": "8ee1d7ce2b19a6e382f923d24ff11193",
+          "size": 248565,
+          "type": "image/jpeg"
+        },
+        "oslo.jpg": {
+          "name": "oslo.jpg",
+          "blob": "6b74b354f34cb8697a8f30e7086d1fdb",
+          "size": 300522,
+          "type": "image/jpeg"
+        },
+        "chicago.jpg": {
+          "name": "chicago.jpg",
+          "blob": "5bb7c705dc0c24e88fdb4198183c7eb5",
+          "size": 165285,
+          "type": "image/jpeg"
+        },
+        "perth.jpg": {
+          "name": "perth.jpg",
+          "blob": "53d270949e1ad08dcdd0d9710a337024",
+          "size": 176239,
+          "type": "image/jpeg"
+        },
+        "brunei.jpg": {
+          "name": "brunei.jpg",
+          "blob": "a4afebfbca14b68e4f197cdc4b9c1e7a",
+          "size": 77785,
+          "type": "image/jpeg"
+        },
+        "rotterdam.jpg": {
+          "name": "rotterdam.jpg",
+          "blob": "2eb91eccff826543a7b79e2d4271fc16",
+          "size": 203724,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Cover letter previews": {
+      "name": "Cover letter previews",
+      "tile": "l",
+      "order": [
+        "budapest.jpg",
+        "chicago.jpg",
+        "kiev.jpg",
+        "monte-carlo.jpg",
+        "perth.jpg",
+        "riga.jpg",
+        "tokyo.jpg"
+      ],
+      "files": {
+        "budapest.jpg": {
+          "name": "budapest.jpg",
+          "blob": "aac3a44a4c0d32bab0d7e6a68ca86843",
+          "size": 112163,
+          "type": "image/jpeg"
+        },
+        "chicago.jpg": {
+          "name": "chicago.jpg",
+          "blob": "1820d7a91b2255b97536e42176199e2c",
+          "size": 101210,
+          "type": "image/jpeg"
+        },
+        "kiev.jpg": {
+          "name": "kiev.jpg",
+          "blob": "090d119a8d721f44d3a1a669e2b7112b",
+          "size": 104741,
+          "type": "image/jpeg"
+        },
+        "monte-carlo.jpg": {
+          "name": "monte-carlo.jpg",
+          "blob": "e3b14fc950b1f59b0129e16d61b4548d",
+          "size": 124146,
+          "type": "image/jpeg"
+        },
+        "perth.jpg": {
+          "name": "perth.jpg",
+          "blob": "174af284c1c3ae663a48499e5495a695",
+          "size": 95577,
+          "type": "image/jpeg"
+        },
+        "riga.jpg": {
+          "name": "riga.jpg",
+          "blob": "529cce69241608cebb07af3a680f7d25",
+          "size": 114258,
+          "type": "image/jpeg"
+        },
+        "tokyo.jpg": {
+          "name": "tokyo.jpg",
+          "blob": "2ec031fb743fe7d24ce6c90a4d974dd0",
+          "size": 119397,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Cover letter states": {
+      "name": "Cover letter states",
+      "tile": "m",
+      "order": [
+        "budapest-photo.jpg",
+        "budapest-no-photo.jpg",
+        "budapest-photo-summary.jpg",
+        "budapest-no-photo-summary.jpg",
+        "chicago-photo.jpg",
+        "chicago-no-photo.jpg",
+        "chicago-photo-summary.jpg",
+        "chicago-no-photo-summary.jpg",
+        "kiev-photo.jpg",
+        "kiev-no-photo.jpg",
+        "kiev-photo-summary.jpg",
+        "kiev-no-photo-summary.jpg",
+        "monte-carlo-photo.jpg",
+        "monte-carlo-no-photo.jpg",
+        "monte-carlo-photo-summary.jpg",
+        "monte-carlo-no-photo-summary.jpg",
+        "perth-photo.jpg",
+        "perth-no-photo.jpg",
+        "perth-photo-summary.jpg",
+        "perth-no-photo-summary.jpg",
+        "riga-photo.jpg",
+        "riga-no-photo.jpg",
+        "riga-photo-summary.jpg",
+        "riga-no-photo-summary.jpg",
+        "tokyo-photo.jpg",
+        "tokyo-no-photo.jpg",
+        "tokyo-photo-summary.jpg",
+        "tokyo-no-photo-summary.jpg"
+      ],
+      "files": {
+        "budapest-photo.jpg": {
+          "name": "budapest-photo.jpg",
+          "blob": "aac3a44a4c0d32bab0d7e6a68ca86843",
+          "size": 112163,
+          "type": "image/jpeg"
+        },
+        "budapest-no-photo.jpg": {
+          "name": "budapest-no-photo.jpg",
+          "blob": "a9e26f47570f78530d53dba0312a3d1f",
+          "size": 104982,
+          "type": "image/jpeg"
+        },
+        "budapest-photo-summary.jpg": {
+          "name": "budapest-photo-summary.jpg",
+          "blob": "5a2ec8325250aeb8cf32cb3827b0c811",
+          "size": 127333,
+          "type": "image/jpeg"
+        },
+        "budapest-no-photo-summary.jpg": {
+          "name": "budapest-no-photo-summary.jpg",
+          "blob": "4562dc0900a4c3a2be764d4b30f0612a",
+          "size": 120201,
+          "type": "image/jpeg"
+        },
+        "chicago-photo.jpg": {
+          "name": "chicago-photo.jpg",
+          "blob": "1820d7a91b2255b97536e42176199e2c",
+          "size": 101210,
+          "type": "image/jpeg"
+        },
+        "chicago-no-photo.jpg": {
+          "name": "chicago-no-photo.jpg",
+          "blob": "59e14268bfd5af08a551e969545166e8",
+          "size": 96431,
+          "type": "image/jpeg"
+        },
+        "chicago-photo-summary.jpg": {
+          "name": "chicago-photo-summary.jpg",
+          "blob": "63ab10f36cd4256a5d1dd05e68a286b0",
+          "size": 116382,
+          "type": "image/jpeg"
+        },
+        "chicago-no-photo-summary.jpg": {
+          "name": "chicago-no-photo-summary.jpg",
+          "blob": "2b0575ae133e8ce1af63d074488db653",
+          "size": 112966,
+          "type": "image/jpeg"
+        },
+        "kiev-photo.jpg": {
+          "name": "kiev-photo.jpg",
+          "blob": "090d119a8d721f44d3a1a669e2b7112b",
+          "size": 104741,
+          "type": "image/jpeg"
+        },
+        "kiev-no-photo.jpg": {
+          "name": "kiev-no-photo.jpg",
+          "blob": "0fb3ebaa56b1869df1001b6d2e5a3a11",
+          "size": 99669,
+          "type": "image/jpeg"
+        },
+        "kiev-photo-summary.jpg": {
+          "name": "kiev-photo-summary.jpg",
+          "blob": "60ba9bdf1bb1a0452e4b96bbb7f3036e",
+          "size": 123349,
+          "type": "image/jpeg"
+        },
+        "kiev-no-photo-summary.jpg": {
+          "name": "kiev-no-photo-summary.jpg",
+          "blob": "1bec3e9713a345fc94b2e94035ee9174",
+          "size": 118363,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-photo.jpg": {
+          "name": "monte-carlo-photo.jpg",
+          "blob": "e3b14fc950b1f59b0129e16d61b4548d",
+          "size": 124146,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-no-photo.jpg": {
+          "name": "monte-carlo-no-photo.jpg",
+          "blob": "15bcee43810fd0c417a6d8567de7c022",
+          "size": 120306,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-photo-summary.jpg": {
+          "name": "monte-carlo-photo-summary.jpg",
+          "blob": "97728761bfea727a47b502759dac60d4",
+          "size": 129111,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-no-photo-summary.jpg": {
+          "name": "monte-carlo-no-photo-summary.jpg",
+          "blob": "90fba776526a80a15500be41bc41d8b2",
+          "size": 125483,
+          "type": "image/jpeg"
+        },
+        "perth-photo.jpg": {
+          "name": "perth-photo.jpg",
+          "blob": "174af284c1c3ae663a48499e5495a695",
+          "size": 95577,
+          "type": "image/jpeg"
+        },
+        "perth-no-photo.jpg": {
+          "name": "perth-no-photo.jpg",
+          "blob": "dfeedf168fbac3604aa1295f607c74b9",
+          "size": 91880,
+          "type": "image/jpeg"
+        },
+        "perth-photo-summary.jpg": {
+          "name": "perth-photo-summary.jpg",
+          "blob": "59f3fe943f4c55e8f4d53bf6932f9736",
+          "size": 106717,
+          "type": "image/jpeg"
+        },
+        "perth-no-photo-summary.jpg": {
+          "name": "perth-no-photo-summary.jpg",
+          "blob": "a953ae8332aae2828a5c365f02f3f31c",
+          "size": 103291,
+          "type": "image/jpeg"
+        },
+        "riga-photo.jpg": {
+          "name": "riga-photo.jpg",
+          "blob": "529cce69241608cebb07af3a680f7d25",
+          "size": 114258,
+          "type": "image/jpeg"
+        },
+        "riga-no-photo.jpg": {
+          "name": "riga-no-photo.jpg",
+          "blob": "54f30779c367ecc5ba72ad915088a527",
+          "size": 108568,
+          "type": "image/jpeg"
+        },
+        "riga-photo-summary.jpg": {
+          "name": "riga-photo-summary.jpg",
+          "blob": "f4a6f99959dfa51cc1ddc0e3cd49c940",
+          "size": 116196,
+          "type": "image/jpeg"
+        },
+        "riga-no-photo-summary.jpg": {
+          "name": "riga-no-photo-summary.jpg",
+          "blob": "581b427c723843a1404b27c8ed8a4477",
+          "size": 110530,
+          "type": "image/jpeg"
+        },
+        "tokyo-photo.jpg": {
+          "name": "tokyo-photo.jpg",
+          "blob": "2ec031fb743fe7d24ce6c90a4d974dd0",
+          "size": 119397,
+          "type": "image/jpeg"
+        },
+        "tokyo-no-photo.jpg": {
+          "name": "tokyo-no-photo.jpg",
+          "blob": "2eeb5ae8259cc631cbd7c180d2dd1bad",
+          "size": 115461,
+          "type": "image/jpeg"
+        },
+        "tokyo-photo-summary.jpg": {
+          "name": "tokyo-photo-summary.jpg",
+          "blob": "f09c8103633a472094ad08b57e4a884e",
+          "size": 140077,
+          "type": "image/jpeg"
+        },
+        "tokyo-no-photo-summary.jpg": {
+          "name": "tokyo-no-photo-summary.jpg",
+          "blob": "3e33a35e69746935124c6ea09eeeb74b",
+          "size": 136865,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Cover letter colour variants": {
+      "name": "Cover letter colour variants",
+      "tile": "m",
+      "order": [
+        "budapest-1-282b32.jpg",
+        "budapest-2-2c3a4b.jpg",
+        "budapest-3-583193.jpg",
+        "budapest-4-2c2e81.jpg",
+        "budapest-5-63a143.jpg",
+        "budapest-6-c0202b.jpg",
+        "chicago-1-282b32.jpg",
+        "kiev-1-f2e1d9.jpg",
+        "kiev-2-d6d6d6.jpg",
+        "kiev-3-484848.jpg",
+        "kiev-4-b0d1d7.jpg",
+        "kiev-5-065154.jpg",
+        "monte-carlo-1-282b32.jpg",
+        "perth-1-282b32.jpg",
+        "riga-1-af9661.jpg",
+        "riga-2-282b32.jpg",
+        "tokyo-1-ecf3ff.jpg",
+        "tokyo-2-e8e8e4.jpg",
+        "tokyo-3-d8e2dc.jpg",
+        "tokyo-4-fff1e6.jpg",
+        "tokyo-5-e9edc9.jpg",
+        "tokyo-6-ffe5ec.jpg"
+      ],
+      "files": {
+        "budapest-1-282b32.jpg": {
+          "name": "budapest-1-282b32.jpg",
+          "blob": "aac3a44a4c0d32bab0d7e6a68ca86843",
+          "size": 112163,
+          "type": "image/jpeg"
+        },
+        "budapest-2-2c3a4b.jpg": {
+          "name": "budapest-2-2c3a4b.jpg",
+          "blob": "dd3688fa35aeb37d4d0ed8b52705be68",
+          "size": 111746,
+          "type": "image/jpeg"
+        },
+        "budapest-3-583193.jpg": {
+          "name": "budapest-3-583193.jpg",
+          "blob": "57aa50cda622e62ad21b9458e352c6e7",
+          "size": 115399,
+          "type": "image/jpeg"
+        },
+        "budapest-4-2c2e81.jpg": {
+          "name": "budapest-4-2c2e81.jpg",
+          "blob": "242e6ee8317dbfffe294327646bd7936",
+          "size": 115853,
+          "type": "image/jpeg"
+        },
+        "budapest-5-63a143.jpg": {
+          "name": "budapest-5-63a143.jpg",
+          "blob": "3fced9065f9992cca22b925128158060",
+          "size": 112168,
+          "type": "image/jpeg"
+        },
+        "budapest-6-c0202b.jpg": {
+          "name": "budapest-6-c0202b.jpg",
+          "blob": "af805cc428726442a8abcc622878c6c5",
+          "size": 116929,
+          "type": "image/jpeg"
+        },
+        "chicago-1-282b32.jpg": {
+          "name": "chicago-1-282b32.jpg",
+          "blob": "1820d7a91b2255b97536e42176199e2c",
+          "size": 101210,
+          "type": "image/jpeg"
+        },
+        "kiev-1-f2e1d9.jpg": {
+          "name": "kiev-1-f2e1d9.jpg",
+          "blob": "090d119a8d721f44d3a1a669e2b7112b",
+          "size": 104741,
+          "type": "image/jpeg"
+        },
+        "kiev-2-d6d6d6.jpg": {
+          "name": "kiev-2-d6d6d6.jpg",
+          "blob": "deddfee1cf9ce5803a7374021df0fbc4",
+          "size": 102391,
+          "type": "image/jpeg"
+        },
+        "kiev-3-484848.jpg": {
+          "name": "kiev-3-484848.jpg",
+          "blob": "2965190d8952cb8a76d5aabb77bb5feb",
+          "size": 105345,
+          "type": "image/jpeg"
+        },
+        "kiev-4-b0d1d7.jpg": {
+          "name": "kiev-4-b0d1d7.jpg",
+          "blob": "93cf863c604b2042d0c70864b9a08f38",
+          "size": 106249,
+          "type": "image/jpeg"
+        },
+        "kiev-5-065154.jpg": {
+          "name": "kiev-5-065154.jpg",
+          "blob": "79952f6e83d87134ccd81d7542162bfa",
+          "size": 108858,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-1-282b32.jpg": {
+          "name": "monte-carlo-1-282b32.jpg",
+          "blob": "e3b14fc950b1f59b0129e16d61b4548d",
+          "size": 124146,
+          "type": "image/jpeg"
+        },
+        "perth-1-282b32.jpg": {
+          "name": "perth-1-282b32.jpg",
+          "blob": "174af284c1c3ae663a48499e5495a695",
+          "size": 95577,
+          "type": "image/jpeg"
+        },
+        "riga-1-af9661.jpg": {
+          "name": "riga-1-af9661.jpg",
+          "blob": "529cce69241608cebb07af3a680f7d25",
+          "size": 114258,
+          "type": "image/jpeg"
+        },
+        "riga-2-282b32.jpg": {
+          "name": "riga-2-282b32.jpg",
+          "blob": "3e22f5186b7bb3f4bae4828cd19b8cfd",
+          "size": 110641,
+          "type": "image/jpeg"
+        },
+        "tokyo-1-ecf3ff.jpg": {
+          "name": "tokyo-1-ecf3ff.jpg",
+          "blob": "2ec031fb743fe7d24ce6c90a4d974dd0",
+          "size": 119397,
+          "type": "image/jpeg"
+        },
+        "tokyo-2-e8e8e4.jpg": {
+          "name": "tokyo-2-e8e8e4.jpg",
+          "blob": "7baa934269cf7a6a1f618f2d1a7fa1c0",
+          "size": 119506,
+          "type": "image/jpeg"
+        },
+        "tokyo-3-d8e2dc.jpg": {
+          "name": "tokyo-3-d8e2dc.jpg",
+          "blob": "506d8463a03ba660acfb828f756ea82c",
+          "size": 119707,
+          "type": "image/jpeg"
+        },
+        "tokyo-4-fff1e6.jpg": {
+          "name": "tokyo-4-fff1e6.jpg",
+          "blob": "173f2dbbf101a214507e7465b8405890",
+          "size": 119663,
+          "type": "image/jpeg"
+        },
+        "tokyo-5-e9edc9.jpg": {
+          "name": "tokyo-5-e9edc9.jpg",
+          "blob": "afdf5a123c85cf33de709d27855d7f17",
+          "size": 119847,
+          "type": "image/jpeg"
+        },
+        "tokyo-6-ffe5ec.jpg": {
+          "name": "tokyo-6-ffe5ec.jpg",
+          "blob": "2e5ac017792e52904130124b2a5eb6aa",
+          "size": 119719,
+          "type": "image/jpeg"
+        }
+      }
+    },
+    "Template states": {
+      "name": "Template states",
+      "tile": "m",
+      "order": [
+        "berlin-photo.jpg",
+        "berlin-photo-icons.jpg",
+        "berlin-no-photo.jpg",
+        "berlin-no-photo-icons.jpg",
+        "boston-photo.jpg",
+        "boston-photo-icons.jpg",
+        "boston-no-photo.jpg",
+        "boston-no-photo-icons.jpg",
+        "brunei-photo.jpg",
+        "brunei-photo-icons.jpg",
+        "brunei-no-photo.jpg",
+        "brunei-no-photo-icons.jpg",
+        "budapest-photo.jpg",
+        "budapest-photo-icons.jpg",
+        "budapest-no-photo.jpg",
+        "budapest-no-photo-icons.jpg",
+        "cannes-photo.jpg",
+        "cannes-photo-icons.jpg",
+        "cannes-no-photo.jpg",
+        "cannes-no-photo-icons.jpg",
+        "chicago-photo.jpg",
+        "chicago-photo-icons.jpg",
+        "chicago-no-photo.jpg",
+        "chicago-no-photo-icons.jpg",
+        "geneva-photo.jpg",
+        "geneva-photo-icons.jpg",
+        "geneva-no-photo.jpg",
+        "geneva-no-photo-icons.jpg",
+        "gibraltar-photo.jpg",
+        "gibraltar-photo-icons.jpg",
+        "gibraltar-no-photo.jpg",
+        "gibraltar-no-photo-icons.jpg",
+        "kiev-photo.jpg",
+        "kiev-photo-icons.jpg",
+        "kiev-no-photo.jpg",
+        "kiev-no-photo-icons.jpg",
+        "madrid-photo.jpg",
+        "madrid-photo-icons.jpg",
+        "madrid-no-photo.jpg",
+        "madrid-no-photo-icons.jpg",
+        "monte-carlo-photo.jpg",
+        "monte-carlo-photo-icons.jpg",
+        "monte-carlo-no-photo.jpg",
+        "monte-carlo-no-photo-icons.jpg",
+        "napoli-photo.jpg",
+        "napoli-photo-icons.jpg",
+        "napoli-no-photo.jpg",
+        "napoli-no-photo-icons.jpg",
+        "oslo-photo.jpg",
+        "oslo-photo-icons.jpg",
+        "oslo-no-photo.jpg",
+        "oslo-no-photo-icons.jpg",
+        "perth-photo.jpg",
+        "perth-photo-icons.jpg",
+        "perth-no-photo.jpg",
+        "perth-no-photo-icons.jpg",
+        "prague-no-photo.jpg",
+        "prague-no-photo-icons.jpg",
+        "riga-photo.jpg",
+        "riga-photo-icons.jpg",
+        "riga-no-photo.jpg",
+        "riga-no-photo-icons.jpg",
+        "rotterdam-photo.jpg",
+        "rotterdam-photo-icons.jpg",
+        "rotterdam-no-photo.jpg",
+        "rotterdam-no-photo-icons.jpg",
+        "san-francisco-photo.jpg",
+        "san-francisco-photo-icons.jpg",
+        "san-francisco-no-photo.jpg",
+        "san-francisco-no-photo-icons.jpg",
+        "shanghai-photo.jpg",
+        "shanghai-photo-icons.jpg",
+        "shanghai-no-photo.jpg",
+        "shanghai-no-photo-icons.jpg",
+        "sydney-no-photo.jpg",
+        "sydney-no-photo-icons.jpg",
+        "tokyo-photo.jpg",
+        "tokyo-photo-icons.jpg",
+        "tokyo-no-photo.jpg",
+        "tokyo-no-photo-icons.jpg",
+        "vienna-photo.jpg",
+        "vienna-photo-icons.jpg",
+        "vienna-no-photo.jpg",
+        "vienna-no-photo-icons.jpg",
+        "vladivostok-photo.jpg",
+        "vladivostok-photo-icons.jpg",
+        "vladivostok-no-photo.jpg",
+        "vladivostok-no-photo-icons.jpg"
+      ],
+      "files": {
+        "berlin-photo.jpg": {
+          "name": "berlin-photo.jpg",
+          "blob": "5463343df66515fda17c2c41d58ced4c",
+          "size": 134640,
+          "type": "image/jpeg"
+        },
+        "berlin-photo-icons.jpg": {
+          "name": "berlin-photo-icons.jpg",
+          "blob": "55d44589f522962765a8b5e33e10e722",
+          "size": 135274,
+          "type": "image/jpeg"
+        },
+        "berlin-no-photo.jpg": {
+          "name": "berlin-no-photo.jpg",
+          "blob": "85eeaad64b37f8be673851e300391bab",
+          "size": 130966,
+          "type": "image/jpeg"
+        },
+        "berlin-no-photo-icons.jpg": {
+          "name": "berlin-no-photo-icons.jpg",
+          "blob": "31f10a7329c83ea34de30b34ba0a73cf",
+          "size": 131608,
+          "type": "image/jpeg"
+        },
+        "boston-photo.jpg": {
+          "name": "boston-photo.jpg",
+          "blob": "db249d8d6e292d2a1eea2c38b75da905",
+          "size": 149250,
+          "type": "image/jpeg"
+        },
+        "boston-photo-icons.jpg": {
+          "name": "boston-photo-icons.jpg",
+          "blob": "d8b6e2f4a19c42ed4b58c1ef378ed87c",
+          "size": 149786,
+          "type": "image/jpeg"
+        },
+        "boston-no-photo.jpg": {
+          "name": "boston-no-photo.jpg",
+          "blob": "6edac41d468b979b6387149967136bbe",
+          "size": 153353,
+          "type": "image/jpeg"
+        },
+        "boston-no-photo-icons.jpg": {
+          "name": "boston-no-photo-icons.jpg",
+          "blob": "b883702bf26f23baebcaced75da53a3a",
+          "size": 153854,
+          "type": "image/jpeg"
+        },
+        "brunei-photo.jpg": {
+          "name": "brunei-photo.jpg",
+          "blob": "e3a02cdb5e6085297dac334773f23181",
+          "size": 150253,
+          "type": "image/jpeg"
+        },
+        "brunei-photo-icons.jpg": {
+          "name": "brunei-photo-icons.jpg",
+          "blob": "5b980b32a4ebeacf98c68540fe67af9f",
+          "size": 150777,
+          "type": "image/jpeg"
+        },
+        "brunei-no-photo.jpg": {
+          "name": "brunei-no-photo.jpg",
+          "blob": "8d09f1849b1fafb2b367ee517279023f",
+          "size": 140081,
+          "type": "image/jpeg"
+        },
+        "brunei-no-photo-icons.jpg": {
+          "name": "brunei-no-photo-icons.jpg",
+          "blob": "dfe78427467ebed6bd00d8da8710fa5e",
+          "size": 140562,
+          "type": "image/jpeg"
+        },
+        "budapest-photo.jpg": {
+          "name": "budapest-photo.jpg",
+          "blob": "e8c3a77cd2e51a93d37949eae071bd1d",
+          "size": 116257,
+          "type": "image/jpeg"
+        },
+        "budapest-photo-icons.jpg": {
+          "name": "budapest-photo-icons.jpg",
+          "blob": "81b1ac95970861cc996349e0876d57b1",
+          "size": 116682,
+          "type": "image/jpeg"
+        },
+        "budapest-no-photo.jpg": {
+          "name": "budapest-no-photo.jpg",
+          "blob": "50c9cd7a8f2d78655a610e7ba5f7b185",
+          "size": 111255,
+          "type": "image/jpeg"
+        },
+        "budapest-no-photo-icons.jpg": {
+          "name": "budapest-no-photo-icons.jpg",
+          "blob": "564e5edcfce7845b38e5bc6fc43726ee",
+          "size": 111687,
+          "type": "image/jpeg"
+        },
+        "cannes-photo.jpg": {
+          "name": "cannes-photo.jpg",
+          "blob": "adf6e0cb92eed38ae9ecef0858da6804",
+          "size": 160794,
+          "type": "image/jpeg"
+        },
+        "cannes-photo-icons.jpg": {
+          "name": "cannes-photo-icons.jpg",
+          "blob": "287594b429873a75dfeec32d1f9f8d43",
+          "size": 161271,
+          "type": "image/jpeg"
+        },
+        "cannes-no-photo.jpg": {
+          "name": "cannes-no-photo.jpg",
+          "blob": "960682ca607c9289c33e9fe7988dae17",
+          "size": 164161,
+          "type": "image/jpeg"
+        },
+        "cannes-no-photo-icons.jpg": {
+          "name": "cannes-no-photo-icons.jpg",
+          "blob": "0c5c148b2920df83a387ea0a0b3382d8",
+          "size": 164736,
+          "type": "image/jpeg"
+        },
+        "chicago-photo.jpg": {
+          "name": "chicago-photo.jpg",
+          "blob": "91305d36f825d20ed52fc558f6d69bc8",
+          "size": 104158,
+          "type": "image/jpeg"
+        },
+        "chicago-photo-icons.jpg": {
+          "name": "chicago-photo-icons.jpg",
+          "blob": "bf39c37b025ca2d526178265a2ed752c",
+          "size": 110985,
+          "type": "image/jpeg"
+        },
+        "chicago-no-photo.jpg": {
+          "name": "chicago-no-photo.jpg",
+          "blob": "0cd2d852e8effbbf718b1990e854b376",
+          "size": 104734,
+          "type": "image/jpeg"
+        },
+        "chicago-no-photo-icons.jpg": {
+          "name": "chicago-no-photo-icons.jpg",
+          "blob": "813cf35bbc0a0ebe1712c4886b90cf8e",
+          "size": 111880,
+          "type": "image/jpeg"
+        },
+        "geneva-photo.jpg": {
+          "name": "geneva-photo.jpg",
+          "blob": "fa4729cd450321ce28973057f065a408",
+          "size": 114214,
+          "type": "image/jpeg"
+        },
+        "geneva-photo-icons.jpg": {
+          "name": "geneva-photo-icons.jpg",
+          "blob": "f3c6970a6b4942675c9d3fcf4e916ba1",
+          "size": 114733,
+          "type": "image/jpeg"
+        },
+        "geneva-no-photo.jpg": {
+          "name": "geneva-no-photo.jpg",
+          "blob": "eee3d10267e97e1b621e1c44900ad104",
+          "size": 112105,
+          "type": "image/jpeg"
+        },
+        "geneva-no-photo-icons.jpg": {
+          "name": "geneva-no-photo-icons.jpg",
+          "blob": "ac5beb3a3ece74f8000f9e2e6861c8ce",
+          "size": 112692,
+          "type": "image/jpeg"
+        },
+        "gibraltar-photo.jpg": {
+          "name": "gibraltar-photo.jpg",
+          "blob": "5a3f2333a3b599efc2f641e86d20cc05",
+          "size": 128898,
+          "type": "image/jpeg"
+        },
+        "gibraltar-photo-icons.jpg": {
+          "name": "gibraltar-photo-icons.jpg",
+          "blob": "aa1b9df64133ef5779f97fdc39f580fb",
+          "size": 130715,
+          "type": "image/jpeg"
+        },
+        "gibraltar-no-photo.jpg": {
+          "name": "gibraltar-no-photo.jpg",
+          "blob": "29a75993c0e85c3d5e2249b3aaa89b8a",
+          "size": 125836,
+          "type": "image/jpeg"
+        },
+        "gibraltar-no-photo-icons.jpg": {
+          "name": "gibraltar-no-photo-icons.jpg",
+          "blob": "f29f01dcc15ce477444a2a86f966c99e",
+          "size": 127578,
+          "type": "image/jpeg"
+        },
+        "kiev-photo.jpg": {
+          "name": "kiev-photo.jpg",
+          "blob": "2cfc87b5937d36b3d7aba8ab1f47f4f8",
+          "size": 105401,
+          "type": "image/jpeg"
+        },
+        "kiev-photo-icons.jpg": {
+          "name": "kiev-photo-icons.jpg",
+          "blob": "05aeff3426070f48e504d774ee99ff90",
+          "size": 105845,
+          "type": "image/jpeg"
+        },
+        "kiev-no-photo.jpg": {
+          "name": "kiev-no-photo.jpg",
+          "blob": "1dd3e3261750a2a408d2e01567839f01",
+          "size": 104219,
+          "type": "image/jpeg"
+        },
+        "kiev-no-photo-icons.jpg": {
+          "name": "kiev-no-photo-icons.jpg",
+          "blob": "ebff2a8100bec3a5ceb345de9f52ae08",
+          "size": 104722,
+          "type": "image/jpeg"
+        },
+        "madrid-photo.jpg": {
+          "name": "madrid-photo.jpg",
+          "blob": "f98576734a1b662400f183d614a47002",
+          "size": 146334,
+          "type": "image/jpeg"
+        },
+        "madrid-photo-icons.jpg": {
+          "name": "madrid-photo-icons.jpg",
+          "blob": "b8901096dd563f6b0626df8514b1b50b",
+          "size": 146836,
+          "type": "image/jpeg"
+        },
+        "madrid-no-photo.jpg": {
+          "name": "madrid-no-photo.jpg",
+          "blob": "17af8f52546abdb5a5e793a57bbcd9ca",
+          "size": 143075,
+          "type": "image/jpeg"
+        },
+        "madrid-no-photo-icons.jpg": {
+          "name": "madrid-no-photo-icons.jpg",
+          "blob": "65c27a34b1b97a5efcb6f4c238e64265",
+          "size": 143665,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-photo.jpg": {
+          "name": "monte-carlo-photo.jpg",
+          "blob": "067b483021e70f0f61d5f384801affd3",
+          "size": 120461,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-photo-icons.jpg": {
+          "name": "monte-carlo-photo-icons.jpg",
+          "blob": "a17172db1b63fdad2dcfa6f5c22251ec",
+          "size": 121082,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-no-photo.jpg": {
+          "name": "monte-carlo-no-photo.jpg",
+          "blob": "b785dcf9ef0c19d9053befdb26c53922",
+          "size": 109959,
+          "type": "image/jpeg"
+        },
+        "monte-carlo-no-photo-icons.jpg": {
+          "name": "monte-carlo-no-photo-icons.jpg",
+          "blob": "15a62c1c44bd9a24f1b3106e091c93e5",
+          "size": 110594,
+          "type": "image/jpeg"
+        },
+        "napoli-photo.jpg": {
+          "name": "napoli-photo.jpg",
+          "blob": "d095b45e64698ce1ebcd2d18f66ffb35",
+          "size": 117212,
+          "type": "image/jpeg"
+        },
+        "napoli-photo-icons.jpg": {
+          "name": "napoli-photo-icons.jpg",
+          "blob": "5935ad1c97d16afe122994b1dee14f50",
+          "size": 117771,
+          "type": "image/jpeg"
+        },
+        "napoli-no-photo.jpg": {
+          "name": "napoli-no-photo.jpg",
+          "blob": "15ebbfd4b8daef62677f169a935e9000",
+          "size": 128655,
+          "type": "image/jpeg"
+        },
+        "napoli-no-photo-icons.jpg": {
+          "name": "napoli-no-photo-icons.jpg",
+          "blob": "389b52053f9b52111406079be195fcce",
+          "size": 129196,
+          "type": "image/jpeg"
+        },
+        "oslo-photo.jpg": {
+          "name": "oslo-photo.jpg",
+          "blob": "fd4a0f6e897faf2db0513e1a77e2e7c1",
+          "size": 122571,
+          "type": "image/jpeg"
+        },
+        "oslo-photo-icons.jpg": {
+          "name": "oslo-photo-icons.jpg",
+          "blob": "0146a5e1d93d3460eafecf417b8cfc94",
+          "size": 123256,
+          "type": "image/jpeg"
+        },
+        "oslo-no-photo.jpg": {
+          "name": "oslo-no-photo.jpg",
+          "blob": "220ac9da4e98ad18aae9ef5d157b3040",
+          "size": 127815,
+          "type": "image/jpeg"
+        },
+        "oslo-no-photo-icons.jpg": {
+          "name": "oslo-no-photo-icons.jpg",
+          "blob": "bbde95c3f158fa799443b4f298fcfbde",
+          "size": 128466,
+          "type": "image/jpeg"
+        },
+        "perth-photo.jpg": {
+          "name": "perth-photo.jpg",
+          "blob": "961246d7bb731cf5b1fa011688a4cad2",
+          "size": 121466,
+          "type": "image/jpeg"
+        },
+        "perth-photo-icons.jpg": {
+          "name": "perth-photo-icons.jpg",
+          "blob": "bdf90b2ec924f5d678a124c5b2b64223",
+          "size": 122009,
+          "type": "image/jpeg"
+        },
+        "perth-no-photo.jpg": {
+          "name": "perth-no-photo.jpg",
+          "blob": "2bbe7f3e5ea5795eac5b735132e1df2d",
+          "size": 117962,
+          "type": "image/jpeg"
+        },
+        "perth-no-photo-icons.jpg": {
+          "name": "perth-no-photo-icons.jpg",
+          "blob": "34c0cd7c232d4fc4cf48be1e3cbb3b48",
+          "size": 118538,
+          "type": "image/jpeg"
+        },
+        "prague-no-photo.jpg": {
+          "name": "prague-no-photo.jpg",
+          "blob": "77fb3f79d1386c44aa3b8cab81bf3da9",
+          "size": 120751,
+          "type": "image/jpeg"
+        },
+        "prague-no-photo-icons.jpg": {
+          "name": "prague-no-photo-icons.jpg",
+          "blob": "0ca01d4c6a42003590c692044141a65e",
+          "size": 120725,
+          "type": "image/jpeg"
+        },
+        "riga-photo.jpg": {
+          "name": "riga-photo.jpg",
+          "blob": "6d03200a1b13c76b95310d1bb9f74cf0",
+          "size": 96882,
+          "type": "image/jpeg"
+        },
+        "riga-photo-icons.jpg": {
+          "name": "riga-photo-icons.jpg",
+          "blob": "69e757733934c8df4f9c9edc31a093bc",
+          "size": 97383,
+          "type": "image/jpeg"
+        },
+        "riga-no-photo.jpg": {
+          "name": "riga-no-photo.jpg",
+          "blob": "69897d037e5fc5f69bb3fe480729c13d",
+          "size": 94524,
+          "type": "image/jpeg"
+        },
+        "riga-no-photo-icons.jpg": {
+          "name": "riga-no-photo-icons.jpg",
+          "blob": "b541fe9acfbb263e29dadb0c7f71c510",
+          "size": 94977,
+          "type": "image/jpeg"
+        },
+        "rotterdam-photo.jpg": {
+          "name": "rotterdam-photo.jpg",
+          "blob": "49640c0ca854605722f1ec2048b9b106",
+          "size": 139732,
+          "type": "image/jpeg"
+        },
+        "rotterdam-photo-icons.jpg": {
+          "name": "rotterdam-photo-icons.jpg",
+          "blob": "03b48a6d4701f9176310be5dcfb9cf8c",
+          "size": 140182,
+          "type": "image/jpeg"
+        },
+        "rotterdam-no-photo.jpg": {
+          "name": "rotterdam-no-photo.jpg",
+          "blob": "147274d537e63c89d2fce88484451ee2",
+          "size": 135552,
+          "type": "image/jpeg"
+        },
+        "rotterdam-no-photo-icons.jpg": {
+          "name": "rotterdam-no-photo-icons.jpg",
+          "blob": "797a01b1e3bc755f26c21813d4f04d48",
+          "size": 136026,
+          "type": "image/jpeg"
+        },
+        "san-francisco-photo.jpg": {
+          "name": "san-francisco-photo.jpg",
+          "blob": "8597472edeeb48cecb979f40882ffd89",
+          "size": 111179,
+          "type": "image/jpeg"
+        },
+        "san-francisco-photo-icons.jpg": {
+          "name": "san-francisco-photo-icons.jpg",
+          "blob": "39338a61ce05b48bb5275bd78a9e15b4",
+          "size": 111790,
+          "type": "image/jpeg"
+        },
+        "san-francisco-no-photo.jpg": {
+          "name": "san-francisco-no-photo.jpg",
+          "blob": "bdf9feecba897b47f8856141dde54f09",
+          "size": 112145,
+          "type": "image/jpeg"
+        },
+        "san-francisco-no-photo-icons.jpg": {
+          "name": "san-francisco-no-photo-icons.jpg",
+          "blob": "91c2d5f60d8d825c6edb78febca9e68c",
+          "size": 111991,
+          "type": "image/jpeg"
+        },
+        "shanghai-photo.jpg": {
+          "name": "shanghai-photo.jpg",
+          "blob": "1dacf75adfb26c12c1f6244f101563a1",
+          "size": 97708,
+          "type": "image/jpeg"
+        },
+        "shanghai-photo-icons.jpg": {
+          "name": "shanghai-photo-icons.jpg",
+          "blob": "d7a927536b238ff470c23b248e57d0f0",
+          "size": 98153,
+          "type": "image/jpeg"
+        },
+        "shanghai-no-photo.jpg": {
+          "name": "shanghai-no-photo.jpg",
+          "blob": "a256a92bd1f4cc49236021d7f5a2dc54",
+          "size": 103925,
+          "type": "image/jpeg"
+        },
+        "shanghai-no-photo-icons.jpg": {
+          "name": "shanghai-no-photo-icons.jpg",
+          "blob": "3d7734714a73536c079a464e4147c326",
+          "size": 104371,
+          "type": "image/jpeg"
+        },
+        "sydney-no-photo.jpg": {
+          "name": "sydney-no-photo.jpg",
+          "blob": "5ebb4fd48623d3b2c3ca8145786eeda3",
+          "size": 91006,
+          "type": "image/jpeg"
+        },
+        "sydney-no-photo-icons.jpg": {
+          "name": "sydney-no-photo-icons.jpg",
+          "blob": "0ff585b7d5804542df8e8e906aff6f8e",
+          "size": 91791,
+          "type": "image/jpeg"
+        },
+        "tokyo-photo.jpg": {
+          "name": "tokyo-photo.jpg",
+          "blob": "37f69d081d58c8713e8ed6a64fca318f",
+          "size": 133468,
+          "type": "image/jpeg"
+        },
+        "tokyo-photo-icons.jpg": {
+          "name": "tokyo-photo-icons.jpg",
+          "blob": "922d8bc34161c11de36a41d66cce0c46",
+          "size": 133508,
+          "type": "image/jpeg"
+        },
+        "tokyo-no-photo.jpg": {
+          "name": "tokyo-no-photo.jpg",
+          "blob": "1248677fbf54c712c94edbc4dfff8610",
+          "size": 130659,
+          "type": "image/jpeg"
+        },
+        "tokyo-no-photo-icons.jpg": {
+          "name": "tokyo-no-photo-icons.jpg",
+          "blob": "d59055272216bafaa4ff2ed6bcd0afc8",
+          "size": 130805,
+          "type": "image/jpeg"
+        },
+        "vienna-photo.jpg": {
+          "name": "vienna-photo.jpg",
+          "blob": "052bdd604f9b09b385caada28c77fff7",
+          "size": 147442,
+          "type": "image/jpeg"
+        },
+        "vienna-photo-icons.jpg": {
+          "name": "vienna-photo-icons.jpg",
+          "blob": "e5a97bf3af745199b195404469590cdf",
+          "size": 148017,
+          "type": "image/jpeg"
+        },
+        "vienna-no-photo.jpg": {
+          "name": "vienna-no-photo.jpg",
+          "blob": "b63d9c3076225034817acec0a1c1c003",
+          "size": 141935,
+          "type": "image/jpeg"
+        },
+        "vienna-no-photo-icons.jpg": {
+          "name": "vienna-no-photo-icons.jpg",
+          "blob": "82c618a771e05f1fb2a57b1e99cc6a63",
+          "size": 142451,
+          "type": "image/jpeg"
+        },
+        "vladivostok-photo.jpg": {
+          "name": "vladivostok-photo.jpg",
+          "blob": "7e3383366a99d191c8148abac036cdf6",
+          "size": 141177,
+          "type": "image/jpeg"
+        },
+        "vladivostok-photo-icons.jpg": {
+          "name": "vladivostok-photo-icons.jpg",
+          "blob": "390e44c9c0f195a6246bb03aa411cb39",
+          "size": 141669,
+          "type": "image/jpeg"
+        },
+        "vladivostok-no-photo.jpg": {
+          "name": "vladivostok-no-photo.jpg",
+          "blob": "b63ffee260b917ead3fbb7888e6fd7d1",
+          "size": 143658,
+          "type": "image/jpeg"
+        },
+        "vladivostok-no-photo-icons.jpg": {
+          "name": "vladivostok-no-photo-icons.jpg",
+          "blob": "d711cdeea475d4899d96dd0cd5687007",
+          "size": 144228,
+          "type": "image/jpeg"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-12-07T06:30:00Z",
+    "v": 1
+  },
+  "docs": {
+    "sections": []
+  },
+  "groups": [
+    "Logos",
+    "Template previews",
+    "Template colour variants",
+    "Template states",
+    "Template previews ES",
+    "Cover letter previews",
+    "Cover letter colour variants",
+    "Cover letter states",
+    "Checkout",
+    "Payment methods",
+    "Illustrations",
+    "Account"
+  ],
+  "lastChange": {
+    "by": "Umar",
+    "at": "2026-12-17T23:32:40Z",
+    "via": "Claude Code",
+    "note": "Contrast notes, colours kept as live: text-secondary on bg-secondary, white on cvelevator-cta, white on the coral CTA (CtaButtons README corrected: 18px bold is not large text)."
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "FEF",
+  "sections": {},
+  "title": "Great Ponton"
+}

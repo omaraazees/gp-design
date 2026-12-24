@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard from the system</title>
+<link rel="stylesheet" href="/design-system/tokens.css"><link rel="stylesheet" href="/design-system/components/bundle.css"></head>
+<body class="fef" style="margin:0;background:var(--dashboard-bg)"><div id="top"></div><div id="page"></div>
+<script type="module">
+import {part} from './lib.js'
+/* Header, dashboard and banner are the components' own markup; only names, dates and thumbnails are real content. */
+const head=await part('LiveTopBar','body > div > div');head.style.width='100%';document.getElementById('top').append(head)
+const dash=await part('Dashboard','.fef-dash');const card=dash.querySelector('.fef-rcard'),list=card.parentElement
+const b=await part('Banner','.fef-banner');b.querySelector('.fef-banner__title').textContent='Your trial ends tomorrow';b.querySelector('.fef-banner__msg').textContent='Cancel any time before 08:00 on 18 December.';list.prepend(b)
+dash.querySelector('.fef-create:not(.fef-create--outline)').parentElement.remove() // the top bar already carries Create New
+const R=[['Digital Marketing Coordinator - Quantum Dynamics','Updated 16 December 2026, 09:12'],['Marketing Analyst','Updated 11 December 2026, 17:40'],['Untitled','Updated 07 December 2026, 08:00']]
+const alt=(await part('TemplatePicker','img',1))?.getAttribute('src')
+R.forEach(([t,m],i)=>{const c=card.cloneNode(true);c.querySelector('.fef-rcard__title').firstChild.data=t+' ';c.querySelector('.fef-rcard__meta').textContent=m;if(i===1&&alt)c.querySelector('img').src=alt;card.before(c)});card.remove()
+page.append(dash);document.body.dataset.ready='1'
+</script></body></html>

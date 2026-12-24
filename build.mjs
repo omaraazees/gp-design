@@ -5,7 +5,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { BRANDS } from "./shared/brands/index.mjs";
 import { check } from "./check.mjs";
-import { COMPONENTS } from "./sync.mjs";
+import { COMPONENTS, files } from "./system.mjs";
 
 // Built in its own folder and swapped in at the end, so two builds at once never mix.
 const ROOT = import.meta.dirname, OUT = path.join(ROOT, "dist"), DIST = path.join(ROOT, `dist-${process.pid}`);
@@ -17,8 +17,6 @@ const write = (rel, text) => {
 };
 
 check();
-const noFont = [500, 600, 700].some((w) => !fs.existsSync(path.join(ROOT, `shared/fonts/gilroy/gilroy-${w}.otf`)));
-if (noFont) console.warn("WARNING: Gilroy is missing, so pages use another font and line breaks and heights will differ. See shared/fonts/README.md");
 const manifest = [];
 for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
   const dir = path.join(ROOT, "projects", slug), entry = path.join(dir, "project.mjs");
@@ -33,12 +31,11 @@ for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
   manifest.push({ slug, title: project.title, brands: brands.map(({ slug, name }) => ({ slug, name })), pages: project.pages.map(({ route, label }) => ({ route, label })) });
   console.log(`${slug}: ${brands.length} brands x ${project.pages.length} pages`);
 }
-fs.cpSync(path.join(ROOT, "shared"), path.join(DIST, "shared"), { recursive: true, filter: (f) => !/(\.mjs|\.md|[\\/]\.git)$/.test(f) });
+fs.cpSync(path.join(ROOT, "shared"), path.join(DIST, "shared"), { recursive: true, filter: (f) => !f.endsWith(".mjs") });
+for (const [rel, data] of files()) write(rel, data);
 // Design system page: every component in its own frame, with the shared tokens.
-const DSYS = path.join(ROOT, "design-system");
-fs.cpSync(DSYS, path.join(DIST, "design-system"), { recursive: true, filter: (f) => !f.endsWith(".md") });
 const card = (name) => {
-  const html = fs.readFileSync(path.join(DSYS, "components", name, "preview.html"), "utf8");
+  const html = fs.readFileSync(path.join(DIST, "design-system/components", name, "preview.html"), "utf8");
   write(`design-system/components/${name}/preview.html`, html.replace(/<head>/i, `<head><meta charset="utf-8"><title>${name}</title><link rel="stylesheet" href="/shared/fonts/gilroy.css"><link rel="stylesheet" href="/shared/tokens.css"><link rel="stylesheet" href="/design-system/components.css">`));
   const height = Number(html.match(/@dsCard[^>]*height=(\d+)/)?.[1] || 240);
   return `<section id="${name}"><h3>${name}</h3><iframe src="/design-system/components/${name}/preview.html" title="${name}" loading="lazy" height="${height}" onload="this.height = Math.max(this.height, this.contentDocument.documentElement.scrollHeight + 2)"></iframe></section>`;
@@ -56,8 +53,7 @@ ${Object.entries(COMPONENTS).map(([group, list]) => `<h2>${group}</h2>\n${list.m
 </main>
 </html>
 `);
-write("preview.html", fs.readFileSync(path.join(ROOT, "preview/index.html"), "utf8").replace("/*MANIFEST*/[]", JSON.stringify(manifest))
-  .replace("<!--FONT-->", noFont ? `<p class="warn" role="status">Gilroy is missing. Line breaks and heights differ from the design.</p>` : ""));
+write("preview.html", fs.readFileSync(path.join(ROOT, "preview/index.html"), "utf8").replace("/*MANIFEST*/[]", JSON.stringify(manifest)));
 write("index.html", `<!doctype html>
 <html lang="en">
 <meta charset="utf-8">

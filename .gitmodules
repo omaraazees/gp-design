@@ -1,6 +1,0 @@
-[submodule "shared/fonts/gilroy"]
-	path = shared/fonts/gilroy
-	url = ../great-ponton-fonts.git
-[submodule "design-system-full"]
-	path = design-system-full
-	url = ../great-ponton-design-system.git
