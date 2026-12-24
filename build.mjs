@@ -18,6 +18,7 @@ const write = (rel, text) => {
 
 check();
 const manifest = [];
+const on = (page, brand) => !page.brands || page.brands.includes(brand.slug); // a page can belong to some brands only
 for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
   const dir = path.join(ROOT, "projects", slug), entry = path.join(dir, "project.mjs");
   if (!fs.existsSync(entry)) continue;
@@ -26,10 +27,10 @@ for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
     if (!BRANDS[b]) throw new Error(`${slug}: unknown brand "${b}"`);
     return BRANDS[b];
   });
-  for (const brand of brands) for (const page of project.pages) write(`${slug}/${brand.slug}${page.route}.html`, project.render(page.id, brand));
+  for (const brand of brands) for (const page of project.pages.filter((x) => on(x, brand))) write(`${slug}/${brand.slug}${page.route}.html`, project.render(page.id, brand));
   fs.cpSync(path.join(dir, "assets"), path.join(DIST, slug, "assets"), { recursive: true });
-  manifest.push({ slug, title: project.title, brands: brands.map(({ slug, name }) => ({ slug, name })), pages: project.pages.map(({ route, label, og }) => ({ route, label, og })) });
-  console.log(`${slug}: ${brands.length} brands x ${project.pages.length} pages`);
+  manifest.push({ slug, title: project.title, brands: brands.map(({ slug, name }) => ({ slug, name })), pages: project.pages.map(({ route, label, og, brands, parent }) => ({ route, label, og, brands, parent })) });
+  console.log(`${slug}: ${brands.length} brands, ${brands.reduce((n, b) => n + project.pages.filter((x) => on(x, b)).length, 0)} pages`);
 }
 fs.cpSync(path.join(ROOT, "shared"), path.join(DIST, "shared"), { recursive: true, filter: (f) => !f.endsWith(".mjs") });
 for (const [rel, data] of files()) write(rel, data);
@@ -64,7 +65,7 @@ write("index.html", `<!doctype html>
 <h1>Great Ponton</h1>
 <p><a href="/preview">Compare widths and brands</a> &nbsp; <a href="/design-system">Design system</a></p>
 ${manifest.map((p) => `<h2>${p.title}</h2>
-<table>${p.brands.map((b) => `<tr><th scope="row">${b.name}</th><td>${p.pages.map((x) => `<a href="/${p.slug}/${b.slug}${x.route}">${x.label}</a>`).join("")}</td></tr>`).join("")}</table>`).join("\n")}
+<table>${p.brands.map((b) => `<tr><th scope="row">${b.name}</th><td>${p.pages.filter((x) => on(x, b)).map((x) => `<a href="/${p.slug}/${b.slug}${x.route}">${x.label}</a>`).join("")}</td></tr>`).join("")}</table>`).join("\n")}
 </main>
 </html>
 `);

@@ -8,6 +8,11 @@ const build = () => spawnSync(process.execPath, [path.join(HERE, "build.mjs")], 
 build();
 let timer;
 for (const dir of ["projects", "shared", "preview", "design-system"]) fs.watch(path.join(HERE, dir), { recursive: true }, () => { clearTimeout(timer); timer = setTimeout(build, 80); });
+// Pages link to each other with the address of the live site. Opened from here, those links stay on this machine.
+const local = (rel, html) => {
+  const [, project, brand] = rel.split("/");
+  return html.replace(/(<a href=")https:\/\/[^/"]+(\/[^"]*)"/g, (all, start, to) => (fs.existsSync(path.join(ROOT, project, brand || "", `${to}.html`)) ? `${start}/${project}/${brand}${to}"` : all));
+};
 http.createServer((req, res) => {
   let rel; try { rel = decodeURIComponent(new URL(req.url, "http://x").pathname); } catch { return res.writeHead(400).end(); }
   if (rel === "/") rel = "/index";
@@ -15,6 +20,7 @@ http.createServer((req, res) => {
   const file = [base, base + ".html"].find((f) => f.startsWith(ROOT + path.sep) && fs.existsSync(f) && fs.statSync(f).isFile());
   if (!file) return res.writeHead(404).end("Not found");
   res.writeHead(200, { "content-type": TYPES[path.extname(file)] || "application/octet-stream", "cache-control": "no-store" });
+  if (file.endsWith(".html")) return res.end(local(rel, fs.readFileSync(file, "utf8")));
   fs.createReadStream(file).on("error", () => res.destroy()).pipe(res);
 }).listen(PORT, () => {
   console.log(`http://localhost:${PORT}/`);

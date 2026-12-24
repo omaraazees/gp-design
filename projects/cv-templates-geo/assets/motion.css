@@ -111,6 +111,9 @@
   .rd-btn:hover .rd-ci {
     translate: 0 -1px;
   }
+  .rd-btn:hover .rd-ci-logo {
+    translate: 0 -3px;
+  }
   .rd-btn:hover .rd-ci-go {
     translate: 0 -96px;
   }
@@ -142,7 +145,74 @@
   }
 }
 
-/* How to choose, 1: the line reads the page at a constant speed and each tick lands as it passes the row. */
+/* Between filter pages. Both pages are separate documents, the browser matches the parts with the same name:
+   the dark pill slides to the picked filter and templates on both pages move to their new place. A browser without this just opens the page. */
+@view-transition {
+  navigation: auto;
+}
+.rd-filters {
+  view-transition-name: rd-filters;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 180ms;
+  animation-timing-function: ease-out;
+}
+::view-transition-group(*) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-in-out);
+}
+::view-transition-group(rd-filters) {
+  z-index: 1;
+}
+@media (min-width: 768px) {
+  /* On a phone the bar scrolls sideways, and names would let the labels leave it. */
+  .rd-chip-on {
+    view-transition-name: rd-filter-on;
+  }
+  .rd-chip-in {
+    view-transition-name: var(--vt);
+  }
+  /* Same timing as the bar, otherwise the pill leaves it when the bar changes height. */
+  ::view-transition-group(rd-filter-on) {
+    z-index: 2;
+  }
+  /* One pill that stretches, instead of the old and the new one fading over each other. */
+  ::view-transition-old(rd-filter-on) {
+    display: none;
+  }
+  ::view-transition-new(rd-filter-on) {
+    height: 100%;
+    animation: none;
+  }
+  ::view-transition-group(rd-f-all),
+  ::view-transition-group(rd-f-ats),
+  ::view-transition-group(rd-f-word),
+  ::view-transition-group(rd-f-modern),
+  ::view-transition-group(rd-f-creative),
+  ::view-transition-group(rd-f-simple) {
+    z-index: 3;
+  }
+}
+
+/* Categories: the arrow points on, the picture gives under a press. */
+.rd-kind-go svg {
+  transition: translate 260ms var(--ease-out);
+}
+.rd-kind .rd-pick-stage {
+  transition: scale 150ms ease-out;
+}
+.rd-kind:active .rd-pick-stage {
+  scale: 0.98;
+}
+@media (hover: hover) and (pointer: fine) {
+  .rd-kind:hover .rd-kind-go svg {
+    translate: 4px 0;
+    transition: translate 550ms var(--spring-soft);
+  }
+}
+
+/* Categories, 1: the line reads the page at a constant speed and each tick lands as it passes the row. */
 .rd-ats-scan {
   animation: rd-scan 5s linear infinite;
 }
@@ -444,6 +514,215 @@
   }
 }
 
+/* One color: the drop falls, squashes a little, then fills up. */
+.rd-si-drop .fall {
+  transform-origin: 128px 224px;
+}
+.is-play .rd-si-drop .fall {
+  animation: rd-si-land 520ms var(--at, 0ms) backwards;
+}
+.is-play .rd-si-drop .level {
+  animation: rd-si-fill 700ms var(--ease-out) calc(var(--at, 0ms) + 260ms) backwards;
+}
+.rd-si-drop .d {
+  --after: 640ms;
+}
+@keyframes rd-si-land {
+  0% {
+    transform: translateY(-72px) scale(0.92, 1.08);
+    animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19);
+  }
+  50% {
+    transform: scale(1.08, 0.9);
+    animation-timing-function: var(--ease-out);
+  }
+}
+@keyframes rd-si-fill {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+}
+/* Print: the sheet comes out in short pulls, like a real printer. */
+.is-play .rd-si-print .sheet {
+  animation: rd-si-feed 900ms calc(var(--at, 0ms) + 120ms) backwards
+    linear(0, 0.3 18%, 0.3 28%, 0.62 46%, 0.62 56%, 1 78%, 1);
+}
+@keyframes rd-si-feed {
+  from {
+    transform: translateY(-88px);
+  }
+}
+/* Photo: the person pops into the frame. */
+.rd-si-photo .who {
+  transform-origin: 128px 184px;
+}
+.is-play .rd-si-photo .who {
+  animation: rd-si-pop 480ms var(--spring-pop) calc(var(--at, 0ms) + 60ms) backwards;
+}
+/* No photo: the line crosses the frame and the person fades back. */
+.rd-si-nophoto .gone {
+  opacity: 0.4;
+}
+.is-play .rd-si-nophoto .gone {
+  animation: rd-si-fade-back 400ms ease-out calc(var(--at, 0ms) + 420ms) backwards;
+}
+@keyframes rd-si-fade-back {
+  from {
+    opacity: 1;
+  }
+}
+/* Read: the lens goes over the lines, then stops. */
+.is-play .rd-si-read .lens {
+  animation: rd-si-scan 1000ms ease-in-out var(--at, 0ms) backwards;
+}
+@keyframes rd-si-scan {
+  0% {
+    transform: translate(-88px, -72px);
+  }
+  36% {
+    transform: translate(12px, -72px);
+  }
+  66% {
+    transform: translate(-72px, -8px);
+  }
+}
+/* File: the arrow comes up from the bottom of the page. */
+.is-play .rd-si-file .up {
+  animation: rd-si-rise 560ms var(--spring-soft) calc(var(--at, 0ms) + 120ms) backwards;
+}
+@keyframes rd-si-rise {
+  from {
+    transform: translateY(88px);
+  }
+}
+/* Two pages: the second slides out from under the first. */
+.is-play .rd-si-pages .under {
+  animation: rd-si-under 520ms var(--spring-soft) calc(var(--at, 0ms) + 120ms) backwards;
+}
+@keyframes rd-si-under {
+  from {
+    transform: translate(32px, -24px);
+    opacity: 0;
+  }
+}
+/* Trim: two snips, the blades turn around the screw. */
+.rd-si-trim .blade {
+  --snip: 17deg;
+  transform-origin: 137px 128px;
+}
+.rd-si-trim .blade2 {
+  --snip: -17deg;
+}
+.is-play .rd-si-trim .blade {
+  animation: rd-si-snip 760ms ease-in-out var(--at, 0ms) backwards;
+}
+@keyframes rd-si-snip {
+  22%,
+  62% {
+    transform: rotate(var(--snip));
+  }
+  42% {
+    transform: rotate(calc(var(--snip) * -0.35));
+  }
+}
+/* Erase: the eraser rubs along the line and takes the rest of it away. */
+.is-play .rd-si-erase .rub {
+  animation: rd-si-rub 900ms ease-in-out var(--at, 0ms) backwards;
+}
+.is-play .rd-si-erase .left {
+  animation: rd-si-shorten 900ms ease-in-out var(--at, 0ms) backwards;
+}
+.rd-si-erase .left {
+  transform-origin: 32px 216px;
+}
+@keyframes rd-si-rub {
+  0% {
+    transform: translateX(56px);
+  }
+  25% {
+    transform: translateX(20px);
+  }
+  45% {
+    transform: translateX(44px);
+  }
+  70% {
+    transform: translateX(-10px);
+  }
+}
+@keyframes rd-si-shorten {
+  0% {
+    transform: scaleX(1.8);
+  }
+  25%,
+  45% {
+    transform: scaleX(1.3);
+  }
+  70%,
+  100% {
+    transform: none;
+  }
+}
+/* Result: the line climbs, the arrow head lands at the end. */
+.rd-si-result .d {
+  --after: 80ms;
+}
+.is-play .rd-si-result .d {
+  animation-duration: 560ms;
+}
+.rd-si-result .d3 {
+  --after: 520ms;
+}
+.is-play .rd-si-result .tint {
+  animation: rd-si-in 400ms ease-out calc(var(--at, 0ms) + 420ms) backwards;
+}
+/* Send: the plane comes in on a curve and brakes. */
+.rd-si-send .fly {
+  transform-origin: 128px 128px;
+}
+.is-play .rd-si-send .fly {
+  animation: rd-si-fly 720ms cubic-bezier(0.16, 1, 0.3, 1) var(--at, 0ms) backwards;
+}
+@keyframes rd-si-fly {
+  0% {
+    transform: translate(-120px, 84px) rotate(28deg) scale(0.8);
+  }
+  50% {
+    transform: translate(-16px, 26px) rotate(14deg);
+  }
+}
+/* Link: the halves come together, the bar closes them. */
+.rd-si-link .half {
+  --apart: -36px;
+}
+.rd-si-link .half2 {
+  --apart: 36px;
+}
+.is-play .rd-si-link .half {
+  animation: rd-si-join 480ms var(--spring-pop) var(--at, 0ms) backwards;
+}
+@keyframes rd-si-join {
+  from {
+    transform: translateX(var(--apart));
+  }
+}
+/* Work sample: the sun comes up behind the hills. */
+.is-play .rd-si-image .sun {
+  animation: rd-si-sun 640ms var(--spring-soft) calc(var(--at, 0ms) + 160ms) backwards;
+}
+@keyframes rd-si-sun {
+  from {
+    transform: translateY(56px);
+    opacity: 0;
+  }
+}
+/* File name: the tag swings on its hole. */
+.rd-si-tag .hang {
+  transform-origin: 84px 84px;
+}
+.is-play .rd-si-tag .hang {
+  animation: rd-si-swing 1150ms ease-in-out var(--at, 0ms) backwards;
+}
+
 /* Steps, 1: a pointer moves over, presses, and the selection follows. */
 .rd-sel {
   transition: transform 450ms var(--spring-soft);
@@ -623,6 +902,15 @@
 
 /* Reduced motion: nothing travels or loops, fades and colors stay. */
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+  .rd-kind:hover .rd-kind-go svg {
+    translate: none;
+  }
+  .rd-kind:active .rd-pick-stage {
+    scale: 1;
+  }
   .rd-ats-scan,
   .rd-cursor {
     display: none;
@@ -644,7 +932,7 @@
   .rd-card .rd-prev img {
     transition: box-shadow 150ms ease-out;
   }
-  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
+  .rd-btn:hover :is(.rd-ci, .rd-ci-logo, .rd-ci-go, .rd-ci-turn),
   .rd-more:hover svg,
   .rd-more[aria-expanded="true"]:hover svg,
   .rd-card:hover .rd-prev img {

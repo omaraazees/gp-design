@@ -111,6 +111,9 @@ h2,
   background: var(--cta-bg);
   color: var(--cta-text);
 }
+.rd-ci-logo {
+  color: var(--cta-2-linkedin);
+}
 .rd-cta-2,
 .rd-cta-2:hover {
   background: var(--cta-2-bg);
@@ -211,7 +214,7 @@ h2,
 
 /* Hero: copy and proof on the start side, template preview on the end side. Below 1100 they stack: copy, preview, proof. */
 .rd-hero {
-  padding: 56px var(--gutter) 64px;
+  padding: 56px var(--gutter) 88px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   column-gap: 48px;
@@ -296,7 +299,7 @@ h1 span {
 }
 @media (max-width: 1099.98px) {
   .rd-hero {
-    padding-block: 48px 56px;
+    padding-block: 48px 80px;
     grid-template-columns: minmax(0, 1fr);
     row-gap: 40px;
   }
@@ -337,7 +340,7 @@ h1 span {
 }
 @media (max-width: 767.98px) {
   .rd-hero {
-    padding-block: 28px 40px;
+    padding-block: 28px 64px;
     row-gap: 28px;
   }
   .rd-hero-art {
@@ -375,59 +378,112 @@ h1 span {
   }
 }
 
-/* Gallery */
+/* Filter page: one centered column, so the templates start higher up. */
+.rd-hero-page {
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: 56px 88px;
+}
+.rd-hero-page .rd-hero-copy {
+  align-items: center;
+  max-width: 800px;
+  justify-self: center;
+  text-align: center;
+}
+.rd-hero-page h1 {
+  font-size: 56px;
+  line-height: 64px;
+}
+.rd-hero-page .rd-lead {
+  max-width: 640px;
+}
+
+/* Gallery. The filter bar sits on the edge of the hero and stays in view while the templates scroll. */
 .rd-gallery {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 32px;
+  padding-top: 0;
 }
-.rd-chips {
+.rd-filters {
+  position: sticky;
+  z-index: 5;
+  top: 12px;
+  align-self: center;
+  max-width: 100%;
+  margin-top: -32px;
+  border-radius: var(--radius-full);
+  background: var(--bg-primary);
+  box-shadow:
+    0 0 0 1px rgb(29 44 67 / 0.06),
+    0 2px 4px rgb(29 44 67 / 0.04),
+    0 16px 32px -12px rgb(29 44 67 / 0.18);
+}
+.rd-filters ul {
+  position: relative;
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 2px;
+  gap: 4px;
+  padding: 8px;
   overflow-x: auto;
+  border-radius: inherit;
+  scrollbar-width: none;
+}
+.rd-filters ul::-webkit-scrollbar {
+  display: none;
 }
 .rd-chip {
+  position: relative;
   flex: none;
-  min-height: 40px;
-  padding: 0 16px;
+  min-height: 48px;
+  padding: 0 18px;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  border: 0;
   border-radius: var(--radius-full);
-  background: var(--surface-soft);
   color: var(--wordmark);
-  font: inherit;
   font-size: 16px;
   line-height: 20px;
   font-weight: 600;
-  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
 }
-.rd-chip span {
+.rd-chip-on {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--wordmark);
+}
+.rd-chip-in {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.rd-chip .rd-tnum {
   font-size: 14px;
   color: var(--ink-muted);
 }
-.rd-chip[aria-pressed="true"] {
-  background: var(--wordmark);
+.rd-chip[aria-current] {
   color: var(--text-white);
 }
-.rd-chip[aria-pressed="true"] span {
-  color: rgb(255 255 255 / 0.6);
+.rd-chip[aria-current] .rd-tnum {
+  color: rgb(255 255 255 / 0.7);
+}
+.rd-gal-head {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 32px;
 }
 .rd-gallery .rd-hint {
-  margin-bottom: 16px;
   max-width: 65ch;
-  font-size: 16px;
-  line-height: 26px;
+  font-size: 18px;
+  line-height: 28px;
   font-weight: 500;
   color: var(--text-secondary);
 }
 .rd-cards {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 32px 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px 32px;
 }
 .rd-cards li {
   min-width: 0;
@@ -549,16 +605,43 @@ h1 span {
   rotate: 180deg;
 }
 @media (max-width: 1099.98px) {
+  .rd-hero-page h1 {
+    font-size: 48px;
+    line-height: 56px;
+  }
   .rd-cards {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px 20px;
   }
 }
 @media (max-width: 767.98px) {
-  .rd-chips {
-    flex-wrap: nowrap;
-    margin: 0 -16px;
-    padding: 2px 16px;
+  .rd-hero-page {
+    padding-block: 28px 60px;
+  }
+  .rd-hero-page h1 {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  .rd-gallery {
+    gap: 24px;
+  }
+  .rd-filters {
+    top: 8px;
+  }
+  .rd-chip {
+    padding: 0 14px;
+    font-size: 15px;
+  }
+  .rd-chip-in {
+    gap: 6px;
+  }
+  .rd-gal-head {
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .rd-gallery .rd-hint {
+    font-size: 16px;
+    line-height: 24px;
   }
   .rd-cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -569,7 +652,124 @@ h1 span {
   }
 }
 
-/* How to choose */
+/* Advice on a filter page */
+.rd-guide {
+  display: flex;
+  flex-direction: column;
+  gap: var(--head-gap);
+}
+.rd-guide li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.rd-guide .rd-three {
+  gap: 32px 48px;
+}
+.rd-guide h3 {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+}
+.rd-guide p {
+  max-width: 60ch;
+  font-size: 17px;
+  line-height: 27px;
+  font-weight: 500;
+  color: var(--link-muted);
+}
+
+@media (max-width: 1099.98px) {
+  /* Under each other: the icon stands beside its text. */
+  .rd-guide li {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 20px;
+  }
+  .rd-guide .rd-si {
+    --nudge: 0px;
+    grid-row: 1 / span 2;
+    margin: 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .rd-guide li {
+    grid-template-columns: 40px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+}
+
+/* Browse by category: every card opens a filter page */
+.rd-kinds {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: 32px 24px;
+}
+.rd-kind {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 20px;
+  color: inherit;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+.rd-kind .rd-pick-copy {
+  flex: 1;
+}
+.rd-kind-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  color: var(--text-brand-primary);
+}
+@media (min-width: 1100px) {
+  /* Five cards: three, then two wider ones. */
+  .rd-kinds-5 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    row-gap: 48px;
+  }
+  .rd-kinds-5 li {
+    grid-column: span 2;
+  }
+  .rd-kinds-5 li:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+@media (max-width: 1099.98px) {
+  .rd-kinds {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  /* An odd number would leave a hole in two columns, so the cards become rows. */
+  :is(.rd-kinds-3, .rd-kinds-5) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+  :is(.rd-kinds-3, .rd-kinds-5) .rd-kind {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+  }
+}
+@media (max-width: 767.98px) {
+  .rd-kinds {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+.rd-pick.rd-pick-page {
+  padding-top: var(--sec-lg);
+}
 .rd-pick {
   padding-block: 0 var(--sec-md);
   display: flex;
@@ -718,8 +918,16 @@ h1 span {
   --nudge: 0px;
 }
 .rd-si-chat,
-.rd-si-seal {
+.rd-si-seal,
+.rd-si-print,
+.rd-si-link,
+.rd-si-send {
   --nudge: -3px;
+}
+.rd-si-drop,
+.rd-si-file,
+.rd-si-pages {
+  --nudge: -8px;
 }
 .rd-si .tint {
   fill: var(--tint-blue);
@@ -801,7 +1009,16 @@ h1 span {
 .rd-links a,
 .rd-ans a {
   color: var(--link-hover, var(--text-brand-primary));
-  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 150ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .rd-links a:hover,
+  .rd-ans a:hover {
+    text-decoration-color: currentColor;
+  }
 }
 
 /* Steps. Tablet: copy on the start side, mockup in a fixed 300px column. */
@@ -1367,6 +1584,7 @@ td {
 }
 .rd-btn:focus-visible,
 .rd-chip:focus-visible,
+.rd-kind:focus-visible,
 .rd-card:focus-visible,
 .rd-sum:focus-visible,
 .rd-flink:focus-visible,
@@ -1695,10 +1913,23 @@ details[open] .rd-pm svg {
   flex: 1;
   padding: 16px 12px 0 0;
 }
-.rd-lc-cols {
-  display: grid;
-  grid-template-columns: 40px 1fr;
-  gap: 10px;
+/* Creative: two white cards on soft color, one lower than the other. */
+.rd-cr {
+  display: flex;
+  gap: 8px;
+  height: 100%;
+  margin: -16px -14px;
+  padding: 16px 10px 0;
+  border-radius: 8px 8px 0 0;
+  background: linear-gradient(90deg, var(--tint-coral) 50%, var(--surface-soft) 50%);
+}
+.rd-cr-card {
+  flex: 1;
+  padding: 10px 8px 0;
+  background: var(--bg-primary);
+}
+.rd-cr-card + .rd-cr-card {
+  margin-top: 28px;
 }
 .rd-ats {
   position: relative;
@@ -1923,9 +2154,6 @@ details[open] .rd-ans {
   outline-offset: 2px;
   border-radius: 4px;
 }
-.rd-chips {
-  scrollbar-width: none;
-}
 .rd-use,
 .rd-scrim {
   opacity: 0;
@@ -1960,9 +2188,6 @@ details[open] .rd-ans {
     transition: opacity 150ms ease-out;
   }
 }
-.rd-chips::-webkit-scrollbar {
-  display: none;
-}
 @media (hover: hover) and (pointer: fine) {
   .rd-cta-2:hover {
     background: var(--cta-2-bg-hover);
@@ -1973,8 +2198,11 @@ details[open] .rd-ans {
   .rd-cta:hover {
     filter: brightness(0.95);
   }
-  .rd-chip[aria-pressed="false"]:hover {
-    background: var(--surface-soft-2);
+  .rd-chip:not([aria-current]):hover {
+    background: var(--surface-soft);
+  }
+  .rd-kind:hover .rd-kind-go {
+    color: var(--link-hover);
   }
   .rd-card:hover img {
     translate: 0 -4px;

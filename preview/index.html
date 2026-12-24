@@ -62,11 +62,12 @@ const WIDTHS = [390, 768, 1440];
 const $ = (id) => document.getElementById(id);
 const main = $("frames");
 
-// The hash holds the page: #<project>--<brand>--<page>, with --share at the end for its share image
+// The hash holds the page: #<project>--<brand>--<page>, with --share at the end for its share image. A page inside a page has a dot: cv-templates-uk.ats
 const pageKeys = PROJECTS.flatMap((p) => p.pages.map((x) => p.slug + x.route));
 let slug, brand, route, ending;
 function read() {
   [slug, brand, route, ending] = location.hash.slice(1).split(/--|\//);
+  route = route?.replace(".", "/");
   if (!pageKeys.includes(slug + "/" + route)) [slug, route] = pageKeys[0].split("/");
 }
 read();
@@ -75,9 +76,11 @@ if (innerWidth < 900) view = "full";
 if (ending === "share") view = "share";
 const pageUrl = () => `/${slug}/${brand}/${route}`;
 const shareUrl = (file) => `/${slug}/assets/og/${brand}/${file}`;
-const setHash = () => history.replaceState(null, "", `#${slug}--${brand}--${route}${view === "share" ? "--share" : ""}`);
+const setHash = () => history.replaceState(null, "", `#${slug}--${brand}--${route.replace("/", ".")}${view === "share" ? "--share" : ""}`);
 
-$("page").innerHTML = PROJECTS.map((p) => `<optgroup label="${p.title}">${p.pages.map((x) => `<option value="${p.slug + x.route}">${x.label}</option>`).join("")}</optgroup>`).join("");
+// Some pages exist for one brand only
+const has = (page) => !page.brands || page.brands.includes(brand);
+const options = () => PROJECTS.map((p) => `<optgroup label="${p.title}">${p.pages.filter(has).map((x) => `<option value="${p.slug + x.route}">${x.label}</option>`).join("")}</optgroup>`).join("");
 main.innerHTML = WIDTHS.map((w) => `<figure data-w="${w}"><figcaption>${w}px</figcaption><div class="box"><iframe title="${w}px wide" width="${w}"></iframe></div></figure>`).join("");
 const figures = [...main.children];
 const frames = figures.map((f) => f.querySelector("iframe"));
@@ -85,7 +88,10 @@ const frames = figures.map((f) => f.querySelector("iframe"));
 function load(top) {
   const project = PROJECTS.find((p) => p.slug === slug);
   if (!project.brands.some((b) => b.slug === brand)) brand = project.brands[0].slug;
+  const wanted = project.pages.find((x) => x.route === "/" + route);
+  if (!has(wanted)) route = wanted.parent.slice(1);
   const url = pageUrl();
+  $("page").innerHTML = options();
   $("page").value = `${slug}/${route}`;
   $("brands").innerHTML = project.brands.map((b) => `<button type="button" data-brand="${b.slug}" aria-pressed="${b.slug === brand}">${b.name}</button>`).join("");
   $("open").href = url;
@@ -98,9 +104,10 @@ function load(top) {
   frames.forEach((f) => {
     f.onload = () => { bars(f); if (f === frames.at(-1)) share(f.contentDocument);
       f.contentDocument.addEventListener("click", (e) => {
-        const link = e.target.closest("a[href^=http]");
+        const link = e.target.closest("a[href]");
         if (!link) return;
-        const page = project.pages.find((x) => x.route === new URL(link.href).pathname);
+        const path = new URL(link.href).pathname.replace(`/${slug}/${brand}`, ""); // serve.mjs keeps links on this machine
+        const page = project.pages.find((x) => x.route === path && has(x));
         if (!page) { link.target = "_blank"; link.rel = "noopener"; return; }
         e.preventDefault();
         route = page.route.slice(1);
@@ -167,7 +174,7 @@ function sync(f) {
   frames.forEach((other) => other !== f && other.contentDocument?.querySelector("main") && scrollTo(other, at));
 }
 
-$("page").addEventListener("change", (e) => { [slug, route] = e.target.value.split("/"); load(); });
+$("page").addEventListener("change", (e) => { const [first, ...rest] = e.target.value.split("/"); slug = first; route = rest.join("/"); load(true); });
 $("brands").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { brand = b.dataset.brand; load(); $("brands").querySelector("[aria-pressed=true]").focus(); } });
 $("zoom").addEventListener("click", (e) => { actual = !actual; e.target.setAttribute("aria-pressed", actual); layout(); });
 $("views").addEventListener("click", (e) => {

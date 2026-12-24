@@ -1,6 +1,6 @@
 # Handoff - CV templates by country
 
-One layout, three countries. Same HTML at every width; CSS does the rest.
+Three countries. Each has one main page and one page per filter. Same HTML at every width; CSS does the rest.
 
 ## Get this project
 
@@ -18,6 +18,22 @@ node serve.mjs   # http://localhost:4810/preview
 | United Kingdom | `cv-templates-uk` |
 | United Arab Emirates | `cv-templates-uae` |
 | United States | `resume-templates` |
+
+Every filter is a page under its country, for example `cv-templates-uk/ats`:
+
+| Filter | Path | Templates | Brands |
+| --- | --- | --- | --- |
+| ATS | `/ats` | 5 | both |
+| Simple | `/simple` | 8, white page, little or no color | Resumedone. The main CV Lite pages already target "simple" |
+| Modern | `/modern` | 10, bold header or side column | both |
+| Creative | `/creative` | 6, unusual layout | both |
+| Word | `/word` | 16 | both |
+
+Simple, Modern and Creative come from `style` in `content.json`. Each template has exactly one style.
+
+There is no photo filter, because 22 of the 24 templates can show a photo. Keep the live `/resume-templates/with-photo` page as it is. The US page links to it.
+
+**Section order**, main page: hero, filter bar, templates, three steps, categories, country guide, closing band, FAQ. Filter page: short hero, filter bar, templates, advice, other categories, closing band, FAQ.
 
 Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sits at the root, for example `resumedone.co/cv-templates-uk`. `/uk/` is the Ukrainian locale on resumedone.co, so the UK page needs a flat route.
 
@@ -38,11 +54,12 @@ A brand changes the logo, name, domain in the metadata, CTA colors, headline col
 ## Files
 
 - `src/content.json`: all country copy and template data
-- `src/locales.json`: languages of the live `/resume-templates` page, for hreflang
+- `src/filters.json`: filter pages: label, category card, title, intro, advice and FAQ per country
+- `src/locales.json`: languages of the live `/resume-templates` pages, for hreflang
 - `src/page.mjs`: the markup, metadata and structured data
 - `assets/styles.css`: layout and components
 - `assets/motion.css`: everything that moves, with the two springs at the top
-- `assets/main.js`: gallery filter, hero pile, step scenes, sticky bar
+- `assets/main.js`: "See all", hero pile, step scenes, sticky bar
 - `../../shared/tokens.css`: Great Ponton design system tokens
 - `../../shared/brands.css`: CTA, headline and badge colors per brand
 - `../../shared/brands/`: name, domain and mark per brand
@@ -53,20 +70,21 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 
 | Range | Main changes |
 | --- | --- |
-| 1100px and up | Two-column hero, 4 gallery columns, 3 cards per row |
-| 768 to 1099px | Stacked hero, 3 gallery columns, steps become rows |
-| Under 768px | Full-width buttons, 2 gallery columns, filters scroll sideways, sticky Upload bar |
+| 1100px and up | Two-column hero, 3 gallery columns, categories in one row (five cards: three, then two) |
+| 768 to 1099px | Stacked hero, 3 gallery columns, steps become rows, categories 2 by 2, or in rows when the number is odd |
+| Under 768px | Full-width buttons, 2 gallery columns, filter bar scrolls sideways, sticky Upload bar |
 | 380px and under | Smaller logo, heading and hero preview; the header tightens again at 340px |
 
 ## Behavior
 
-- **CTAs**: only two on every page and brand. "Upload my CV" opens `/upload-resume`, "Create new CV" opens `/onboard/start`. The US page says resume. Template cards keep "Use template".
-- **Gallery**: all 24 templates are in the HTML. A filter reorders and hides cards. Lists longer than 8 show "See all" and "Show fewer".
-- **Gallery motion**: cards that stay slide to their new place in 380ms, new cards fade in 30ms apart.
+- **CTAs**: two in the hero and two in the closing band. The first is "Upload my CV" (`/upload-resume`). The second is "Import from LinkedIn" (`/linkedin-to-resume`) on Resumedone and "Create new CV" (`/onboard/start`) on CV Lite, because its LinkedIn page is a 404. Once that page works, set `linkedin` for CV Lite in `shared/brands/index.mjs` and the button follows. The header has "Create new CV" on both brands. The US page says resume. Template cards keep "Use template".
+- **Filter bar**: links, not buttons. It stays 12px from the top while the templates scroll and leaves with the last one. On a phone it scrolls to the active filter.
+- **Between filter pages**: a cross-document view transition (`@view-transition` in `motion.css`). The dark pill slides and templates on both pages move to their new place in 380ms. It needs a full page load on the same domain. If the product uses client-side routing, use `document.startViewTransition` with the same names. A browser without support just opens the page.
+- **Gallery**: every template of the page is in the HTML. Lists longer than 12 show "See all" and "Show fewer", new cards fade in 30ms apart. Without JavaScript all cards show.
 - **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.
-- **How to choose**: the scan ticks each row as it passes, the page writes itself, the two files fan out once.
-- **Button icons**: on hover the upload arrow travels up through the file and the plus makes a quarter turn, both on the same spring. Leaving early turns the movement around.
-- **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`.
+- **Categories**: each card opens a filter page. In the pictures, the scan ticks each row as it passes, the page writes itself, the two files fan out once.
+- **Button icons**: on hover the upload arrow travels up through the file and the plus makes a quarter turn, both on the same spring. The LinkedIn logo lifts slightly and is never turned or redrawn. Leaving early turns the movement around.
+- **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`. The advice on filter pages uses the same icons and timing.
 - **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
 - **Closing pages**: rise once when the band comes into view.
 - **FAQ**: native `details` with a shared `name`, so one answer is open at a time.
@@ -82,18 +100,18 @@ Layout, copy, template order per country, breakpoints and motion.
 
 Google's own guide treats AI search as normal SEO: no llms.txt, special markup or text rewrites needed. So the work is in the page itself.
 
-- **One query per page**: cv templates uk, cv template uae, resume templates. CV Lite targets the "simple" version of each.
-- **Render on the server**: head tags, JSON-LD, all 24 cards and all FAQ answers must be in the first HTML response.
+- **One query per page**: cv templates uk, cv template uae, resume templates, and the ATS, simple, modern, creative and Word version of each. The main CV Lite pages target "simple".
+- **Render on the server**: head tags, JSON-LD, all cards and all FAQ answers must be in the first HTML response.
 - **JSON-LD** is built from the visible text. Change the text and the markup follows. The Organization and WebSite `@id` values match the live site. FAQ markup no longer gives a rich result in Google; it is kept because it costs nothing.
 - **hreflang** only works when pages link back to each other. Add `en-GB`, `en-AE` and `en-US` to the live `/resume-templates` page and to each of its language versions, in the same release as the new pages.
-- **US page** replaces the content of the live `/resume-templates`. That page has a comparison table and ATS, Word and photo sections that this design does not have. Compare Search Console data before replacing it.
+- **US pages** replace the content of the live `/resume-templates`, `/ats` and `/word` on resumedone.co. The template lists are the same, but the live pages have more text: a comparison table on the main page and longer guides on the other two. Compare Search Console data before replacing them.
 - **Sources**: UK advice follows the National Careers Service, US photo advice follows the EEOC. The UAE page has no official source, so its photo advice says "often", not "always".
 - **After launch**: add the new URLs to the sitemap, link to them from `/resume-templates`, and request indexing in Search Console.
 - **Update date**: `UPDATED` in `page.mjs`. Change it only when the content changes.
 
 ## Links
 
-All links point to live pages, checked on 24 Dec 2026, except the new UK and UAE pages. Those return a 404 until launch. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
+All links point to live pages, checked on 24 Dec 2026, except the new pages: UK, UAE, `/simple`, `/modern` and `/creative`, and every filter page on CV Lite. Those return a 404 until launch. Template cards use the same `/resume-options?template=...&color=...` link as the live grid.
 
 ## Placeholder or to connect
 
