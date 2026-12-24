@@ -1,6 +1,6 @@
 # TemplateLima
 
-The Lima resume template as an editable A4 page (596×840px), in the template picker (from the Pencil library; not in the Finish-step menu).
+The Lima resume template as an editable A4 page (596×840px), in the template picker (not in the Finish-step menu).
 
 - **Edit:** every text is real text. Change names, roles, dates and bullets to fit the context; sections and spacing are plain HTML with inline styles.
 - **Fonts:** Bebas Neue, Lato.

@@ -1,6 +1,6 @@
 # Icons
 
-The 82 builder icons from the FEF library, shown in their original colours, grouped by use.
+The 82 builder icons, shown in their original colours, grouped by use.
 
 - Source files: `icons/<name>.svg`. Each file keeps the exact colours, per-layer opacity, strokes and fill rules from the library, so the soft tints and two-tone details render as designed. Do not flatten them to a single fill.
 - Recolouring: single-colour icons (Colour column shows a token or one hex) can be inlined with `currentColor` in place of the fill and then coloured by the parent. Multi-colour icons (resume section pictograms, `logo`, `template-selected`, `plus-soft`, `ai-improve` and similar) keep their own colours and opacity; never recolour them.

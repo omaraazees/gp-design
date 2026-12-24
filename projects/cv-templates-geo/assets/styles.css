@@ -168,7 +168,7 @@ h2,
   gap: 12px;
 }
 .rd-start {
-  min-height: 36px;
+  min-height: 44px;
   padding: 9px 20px;
   display: inline-flex;
   align-items: center;
@@ -1583,7 +1583,6 @@ h1 span {
   display: flex;
   align-items: center;
   gap: 16px;
-  max-width: 760px;
   padding: 20px 24px;
   border-radius: 16px;
   background: var(--panel);
