@@ -1,20 +1,21 @@
 // Resume proofreader landing. The text of a brand is in <brand>.json, so a new brand needs its own file and never shares copy.
 import fs from "node:fs";
+import { variants } from "./variants.mjs";
 
-const ASSETS = "/proofread-landing/assets";
+export const ASSETS = "/proofread-landing/assets";
 const ROUTE = "/ai-resume-proofreader";
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const read = (slug) => JSON.parse(fs.readFileSync(new URL(`${slug}.json`, import.meta.url), "utf8"));
+export const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+export const read = (slug) => JSON.parse(fs.readFileSync(new URL(`${slug}.json`, import.meta.url), "utf8"));
 
 // Phosphor regular and bold (MIT), drawn inline so they take the text color.
-const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
-const I = {
+export const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${d}"/></svg>`;
+export const I = {
   upload: "M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-42.34-77.66a8,8,0,0,1-11.32,11.32L136,139.31V184a8,8,0,0,1-16,0V139.31l-10.34,10.35a8,8,0,0,1-11.32-11.32l24-24a8,8,0,0,1,11.32,0Z",
   check: "M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z",
   caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
 };
 // The proofread mark of the product: design-system/icons/proofread.svg.
-const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16l6-12 6 12M8 12h8M16 20l2 2 4-4"/></svg>`;
+export const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16l6-12 6 12M8 12h8M16 20l2 2 4-4"/></svg>`;
 
 // A correction in running text. Real <del> and <ins>, so it reads right without CSS and for a crawler.
 const fix = ([pre, before, after, post]) => `${esc(pre)}<del>${esc(before)}</del>${after ? ` <ins>${esc(after)}</ins>` : ""}${esc(post)}`;
@@ -62,7 +63,20 @@ function jsonLd(c, brand, url) {
   ] };
 }
 
+export const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
+    <p class="pr-footer-title">Advance your career with the best professional ${c.doc} tool</p>
+    <p>Downloading a ${c.doc} in DOCX or PDF requires a subscription.</p>
+    <div class="pr-plans">
+      <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${c.doc}s as you want from multiple ${c.doc} templates in our ${c.doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
+      ${brand.savings ? `<div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${c.doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>` : ""}
+    </div>
+    <div class="pr-pay"><p>We accept these payments:</p>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div>
+    ${brand.footer.map((row, i) => `<nav aria-label="${["Footer", "Footer, continued"][i]}">${row.map(([x, to]) => `<a href="${SITE}${to}">${esc(x)}</a>`).join("")}</nav>`).join("\n    ")}
+    <p class="pr-legal">GREAT PONTON LIMITED<br>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p>
+  </footer>`;
+
 export function render(id, brand) {
+  if (id === "variants") return variants(brand);
   const c = read(brand.slug), SITE = brand.site, url = SITE + ROUTE;
   const upload = (at) => `<a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a>`;
   const ctas = (at) => `<div class="pr-ctas">${upload(at)}<a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${esc(c.ctaCreate)}</a></div>`;
@@ -157,17 +171,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
     </section>
   </main>
 
-  <footer class="pr-footer">
-    <p class="pr-footer-title">Advance your career with the best professional ${c.doc} tool</p>
-    <p>Downloading a ${c.doc} in DOCX or PDF requires a subscription.</p>
-    <div class="pr-plans">
-      <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${c.doc}s as you want from multiple ${c.doc} templates in our ${c.doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
-      ${brand.savings ? `<div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${c.doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>` : ""}
-    </div>
-    <div class="pr-pay"><p>We accept these payments:</p>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div>
-    ${brand.footer.map((row, i) => `<nav aria-label="${["Footer", "Footer, continued"][i]}">${row.map(([x, to]) => `<a href="${SITE}${to}">${esc(x)}</a>`).join("")}</nav>`).join("\n    ")}
-    <p class="pr-legal">GREAT PONTON LIMITED<br>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p>
-  </footer>
+  ${footer(c, brand)}
 </body>
 </html>
 `;

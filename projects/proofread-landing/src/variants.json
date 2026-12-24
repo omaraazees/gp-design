@@ -1,0 +1,43 @@
+{
+  "fields": {
+    "{sum}": ["Senior brand designer who shapes identity, packaging and digital products, and ties the creative work to clear ", 4, "."],
+    "{title}": "Senior Brand Designer",
+    "{address}": ["320 West 57th Street, Apt 4, ", 6, ", NY 10019"],
+    "{phone}": "+1 (212) 555-0193",
+    "{e.0.l}#0": "New York", "{e.0.l}#1": "New York", "{e.0.l}#2": "Chicago",
+    "{e.0.c}": "Northbeam Studio", "{e.0.d}": "Mar 2022 - Present",
+    "{e.0.b.0}": ["Led identity work for 14 clients, ", 1, " in recall."],
+    "{e.0.b.1}": ["Directed the ", 0, " across digital, print and packaging."],
+    "{e.1.c}": "Halden Rowe", "{e.1.d}": "Jun 2019 - Feb 2022", "{e.1.t}": "Digital Designer",
+    "{e.1.b.0}": ["Created onboarding motion, ", 2, " in bounce."],
+    "{e.1.b.1}": ["Ran ", 3, " on landing pages and emails."],
+    "{e.2.c}": "Fieldhouse", "{e.2.d}": "Jan 2016 - May 2019", "{e.2.t}": "Junior Brand Designer",
+    "{e.2.b.0}": "Drew logo and packaging concepts for retail clients.",
+    "{e.2.b.1}": "Prepared print files and checked proofs with suppliers.",
+    "{d.0.b.0}": "Specialized in brand systems and typography.",
+    "{d.0.b.1}": "Graduated with honors.",
+    "{d.1.b.0}": "Foundation in drawing, print and layout.",
+    "{d.1.b.1}": "Active member of the student design association.",
+    "{pub.c}": "Design Notes",
+    "{s.0}": "Figma", "{s.2}": "WordPress", "{s.3}": "Communication", "{s.4}": "Creativity", "{s.5}": [5]
+  },
+  "issues": [
+    { "type": "Spelling", "place": "Work experience, Northbeam Studio", "title": "Misspelled “relaunch”", "why": "“Relaunch” has no second “e”.", "before": "releaunch", "after": "relaunch", "line": ["Directed the ", " across digital, print and packaging."] },
+    { "type": "Grammar & punctuation", "place": "Work experience, Northbeam Studio", "title": "Missing article “a”", "why": "Add “a” before a single amount, like “20% lift”.", "before": "achieving 20% lift", "after": "achieving a 20% lift", "line": ["Led identity work for 14 clients, ", " in recall."] },
+    { "type": "Grammar & punctuation", "place": "Work experience, Halden Rowe", "title": "Missing article “an”", "why": "“18” is read as “eighteen”, so it takes “an”.", "before": "driving 18% drop", "after": "driving an 18% drop", "line": ["Created onboarding motion, ", " in bounce."] },
+    { "type": "Grammar & punctuation", "place": "Work experience, Halden Rowe", "title": "Plural needed: “tests”", "why": "You ran more than one test, so use the plural.", "before": "iterative A/B test", "after": "iterative A/B tests", "line": ["Ran ", " on landing pages and emails."] },
+    { "type": "Grammar & punctuation", "place": "Summary", "title": "Plural needed: “objectives”", "why": "You align with more than one goal, so use the plural.", "before": "business objective", "after": "business objectives", "line": ["…ties the creative work to clear ", "."] },
+    { "type": "Repeated details", "place": "Skills", "title": "“Figma” listed twice", "why": "List each skill only once.", "before": "Figma", "after": "", "line": ["Figma, WordPress, Creativity, ", ""] },
+    { "type": "Repeated details", "place": "Contact details, address", "title": "City repeated in your address", "why": "List the city only once in your address.", "before": "New York, New York", "after": "New York", "line": ["Apt 4, ", ", NY 10019"] }
+  ],
+  "catches": [
+    { "type": "Spelling", "title": "Typos you stopped seeing", "text": "After the tenth read, your eye fills in the right word. The check reads every section, job titles and headings included.", "issue": 0 },
+    { "type": "Grammar & punctuation", "title": "Grammar that breaks in bullet points", "text": "Resume lines are fragments, so articles and plurals go missing. Each fix says why the text changes.", "issue": 2 },
+    { "type": "Repeated details", "title": "The same detail twice", "text": "A skill listed twice or a city repeated in your address. It often happens when you import an older file or move sections.", "issue": 6 }
+  ],
+  "hero": {
+    "editor": { "h1": ["AI resume", "proofreader"], "lead": "Upload your resume and see each mistake where it stands. Compare before and after, then apply the fix in the resume itself." },
+    "pen": { "eyebrow": "AI resume proofreader", "h1": ["Find the", "tpyo", "typo", "before the recruiter does."], "lead": "Click a marked word. You see what is wrong, why, and the corrected text." },
+    "compare": { "h1": ["AI resume", "proofreader"], "sub": "See your resume before and after.", "lead": "Drag the line. The mistakes are on the left, the corrected resume is on the right, and the layout is the same." }
+  }
+}
