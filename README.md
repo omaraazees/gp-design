@@ -44,4 +44,4 @@ dist/                 built, not in git
 
 Every build checks the CSS and page source of each project. It stops on a raw color such as `#1688fe` or a token that does not exist, so a new color goes into the design system first. Logos and other artwork belong in files, and translucent `rgb()` shadows are allowed.
 
-**Keep this repo private.** It holds Gilroy and other licensed fonts, copies of product screens and unreleased features. Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.
+Copyright Great Ponton Limited. This repo is for review and implementation, and it is not open source.

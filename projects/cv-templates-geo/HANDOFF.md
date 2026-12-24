@@ -87,7 +87,6 @@ All links point to live pages, checked on 24 Dec 2026. Template cards use the sa
 - Links with `href="#"`: language, Pricing, FAQ
 - Header, footer, prices and payment logos: use the product's own components
 - Share images are in `assets/og/`. The metadata expects them at `/og/` on the live site.
-- Gilroy is a licensed font: the files are in `design-system/fonts/`, keep them out of public repos
 
 ## Prototype only
 
