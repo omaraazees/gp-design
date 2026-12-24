@@ -1,6 +1,6 @@
 # Great Ponton
 
-One design system for every Great Ponton product on the FEF platform: Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite and the brands that follow. The builder, components, templates and tokens are shared; each brand changes only its mark, accent colour and marketing pages (see `brands.md`). Resumedone is the reference brand: every component was first matched to the live Resumedone builder (Contact details → Experience → Education → Skills → Summary → Finish → Download). Colours and spacing start from the team's Pencil library (`Resumedone _ FEF Library.pen`, the `fef/*` variables). Component shapes, sizes and states were then checked against the live builder on resumedone.co, and where the two differ the live builder wins.
+One design system for every Great Ponton product on the FEF platform: Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite and the brands that follow. The builder, components, templates and tokens are shared; each brand changes only its mark, accent colour and marketing pages (see `brands.md`). Resumedone is the reference brand: every component was first matched to the live Resumedone builder (Contact details → Experience → Education → Skills → Summary → Finish → Download). This folder is the main source: colours and spacing are the tokens in `tokens.css` and `tokens.json`, brand colours are in `brands.css`. Component shapes, sizes and states were checked against the live builder on resumedone.co, and where the two differ the live builder wins.
 
 ## Brands
 
@@ -135,7 +135,7 @@ Resume templates are documented in `templates.md` and cover letter templates in 
 
 ## Iconography
 
-82 icons from the FEF library are in the **Icons** card and as source files in `icons/<name>.svg`, in their original colours, per-layer opacity and strokes (most brand blue or near-black; a few white for use on dark or brand fills; resume-section pictograms are multi-colour). Use them at their native size, recolour single-colour icons only through `currentColor`, and never recolour multi-colour ones. The Icons card lists each icon with its colour token.
+82 builder icons are in the **Icons** card and as source files in `icons/<name>.svg`, in their original colours, per-layer opacity and strokes (most brand blue or near-black; a few white for use on dark or brand fills; resume-section pictograms are multi-colour). Use them at their native size, recolour single-colour icons only through `currentColor`, and never recolour multi-colour ones. The Icons card lists each icon with its colour token.
 
 For anything the FEF set does not cover, use **Phosphor** 2.1.1 (MIT): all 1,512 icons in all six weights (thin, light, regular, bold, fill, duotone), one sprite per weight in `icons/phosphor/`, plus a curated set of 110 standalone files. **Lucide** 1.92.0 (ISC) is also installed: all 2,197 icons plus 325 alias names in `icons/lucide/lucide.svg`, with stroke width set by the outer `<svg>`. Phosphor stays the default; use Lucide only when Phosphor has no fitting icon, and never mix the two in one control group. See the **IconPack** card for which pack and weight to use, the **Icon pack** section for every Phosphor name, tag and category, and the **Lucide** section for every Lucide name and tag.
 

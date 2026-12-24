@@ -2,7 +2,7 @@
 
 Resumedone has 25 resume templates, each documented twice:
 
-- **Editable template**: a component card under *Resume templates* (`components/Template<Name>`). Text is real and every style is inline, so a template can be filled with any person's content or adapted to a context. 23 are the product's own HTML, captured from the internal preview tool on 17 Dec 2026 at A4 size (794 x 1123). Lima and Cali are not in that tool; they come from the Pencil library at 596 x 840.
+- **Editable template**: a component card under *Resume templates* (`components/Template<Name>`). Text is real and every style is inline, so a template can be filled with any person's content or adapted to a context. 23 are the product's own HTML, captured from the internal preview tool on 17 Dec 2026 at A4 size (794 x 1123). Lima and Cali are not in that tool; they are redrawn at 596 x 840.
 - **Fixed preview**: the asset group *Template previews*. Use these images as-is wherever a template thumbnail is shown. All are the official preview images Resumedone uses (template picker and the live preview set), with portrait photos.
 
 | Template | Component | Picker | Finish menu | Preview |

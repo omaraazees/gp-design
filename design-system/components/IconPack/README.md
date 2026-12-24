@@ -6,7 +6,7 @@ Two general-purpose icon packs for anything the FEF set in **Icons** does not co
 - **Lucide** 1.92.0 (ISC, © Lucide Icons and Contributors, `icons/lucide/LICENSE.txt`): all 2,197 icons, plus 325 older alias names.
 
 ## Which pack
-- **FEF icons first.** Builder UI already drawn in the FEF library (resume section pictograms, editor toolbar, AI sparkle, close, chevrons) keeps the FEF icon so screens stay identical to production.
+- **FEF icons first.** Builder UI already drawn in the FEF icon set (resume section pictograms, editor toolbar, AI sparkle, close, chevrons) keeps the FEF icon so screens stay identical to production.
 - **Phosphor is the default pack for gaps**: new features, marketing pages, dashboards, empty states, settings. Every shipped project so far (Share, CV Elevator, LinkedIn to Resume, ATS) uses Phosphor.
 - **Lucide only when Phosphor has no fitting icon**, or when a page is built against a codebase that already uses Lucide.
 - One pack and one weight per control group (a toolbar, a menu, a list of sections, a feature grid). Never mix Phosphor and Lucide, or two weights, side by side.
