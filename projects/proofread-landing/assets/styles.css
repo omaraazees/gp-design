@@ -185,7 +185,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .ed-count { font-size: 14px; line-height: 20px; color: var(--link-muted); font-variant-numeric: tabular-nums; }
 .ed-top .apply { min-width: 132px; font-variant-numeric: tabular-nums; }
 .ed-bar { height: 3px; margin: 0 20px; overflow: hidden; border-radius: 2px; background: var(--border-primary); }
-.ed-bar i { display: block; height: 100%; background: var(--button-primary-bg); transform: scaleX(0); transform-origin: 0 0; transition: transform 250ms var(--ease-drawer); }
+.ed-bar i { display: block; height: 100%; background: var(--button-primary-bg); transform: scaleX(0); transform-origin: 0 0; transition: transform 400ms var(--ease-drawer); }
 [dir="rtl"] .ed-bar i { transform-origin: 100% 0; }
 .ed-chips { padding: 16px 20px 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .ed-chips button { position: relative; min-height: 32px; padding: 0 12px; border: 0; border-radius: 16px; background: var(--bg-primary); box-shadow: inset 0 0 0 1px var(--border-primary); color: var(--link-muted); font: 500 13px/18px var(--font-sans); font-variant-numeric: tabular-nums; white-space: nowrap; cursor: pointer; transition: scale 150ms var(--ease-out); }
@@ -311,61 +311,88 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-sticky { translate: 0 0; opacity: 0; transition: opacity 150ms ease, visibility 0s 150ms; }
   .pr-sticky.is-on { opacity: 1; transition: opacity 150ms ease; }
 }
+/* While demo.js measures an example, it stands at its final size. */
+.is-measuring .bp, .is-measuring .ed-note { scale: none !important; transition: none !important; }
+.is-measuring .ed-note { translate: none !important; }
 /* Motion. Enters use a strong ease-out, things that move on screen ease-in-out, opacity and color ease. In a group the first item leads:
    it travels the most, and the gaps after it get shorter (--at, set by motion.js). "is-waiting" is set by motion.js on parts below the screen, so without it everything is simply there. */
 @media (prefers-reduced-motion: no-preference) {
-  /* The headline does not wait or fade, it is the first thing to read. */
-  .ed-hero .pr-lead, .ed-hero .pr-ctas, .ed-app { animation: rise 600ms var(--ease-out) backwards; }
-  .ed-hero .pr-ctas { --from: 8px; animation-delay: 80ms; }
-  .ed-app { --from: 40px; animation-duration: 800ms; animation-delay: 140ms; }
-  .is-back :is(.ed-hero .pr-lead, .ed-hero .pr-ctas, .ed-app) { animation: none; }
-  @keyframes rise { from { opacity: 0; translate: 0 var(--from, 14px); } }
+  /* The headline does not wait or fade, it is the first thing to read. The demo is the lead: it comes from furthest away, like a sheet put on the desk. */
+  .ed-hero .pr-lead, .ed-hero .pr-ctas, .ed-app { animation: rise 700ms var(--ease-out) backwards; }
+  .ed-hero .pr-ctas { animation-delay: 90ms; }
+  .ed-app { --from: 72px; --small: 0.96; transform-origin: 50% 0; animation-duration: 1000ms; animation-delay: 160ms; }
+  @keyframes rise { from { opacity: 0; translate: 0 var(--from, 20px); scale: var(--small, 1); } }
 
-  .pr-ctas svg { transition: translate 200ms var(--ease-out); }
+  /* Icons: the part that means the action moves, the rest of the icon stays. Once on arrival, and again on hover. */
+  .i-move { transform-box: fill-box; transform-origin: center; transition: translate 250ms var(--ease-out), rotate 300ms var(--ease-out); }
+  .ed-hero .i-up { animation: lift 600ms var(--ease-out) 450ms backwards; }
+  .ed-hero .i-plus { animation: turn 600ms var(--ease-out) 540ms backwards; }
+  .pr-sticky.is-on .i-up { animation: lift 500ms var(--ease-out) 120ms backwards; }
+  .ed-undo svg, .ed-ready button svg { transition: rotate 250ms var(--ease-out); }
+  @keyframes lift { from { opacity: 0; translate: 0 60px; } }
+  @keyframes turn { from { opacity: 0; rotate: -90deg; scale: 0.6; } }
+  .is-back :is(.pr-lead, .pr-ctas, .ed-app, .i-move) { animation: none; }
 
-  /* Examples: the mark is drawn over the mistake, the note opens, the old text is struck, the new one appears. Then the resume itself is corrected. */
-  .crop .mk { background: linear-gradient(var(--banner-error-border), var(--banner-error-border)) 0 0 / 100% 100% no-repeat; transition: background-size 450ms var(--ease-in-out) 150ms; }
-  [dir="rtl"] .crop .mk { background-position: 100% 0; }
-  .crop .mk.is-fixed { background-image: linear-gradient(var(--banner-success-border), var(--banner-success-border)); animation: fixed 450ms var(--ease-in-out); }
+  /* Going back to the start happens off screen and takes no time. */
+  .is-waiting, .is-waiting * { transition-duration: 0s !important; transition-delay: 0s !important; }
+
+  /* Examples: the view moves in on the resume, the mark is drawn over the mistake, the note slides up, the old text is struck, the new one appears.
+     Then the resume itself is corrected. It plays each time the example comes back on screen. */
+  .crop .bp { transition: scale 800ms var(--ease-in-out); }
+  .crop .mk, .pr-band .mk { background: linear-gradient(var(--mark), var(--mark)) 0 0 / 100% 100% no-repeat; }
+  [dir="rtl"] :is(.crop, .pr-band) .mk { background-position: 100% 0; }
+  .crop .mk { --mark: var(--banner-error-border); transition: background-size 500ms var(--ease-in-out) 350ms; }
+  .crop .mk.is-fixed { --mark: var(--banner-success-border); animation: fixed 500ms var(--ease-in-out); }
+  .crop .mk.is-fixed .now { animation: ink 300ms ease 150ms backwards; }
   @keyframes fixed { from { background-size: 0 100%; } }
-  .ed-note { transform-origin: 30% 0; transition: opacity 250ms ease 550ms, translate 400ms var(--ease-out) 550ms, scale 400ms var(--ease-out) 550ms; }
-  .ed-note del { transition: text-decoration-color 200ms ease 900ms; }
-  .ed-note ins { transition: opacity 250ms ease 1100ms; }
+  @keyframes ink { from { opacity: 0; filter: blur(3px); } }
+  .ed-note { transform-origin: 30% 0; transition: opacity 250ms ease 700ms, translate 600ms var(--ease-out) 700ms, scale 600ms var(--ease-out) 700ms; }
+  /* The strike is a line that is drawn, so it can grow along the words. */
+  .ed-note del, .s-fix del { text-decoration-color: transparent; background: linear-gradient(currentColor, currentColor) 0 55% / 100% 1.5px no-repeat; }
+  [dir="rtl"] :is(.ed-note, .s-fix) del { background-position: 100% 55%; }
+  .ed-note del { transition: background-size 300ms var(--ease-in-out) 1050ms; }
+  .ed-note ins { transition: opacity 300ms ease 1250ms, filter 300ms ease 1250ms; }
+  .is-waiting .crop .bp { scale: 0.84; }
   .is-waiting .mk { background-size: 0 100%; }
-  .is-waiting .ed-note { opacity: 0; translate: 0 14px; scale: 0.96; }
-  .is-waiting .ed-note del { text-decoration-color: transparent; }
-  .is-waiting .ed-note ins { opacity: 0; }
+  .is-waiting .ed-note { opacity: 0; translate: 0 40px; scale: 0.95; }
+  .is-waiting :is(.ed-note, .s-fix) del { background-size: 0 1.5px; }
+  .is-waiting :is(.ed-note, .s-fix) ins { opacity: 0; filter: blur(3px); }
 
-  /* Steps: in reading order, then each one does its own small thing. */
-  .pr-shot > div { transition: opacity 300ms ease var(--at, 0ms), translate 500ms var(--ease-out) var(--at, 0ms), scale 500ms var(--ease-out) var(--at, 0ms); }
-  .s-file svg { transition: translate 500ms var(--ease-out) calc(var(--at, 0ms) + 200ms); }
-  .s-tile path { stroke-dasharray: 1; transition: stroke-dashoffset 600ms var(--ease-in-out) calc(var(--at, 0ms) + 200ms); }
-  .s-fix del { transition: text-decoration-color 200ms ease calc(var(--at, 0ms) + 300ms); }
-  .s-fix ins { transition: opacity 250ms ease calc(var(--at, 0ms) + 450ms); }
-  .s-done b svg { transition: opacity 200ms ease calc(var(--at, 0ms) + 300ms), scale 350ms var(--ease-out) calc(var(--at, 0ms) + 300ms); }
-  .is-waiting .pr-shot > div { opacity: 0; translate: 0 10px; scale: 0.97; }
-  .is-waiting li:first-child .pr-shot > div { translate: 0 20px; }
-  .is-waiting .s-file svg { translate: 0 10px; }
-  .is-waiting .s-tile path { stroke-dashoffset: 1; }
-  .is-waiting .s-fix del { text-decoration-color: transparent; }
-  .is-waiting .s-fix ins, .is-waiting .s-done b svg { opacity: 0; }
-  .is-waiting .s-done b svg { scale: 0.6; }
+  /* Steps: in reading order, then each one shows its own action: the file lands and goes up, the mark is drawn, the button is pressed and the word changes, the check and the formats follow. */
+  .pr-shot > div { transition: opacity 300ms ease var(--at, 0ms), translate 700ms var(--ease-out) var(--at, 0ms), scale 700ms var(--ease-out) var(--at, 0ms); }
+  .s-file .i-move { transition: translate 600ms var(--ease-out) calc(var(--at, 0ms) + 350ms), opacity 200ms ease calc(var(--at, 0ms) + 350ms); }
+  .s-tile path { stroke-dasharray: 1 1.1; transition: stroke-dashoffset 500ms var(--ease-in-out) calc(var(--at, 0ms) + 250ms); }
+  .s-tile path:nth-child(2) { transition-duration: 250ms; transition-delay: calc(var(--at, 0ms) + 650ms); }
+  .s-tile path:nth-child(3) { transition-duration: 350ms; transition-delay: calc(var(--at, 0ms) + 800ms); }
+  .pr-steps ol:not(.is-waiting) .s-fix i { animation: press 320ms ease calc(var(--at, 0ms) + 450ms); }
+  .s-fix del { justify-self: start; transition: background-size 300ms var(--ease-in-out) calc(var(--at, 0ms) + 600ms); }
+  .s-fix ins { transition: opacity 300ms ease calc(var(--at, 0ms) + 800ms), filter 300ms ease calc(var(--at, 0ms) + 800ms); }
+  .s-done b svg { transition: clip-path 400ms var(--ease-in-out) calc(var(--at, 0ms) + 350ms); }
+  .s-done span { transition: opacity 250ms ease calc(var(--at, 0ms) + 600ms), translate 400ms var(--ease-out) calc(var(--at, 0ms) + 600ms); }
+  .s-done span:last-child { transition-delay: calc(var(--at, 0ms) + 670ms); }
+  @keyframes press { 40% { scale: 0.94; } }
+  .is-waiting .pr-shot > div { opacity: 0; translate: 0 28px; scale: 0.95; }
+  .is-waiting li:first-child .pr-shot > div { translate: 0 48px; }
+  .is-waiting .s-file .i-move { opacity: 0; translate: 0 60px; }
+  .is-waiting .s-tile path { stroke-dashoffset: 1.05; }
+  .is-waiting .s-done span { opacity: 0; translate: 0 10px; }
 
   /* Lists arrive one by one. The questions only fade: they are there to be read and clicked. */
-  .pr-answer dl > div, .pr-yours li, .pr-faq details { transition: opacity 300ms ease var(--at, 0ms), translate 450ms var(--ease-out) var(--at, 0ms); }
+  .pr-answer dl > div, .pr-yours li, .pr-faq details { transition: opacity 350ms ease var(--at, 0ms), translate 650ms var(--ease-out) var(--at, 0ms); }
   .pr-answer .is-waiting > div, .pr-yours .is-waiting > li, .pr-faq .is-waiting > details { opacity: 0; }
-  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li { translate: 0 8px; }
-  .pr-answer .is-waiting > div:first-child, .pr-yours .is-waiting > li:first-child { translate: 0 16px; }
+  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li { translate: 0 20px; }
+  .pr-answer .is-waiting > div:first-child, .pr-yours .is-waiting > li:first-child { translate: 0 36px; }
 
-  /* Table: only our column moves, its checks appear row by row. */
-  .pr-vs td svg { transition: opacity 200ms ease calc(150ms + var(--at, 0ms)), scale 350ms var(--ease-out) calc(150ms + var(--at, 0ms)); }
-  .pr-vs .is-waiting td svg { opacity: 0; scale: 0.6; }
+  /* Table: only our column moves. It fills from top to bottom and each check is written as the color passes. */
+  .pr-vs tbody tr > :nth-child(2) { background: linear-gradient(var(--bg-brand-subtle), var(--bg-brand-subtle)) 0 0 / 100% 100% no-repeat; transition: background-size 350ms var(--ease-out) var(--at, 0ms); }
+  .pr-vs td svg { transition: clip-path 400ms var(--ease-in-out) calc(150ms + var(--at, 0ms)); }
+  .pr-vs .is-waiting tr > :nth-child(2) { background-size: 100% 0; }
+  .is-waiting :is(td, .s-done b) svg { clip-path: inset(0 100% 0 0); }
 
-  /* Closing: the corrected resume slides up like a sheet of paper, then its fixes light up. */
-  .pr-band-art .bp { transition: translate 800ms var(--ease-out); }
-  .pr-band .mk { transition: background-color 400ms ease calc(500ms + var(--at, 0ms)); }
-  .pr-band.is-waiting .bp { translate: 0 96px; }
-  .pr-band.is-waiting .mk { background-color: transparent; }
+  /* Closing: the corrected resume slides up like a sheet of paper and settles straight, then its fixes are marked one by one. */
+  .pr-band-art .bp { transform-origin: 0 100%; transition: translate 1000ms var(--ease-out), rotate 1000ms var(--ease-out); }
+  .pr-band .mk { --mark: var(--banner-success-border); transition: background-size 450ms var(--ease-in-out) calc(550ms + var(--at, 0ms)); }
+  .pr-band.is-waiting .bp { translate: 0 180px; rotate: 4deg; }
 
   /* Questions open to their real height, where the browser can do it. */
   @supports (interpolate-size: allow-keywords) {
@@ -375,7 +402,9 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   }
 }
 @media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
-  .pr-ctas .pr-btn:hover svg { translate: 0 -2px; }
+  .pr-btn:hover .i-up { translate: 0 -22px; }
+  .pr-btn:hover .i-plus { rotate: 90deg; }
+  :is(.ed-undo, .ed-ready button):hover svg { rotate: -45deg; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ed-pan, .ed-bar i, summary svg { transition: none; }

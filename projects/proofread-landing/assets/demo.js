@@ -50,13 +50,25 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     one("[data-ready]").hidden = !!open.length;
   };
   // The corrected word lights up once, then the resume is clean again.
-  const flash = (i) => {
+  const flash = (i, nth = 0) => {
     const tint = getComputedStyle(demo).getPropertyValue("--banner-success-border");
-    mark(i).animate([{ backgroundColor: tint, color: "black", offset: 0 }, { backgroundColor: tint, color: "black", offset: 0.6 }, { backgroundColor: "transparent" }], { duration: 1600, easing: "ease" });
+    if (!keys && !calm.matches) {
+      // A highlighter that passes over the word and leaves on the other side. With "Apply all" the marks follow each other down the page.
+      const base = { backgroundImage: `linear-gradient(${tint}, ${tint})`, backgroundRepeat: "no-repeat", color: "black" }, [start, end] = getComputedStyle(demo).direction === "rtl" ? ["100% 0", "0 0"] : ["0 0", "100% 0"];
+      mark(i).animate([
+        { ...base, backgroundPosition: start, backgroundSize: "0 100%", offset: 0, easing: inOut },
+        { ...base, backgroundPosition: start, backgroundSize: "100% 100%", offset: 0.28, easing: "step-end" },
+        { ...base, backgroundPosition: end, backgroundSize: "100% 100%", offset: 0.75, easing: inOut },
+        { ...base, backgroundPosition: end, backgroundSize: "0 100%", offset: 1 },
+      ], { id: "flash", duration: 1700, delay: 90 * nth ** 0.75 });
+      if (!nth) mark(i).querySelector(".now").animate([{ opacity: 0, filter: "blur(3px)" }, {}], { duration: 250, easing: "ease" });
+    }
+    else mark(i).animate([{ backgroundColor: tint, color: "black", offset: 0 }, { backgroundColor: tint, color: "black", offset: 0.6 }, { backgroundColor: "transparent" }], { duration: 1600, easing: "ease" });
   };
+  const quiet = () => all("[data-mark]").forEach((m) => m.getAnimations().filter((a) => a.id === "flash").forEach((a) => a.cancel()));
   const focus = (el) => el.focus({ preventScroll: true });
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
-  const out = "cubic-bezier(0.23, 1, 0.32, 1)";
+  const out = "cubic-bezier(0.23, 1, 0.32, 1)", inOut = "cubic-bezier(0.77, 0, 0.175, 1)";
   // Changes the list, then lets every row slide from where it was to its new place. It starts from the place on screen, so a fast second click does not jump.
   // With a key the result is simply there. With reduced motion nothing moves, but the fades stay.
   let keys = false;
@@ -71,17 +83,28 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
   };
   const slide = (change, leaving = []) => {
     if (keys) return change();
+    const ready = one("[data-ready]"), wasReady = !ready.hidden;
     const ghosts = leaving.map((i) => cardOf(i)).filter((c) => !c.hidden).map((c) => ghost(c, c.getBoundingClientRect()));
     const rows = all("[data-section] > h2, [data-card]"), was = new Map(rows.map((el) => [el, el.getBoundingClientRect()])), folded = new Set(cards.filter((c) => c.classList.contains("is-fixed")));
     change();
     ghosts.forEach((show) => show());
     if (!calm.matches) move(rows, was);
+    if (!ready.hidden && !wasReady) {
+      ready.animate([calm.matches ? { opacity: 0 } : { opacity: 0, translate: "0 -16px", scale: 0.97 }, {}], { duration: 350, easing: out });
+      if (!calm.matches) check(ready, 150);
+    }
     cards.forEach((c) => {
       const fixed = c.classList.contains("is-fixed");
       if (c.hidden || fixed === folded.has(c)) return;
       c.querySelector(fixed ? ".ed-done" : ".ed-open").animate([{ opacity: 0 }, {}], { duration: 200, delay: fixed ? 70 : 0, fill: "backwards", easing: "ease" }); // after the old text has mostly gone
-      if (fixed && !calm.matches) c.querySelector(".ed-state").animate([{ scale: 0.6 }, { scale: 1 }], { duration: 280, easing: out });
+      if (fixed && !calm.matches) check(c, 70);
     });
+  };
+  // The circle grows and the check is written in it.
+  const check = (el, delay) => {
+    const state = el.querySelector(".ed-state");
+    state.animate([{ scale: 0.6 }, { scale: 1 }], { duration: 350, delay, fill: "backwards", easing: out });
+    state.firstElementChild.animate([{ clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0)" }], { duration: 300, delay: delay + 80, fill: "backwards", easing: inOut });
   };
   const move = (rows, was) => {
     rows.forEach((el) => el.getAnimations().filter((a) => a.id === "slide").forEach((a) => a.cancel()));
@@ -99,15 +122,15 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     if (!d) return;
     keys = e.detail === 0; // a click made with Enter or Space
     if (d.fix) { fix(d.fix); focus(cardOf(at).querySelector("[data-undo]")); }
-    else if (d.undo) { at = d.undo; slide(() => { delete state[at]; draw(); }); go(); focus(cardOf(at).querySelector("[data-fix]")); }
+    else if (d.undo) { at = d.undo; quiet(); slide(() => { delete state[at]; draw(); }); go(); focus(cardOf(at).querySelector("[data-fix]")); }
     else if (d.dismiss) { slide(() => { state[d.dismiss] = "dismissed"; draw(); }, [d.dismiss]); focus(one("[data-list]")); }
     else if ("all" in d) {
       const left = cards.map((c) => c.dataset.card).filter((i) => !state[i]);
       at = cards[0].dataset.card;
       slide(() => { left.forEach((i) => (state[i] = "fixed")); type = ""; draw(); }, left);
-      go(); left.forEach(flash); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
+      go(); left.forEach((i, n) => flash(i, n)); one("[data-list]").scrollTop = 0; focus(one("[data-reset]"));
     }
-    else if ("reset" in d) { slide(() => { for (const k in state) delete state[k]; draw(); }); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
+    else if ("reset" in d) { quiet(); slide(() => { for (const k in state) delete state[k]; draw(); }); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
     else if ("filter" in d) { slide(() => { type = d.filter; draw(); }); one("[data-list]").scrollTop = 0; }
   });
   addEventListener("resize", place);
@@ -143,7 +166,10 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
 const crops = () => document.querySelectorAll("[data-crop]").forEach((crop) => {
   const page = crop.querySelector(".bp"), zoom = +getComputedStyle(page).zoom || 1;
   page.style.translate = "";
+  crop.parentElement.classList.add("is-measuring");
   const c = crop.getBoundingClientRect(), n = crop.parentElement.querySelector("[data-note]").getBoundingClientRect(), m = crop.querySelector(".mk").getBoundingClientRect(), p = page.getBoundingClientRect();
+  crop.parentElement.classList.remove("is-measuring");
+  page.style.transformOrigin = `${((m.left + m.right) / 2 - p.left) / p.width * 100}% ${((m.top + m.bottom) / 2 - p.top) / p.height * 100}%`; // the view moves in on the word
   if (m.left >= c.left + 16 && m.right <= c.right - 16 && m.top >= c.top + 16 && m.bottom <= n.top - 16) return;
   const x = Math.max(c.right - p.right, Math.min(c.left - p.left, (c.left + c.right) / 2 - (m.left + m.right) / 2));
   const y = Math.min(c.top - p.top, (c.top + n.top) / 2 - (m.top + m.bottom) / 2);
