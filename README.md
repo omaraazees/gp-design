@@ -15,10 +15,12 @@ node serve.mjs   # http://localhost:4810, plus an address to open on a phone on 
 node build.mjs   # only checks and writes the static pages into dist/
 ```
 
+`node artifact.mjs` writes `dist-artifact/`, the same preview for people without this repo. It is published as [Great Ponton Projects - Preview](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D), a copy that changes only when it is published again. This repo is the reference.
+
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
 
 - `/` lists every page
-- `/preview` shows one page at 390, 768 and 1440 side by side, for each brand
+- `/preview` shows one page per brand at 390, 768 and 1440 side by side, or at one width
 - `/design-system` shows the components
 - `/<project>/<brand>/<page>` is the page itself
 

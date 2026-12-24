@@ -8,7 +8,7 @@ import { check } from "./check.mjs";
 import { COMPONENTS, files } from "./system.mjs";
 
 // Built in its own folder and swapped in at the end, so two builds at once never mix.
-const ROOT = import.meta.dirname, OUT = path.join(ROOT, "dist"), DIST = path.join(ROOT, `dist-${process.pid}`);
+const ROOT = import.meta.dirname, OUT = path.join(ROOT, process.env.GP_OUT || "dist"), DIST = path.join(ROOT, `dist-${process.pid}`);
 process.on("exit", () => fs.rmSync(DIST, { recursive: true, force: true }));
 const write = (rel, text) => {
   const file = path.join(DIST, rel);

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" style="color-scheme:light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,15 +8,20 @@
 *{box-sizing:border-box}
 body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#eceef2;color:#1d2c43;font:500 14px/20px system-ui,sans-serif}
 header{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:8px 16px;background:#fff;border-bottom:1px solid #e3e3e4}
-select,button{height:32px;padding:0 10px;border:1px solid #d3d6de;border-radius:6px;background:#fff;color:inherit;font:inherit;cursor:pointer}
+select,button{min-height:36px;padding:0 10px;border:1px solid #d3d6de;border-radius:6px;background:#fff;color:inherit;font:inherit;cursor:pointer}
 button[aria-pressed=true]{background:#1d2c43;border-color:#1d2c43;color:#fff}
 [role=group]{display:flex;flex-wrap:wrap;gap:4px}
 a{margin-left:auto;color:#0f73db}
 :focus-visible{outline:2px solid #1d2c43;outline-offset:2px}
-main{flex:1;min-height:0;display:flex;gap:16px;padding:12px 16px 16px;overflow-x:auto}
+main{flex:1;min-height:0;display:flex;justify-content:safe center;gap:16px;padding:12px 16px 16px;overflow-x:auto}
 figure{flex:none;margin:0;display:flex;flex-direction:column;gap:6px}
+figure[hidden]{display:none}
+main.full{padding:0}
+main.full figcaption{display:none}
+main.full .box{border-radius:0}
 figcaption{font-size:12px;line-height:16px;color:#5f6675}
 .box{flex:1;min-height:0;overflow:hidden;border-radius:2px;background:#fff}
+@media (max-width:600px){#views,#zoom{display:none}}
 iframe{display:block;border:0;transform-origin:0 0}
 </style>
 </head>
@@ -24,6 +29,13 @@ iframe{display:block;border:0;transform-origin:0 0}
 <header>
   <select id="page" aria-label="Page"></select>
   <div id="brands" role="group" aria-label="Brand"></div>
+  <div id="views" role="group" aria-label="Width">
+    <button type="button" data-view="all">Side by side</button>
+    <button type="button" data-view="1440">Desktop</button>
+    <button type="button" data-view="768">Tablet</button>
+    <button type="button" data-view="390">Phone</button>
+    <button type="button" data-view="full">Your screen</button>
+  </div>
   <button type="button" id="zoom" aria-pressed="false">Actual size</button>
   <a id="open" target="_blank" rel="noopener">Open page</a>
 </header>
@@ -34,11 +46,17 @@ const WIDTHS = [390, 768, 1440];
 const $ = (id) => document.getElementById(id);
 const main = $("frames");
 
-// The hash holds the whole state: #<project>/<brand>/<page>
+// The hash holds the page: #<project>--<brand>--<page>
 const pageKeys = PROJECTS.flatMap((p) => p.pages.map((x) => p.slug + x.route));
-let [slug, brand, route] = location.hash.slice(1).split("/");
-if (!pageKeys.includes(slug + "/" + route)) [slug, route] = pageKeys[0].split("/");
-let actual = false;
+let slug, brand, route;
+function read() {
+  [slug, brand, route] = location.hash.slice(1).split(/--|\//);
+  if (!pageKeys.includes(slug + "/" + route)) [slug, route] = pageKeys[0].split("/");
+}
+read();
+let actual = false, view = /*VIEW*/"all";
+if (innerWidth < 900) view = "full";
+const pageUrl = () => `/${slug}/${brand}/${route}`;
 
 $("page").innerHTML = PROJECTS.map((p) => `<optgroup label="${p.title}">${p.pages.map((x) => `<option value="${p.slug + x.route}">${x.label}</option>`).join("")}</optgroup>`).join("");
 main.innerHTML = WIDTHS.map((w) => `<figure data-w="${w}"><figcaption>${w}px</figcaption><div class="box"><iframe title="${w}px wide" width="${w}"></iframe></div></figure>`).join("");
@@ -48,24 +66,35 @@ const frames = figures.map((f) => f.querySelector("iframe"));
 function load() {
   const project = PROJECTS.find((p) => p.slug === slug);
   if (!project.brands.some((b) => b.slug === brand)) brand = project.brands[0].slug;
-  const url = `/${slug}/${brand}/${route}`;
+  const url = pageUrl();
   $("page").value = `${slug}/${route}`;
   $("brands").innerHTML = project.brands.map((b) => `<button type="button" data-brand="${b.slug}" aria-pressed="${b.slug === brand}">${b.name}</button>`).join("");
   $("open").href = url;
-  history.replaceState(null, "", `#${slug}/${brand}/${route}`);
-  const at = position(frames[0]);
+  history.replaceState(null, "", `#${slug}--${brand}--${route}`);
+  const at = position(frames.find((f, i) => !figures[i].hidden));
   frames.forEach((f) => {
-    f.onload = () => { if (at) scrollTo(f, at); f.contentWindow.addEventListener("scroll", () => sync(f), { passive: true }); };
+    f.onload = () => { bars(f); for (const type of ["wheel", "touchstart", "pointerdown", "keydown"]) f.contentWindow.addEventListener(type, () => { lead = f; }, { passive: true, capture: true }); if (at) scrollTo(f, at); f.contentWindow.addEventListener("scroll", () => sync(f), { passive: true }); };
     f.contentWindow.location.replace(url);
   });
 }
 
+// A scrollbar would take 15px off a fixed width.
+const bars = (f) => { const root = f.contentDocument?.documentElement; if (root) root.style.scrollbarWidth = view === "full" ? "" : "none"; };
 function layout() {
-  const room = main.clientWidth - 32 - 16 * (WIDTHS.length - 1);
-  const scale = actual ? 1 : Math.min(1, room / WIDTHS.reduce((a, b) => a + b));
+  // "Your screen" is the last frame without a fixed width.
+  const full = view === "full", widths = full ? [main.clientWidth] : WIDTHS.filter((w) => view === "all" || w === +view);
+  main.classList.toggle("full", full);
+  figures.forEach((fig, i) => { fig.hidden = full ? i !== WIDTHS.length - 1 : !widths.includes(WIDTHS[i]); });
+  document.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === view));
+  $("zoom").hidden = full;
+  const room = main.clientWidth - 32 - 16 * (widths.length - 1);
+  const scale = actual || full ? 1 : Math.min(1, room / widths.reduce((a, b) => a + b));
   figures.forEach((fig, i) => {
-    const box = fig.querySelector(".box");
-    box.style.width = WIDTHS[i] * scale + "px";
+    if (fig.hidden) return;
+    bars(frames[i]);
+    const box = fig.querySelector(".box"), width = full ? widths[0] : WIDTHS[i];
+    frames[i].width = width;
+    box.style.width = width * scale + "px";
     frames[i].style.transform = `scale(${scale})`;
     frames[i].style.height = box.clientHeight / scale + "px";
   });
@@ -97,7 +126,17 @@ function sync(f) {
 $("page").addEventListener("change", (e) => { [slug, route] = e.target.value.split("/"); load(); });
 $("brands").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { brand = b.dataset.brand; load(); $("brands").querySelector("[aria-pressed=true]").focus(); } });
 $("zoom").addEventListener("click", (e) => { actual = !actual; e.target.setAttribute("aria-pressed", actual); layout(); });
+$("views").addEventListener("click", (e) => {
+  const next = e.target.closest("button")?.dataset.view;
+  if (!next || next === view) return;
+  const at = position(frames.find((f, i) => !figures[i].hidden));
+  view = next;
+  lead = null;
+  layout();
+  if (at) requestAnimationFrame(() => frames.forEach((f, i) => figures[i].hidden || scrollTo(f, at)));
+});
 addEventListener("resize", layout);
+addEventListener("hashchange", () => { read(); load(); });
 layout();
 load();
 </script>
