@@ -77,7 +77,7 @@ Every section has one, and each shows something about the feature. Titles and pa
 | Hero | Lead and buttons rise, the demo follows from 72px lower and grows to full size. The H1 does not wait, it counts for the loading speed |
 | Demo | A highlighter passes over the corrected word and leaves on the other side. With "Apply all" the marks follow each other. The check is written in its circle, the cards slide to their new place |
 | What it catches | The view moves in on the word, the mistake is marked, the note slides up, the strike line is drawn, the new text appears, then the resume is corrected. Starts when 60% is in view and plays again each time it comes back on screen |
-| Steps | The pictures arrive in reading order. Then the arrow goes up, the proofread mark is drawn, the button is pressed and the word changes, the check is written |
+| Steps | The pictures arrive in reading order. Then the arrow goes up, the proofread mark is drawn, the button is pressed and the word changes, the check is written. Plays again each time the steps come back on screen, and one step plays when you point at it. It does not loop: four loops next to the text pull the eye away from reading |
 | Facts, own checks | The items arrive one by one, the first one from furthest away |
 | Table | Our column fills from top to bottom, each check is written as the color passes |
 | Questions | They only fade in, they are there to be read |
@@ -109,6 +109,7 @@ On purpose different from the system:
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
 | Language switch in the header | Left out | There is one language. Add it with the first translation |
+| Get started in the header | Blue like the upload button, not white with a shadow | Asked for in the review on 25 Dec 2026. The SiteHeader page of the design system still shows the white one |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
 | Small blue text and Apply buttons | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. The two main buttons keep the brand colors, the one exception the design system allows |
 | HeroUpload | Not used | It is the orange CV Elevator zone and would push the demo down |

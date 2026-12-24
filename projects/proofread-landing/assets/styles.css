@@ -41,9 +41,9 @@ ins { color: var(--success-text-strong); text-decoration: none; }
 .pr-header { min-height: 80px; padding: 12px max(clamp(16px, 3.1vw, 44px), calc((100% - 1352px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--landing-header-bg); }
 .pr-header nav { display: flex; align-items: center; gap: 24px; }
 .pr-logo { min-height: 44px; display: flex; align-items: center; gap: 12px; font-size: 22px; line-height: 24px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--wordmark); }
-.pr-login, .pr-start { position: relative; font-size: 15px; font-weight: 600; color: var(--landing-header-button-fg); text-decoration: none; }
-.pr-login { padding: 9px 8px; }
-.pr-start { height: 40px; padding: 0 20px; border-radius: var(--radius-sm); background: var(--bg-primary); box-shadow: 0 6px 24px rgb(20 20 31 / 0.12); }
+.pr-login, .pr-start { position: relative; font-size: 15px; font-weight: 600; text-decoration: none; }
+.pr-login { padding: 9px 8px; color: var(--landing-header-button-fg); }
+.pr-start { height: 40px; padding: 0 20px; border-radius: var(--cta-radius); background: var(--cta-2-bg); color: var(--cta-2-text); box-shadow: inset 0 0 0 2px var(--cta-2-ring); } /* the colors of the upload button */
 .pr-login::before, .pr-start::before { content: ""; position: absolute; inset: -2px 0; }
 
 /* Table and questions */
@@ -112,7 +112,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .apply { min-width: 104px; background: var(--button-primary-bg_hover); color: var(--button-primary-fg); } /* one step darker than the main buttons, so 15px white text has 4.7:1 */
 .quiet { padding: 0 12px; background: none; color: var(--link-muted); }
 @media (hover: hover) and (pointer: fine) {
-  .pr-cta:hover { background: var(--cta-2-bg-hover); }
+  .pr-cta:hover, .pr-start:hover { background: var(--cta-2-bg-hover); }
   .apply:hover { background: color-mix(in oklch, var(--button-primary-bg_hover) 90%, black); }
   .pr-cta-2:hover { background: color-mix(in oklch, var(--cta-bg) 92%, black); }
   .quiet:hover { color: var(--wordmark); }
@@ -365,7 +365,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .s-tile path { stroke-dasharray: 1 1.1; transition: stroke-dashoffset 500ms var(--ease-in-out) calc(var(--at, 0ms) + 250ms); }
   .s-tile path:nth-child(2) { transition-duration: 250ms; transition-delay: calc(var(--at, 0ms) + 650ms); }
   .s-tile path:nth-child(3) { transition-duration: 350ms; transition-delay: calc(var(--at, 0ms) + 800ms); }
-  .pr-steps ol:not(.is-waiting) .s-fix i { animation: press 320ms ease calc(var(--at, 0ms) + 450ms); }
+  .pr-steps ol:not(.is-waiting) li:not(.is-waiting) .s-fix i { animation: press 320ms ease calc(var(--at, 0ms) + 450ms); }
   .s-fix del { justify-self: start; transition: background-size 300ms var(--ease-in-out) calc(var(--at, 0ms) + 600ms); }
   .s-fix ins { transition: opacity 300ms ease calc(var(--at, 0ms) + 800ms), filter 300ms ease calc(var(--at, 0ms) + 800ms); }
   .s-done b svg { transition: clip-path 400ms var(--ease-in-out) calc(var(--at, 0ms) + 350ms); }
@@ -374,6 +374,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   @keyframes press { 40% { scale: 0.94; } }
   .is-waiting .pr-shot > div { opacity: 0; translate: 0 28px; scale: 0.95; }
   .is-waiting li:first-child .pr-shot > div { translate: 0 48px; }
+  .pr-steps li.is-again .pr-shot > div { opacity: 1; translate: none; scale: none; } /* pointed at: the card stays, only its action plays again */
   .is-waiting .s-file .i-move { opacity: 0; translate: 0 60px; }
   .is-waiting .s-tile path { stroke-dashoffset: 1.05; }
   .is-waiting .s-done span { opacity: 0; translate: 0 10px; }
