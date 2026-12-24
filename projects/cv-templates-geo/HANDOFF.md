@@ -13,6 +13,8 @@ git sparse-checkout set projects/cv-templates-geo shared design-system preview
 node serve.mjs   # http://localhost:4810/preview/cv-templates-geo
 ```
 
+**Review preview**: one private claude.ai Artifact holds all four brands. It is the only preview to keep up to date; the older ones per brand are no longer updated. A small bar switches brand and country, and the filter bar on the page switches filters. Every page is a file of its own and there are no iframes, so a comment stays on its element and on its page.
+
 | Country | Resumedone, CV Lite | CV Elevator, Elegant CV |
 | --- | --- | --- |
 | United Kingdom | `cv-templates-uk` | same |
