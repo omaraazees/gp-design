@@ -21,7 +21,7 @@ const manifest = [];
 const on = (page, brand) => !page.brands || page.brands.includes(brand.slug); // a page can belong to some brands only
 for (const slug of fs.readdirSync(path.join(ROOT, "projects")).sort()) {
   const dir = path.join(ROOT, "projects", slug), entry = path.join(dir, "project.mjs");
-  if (!fs.existsSync(entry)) continue;
+  if (!fs.existsSync(entry) || (process.env.GP_ONLY && process.env.GP_ONLY !== slug)) continue;
   const project = await import(pathToFileURL(entry));
   const brands = project.brands.map((b) => {
     if (!BRANDS[b]) throw new Error(`${slug}: unknown brand "${b}"`);
@@ -54,7 +54,19 @@ ${Object.entries(COMPONENTS).map(([group, list]) => `<h2>${group}</h2>\n${list.m
 </main>
 </html>
 `);
-write("preview.html", fs.readFileSync(path.join(ROOT, "preview/index.html"), "utf8").replace("/*MANIFEST*/[]", JSON.stringify(manifest)));
+// Every project has its own dashboard: /preview/<project>.
+const dashboard = fs.readFileSync(path.join(ROOT, "preview/index.html"), "utf8");
+for (const p of manifest) write(`preview/${p.slug}.html`, dashboard.replace("/*MANIFEST*/[]", JSON.stringify([p])).replace(/<title>.*<\/title>/, `<title>${p.title} - GP Design</title>`));
+// /preview alone goes to the list of projects. An older link such as /preview#<project>--<brand>--<page> goes to its project.
+write("preview.html", `<!doctype html>
+<meta charset="utf-8">
+<title>GP Design</title>
+<script>
+const slug = location.hash.slice(1).split(/--|\\//)[0];
+location.replace(${JSON.stringify(manifest.map((p) => p.slug))}.includes(slug) ? "/preview/" + slug + location.hash : "/");
+</script>
+<a href="/">Projects</a>
+`);
 write("index.html", `<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
@@ -63,8 +75,9 @@ write("index.html", `<!doctype html>
 <style>body{margin:0;padding:48px 24px;font:500 16px/24px system-ui,sans-serif;color:#1d2c43}main{max-width:640px;margin:0 auto}h1{font-size:28px;line-height:36px}h2{margin-top:40px;font-size:20px}table{width:100%;border-collapse:collapse}th,td{padding:10px 12px 10px 0;border-bottom:1px solid #e3e3e4;text-align:left}td a{margin-right:16px}a{color:#0f73db}</style>
 <main>
 <h1>GP Design</h1>
-<p><a href="/preview">Compare widths and brands</a> &nbsp; <a href="/design-system">Design system</a></p>
+<p><a href="/design-system">Design system</a></p>
 ${manifest.map((p) => `<h2>${p.title}</h2>
+<p><a href="/preview/${p.slug}">Open the dashboard</a></p>
 <table>${p.brands.map((b) => `<tr><th scope="row">${b.name}</th><td>${p.pages.filter((x) => on(x, b)).map((x) => `<a href="/${p.slug}/${b.slug}${x.route}">${x.label}</a>`).join("")}</td></tr>`).join("")}</table>`).join("\n")}
 </main>
 </html>

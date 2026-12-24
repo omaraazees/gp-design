@@ -6,7 +6,6 @@
   --cta-2-bg-hover: var(--button-primary-bg_hover);
   --cta-2-text: var(--text-white);
   --cta-2-ring: transparent;
-  --cta-2-linkedin: var(--text-white);
   --cta-radius: var(--radius-lg);
   --headline-accent: var(--text-brand-primary);
   --badge-bg: var(--tint-coral);
@@ -14,12 +13,13 @@
 }
 /* CV Lite: every CTA is brand blue, coral stays in the mark. */
 [data-brand="cv-lite"] {
+  --cta-radius: 6px;
+  --headline-accent: var(--wordmark);
   --cta-bg: var(--bg-brand-solid);
   --cta-2-bg: var(--bg-primary);
   --cta-2-bg-hover: var(--chip-active);
   --cta-2-text: var(--link-hover);
   --cta-2-ring: var(--border-brand);
-  --cta-2-linkedin: var(--linkedin);
-  --badge-bg: var(--cvlite-pro-bg);
-  --badge-text: var(--cvlite-pro-fg);
+  --badge-bg: var(--chip-active);
+  --badge-text: var(--link-hover);
 }

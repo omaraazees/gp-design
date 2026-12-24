@@ -10,10 +10,10 @@
   const still = matchMedia("(prefers-reduced-motion: reduce)");
 
   // Gallery: every card is in the HTML. "See all" shows the ones past the first rows, each a little after the one before.
-  const PER_VIEW = 12; // the same number as in page.mjs
   const more = $("[data-gallery-more]");
   if (more) {
     const cards = $$("#rd-gal-list > li"), button = $("button", more);
+    const PER_VIEW = cards.filter((li) => !li.hidden).length;
     button.addEventListener("click", () => {
       const open = button.getAttribute("aria-expanded") !== "true";
       button.setAttribute("aria-expanded", open);
@@ -60,6 +60,7 @@
       current = next;
       tabs.forEach((tab, i) => tab.setAttribute("aria-pressed", i === next));
       hero.style.setProperty("--picked", next);
+      hero.dispatchEvent(new CustomEvent("rd:sheet", { detail: next }));
       under.classList.add("is-under");
       sheets.forEach((el) => el.classList.toggle("is-on", el === sheet));
       sheet.style.zIndex = ++top;
@@ -81,10 +82,13 @@
     }
     tabs.forEach((tab, i) => tab.addEventListener("click", () => { auto = false; deal(i, Math.sign(i - current)); }));
 
+    hero.addEventListener("rd:hold", () => { auto = false; });
+
     // The pile leans toward a mouse. A small spring follows the pointer, so it never snaps.
     if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
       const area = hero.parentElement;
       const axes = { x: { at: 0, v: 0, to: 0 }, y: { at: 0, v: 0, to: 0 } };
+      const floating = $("[data-float]", hero); // what lies above the paper moves a little more than the paper
       let frame = 0, last = 0;
       const step = (now) => {
         const dt = Math.min((now - last) / 1000, 1 / 30);
@@ -95,6 +99,7 @@
         deck.style.transform = resting && !x.to && !y.to ? "" : `rotateX(${(-y.at * 5).toFixed(3)}deg) rotateY(${(x.at * 7).toFixed(3)}deg)`;
         deck.lastElementChild.style.setProperty("--sx", `${(-x.at * 18).toFixed(2)}%`);
         deck.lastElementChild.style.setProperty("--sy", `${(-y.at * 14).toFixed(2)}%`);
+        if (floating) floating.style.translate = `${(x.at * 5).toFixed(2)}px ${(y.at * 4).toFixed(2)}px`;
         frame = resting ? 0 : requestAnimationFrame(step);
       };
       const lean = (x, y) => {
@@ -110,7 +115,8 @@
       });
       area.addEventListener("pointerleave", () => { pointerOver = false; deck.classList.remove("is-tilting"); lean(0, 0); });
     }
-    nextSheet = () => { if (auto && !pointerOver) deal((current + 1) % sheets.length, 1); };
+    // A brand can use the turn for something else, see cv-lite.js.
+    nextSheet = () => { if (auto && !pointerOver && !hero.contains(document.activeElement) && hero.dispatchEvent(new CustomEvent("rd:turn", { cancelable: true }))) deal((current + 1) % sheets.length, 1); };
   }
 
   if (!("IntersectionObserver" in window)) return;
@@ -167,6 +173,7 @@
     field.classList.remove("is-typing");
   };
   const SCENES = {
+    ...window.rdScenes,
     pick(el) {
       const press = async (wait, then) => { el.classList.add("is-press"); await wait(110); then(); el.classList.remove("is-press"); };
       return {

@@ -10,7 +10,7 @@ This clones only this project and the shared files it needs. Node is the only re
 git clone --filter=blob:none --sparse https://github.com/omaraazees/gp-design.git cv-templates
 cd cv-templates
 git sparse-checkout set projects/cv-templates-geo shared design-system preview
-node serve.mjs   # http://localhost:4810/preview
+node serve.mjs   # http://localhost:4810/preview/cv-templates-geo
 ```
 
 | Country | Page |
@@ -44,19 +44,56 @@ Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sit
 | Resumedone | Final design |
 | CV Lite | Design ready, open points below |
 
-A brand changes the logo, name, domain in the metadata, CTA colors, headline color and badge color. Layout stays the same. CV Lite has its own title, description, H1, intro and gallery heading (the `cv-lite` block per country in `content.json`). Open points before CV Lite can go live:
+Both brands use the same page: the same sections in the same order, from `page.mjs`, `styles.css` and `motion.css`. CV Lite adds `cv-lite.css` for the look and `cv-lite.js` for the colors:
 
-- **Copy**: the head and hero differ, but about 95% of the sentences below them are the same as on Resumedone. Write a CV Lite version before launch, or launch these pages on one domain only.
+| | Resumedone | CV Lite |
+| --- | --- | --- |
+| Background | White, tinted bands | Pale blue canvas, white bands |
+| Corners | 20 to 24px, round chips and tabs | 4 to 8px, square chips and tabs |
+| Buttons | Coral, then blue | Blue, then white with a blue outline |
+| Headline | First line in blue | One dark color |
+| Hero preview | Drawing grid and crop marks | Color swatches on the edge of the page, the panel takes a tint of the color |
+| Steps | Drawn mockups | Pictures of real templates in color |
+| Categories | Cards with a drawing on top | Cards with the text first and a scene that acts out the answer |
+| Share image | One template with pieces lifted off | One template in three colors |
+| Template and category cards | Picture with the text under it | One white card around both |
+| FAQ | Lines | White boxes |
+| Closing band | Light | Deep blue |
+
+**Colors in the CV Lite hero**
+
+- A swatch recolors the template with the accent colors of the live builder. Ink runs from the swatch over the page in 1350ms, `cubic-bezier(0.38, 0.3, 0.3, 1)`. Both pictures have the same text in the same place, so only the colored parts change.
+- On its own the hero shows two colors, then the next template. It stops for good after a click on a swatch or a tab, and pauses under a mouse or with the focus inside.
+- Riga and Napoli show no swatches. Napoli has one color, and the two of Riga look almost the same.
+- The swatches do not change the "Create new" link. It could carry the color, like the gallery links do, if product wants that.
+- With reduced motion the color fades in 180ms and the step scenes stand still.
+- Lists, start colors and order are in `src/colors.json`. `tools/colors.py` draws the pictures again, it needs the portrait photos, which are not in this repo.
+- Tried and rejected: notes on a dimmed page (the template got too dark) and a before and after slider (the category cards looked alike).
+
+**Category cards of CV Lite**
+
+- Each card shows what its question is about. ATS: a line reads the page and the fields come out. Modern: the color moves from the side to the top. Creative: a portrait and a name, still. Word: somebody changes one word in the file.
+- The scenes are `read`, `turn` and `retype` in `cv-lite.js`. They run only on screen, go back to the finished picture when they leave it, and stand still with reduced motion.
+- The names and photos follow the country (`NAMES` and `CAST` in `page.mjs`). Change them together with the template pictures.
+- From 1280px the text sits beside the scene, below that above it. Filter pages have three cards: three columns, rows on a tablet.
+- Tried and rejected: fanned pages, three pages side by side, a close-up of one page, a list with one large preview, panels that slide open, and big category words.
+
+CV Lite has its own text on all 15 pages, main and filter: title, description, intro, template lines, steps, country guide and FAQ. It lives in `src/cv-lite.json` and replaces the shared text. The facts are the same, the wording is not, so the two domains do not compete with the same page. Open points before CV Lite can go live:
+
 - **Free downloads and prices**: the "Are the templates free?" answer follows the llms.txt of each site. Confirm it with product.
-- **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import until that is fixed. Set `linkedin` in `shared/brands/index.mjs` to bring the copy back.
+- **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import.
 - **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
 
 ## Files
 
-- `src/content.json`: all country copy and template data
+- `src/content.json`: country copy and template data
+- `src/cv-lite.json`: the CV Lite text
 - `src/filters.json`: filter pages: label, category card, title, intro, advice and FAQ per country
 - `src/locales.json`: languages of the live `/resume-templates` pages, for hreflang
 - `src/page.mjs`: the markup, metadata and structured data
+- `src/colors.json`: template colors of the CV Lite hero
+- `assets/cv-lite.css`: the CV Lite look, loaded after the other two stylesheets
+- `assets/cv-lite.js`: swatches, step scenes and category scenes of CV Lite, loaded before `main.js`
 - `assets/styles.css`: layout and components
 - `assets/motion.css`: everything that moves, with the two springs at the top
 - `assets/main.js`: "See all", hero pile, step scenes, sticky bar
@@ -77,13 +114,14 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 
 ## Behavior
 
-- **CTAs**: two in the hero and two in the closing band. The first is "Upload my CV" (`/upload-resume`). The second is "Import from LinkedIn" (`/linkedin-to-resume`) on Resumedone and "Create new CV" (`/onboard/start`) on CV Lite, because its LinkedIn page is a 404. Once that page works, set `linkedin` for CV Lite in `shared/brands/index.mjs` and the button follows. The header has "Create new CV" on both brands. The US page says resume. Template cards keep "Use template".
+- **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. The header has "Create new CV". The US page says resume. Template cards keep "Use template".
+- **Hero templates**: the most used ones, `HERO` in `page.mjs`. UK and UAE: Budapest, Riga, Vienna, Tokyo. US: the four one-column templates and Budapest. They are shown with the photo of the template library. Tokyo has none.
 - **Filter bar**: links, not buttons. It stays 12px from the top while the templates scroll and leaves with the last one. On a phone it scrolls to the active filter.
 - **Between filter pages**: a cross-document view transition (`@view-transition` in `motion.css`). The dark pill slides and templates on both pages move to their new place in 380ms. It needs a full page load on the same domain. If the product uses client-side routing, use `document.startViewTransition` with the same names. A browser without support just opens the page.
-- **Gallery**: every template of the page is in the HTML. Lists longer than 12 show "See all" and "Show fewer", new cards fade in 30ms apart. Without JavaScript all cards show.
+- **Gallery**: every template of the page is in the HTML. Longer lists show "See all" and "Show fewer", new cards fade in 30ms apart. Without JavaScript all cards show.
 - **Hero preview**: a new template lands on the pile every 3.4 seconds. Clicking a tab stops the loop on that template, hovering pauses it. With a mouse, the page leans toward the pointer.
 - **Categories**: each card opens a filter page. In the pictures, the scan ticks each row as it passes, the page writes itself, the two files fan out once.
-- **Button icons**: on hover the upload arrow travels up through the file and the plus makes a quarter turn, both on the same spring. The LinkedIn logo lifts slightly and is never turned or redrawn. Leaving early turns the movement around.
+- **Button icons**: on hover the upload arrow travels up through the file and the plus makes a quarter turn, both on the same spring. Leaving early turns the movement around.
 - **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`. The advice on filter pages uses the same icons and timing.
 - **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
 - **Closing pages**: rise once when the band comes into view.
@@ -100,7 +138,7 @@ Layout, copy, template order per country, breakpoints and motion.
 
 Google's own guide treats AI search as normal SEO: no llms.txt, special markup or text rewrites needed. So the work is in the page itself.
 
-- **One query per page**: cv templates uk, cv template uae, resume templates, and the ATS, simple, modern, creative and Word version of each. The main CV Lite pages target "simple".
+- **One query per page**: cv templates uk, cv template uae, resume templates, and the ATS, simple, modern, creative and Word version of each. CV Lite uses other queries: simple cv templates uk, simple uae cv templates and simple resume templates on the main pages, "ats-friendly" on ATS, "professional, modern" on modern, "for designers" on creative and "editable" on Word.
 - **Render on the server**: head tags, JSON-LD, all cards and all FAQ answers must be in the first HTML response.
 - **JSON-LD** is built from the visible text. Change the text and the markup follows. The Organization and WebSite `@id` values match the live site. FAQ markup no longer gives a rich result in Google; it is kept because it costs nothing.
 - **hreflang** only works when pages link back to each other. Add `en-GB`, `en-AE` and `en-US` to the live `/resume-templates` page and to each of its language versions, in the same release as the new pages.

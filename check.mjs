@@ -4,7 +4,7 @@ import path from "node:path";
 
 const HERE = import.meta.dirname;
 const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
-const defined = (css) => [...css.matchAll(/(--[\w-]+)\s*:/g)].map((m) => m[1]);
+const defined = (css) => [...css.matchAll(/(--[\w-]+)\s*:|@property\s+(--[\w-]+)/g)].map((m) => m[1] || m[2]);
 
 export function check() {
   const shared = ["tokens.css", "brands.css"].flatMap((f) => defined(fs.readFileSync(path.join(HERE, "design-system", f), "utf8")));

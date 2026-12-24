@@ -1,0 +1,15 @@
+{
+  "templates": {
+    "Budapest": [["282b32", "Charcoal"], ["2c3a4b", "Navy"], ["583193", "Violet"], ["2c2e81", "Indigo"], ["63a143", "Green"], ["c0202b", "Red"]],
+    "Vienna": [["2e3d4f", "Navy"], ["2c2018", "Brown"], ["1e3038", "Teal"], ["1e3a2a", "Green"], ["4a1c28", "Burgundy"], ["2b2b2b", "Black"]],
+    "Tokyo": [["ecf3ff", "Blue"], ["e8e8e4", "Gray"], ["d8e2dc", "Sage"], ["fff1e6", "Peach"], ["e9edc9", "Lime"], ["ffe5ec", "Pink"]],
+    "Oslo": [["222a35", "Charcoal"], ["583193", "Violet"], ["2b2e81", "Indigo"], ["00695c", "Teal"], ["c0212b", "Red"], ["880e4f", "Plum"]],
+    "Gibraltar": [["0a0a0a", "Black"], ["4338ca", "Blue"], ["115e59", "Teal"], ["881337", "Burgundy"], ["4a4063", "Violet"], ["4a1e2c", "Plum"]],
+    "Riga": [["282b32", "Black and gold"]],
+    "Napoli": [["000000", "Black"]]
+  },
+  "pale": ["Tokyo"],
+  "start": { "Budapest": 3, "Oslo": 3 },
+  "auto": { "Budapest": [4, 0], "Vienna": [3, 4], "Tokyo": [3, 5], "Oslo": [4, 2], "Gibraltar": [2, 3] },
+  "stages": { "layout": "d8e2dc", "type": "f0dde3", "save": "fff1e6", "modern": "2e3d4f", "creative": "161616" }
+}

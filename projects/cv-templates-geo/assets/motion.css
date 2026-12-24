@@ -111,9 +111,6 @@
   .rd-btn:hover .rd-ci {
     translate: 0 -1px;
   }
-  .rd-btn:hover .rd-ci-logo {
-    translate: 0 -3px;
-  }
   .rd-btn:hover .rd-ci-go {
     translate: 0 -96px;
   }
@@ -932,7 +929,7 @@
   .rd-card .rd-prev img {
     transition: box-shadow 150ms ease-out;
   }
-  .rd-btn:hover :is(.rd-ci, .rd-ci-logo, .rd-ci-go, .rd-ci-turn),
+  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
   .rd-more:hover svg,
   .rd-more[aria-expanded="true"]:hover svg,
   .rd-card:hover .rd-prev img {

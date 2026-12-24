@@ -92,7 +92,7 @@ iframe{display:block;border:0;transform-origin:0 0}
   <figure class="link"><figcaption>As a shared link</figcaption><div class="card"><img alt=""><div><span id="host"></span><strong id="title"></strong><span id="text"></span></div></div></figure>
 </section>
 <script>
-const PROJECTS = /*MANIFEST*/[];
+const PROJECTS = /*MANIFEST*/[]; // build.mjs writes one of these pages per project, with only that project in it
 const WIDTHS = [390, 768, 1440];
 const $ = (id) => document.getElementById(id);
 const main = $("frames");
@@ -141,7 +141,7 @@ function load(top) {
   const here = project.pages.find((x) => x.route === "/" + route), place = here.parent || here.route;
   $("project").textContent = project.title;
   $("project").hidden = $("project").nextElementSibling.hidden = PROJECTS.length < 2; // one project needs no name
-  $("place").innerHTML = PROJECTS.map((p) => `<optgroup label="${p.title}">${p.pages.filter((x) => !x.parent).map((x) => `<option value="${p.slug + x.route}">${x.label}</option>`).join("")}</optgroup>`).join("");
+  $("place").innerHTML = project.pages.filter((x) => !x.parent).map((x) => `<option value="${slug + x.route}">${x.label}</option>`).join("");
   $("place").value = slug + place;
   $("page").innerHTML = option({ route: place }, "Main page") + project.pages.filter((x) => x.parent === place && has(x)).map((x) => option(x, x.label.split(" - ").pop())).join("");
   $("page").value = "/" + route;

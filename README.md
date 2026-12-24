@@ -2,10 +2,10 @@
 
 Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript. No framework and no dependencies.
 
-| Project | Brands | Handoff |
-| --- | --- | --- |
-| [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) |
-| [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) |
+| Project | Brands | Handoff | Artifact |
+| --- | --- | --- | --- |
+| [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [Resume Geo UK US UAE](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D) |
+| [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | |
 
 ## Run
 
@@ -16,12 +16,12 @@ node serve.mjs   # http://localhost:4810, plus an address to open on a phone on 
 node build.mjs   # only checks and writes the static pages into dist/
 ```
 
-`node artifact.mjs` writes `dist-artifact/`, the same preview for people without this repo. It is published as [GP Design](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D), a copy that changes only when it is published again. This repo is the reference.
+`node artifact.mjs <project>` writes `dist-artifact/`, the preview of that project for people without this repo. Each project has its own Artifact, a copy that changes only when it is published again. This repo is the reference.
 
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
 
 - `/` lists every page
-- `/preview` shows one page per brand at 390, 768 and 1440 side by side, or at one width. "Share image" shows the picture that appears when the page is shared
+- `/preview/<project>` is the dashboard of one project. It shows one page per brand at 390, 768 and 1440 side by side, or at one width. "Share image" shows the picture that appears when the page is shared
 - `/design-system` shows the components
 - `/<project>/<brand>/<page>` is the page itself
 

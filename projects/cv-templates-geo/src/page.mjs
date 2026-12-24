@@ -4,6 +4,10 @@ import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const { templates, countries } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
+const OWN_COPY = { "cv-lite": read("cv-lite.json") }; // a brand with its own text, so two domains do not compete with the same page
+const colors = read("colors.json"); // accent colors of the hero templates, drawn by tools/colors.py
+const NAMES = { uk: ["Grace Whitmore", 165, 551], ae: ["Rania Khoury", 202, 518], us: ["Natalie Ortiz", 208, 511] }; // Tokyo: the name, and where it starts and ends on the 720px picture
+const CAST = { uk: ["Naomi", "Osei", "Chloe Marsh"], ae: ["Shamma", "Obaid", "Celine Mansour"], us: ["Imani", "Brooks", "Camila Moreno"] }; // the people on Vladivostok and Riga
 const icons = read("icons.json");
 const locales = read("locales.json"); // languages of the live /resume-templates pages, per brand and filter
 
@@ -35,7 +39,7 @@ const MATCH = {
   modern: (t) => t.style === "modern",
   creative: (t) => t.style === "creative",
 };
-const PER_VIEW = 12; // cards before "See all", the same number as in main.js
+const PER_VIEW = 12; // cards before "See all"
 const GEOS = Object.keys(PAGES);
 
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -53,7 +57,7 @@ function alternates(geo, brand, filter) {
 }
 
 // The @id values of Organization and WebSite match the ones the live site already uses.
-function jsonLd(g, p, order, brand, title, description, crumbs) {
+function jsonLd(g, p, order, about, brand, title, description, crumbs) {
   const SITE = brand.site, url = SITE + p.route, org = { "@id": SITE + "/#org" };
   return { "@context": "https://schema.org", "@graph": [
     { "@type": "Organization", ...org, name: brand.name, url: SITE + "/" },
@@ -63,7 +67,7 @@ function jsonLd(g, p, order, brand, title, description, crumbs) {
       breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
     { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + item })) },
     { "@type": "ItemList", "@id": url + "#templates", name: g.h1a + " " + g.h1b, numberOfItems: order.length,
-      itemListElement: order.map((n, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", name: `${n} ${g.doc} template`, description: bySlug[n].description } })) },
+      itemListElement: order.map((n, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "CreativeWork", name: `${n} ${g.doc} template`, description: about(n) } })) },
     { "@type": "FAQPage", "@id": url + "#faq", mainEntity: g.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
 }
@@ -72,27 +76,21 @@ function jsonLd(g, p, order, brand, title, description, crumbs) {
 const ctaSvg = (parts) => `<svg class="rd-ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${parts}</svg>`;
 const ctaIcon = {
   upload: ctaSvg(`<path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/><svg x="88" y="96" width="80" height="112" viewBox="88 96 80 112"><g class="rd-ci-go"><path class="rd-ci-old" d="M104 144l24-24 24 24M128 120v64"/><path class="rd-ci-new" d="M104 240l24-24 24 24M128 216v64"/></g></svg>`),
-  // The official LinkedIn logo, not a Phosphor icon.
-  linkedin: `<svg class="rd-ci rd-ci-logo" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>`,
   create: ctaSvg(`<path class="rd-ci-turn" d="M40 128h176M128 40v176"/>`),
 };
 const ctas = (g, brand, where) => `<a href="${brand.site}/upload-resume" class="rd-btn rd-cta" data-cta="${where}_upload">${ctaIcon.upload}${esc(g.ctaUpload)}</a>
-            ${brand.linkedin
-    ? `<a href="${brand.site}${brand.linkedin}" class="rd-btn rd-cta-2" data-cta="${where}_linkedin">${ctaIcon.linkedin}Import from LinkedIn</a>`
-    : `<a href="${brand.site}/onboard/start" class="rd-btn rd-cta-2" data-cta="${where}_create">${ctaIcon.create}Create new ${g.doc}</a>`}`;
+            <a href="${brand.site}/onboard/start" class="rd-btn rd-cta-2" data-cta="${where}_create">${ctaIcon.create}Create new ${g.doc}</a>`;
 
-// A brand without a LinkedIn import page does not promise the import in its copy.
-const LINKEDIN_COPY = [
-  [/Start from a template, the (.+?), or your LinkedIn profile\./g, "Start from a template or the $1."],
-  [/ You can also import your LinkedIn profile\./g, ""],
-  [/ or import your LinkedIn profile, then/g, " or create a new one, then"],
-];
-const withoutLinkedIn = (copy) => JSON.parse(LINKEDIN_COPY.reduce((text, [from, to]) => text.replace(from, to), JSON.stringify(copy)));
-
+// Hero: the most used templates of each market. In the US those have one column, plus Budapest.
+const HERO = {
+  uk: ["Budapest", "Riga", "Vienna", "Tokyo"],
+  ae: ["Budapest", "Riga", "Vienna", "Tokyo"],
+  us: ["Oslo", "Gibraltar", "Napoli", "Budapest", "Tokyo"],
+};
 const layoutMock = {
   uk: `<div>${bones("n56", 70, "h", 100, 92, 96, 60, "h", 100, 88, 94, 72)}</div>`,
   ae: `<div class="rd-lp"><div class="rd-lp-side"><i class="rd-ph"></i>${bones(80, 64, 72, 56, 70)}</div><div class="rd-lp-main">${bones("n70", "h", 100, 90, 96, 62, "h", 100, 84, 70)}</div></div>`,
-  creative: `<div class="rd-cr"><div class="rd-cr-card">${bones("n90", 60, "h", 100, 80, 92, "h", 100, 70)}</div><div class="rd-cr-card">${bones("h", 100, 88, 60, "h", 100, 76, 94, "h", 100, 82)}</div></div>`,
+  creative: `<div class="rd-cr"><div class="rd-cr-top">${bones("n60", 40)}</div><div class="rd-cr-side">${bones("h", 100, 72, 88, "h", 100, 64)}</div><div class="rd-cr-main">${bones("h", 100, 92, 68, "h", 100, 84, 60)}</div></div>`,
 };
 
 export const pages = Object.entries(PAGES).flatMap(([geo, p]) => [
@@ -102,9 +100,11 @@ export const pages = Object.entries(PAGES).flatMap(([geo, p]) => [
 
 export function render(id, brand) {
   const [geo, filter] = id.split("/");
-  // A brand can replace any country text, so two domains do not compete with the same page.
-  const copy = { ...countries[geo], ...countries[geo][brand.slug] };
-  const g = { ...(brand.linkedin ? copy : withoutLinkedIn(copy)), ...(filter && { ctaH: countries[geo].ctaH, ...filters[filter][geo] }) };
+  const own = OWN_COPY[brand.slug], shared = countries[geo], main = { ...shared, ...own?.countries[geo] };
+  // A filter page has its own text, the closing call stays general.
+  const filterCopy = (key) => ({ ...filters[key][geo], ...own?.filters[key]?.[geo] });
+  const g = { ...main, ...(filter && { ctaH: own ? main.ctaH : shared.ctaH, ...filterCopy(filter) }) };
+  const about = (n) => own?.templates[n] || bySlug[n].description;
   const hub = PAGES[geo].route, p = { ...PAGES[geo], ...(filter && { route: `${hub}/${filter}` }), ...(filter && { title: g.title, description: g.description }) };
   const SITE = brand.site, url = SITE + p.route, isUS = geo === "us";
   const title = `${g.title || p.title} | ${brand.name}`, description = g.description || p.description;
@@ -132,8 +132,10 @@ export function render(id, brand) {
 
   const crumbNav = `<nav class="rd-crumbs" aria-label="Breadcrumb"><ol>${crumbs.map(([name, to], i) => (i === crumbs.length - 1 ? `<li aria-current="page">${name}</li>` : `<li><a href="${SITE}${to}" class="rd-crumb rd-hit">${name}</a></li><li aria-hidden="true">/</li>`)).join("")}</ol></nav>`;
 
-  // Hero: the first four picks with names short enough for the tab row.
-  const hero = all.filter((n) => n.length <= 9).slice(0, 4);
+  const hero = HERO[geo], lite = brand.slug === "cv-lite";
+  // CV Lite shows its templates in color. `first` is the color a template starts with, the first one in the list is the picture of the gallery.
+  const first = (n) => (lite && colors.start[n]) || 0;
+  const paint = (n, i) => (i ? `${ASSETS}/templates/${geo}/colors/${bySlug[n].slug}-${colors.templates[n][i][0]}.webp` : img(n));
   // Closing band: templates the hero did not show. Budapest, Lima and Cali share one layout, so at most one of them appears.
   const twins = ["Budapest", "Lima", "Cali"], used = [...hero], foot = [];
   for (const n of all) {
@@ -162,64 +164,64 @@ export function render(id, brand) {
       `<div class="rd-mock"><div class="rd-dl"><span class="rd-dl-icon rd-dl-pdf">${icon("pdf")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.pdf</span><span class="rd-dl-state"><span class="rd-ready">${icon("ready", 14)}Ready</span><span class="rd-bar"><span class="rd-fill"></span></span></span></span><span class="rd-dl-go rd-ping">${icon("download", 16)}</span></div><div class="rd-dl rd-dl-line"><span class="rd-dl-icon rd-dl-word">${icon("word")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.docx</span><span class="rd-dl-meta">Word</span></span><span class="rd-dl-go rd-dl-go-idle">${icon("download", 16)}</span></div></div>`],
   ];
 
+  own?.countries[geo].steps.forEach((text, i) => steps[i].splice(0, 2, ...text));
+
+  const tint = (key) => ` style="--tone:#${colors.stages[key]}"`;
+  // A swatch rail in the hero, and pictures of real templates for the steps and categories.
+  const pic = (src) => `<img src="${src}" alt="" width="720" height="1018" loading="lazy" decoding="async">`;
+  const rail = (n, i) => { const list = colors.templates[n], one = list.length < 2; return `<div class="lt-rail${i ? "" : " is-on"}${one ? " is-one" : ""}"${i ? " inert" : ""}${colors.pale.includes(n) ? " data-pale" : ""} data-auto="${JSON.stringify(colors.auto[n] || [])}" style="--at:${first(n)}" role="group" aria-label="${n} ${isUS ? "colors" : "colours"}">${list.map(([hex, name], j) => { const label = isUS ? name : name.replace("Gray", "Grey"); return `<button type="button" class="lt-dot" style="--c:#${hex}" data-src="${paint(n, j)}" aria-label="${label}" title="${label}" aria-pressed="${j === first(n)}"></button>`; }).join("")}<span class="lt-ring" aria-hidden="true"></span></div>`; };
+  const scene = ["pick", "form", "download"], stage = {};
+  if (lite) {
+    const [name, x1, x2] = NAMES[geo], tag = (kind) => `<span class="lt-tag lt-tag-${kind}">${{ pdf: "PDF", doc: "DOCX" }[kind]}</span>`;
+    scene.splice(0, 3, "shuffle", "name", "save");
+    [["layout", `<div class="lt-fan">${[paint("Vienna", 3), paint("Budapest", 3), paint("Tokyo", 5)].map((src, i) => pic(src).replace("<img", `<img data-slot="${i}"`)).join("")}</div>`],
+      ["type", `<div class="lt-write"><span class="lt-sheet">${pic(paint("Tokyo", 5))}<span class="lt-cover" style="--from:${(x1 / 7.2).toFixed(2)}%;--to:${((720 - x2) / 7.2).toFixed(2)}%"></span></span><span class="lt-field"><span>Full name</span><b><span class="rd-type">${name}</span><i class="lt-caret"></i></b></span></div>`],
+      ["save", `<div class="lt-save">${pic(paint("Budapest", 3))}${tag("pdf")}${tag("doc")}</div>`],
+    ].forEach(([key, html], i) => { steps[i][2] = html; steps[i][3] = tint(key); });
+    // Every category card acts out its answer. The text on the drawings is hidden from screen readers with the stage.
+    const [given, family, writer] = CAST[geo], lines = (n) => "<i></i>".repeat(n);
+    const field = (label, value) => `<span class="lt-got"><small>${label}</small><b>${value}${icon("check", 14)}</b></span>`;
+    Object.assign(art, {
+      ats: `<div class="lt-read"><span class="lt-sheet">${pic(img("Tokyo"))}${lines(3)}<span class="lt-scan"></span></span><span class="lt-gots">${field("Name", name)}${field("Latest job", "Senior Graphic Designer")}${field("Education", "MA Graphic Design")}</span></div>`,
+      modern: `<div class="lt-turn"><span class="lt-block"></span><span class="lt-face">${pic(img("Vienna"))}</span><span class="lt-lines lt-lines-a">${lines(4)}</span><span class="lt-lines lt-lines-b">${lines(7)}</span></div>`,
+      creative: `<div class="lt-photo">${pic(img("Vladivostok"))}</div><p class="lt-sign"><span>${given}</span><b>${family}</b><small>Photographer</small></p>`,
+      word: `<div class="lt-word"><span class="lt-bar"><b>DOCX</b><span>${writer.toLowerCase().replace(" ", "-")}</span><small>Saved</small></span><span class="lt-tools"><b>B</b><em>I</em><u>U</u>${lines(3)}</span><strong>${writer}</strong><span class="lt-line">Marketing <span class="rd-type">manager</span><i class="lt-caret"></i></span>${lines(3)}</div>`,
+    });
+    const act = { ats: "read", modern: "turn", word: "retype" };
+    for (const k of Object.keys(art)) stage[k] = `${act[k] ? ` data-scene="${act[k]}"` : ""}${colors.stages[k] ? tint(k) : ""} data-kind="${k}"`;
+  }
+
+  const useUrl = ({ builder, photo }) => esc(`${SITE}/resume-options?template=${builder[0]}&color=${builder[1]}&uploadPhotoConfirmation=${photo ? "addPhotoNow" : "skipForNow"}`);
   const card = (n, i) => {
     const t = bySlug[n], best = g.rec.includes(n) && !filter;
     const tags = [t.columns + (t.columns === 1 ? " column" : " columns"), t.word ? "PDF, Word" : "PDF", ...(t.ats ? ["ATS"] : [])];
     return `          <li data-template="${t.slug}"${i < PER_VIEW ? ` style="view-transition-name:rd-t-${t.slug}"` : " hidden"}>
-            <a href="${esc(`${SITE}/resume-options?template=${t.builder[0]}&color=${t.builder[1]}&uploadPhotoConfirmation=${t.photo ? "addPhotoNow" : "skipForNow"}`)}" class="rd-card" data-cta="gallery_use_template" aria-label="${esc(`Use the ${n} template. ${t.description} ${tags.join(", ")}`)}">
+            <a href="${useUrl(t)}" class="rd-card" data-cta="gallery_use_template" aria-label="${esc(`Use the ${n} template. ${about(n)} ${tags.join(", ")}`)}">
               <span class="rd-prev"><img src="${img(n)}" alt="${alt(n)}" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-scrim" aria-hidden="true"></span><span class="rd-use" aria-hidden="true">Use template</span></span>
               <h3 class="rd-card-name">${n}</h3>
-              <span class="rd-card-desc">${esc(t.description)}</span>
-              <span class="rd-tags">${best || t.badge ? `<span class="rd-tag rd-tag-badge">${best ? g.recLabel : t.badge}</span>` : ""}${tags.map((x) => `<span class="rd-tag">${x}</span>`).join("")}</span>
+              <span class="rd-card-desc">${esc(about(n))}</span>
+              <span class="rd-tags">${best || (t.badge && !own) ? `<span class="rd-tag rd-tag-badge">${best ? g.recLabel : t.badge}</span>` : ""}${tags.map((x) => `<span class="rd-tag">${x}</span>`).join("")}</span>
             </a>
           </li>`;
   };
 
-  return `<!doctype html>
-<html lang="${g.lang}" data-brand="${brand.slug}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(title)}</title>
-<meta name="description" content="${esc(description)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<link rel="canonical" href="${url}">
-${alternates(geo, brand, filter)}
-<meta property="og:title" content="${esc(title)}">
-<meta property="og:description" content="${esc(description)}">
-<meta property="og:url" content="${url}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="${brand.name}">
-<meta property="og:locale" content="${p.locale}">
-<meta property="og:image" content="${SITE}/og/${p.og}">
-<meta property="og:image:width" content="2400">
-<meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="${esc(p.ogAlt.replace("{brand}", brand.name))}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${SITE}/og/${p.og}">
-${filter ? "" : `<link rel="preload" as="image" href="${img(hero[0])}" fetchpriority="high">`}
-<link rel="preload" as="font" type="font/otf" href="/shared/fonts/gilroy-700.otf" crossorigin>
-<link rel="stylesheet" href="/shared/fonts/gilroy.css">
-<link rel="stylesheet" href="/shared/tokens.css">
-<link rel="stylesheet" href="/shared/brands.css">
-<link rel="stylesheet" href="${ASSETS}/styles.css">
-<link rel="stylesheet" href="${ASSETS}/motion.css">
-<script src="${ASSETS}/main.js" defer></script>
-<noscript><style>.rd-cards [hidden]{display:block!important}</style></noscript>
-<script type="application/ld+json">
-${JSON.stringify(jsonLd(g, p, order, brand, title, description, crumbs), null, 2).replace(/</g, "\\u003c")}
-</script>
-</head>
-<body>
-  <header class="rd-header">
-    <a href="${SITE}/" class="rd-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
-    <nav class="rd-account" aria-label="Account">
-      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${g.doc}</a>
-    </nav>
-  </header>
+  const gallery = `    <section id="templates" class="rd-section rd-gallery" aria-labelledby="rd-gal">
+      <nav class="rd-filters" aria-label="Template filters"><ul>
+${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a href="${SITE}${hub}${key && `/${key}`}" class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
+      </ul></nav>
+      <div class="rd-gal-head">
+        <h2 id="rd-gal">${filter ? `${order.length} ${filters[filter].grid[GEOS.indexOf(geo)]}` : g.galH}</h2>
+        <p class="rd-hint">${esc(filter ? g.hint : g.galP)}</p>
+      </div>
+      <ul id="rd-gal-list" class="rd-cards">
+${each(order, card)}
+      </ul>
+${order.length > PER_VIEW ? `      <p class="rd-more-row" data-gallery-more><span data-gallery-status>Showing ${PER_VIEW} of ${order.length}.</span> <button type="button" class="rd-more" aria-expanded="false" aria-controls="rd-gal-list"><span data-gallery-action>See all ${order.length} templates</span>${icon("caret", 16)}</button></p>` : ""}
+    </section>`;
 
-  <main>
-${filter ? `    <section class="rd-hero rd-hero-page" aria-labelledby="rd-h1">
+  const links = `<nav class="rd-links" aria-labelledby="rd-links"><h2 id="rd-links">${g.linksH || "More templates and examples"}</h2><ul>${more.map(([route, label]) => `<li><a href="${SITE}${route}">${label}</a></li>`).join("")}</ul></nav>`;
+
+  const body = `${filter ? `    <section class="rd-hero rd-hero-page" aria-labelledby="rd-h1">
       <div class="rd-hero-copy" data-hero-ctas>
         ${crumbNav}
         <h1 id="rd-h1"><span>${g.h1a}</span> ${g.h1b}</h1>
@@ -234,28 +236,16 @@ ${filter ? `    <section class="rd-hero rd-hero-page" aria-labelledby="rd-h1">
             ${ctas(g, brand, "hero")}
         </div>
       </div>
-      <div class="rd-hero-art">
+      <div class="rd-hero-art"${lite ? ` style="--tone:#${colors.templates[hero[0]][first(hero[0])][0]}"` : ""}>
         <div class="rd-tbx rd-loop" data-hero-tabs>
-          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page rd-deck">${hero.map((n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"><img src="${img(n)}" alt="${alt(n)}" width="720" height="1018" decoding="async" fetchpriority="${i ? "low" : "high"}"></span>`).join("")}<span class="rd-shade"></span></span></div>
-          <div class="rd-tabs" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
+          <div class="rd-doc"><span class="rd-grid" aria-hidden="true"></span><span class="rd-crop rd-ca" aria-hidden="true"></span><span class="rd-crop rd-cb" aria-hidden="true"></span><span class="rd-crop rd-cc" aria-hidden="true"></span><span class="rd-crop rd-cd" aria-hidden="true"></span><span class="rd-page rd-deck">${hero.map((n, i) => `<span class="rd-sheet${i ? "" : " is-on"}"><img src="${paint(n, first(n))}" alt="${alt(n)}" width="720" height="1018" decoding="async" fetchpriority="${i ? "low" : "high"}"></span>`).join("")}<span class="rd-shade"></span></span>${lite ? `<div class="lt-rails" data-float>${hero.map(rail).join("")}</div>` : ""}</div>
+          <div class="rd-tabs" style="--tabs:${hero.length}" role="group" aria-label="Preview a template"><span class="rd-pill" aria-hidden="true"></span>${hero.map((n, i) => `<button type="button" class="rd-tab" aria-pressed="${i === 0}">${n}</button>`).join("")}</div>
         </div>
       </div>
       <ul class="rd-proof">${g.proof.map((x) => `<li>${icon("check", 18)}${esc(x)}</li>`).join("")}</ul>
     </section>`}
 
-    <section id="templates" class="rd-section rd-gallery" aria-labelledby="rd-gal">
-      <nav class="rd-filters" aria-label="Template filters"><ul>
-${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a href="${SITE}${hub}${key && `/${key}`}" class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
-      </ul></nav>
-      <div class="rd-gal-head">
-        <h2 id="rd-gal">${filter ? `${order.length} ${filters[filter].grid[GEOS.indexOf(geo)]}` : g.galH}</h2>
-        <p class="rd-hint">${esc(filter ? g.hint : g.galP)}</p>
-      </div>
-      <ul id="rd-gal-list" class="rd-cards">
-${each(order, card)}
-      </ul>
-${order.length > PER_VIEW ? `      <p class="rd-more-row" data-gallery-more><span data-gallery-status>Showing ${PER_VIEW} of ${order.length}.</span> <button type="button" class="rd-more" aria-expanded="false" aria-controls="rd-gal-list"><span data-gallery-action>See all ${order.length} templates</span>${icon("caret", 16)}</button></p>` : ""}
-    </section>
+${gallery}
 
 ${filter ? `    <section class="rd-section rd-tint rd-guide" aria-labelledby="rd-guide">
       <h2 id="rd-guide">${g.guideH}</h2>
@@ -268,18 +258,18 @@ ${each(g.guide, ([h, text, pic]) => `        <li data-play>${sectionIcon(pic)}<h
         <p>${esc(g.stepsP)}</p>
       </div>
       <ol class="rd-three">
-${each(steps, ([h, text, mock], i) => `        <li>
+${each(steps, ([h, text, mock, tone = ""], i) => `        <li>
           <div class="rd-step-head"><h3>${h}</h3><span class="rd-tnum">Step ${i + 1}</span></div>
           <p>${esc(text)}</p>
-          <div class="rd-step-art rd-loop" data-scene="${["pick", "form", "download"][i]}" aria-hidden="true">${mock}</div>
+          <div class="rd-step-art rd-loop" data-scene="${scene[i]}"${tone} aria-hidden="true">${mock}</div>
         </li>`)}
       </ol>
     </section>`}
 
     <section class="rd-section rd-pick${filter ? " rd-pick-page" : ""}" aria-labelledby="rd-pick">
-      <h2 id="rd-pick">${filter ? `More ${g.doc} templates by category` : `Browse ${g.doc} templates by category`}</h2>
+      <h2 id="rd-pick">${filter ? g.moreH || `More ${g.doc} templates by category` : g.kindsH || `Browse ${g.doc} templates by category`}</h2>
       <ul class="rd-kinds rd-kinds-${cols}" style="--cols:${cols}">
-${each(kinds.filter(([k]) => k !== filter), ([k, f]) => { const [h, text] = f[geo].card, n = templates.filter(MATCH[k]).length; return `        <li><a href="${SITE}${hub}/${k}" class="rd-kind" data-cta="category_${k}"><div class="rd-pick-stage rd-loop" aria-hidden="true">${art[k]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p><span class="rd-kind-go">See ${n} ${f.grid[GEOS.indexOf(geo)]}${icon("arrow", 18)}</span></div></a></li>`; })}
+${each(kinds.filter(([k]) => k !== filter), ([k, f]) => { const [h, text] = filterCopy(k).card, n = templates.filter(MATCH[k]).length; return `        <li><a href="${SITE}${hub}/${k}" class="rd-kind" data-cta="category_${k}"><div class="rd-pick-stage rd-loop"${stage[k] || ""} aria-hidden="true">${art[k]}</div><div class="rd-pick-copy"><h3>${esc(h)}</h3><p>${esc(text)}</p><span class="rd-kind-go">See ${n} ${f.grid[GEOS.indexOf(geo)]}${icon("arrow", 18)}</span></div></a></li>`; })}
       </ul>
     </section>
 
@@ -317,13 +307,61 @@ ${each(g.order, ([h, text, example, pic]) => `          <li data-play>${sectionI
 
     <section class="rd-section rd-tint" aria-labelledby="rd-faq">
       <div class="rd-faq">
-        <h2 id="rd-faq">${filter ? `${filters[filter].label} ${g.doc} template FAQ` : g.faqH}</h2>
+        <h2 id="rd-faq">${filter ? (own ? `Quick answers about ${filters[filter].grid[GEOS.indexOf(geo)]}` : `${filters[filter].label} ${g.doc} template FAQ`) : g.faqH}</h2>
         <div class="rd-faq-list">
 ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${linked(a)}</p></details>`)}
         </div>
-        <nav class="rd-links" aria-labelledby="rd-links"><h2 id="rd-links">More templates and examples</h2><ul>${more.map(([route, label]) => `<li><a href="${SITE}${route}">${label}</a></li>`).join("")}</ul></nav>
+        ${links}
       </div>
-    </section>
+    </section>`;
+
+  return `<!doctype html>
+<html lang="${g.lang}" data-brand="${brand.slug}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="${url}">
+${alternates(geo, brand, filter)}
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${brand.name}">
+<meta property="og:locale" content="${p.locale}">
+<meta property="og:image" content="${SITE}/og/${p.og}">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1260">
+<meta property="og:image:alt" content="${esc(lite ? `The same ${brand.name} ${g.doc} template in three colors, stacked like sheets of paper` : p.ogAlt.replace("{brand}", brand.name))}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${SITE}/og/${p.og}">
+${filter ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
+<link rel="preload" as="font" type="font/otf" href="/shared/fonts/gilroy-700.otf" crossorigin>
+<link rel="stylesheet" href="/shared/fonts/gilroy.css">
+<link rel="stylesheet" href="/shared/tokens.css">
+<link rel="stylesheet" href="/shared/brands.css">
+<link rel="stylesheet" href="${ASSETS}/styles.css">
+<link rel="stylesheet" href="${ASSETS}/motion.css">
+${lite ? `<link rel="stylesheet" href="${ASSETS}/cv-lite.css">
+<script src="${ASSETS}/cv-lite.js" defer></script>
+` : ""}<script src="${ASSETS}/main.js" defer></script>
+<noscript><style>.rd-cards [hidden]{display:block!important}</style></noscript>
+<script type="application/ld+json">
+${JSON.stringify(jsonLd(g, p, order, about, brand, title, description, crumbs), null, 2).replace(/</g, "\\u003c")}
+</script>
+</head>
+<body>
+  <header class="rd-header">
+    <a href="${SITE}/" class="rd-logo" aria-label="${brand.name} home">${brand.mark}<span>${brand.name}</span></a>
+    <nav class="rd-account" aria-label="Account">
+      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${g.doc}</a>
+    </nav>
+  </header>
+
+  <main>
+${body}
   </main>
 
   <footer class="rd-footer">

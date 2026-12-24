@@ -369,7 +369,7 @@
       "doc": "CV",
       "h1a": "CV Templates",
       "h1b": "for UK Jobs",
-      "lead": "Pick one of 24 CV templates, add your details and download a PDF or Word file. UK employers expect up to two pages and no photo, so start with a layout made for that.",
+      "lead": "Pick one of 24 CV templates, add your details and download a PDF or Word file. UK employers expect up to two pages and no photo, and you can leave the photo off in every template.",
       "ctaUpload": "Upload my CV",
       "proof": [
         "24 templates",
@@ -437,7 +437,7 @@
         ]
       ],
       "ctaH": "Start your UK CV",
-      "ctaP": "Upload the CV you have or import your LinkedIn profile, then pick a template and download a PDF or Word file.",
+      "ctaP": "Upload the CV you have or create a new one, then pick a template and download a PDF or Word file.",
       "facts": [
         [
           "Called",
@@ -515,15 +515,7 @@
           "References available on request",
           "chat"
         ]
-      ],
-      "cv-lite": {
-        "title": "Simple CV Templates UK: No Photo, PDF and Word",
-        "description": "Simple CV templates for UK jobs, with clear headings and no photo. Fill in your details step by step and download your CV as a PDF or Word file.",
-        "h1a": "Simple CV Templates",
-        "lead": "Start with a clear layout and fill it in step by step. The four UK picks work without a photo, use standard headings and fit the two pages employers expect.",
-        "galH": "Simple CV templates for UK jobs",
-        "ctaH": "Make a simple UK CV today"
-      }
+      ]
     },
     "ae": {
       "lang": "en-AE",
@@ -604,7 +596,7 @@
         ]
       ],
       "ctaH": "Start your UAE CV",
-      "ctaP": "Upload the CV you have or import your LinkedIn profile, then pick a template with a photo slot and add your visa status.",
+      "ctaP": "Upload the CV you have or create a new one, then pick a template with a photo slot and add your visa status.",
       "facts": [
         [
           "Called",
@@ -677,15 +669,7 @@
           "English (fluent), Arabic (native)",
           "skills"
         ]
-      ],
-      "cv-lite": {
-        "title": "Simple UAE CV Templates with a Photo Slot",
-        "description": "Simple CV templates for jobs in Dubai and Abu Dhabi, with room for a photo, nationality and visa status. Download as a PDF or Word file.",
-        "h1a": "Simple UAE CV Templates",
-        "lead": "Start with a clear layout and fill it in step by step. The UAE picks have a photo slot and keep your visa status and contact details easy to find.",
-        "galH": "Simple CV templates for UAE jobs",
-        "ctaH": "Make a simple UAE CV today"
-      }
+      ]
     },
     "us": {
       "lang": "en-US",
@@ -694,7 +678,7 @@
       "doc": "resume",
       "h1a": "Resume Templates",
       "h1b": "for US Jobs",
-      "lead": "Pick one of 24 resume templates, add your experience and download a PDF or Word file. US recruiters expect one page and no photo, so start with a layout made for that.",
+      "lead": "Pick one of 24 resume templates, add your experience and download a PDF or Word file. US recruiters expect one page and no photo, and you can leave the photo off in every template.",
       "ctaUpload": "Upload my resume",
       "proof": [
         "24 templates",
@@ -762,7 +746,7 @@
         ]
       ],
       "ctaH": "Start your US resume",
-      "ctaP": "Upload the resume you have or import your LinkedIn profile, then pick a template and download a PDF or Word file.",
+      "ctaP": "Upload the resume you have or create a new one, then pick a template and download a PDF or Word file.",
       "facts": [
         [
           "Called",
@@ -840,15 +824,7 @@
           "Adobe Certified Professional, 2024",
           "seal"
         ]
-      ],
-      "cv-lite": {
-        "title": "Simple Resume Templates: One Page, No Photo",
-        "description": "Simple resume templates for US jobs, with clear headings and no photo. Fill in your details step by step and download a PDF or Word file.",
-        "h1a": "Simple Resume Templates",
-        "lead": "Start with a clear layout and fill it in step by step. The four US picks work without a photo, use standard headings and work on one page.",
-        "galH": "Simple resume templates for US jobs",
-        "ctaH": "Make a simple resume today"
-      }
+      ]
     }
   }
 }
