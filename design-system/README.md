@@ -9,7 +9,7 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 - Start from the shared components. Only the mark, the accent tokens and marketing-page colours change; the builder keeps brand blue `bg-brand-solid` on every brand.
 - Brand-only components live in a `Brand - <name>` card group (for example **CveHeader** and **HeroUpload** under *Brand - CV Elevator*).
 - A page that ships on several brands is one master with a brand switch, laid out one canvas page per brand (as in the AI Resume Translator project), each with its own OG image.
-- Text and icons on a coloured CTA follow the lightness of the fill. Light fills (OKLCH L above 0.6, such as amber) take dark text, `wordmark`; dark fills take `text-white`. Aim for 4.5:1, keep the brand colour and change the text. Main CTAs that copy a live site keep its white text: Resumedone coral and brand blue, CV Elevator orange. A white or outlined button takes the brand colour for its text. Decided 24 Dec 2026.
+- Text and icons on a coloured CTA follow the lightness of the fill. Light fills (OKLCH L above 0.6, such as amber) take dark text, `wordmark`; dark fills take `text-white`. Aim for 4.5:1, keep the brand colour and change the text. Main CTAs that copy a live site keep its white text: Resumedone coral and brand blue, CV Elevator orange. That is the only exception, confirmed 25 Dec 2026, and those CTAs still fail WCAG AA (coral 2.74:1, orange 2.85:1). A white or outlined button takes the brand colour for its text. Decided 24 Dec 2026.
 - Check every brand accent for contrast before using it as a button fill: several brand oranges fail 3:1 with white text.
 
 ## Projects using this system
@@ -26,6 +26,9 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 | [CV Elevator Landing - A/B Test](https://claude.ai/artifact/9D1ZjeDuWHfUXcGNFH9Cbe) | CV Elevator | Brand - CV Elevator group, upload dropzone with all states, landing spacing rules, 54-language check |
 | [CV-Lite Dashboard - Redesign](https://claude.ai/artifact/UGkNJQQozTjP9VRBXdbaPV) | CV-Lite | In progress (14 Dec): Brand - CV-Lite group, three dashboard directions, 54-language dashboard with RTL |
 | [AI Cover Letter landing - Prototype](https://claude.ai/artifact/868VKmSZq8AS751dkEtyiQ) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Landing ends in the live cover letter builder, copied 1:1 (LiveCoverLetterBuilder) |
+| [Resumedone AI Cover Letter Generator - Landing](https://claude.ai/artifact/YAp1RNc1j7kFZ9iGfpfbon) | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite | Design canvas of the AI Cover Letter landing: one hero per brand, upload card states, dev, motion and SEO handoff |
+| [Resumedone Canva Alternative - Landing](https://claude.ai/artifact/MwvKwgbiT2F2vyLYYeJqgh) | Resumedone | Comparison landing at the full viewport set, OG image, SEO and GEO handoff |
+| [Resumedone CV and Resume Templates - Geo landings](https://claude.ai/artifact/324mALtpU8gz9EXdvbw7D8) | Resumedone | UK, UAE and US template landings at the full viewport set, OG image per country |
 | [GP Design](https://github.com/omaraazees/gp-design) | Resumedone, CV-Lite | Landing pages in code. This folder lives in that repo; first project: CV templates by country |
 
 ## How to use it
@@ -61,7 +64,7 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 
 The public landing pages (Resume Template Landing, tool landings such as the AI Resume Translator) use the same Gilroy and colours as the builder, with their own scale, in tokens.json:
 
-- **Type:** the *Landing* group: `landing-display` 52px hero H1 (first words in `text-brand-primary`), `landing-title` 40px section H2, `landing-subtitle` 22px card H3, `landing-lead` 18px, `landing-body` 16px, `landing-eyebrow` 14px bold. Headings in `wordmark` (#1D2C43), text in `text-secondary`.
+- **Type:** the *Landing* group: `landing-display` 64px hero H1, 52px on tablet and 36px on mobile (first words in `text-brand-primary`), `landing-title` 40px section H2, `landing-subtitle` 22px card H3, `landing-lead` 18px, `landing-body` 16px, `landing-eyebrow` 14px bold. Headings in `wordmark` (#1D2C43), text in `text-secondary`.
 - **Width:** content capped at `landing-container` (1200px); header, sections and CTA band all use side padding `max(16px, (100% - 1200px) / 2)` so their edges line up. FAQ and reading columns: `landing-container-narrow` (880px).
 - **FAQ:** always centered: section title centered, question column centered under it, question and answer text left-aligned. No split layout with the title on the left. See **Faq**.
 - **Rhythm:** sections alternate white (`spacing-section-lg`, 96px top and bottom) and `dashboard-bg` (`spacing-section-md`, 80px). Footer and CTA band inner padding: `spacing-section-sm` (64px).
@@ -77,7 +80,7 @@ Design and hand off at the widths front end builds and checks against, so every 
 - **Desktop:** artboards 1440px wide, the reference width for review and QA. Never zoom or scale a page to fit another artboard width; build it at the real viewport.
 - **Mobile:** 390 x 844 (iPhone 12 to 15). Every landing page has a mobile artboard.
 - **Tablet:** check at 768px, where layouts switch between one and two columns.
-- **Full viewport set** for pages going into an A/B test or a multi-brand launch (used in the AI Resume Translator, Resume Template Landing and CV Elevator landing projects): 1920 x 1080, 1536 x 864, 1440 x 900, 1366 x 768, 768 x 1024, 414 x 896, 390 x 844, 360 x 800. Build one master page and render it at each width; do not draw each size by hand. Lay a multi-brand project out as one canvas page per brand, one row per page type, the widths left to right, and the full-length masters underneath.
+- **Full viewport set** for pages going into an A/B test or a multi-brand launch (used in the AI Resume Translator, Resume Template Landing and CV Elevator landing projects): 1920 x 1080, 1536 x 864, 1440 x 900, 1366 x 768, 768 x 1024, 414 x 896, 390 x 844, 360 x 800. Build one master page and render it at each width; do not draw each size by hand. The floating viewport switcher, with English labels, belongs on Claude Design canvases only. A coded landing shared for review is published as the page itself, without switcher, dashboard or iframe, so comments attach to the element. Lay a multi-brand project out as one canvas page per brand, one row per page type, the widths left to right, and the full-length masters underneath.
 
 ### Landing type steps
 
@@ -90,7 +93,7 @@ The LinkedIn to Resume landing steps its type per viewport instead of scaling it
 | H2 | 40/48, 34/42, 28/36 |
 | H3 | 32/40, 28/36, 24/32 |
 
-The desktop H1 (64px) is larger than the `landing-display` token (52px, which matches the tablet step). Until the tokens are updated, use the token on older pages and this table on new ones, and say which one a page uses.
+The `landing-display` token holds the desktop step, 64/72. Decided 25 Dec 2026: 64px replaces the older 52/57 on every new landing. Pages built with 52px before that date keep it until they are next reworked.
 
 ### Landing spacing
 
@@ -104,6 +107,8 @@ Set on the CV Elevator landing on 11 Dec and meant for every landing:
 ### Upload on landings
 
 Below 980px a landing never offers file upload (dev rule for every Great Ponton landing). The hero keeps only Create a new CV, and a sticky bottom CTA appears once the hero CTA has scrolled out of view. On desktop, upload uses **HeroUpload** and its six states.
+
+Two exceptions, decided 25 Dec 2026: the Resume proofreader and CV templates by country landings show upload at every width, in the sticky bar too, because their visitors already have a resume. Any other landing needs a new decision.
 
 ### Languages
 
