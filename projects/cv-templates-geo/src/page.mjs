@@ -87,7 +87,9 @@ export function render(geo, brand) {
   const title = `${g.title || p.title} | ${brand.name}`, description = g.description || p.description;
   const alt = (n) => `${n} ${g.doc} template: ${bySlug[n].columns === 1 ? "one column" : "two columns"}, ${bySlug[n].photo ? "with a photo" : "no photo"}`;
   // Links inside FAQ answers. The structured data keeps the plain text.
-  const linked = (text) => esc(text).replace("AI resume translator", `<a href="${SITE}/ai-resume-translator">$&</a>`).replace("import your LinkedIn profile", `<a href="${SITE}${brand.linkedin}">$&</a>`);
+  // The word for the document follows the country: CV in the UK and the UAE, resume in the US.
+  const doc = isUS ? "resume" : "CV";
+  const linked = (text) => esc(text).replace(/AI (?:CV|resume) translator/, `<a href="${SITE}/ai-resume-translator">$&</a>`).replace("import your LinkedIn profile", `<a href="${SITE}${brand.linkedin}">$&</a>`);
   const more = [
     ...[["uk", "UK CV templates"], ["ae", "UAE CV templates"], ["us", "US resume templates"]].filter(([id]) => id !== geo).map(([id, label]) => [PAGES[id].route, label]),
     ...(brand.categories ? [["/resume-templates/ats", `ATS ${g.doc} templates`], ["/resume-templates/word", `Word ${g.doc} templates`], ["/resume-templates/with-photo", `${isUS ? "Resume" : "CV"} templates with a photo`]] : []),
@@ -129,7 +131,7 @@ export function render(geo, brand) {
     ["Pick a template", "Start with one of the templates above. You can switch to another one later without retyping anything.",
       `<div class="rd-mock rd-mock-pick"><div class="rd-mock-pair"><img class="rd-dimA" src="${img(g.rec[0])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><img class="rd-dimB" src="${img(g.rec[1])}" alt="" width="720" height="1018" loading="lazy" decoding="async"><span class="rd-sel"></span><span class="rd-cursor"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3-1.3-2.9-6.5h6.3z" fill="currentColor" stroke="white" stroke-width="1.5" stroke-linejoin="round"/></svg></span></div><span class="rd-mock-chip">${esc(g.recLabel)}</span></div>`],
     [isUS ? "Add your experience" : "Add your details",
-      geo === "ae" ? "Fill in each section in the builder, add your photo, nationality and visa status, or upload your current CV." : `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
+      geo === "ae" ? "Fill in each section in the builder or upload your current CV. Then add your photo, nationality and visa status." : `Fill in each section in the builder${brand.linkedin ? `, upload your current ${g.doc}, or import your LinkedIn profile` : ` or upload your current ${g.doc}`}. Your content moves into the template you picked.`,
       `<div class="rd-mock rd-mock-form">${field("is-ok", "Job title", "Marketing manager")}${field("is-focus", ...second)}<span class="rd-mock-upload">${icon("uploadSmall", 14)}Upload my ${g.doc}</span></div>`],
     ["Download it", `Download ${isUS ? "a US Letter" : "an A4"} PDF, or a Word file if the template supports it. PDF and Word downloads need a subscription.`,
       `<div class="rd-mock"><div class="rd-dl"><span class="rd-dl-icon rd-dl-pdf">${icon("pdf")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.pdf</span><span class="rd-dl-state"><span class="rd-ready">${icon("ready", 14)}Ready</span><span class="rd-bar"><span class="rd-fill"></span></span></span></span><span class="rd-dl-go rd-ping">${icon("download", 16)}</span></div><div class="rd-dl rd-dl-line"><span class="rd-dl-icon rd-dl-word">${icon("word")}</span><span class="rd-dl-body"><span class="rd-dl-name rd-trunc">My-${g.doc}.docx</span><span class="rd-dl-meta">Word</span></span><span class="rd-dl-go rd-dl-go-idle">${icon("download", 16)}</span></div></div>`],
@@ -287,16 +289,16 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
 
   <footer class="rd-footer">
     <div class="rd-footer-main">
-      <div class="rd-footer-intro"><p>Advance your career with the best professional resume tool</p><p>Downloading a resume in DOCX or PDF requires a subscription.</p></div>
+      <div class="rd-footer-intro"><p>Advance your career with the best professional ${doc} tool</p><p>Downloading a ${doc} in DOCX or PDF requires a subscription.</p></div>
       <div class="rd-plans">
-        <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many resumes as you want from multiple resume templates in our resume builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
-        <div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a resume with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>
+        <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${doc}s as you want from multiple ${doc} templates in our ${doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
+        <div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>
       </div>
       <div class="rd-pay"><p>We accept these payments:</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
     </div>
     <div class="rd-legal">
       <nav aria-label="Account links">${[["Login", "/login"], ["Contact Us", "/contact-us"], ["Cancel Subscription", "/cancel-subscription"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${x}</a>`).join("")}</nav>
-      <nav aria-label="Footer">${[["Terms & Conditions", "/terms-and-conditions"], ["Terms and Conditions of Sale", "/terms-and-conditions-of-sale"], ["Privacy Policy", "/privacy-policy"], ["Cookie Policy", "/cookie-policy"], ["Resume Templates", "/resume-templates"], ["Legal Notice", "/legal-notice"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
+      <nav aria-label="Footer">${[["Terms & Conditions", "/terms-and-conditions"], ["Terms and Conditions of Sale", "/terms-and-conditions-of-sale"], ["Privacy Policy", "/privacy-policy"], ["Cookie Policy", "/cookie-policy"], [isUS ? "Resume Templates" : "CV Templates", p.route], ["Legal Notice", "/legal-notice"]].map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>
       <div><p>GREAT PONTON LIMITED</p><p>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p></div>
     </div>
   </footer>

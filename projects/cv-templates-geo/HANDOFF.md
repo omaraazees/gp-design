@@ -33,7 +33,7 @@ A brand changes the logo, name, domain in the metadata, CTA colors, headline col
 - **Copy**: the head and hero differ, but about 95% of the sentences below them are the same as on Resumedone. Write a CV Lite version before launch, or launch these pages on one domain only.
 - **Free downloads and prices**: the "Are the templates free?" answer follows the llms.txt of each site. Confirm it with product.
 - **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import until that is fixed. Set `linkedin` in `shared/brands/index.mjs` to bring the copy back.
-- **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in.
+- **Header, footer and prices**: these are the Resumedone versions with the brand name swapped in. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
 
 ## Files
 

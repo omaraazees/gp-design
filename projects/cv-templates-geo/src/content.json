@@ -22,7 +22,7 @@
    "word": false,
    "ats": false,
    "badge": "Recommended",
-   "description": "Bold header with your photo and a calm two-column body.",
+   "description": "Bold header with your photo above a two-column body.",
    "builder": [
     "vienna",
     "viennaBlack"
@@ -120,7 +120,7 @@
    "word": false,
    "ats": false,
    "badge": "",
-   "description": "Large name and photo with a tidy two-column body.",
+   "description": "Large name and photo above two columns.",
    "builder": [
     "cannes",
     "cannesBlack"
@@ -148,7 +148,7 @@
    "word": true,
    "ats": false,
    "badge": "",
-   "description": "A soft side column holds your photo, contact details, and skills.",
+   "description": "Your photo, contact details and skills in a soft side column.",
    "builder": [
     "kiev",
     "fairPink"
@@ -246,7 +246,7 @@
    "word": true,
    "ats": false,
    "badge": "",
-   "description": "A tall dark side column carries your photo, name, and skills.",
+   "description": "Your photo, name and skills in a tall dark side column.",
    "builder": [
     "vladivostok",
     "vladivostokBlack"
@@ -355,7 +355,7 @@
    "glanceH": "What a UK CV looks like",
    "glanceP": "A UK CV is two A4 pages at most, with no photo and no date of birth. It opens with your contact details and a short personal profile, then lists your work experience from the most recent job back.",
    "galH": "CV templates for UK applications",
-   "galP": "These four have no photo slot, so nothing on the page looks empty or out of place to a UK recruiter.",
+   "galP": "None of these four has a photo slot, because UK employers do not expect a photo.",
    "rec": [
     "Tokyo",
     "Chicago",
@@ -372,7 +372,7 @@
     ],
     [
      "Finance, law or the public sector?",
-     "Keep it plain: a text-first layout with clear headings and no photo."
+     "Pick a text-first layout with clear headings and no photo."
     ],
     [
      "Asked for a Word file?",
@@ -385,7 +385,7 @@
    "faq": [
     [
      "Which CV template is best for UK jobs?",
-     "For most UK roles, pick a layout without a photo. Tokyo is our only ATS layout without a photo, so start there for online application portals. Prague is a text-first layout for traditional industries, Chicago puts a wide-spaced name over two clean columns, and Sydney keeps a minimal two-column layout with plenty of white space."
+     "For most UK roles, pick a layout without a photo. If you apply through an online portal, start with Tokyo, our only ATS layout without a photo. Prague is a text-first layout for traditional industries. Chicago and Sydney are two-column layouts, and Sydney has plenty of white space."
     ],
     [
      "Are the CV templates free?",
@@ -425,10 +425,10 @@
     ],
     [
      "Can I use the CV I already have?",
-     "Yes. Upload your current CV as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+     "Yes. Upload your current CV as a PDF, Word file or photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
     ]
    ],
-   "ctaH": "Ready for your next UK application?",
+   "ctaH": "Start your UK CV",
    "ctaP": "Upload the CV you have or create a new one, then pick a template and download a PDF or Word file.",
    "facts": [
     [
@@ -551,7 +551,7 @@
    "pick": [
     [
      "Applying on job portals?",
-     "Pick an ATS layout with a photo slot, so you keep your photo and every section stays readable."
+     "Pick an ATS layout with a photo slot. The software can read every section, and you keep your photo."
     ],
     [
      "Client-facing role?",
@@ -584,15 +584,15 @@
     ],
     [
      "How do I write my visa status on a CV?",
-     "Put it on one line under your contact details, for example Visa status: Employment visa, transferable, or Visa status: Visit visa, valid until March 2027. Add your notice period on the next line."
+     "Put it on one line under your contact details, for example “Visa status: Employment visa, transferable” or “Visa status: Visit visa, valid until March 2027”. Add your notice period on the next line."
     ],
     [
      "Should my UAE CV be in English or Arabic?",
-     "Most job ads in the UAE are in English, so an English CV is the default. If the ad asks for an Arabic CV, the AI resume translator turns your CV into Arabic in the same template, and you can edit every line before you download."
+     "Most job ads in the UAE are in English, so an English CV is the default. If the ad asks for an Arabic CV, the AI CV translator turns your CV into Arabic in the same template, and you can edit every line before you download."
     ],
     [
      "How long should a CV be for UAE jobs?",
-     "One page if you have up to five years of experience, two pages if you have more. Recruiters scan quickly, so keep the most recent roles first."
+     "One page if you have up to five years of experience, two pages if you have more. Put your most recent roles first, because recruiters skim."
     ],
     [
      "Should I send my CV as a PDF or a Word file?",
@@ -608,10 +608,10 @@
     ],
     [
      "Can I use the CV I already have?",
-     "Yes. Upload your current CV as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+     "Yes. Upload your current CV as a PDF, Word file or photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
     ]
    ],
-   "ctaH": "Ready for your next job in the UAE?",
+   "ctaH": "Start your UAE CV",
    "ctaP": "Upload the CV you have or create a new one, then pick a template with a photo slot and add your visa status.",
    "facts": [
     [
@@ -712,7 +712,7 @@
    "glanceH": "What a US resume looks like",
    "glanceP": "A US resume fits on one page, has no photo and leaves out personal details such as age or marital status. It starts with your contact details and a short summary, then your experience from the most recent job back.",
    "galH": "Resume templates for US applications",
-   "galP": "These four have no photo slot, so your resume follows US hiring norms from the start.",
+   "galP": "None of these four has a photo slot, because US recruiters expect a resume without a photo.",
    "rec": [
     "Tokyo",
     "Chicago",
@@ -729,11 +729,11 @@
     ],
     [
      "Want two columns without a photo?",
-     "Put short details in a narrow column and your experience beside it, with no photo slot."
+     "Pick a layout with short details in a narrow column and your experience beside it."
     ],
     [
      "Asked for a Word file?",
-     "16 templates download as both Word and PDF, so you can send the format the job ad asks for."
+     "16 templates download as both Word and PDF, so you can send the format the job posting asks for."
     ]
    ],
    "stepsH": "How to make your resume in 3 steps",
@@ -742,7 +742,7 @@
    "faq": [
     [
      "Which resume template is best for US jobs?",
-     "A one-page layout without a photo. Tokyo is our only ATS layout without a photo, so start there for online application portals. Chicago, Prague and Sydney also have no photo slot."
+     "A one-page layout without a photo. If you apply through an online portal, start with Tokyo, our only ATS layout without a photo. Chicago, Prague and Sydney also have no photo slot."
     ],
     [
      "Are the resume templates free?",
@@ -766,7 +766,7 @@
     ],
     [
      "Should I send my resume as a PDF or a Word file?",
-     "Send a PDF unless the job ad asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
+     "Send a PDF unless the job posting asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
     ],
     [
      "Are the resume templates ATS-friendly?",
@@ -774,18 +774,18 @@
     ],
     [
      "Should I use a creative or a simple resume template?",
-     "Use a simple layout when you apply through a job portal, because applicant tracking systems read it reliably. Tokyo is our ATS layout without a photo."
+     "Use a simple layout when you apply through a job portal, because applicant tracking systems read plain layouts more easily. Tokyo is our ATS layout without a photo."
     ],
     [
      "Do I need a summary at the top of a US resume?",
-     "Usually yes. Two or three lines with your role, years of experience and best results help a recruiter decide in seconds whether to read on."
+     "Usually yes. Two or three lines with your role, years of experience and best results help a recruiter decide whether to read on."
     ],
     [
      "Can I use the resume I already have?",
-     "Yes. Upload your current resume as a PDF, Word file or even a photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
+     "Yes. Upload your current resume as a PDF, Word file or photo (JPG, PNG or HEIC) and we move your content into the template you pick. You can also import your LinkedIn profile."
     ]
    ],
-   "ctaH": "Ready for your next application?",
+   "ctaH": "Start your US resume",
    "ctaP": "Upload the resume you have or create a new one, then pick a template and download a PDF or Word file.",
    "facts": [
     [
@@ -818,7 +818,7 @@
     ],
     [
      "File",
-     "PDF, unless the job ad asks for Word"
+     "PDF, unless the job posting asks for Word"
     ]
    ],
    "source": [
