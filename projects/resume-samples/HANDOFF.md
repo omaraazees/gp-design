@@ -1,6 +1,6 @@
 # Handoff - Resume samples
 
-The Resumedone resume sample page and the samples hub, as built on feat, with the two changes Ruben asked for on 24 Dec 2026: a CTA banner under the sample and a more visible Get started button.
+The Resumedone resume sample page and the samples hub, as built on feat, with the two changes requested on 24 Dec 2026: a CTA banner under the sample and a more visible Get started button.
 
 ## Get this project
 
@@ -30,11 +30,11 @@ Local: http://localhost:4810/resume-samples/resumedone/resume-samples/full-stack
 - Colours are tokens from `design-system/tokens.css`. Six were added for these pages: `--samples-chip-bg`, `--samples-chip-fg`, `--samples-card-bg`, `--samples-card-label`, `--samples-step-bg` and `--footer-divider`, all values from the live page.
 - Links to other sample pages go to resumedone.co; only the Full Stack Developer page is in this project.
 
-Review without the repo: the canvas https://claude.ai/artifact/DHtQpTMXE867Rq6aerzix8 has every width from 1920 to 360 and the full pages.
+Review without the repo: https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v has the three pages at full width, desktop, tablet and phone.
 
 ## Change on 24 Dec 2026: CTA banner under the sample
 
-Ruben, 24 Dec: add a CTA banner on all resume sample pages (EN and FR), directly under the resume preview image. The text is fixed and the same on every page.
+Requested: a CTA banner on all resume sample pages (EN and FR), directly under the resume preview image. The text is fixed and the same on every page.
 
 | | EN | FR |
 | --- | --- | --- |
@@ -44,12 +44,12 @@ Ruben, 24 Dec: add a CTA banner on all resume sample pages (EN and FR), directly
 | Button 2 | Create my resume | Créer mon CV |
 
 - Button 1: same action as the existing Use this template button. Button 2: opens the classic builder, blank.
-- Layout from Shiv's build (24 Dec), refined: one centred column, headline, subline, then the two buttons side by side; stacked and full width below 600 px.
+- Layout from the first dev build (24 Dec), refined: one centred column, headline, subline, then the two buttons side by side; stacked and full width below 600 px.
 - Banner: `--dashboard-bg` `#F5F8FC`, no border, radius 12 px, padding 32 px 24 px (24 px 16 px on phone), 16 px below the preview card. Same surface as the preview card, so it reads as part of the sample, not a separate ad.
-- Buttons: same size and same label weight, different fill (Umar, 24 Dec, after Shiv's build looked like two equal choices). Two equal columns (`repeat(2, minmax(0, 1fr))`), max 480 px wide in total, 12 px gap, 52 px high, radius 12 px, 18/700 label.
+- Buttons: same size and same label weight, different fill (design decision, 24 Dec: in the first build they looked like two equal choices). Two equal columns (`repeat(2, minmax(0, 1fr))`), max 480 px wide in total, 12 px gap, 52 px high, radius 12 px, 18/700 label.
   - Use this template: filled primary, `--button-primary-bg` `#1688FE`, white label.
   - Create my resume: outlined secondary, white fill, 1.5 px `--button-secondary-border` edge and `--button-secondary-fg` label.
-  - Reason: one main action per view. The page is about this sample, so using it leads; starting blank is the alternative. On phones the sticky Use this sample bar is also on screen, so two filled buttons in the banner would make three. **Ruben asked for "same size and weight": size and label weight are kept, the fill is not. Confirm with Ruben before shipping.**
+  - Reason: one main action per view. The page is about this sample, so using it leads; starting blank is the alternative. On phones the sticky Use this sample bar is also on screen, so two filled buttons in the banner would make three. **The request was two buttons of equal size and weight: size and label weight are kept, the fill is not. Confirm with the product owner before shipping.**
 - Hover and press, the same on every button of the sample page and the hub (24 Dec):
 
 | Kind | Buttons | Hover (fine pointers only) | Pressed |
@@ -63,12 +63,12 @@ Ruben, 24 Dec: add a CTA banner on all resume sample pages (EN and FR), directly
 - Headline is a `<p>`, 24/32 bold `#1D2C43`, `text-wrap: balance`; not H1 or H2. Subline 16/24 medium `#7171A6`, 6 px under it. 20 px from text to buttons. Set `lang` on the banner for the FR copy.
 - Tracking, one event per button: `sample_cta_use_template` and `sample_cta_create_resume` (in the prototype as `data-track`). Send the page slug and locale with each.
 - French "Ce CV vous plaît ?" keeps the narrow no-break space before the question mark (U+202F).
-- **Open question for dev, before shipping (Ruben):** confirm that Use this template opens the builder prefilled with this sample's content. If it only applies the design, tell Ruben first.
+- **Open question for dev, before shipping:** confirm that Use this template opens the builder prefilled with this sample's content. If it only applies the design, tell the product owner first.
 - In this project: `src/sample.html` (banner markup and CSS), `project.mjs` (EN and FR text).
 
 ## Change on 24 Dec 2026: Get started more visible
 
-Ruben, 24 Dec, on `/resume-samples/contract-administrator`: "Make get started CTA more visible". The live button is white on a white header, so only its shadow marks it as a button. It becomes the primary button. Applies to the header on the sample pages and the hub, EN and FR.
+Requested on `/resume-samples/contract-administrator`: the Get started button should stand out more. The live button is white on a white header, so only its shadow marks it as a button. It becomes the primary button. Applies to the header on the sample pages and the hub, EN and FR.
 
 | | Live (before) | New | Token |
 | --- | --- | --- | --- |
@@ -80,13 +80,13 @@ Ruben, 24 Dec, on `/resume-samples/contract-administrator`: "Make get started CT
 
 - Unchanged: 40 px high, 20 px side padding, radius 4 px, position, label and link.
 - Use this template stays the main action: 52 px high and 18/700, against 40 px and 16/600 here.
-- If the header component is shared with other pages, limit the change to the resume samples routes until Ruben confirms it for the rest.
+- If the header component is shared with other pages, limit the change to the resume samples routes until the product owner confirms it for the rest.
 
 ## Decision 22 Dec 2026: keep the page as built
 
-Ruben, 22 Dec: "no it does not matter we keep as its now". The sample page stays as built on feat; nothing in the layout changes (the header button changed on 24 Dec, see above). The Compact and Fit screen alternatives from 21 Dec are not adopted and are not in this repo.
+Decided: the sample page stays as built on feat; nothing in the layout changes (the header button changed on 24 Dec, see above). The Compact and Fit screen alternatives from 21 Dec are not adopted and are not in this repo.
 
 ## Not design
 
 - Cashier bullets run together in one paragraph: content from the generator, back end is regenerating it.
-- Cashier industry is Retail, which is not a hub category, so the breadcrumb cannot link it (Sherlock, 18 Dec). 21 Dec: Retail is in the generation sheet (Faneva) but not on the hub, and searching Retail does not find Cashier. The hub categories and the sheet categories must be one list. Until then, render a category crumb with no hub page as plain text, not a link.
+- Cashier industry is Retail, which is not a hub category, so the breadcrumb cannot link it (found 18 Dec). 21 Dec: Retail is in the generation sheet but not on the hub, and searching Retail does not find Cashier. The hub categories and the sheet categories must be one list. Until then, render a category crumb with no hub page as plain text, not a link.
