@@ -14,14 +14,9 @@
   "answer": {
     "h2": "What does the Resumedone resume proofreader do?",
     "text": "The Resumedone resume proofreader is an AI tool that checks a whole resume for spelling, grammar, punctuation and repeated details, then applies the corrections inside the resume. Every issue names the section it is in, says what is wrong and shows the text before and after. You apply fixes one by one or all at once, and you can undo them.",
-    "facts": [
-      ["Checks", "Spelling, grammar and punctuation, repeated details"],
-      ["Works on", "A resume you upload or one you build in Resumedone"],
-      ["Upload", "PDF, Word, ODT, TXT, RTF, HTML, or a photo (JPG, PNG, HEIC)"],
-      ["You get", "Corrections applied in the resume, not a separate report"],
-      ["Control", "Apply, dismiss or undo any fix"],
-      ["Download", "PDF or Word, with a subscription"]
-    ]
+    "tabs": "Show a mistake in the resume",
+    "issues": [2, 0, 3],
+    "note": "Works with PDF, Word, ODT, TXT, RTF and HTML files, or a photo of your resume. Download as PDF or Word with a subscription."
   },
   "checks": {
     "h2": "What it catches in a resume",
@@ -64,7 +59,6 @@
       ["Where the fix goes", "Into your resume, the layout stays", "Into the text you typed", "Into a reply you copy back"],
       ["Repeated skills or address details", "Checked every time", "Usually not checked", "If you ask for it"],
       ["Shows which section has the issue", "Yes", "Underlines the word", "If you ask for it"],
-      ["Before and after for each change", "Yes", "A suggestion per word", "If you ask for it"],
       ["Best for", "A full resume before you send it", "Typing in any app", "Rewording a sentence"]
     ]
   },
@@ -72,10 +66,10 @@
     "h2": "What you still need to check yourself",
     "intro": "A proofreader sees the text, not your career. It cannot know that these are wrong:",
     "items": [
-      ["Facts", "Dates, job titles, figures and company names."],
-      ["Contact details", "Call the number and send yourself an email."],
-      ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname."],
-      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job."]
+      ["Facts", "Dates, job titles, figures and company names.", ["Mar 2022 - Present", "14 clients", "20% lift"]],
+      ["Contact details", "Call the number and send yourself an email.", ["+1 (212) 555-0193", "emily.carter@example.com"]],
+      ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname.", ["Northbeam Studio", "Halden Rowe"]],
+      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job.", ["Senior Brand Designer"]]
     ]
   },
   "faq": [
@@ -97,6 +91,7 @@
     "homeLabel": "{brand} home",
     "breadcrumb": "Breadcrumb",
     "account": "Account",
+    "language": "English",
     "login": "Login",
     "updated": "Updated",
     "faq": "Questions about proofreading your resume",
@@ -129,6 +124,7 @@
     "done": "All issues resolved",
     "doneText": "No issues left. Your resume is ready to send.",
     "count": "{n} of {total} resolved",
+    "step": "{n} of {total}",
     "fixAll": {
       "one": "Apply {n} fix",
       "other": "Apply {n} fixes"
@@ -148,6 +144,12 @@
         "other": "{n} fixes applied"
       },
       "formats": ["PDF", "Word"]
+    },
+    "compare": {
+      "ignore": "Ignore",
+      "ask": "Check this line for typos:",
+      "copy": "Copy",
+      "copied": "Copied"
     }
   },
   "sample": {

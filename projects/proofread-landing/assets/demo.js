@@ -9,8 +9,52 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
   const pan = one("[data-pan]"), stage = one(".ed-stage");
   let type = "", at = cards[0].dataset.card;
 
+  // Phones: one issue at a time. The sheet and the panel share their state, so turning a tablet or a phone keeps the fixes.
+  const phone = matchMedia("(max-width: 767.98px)"), sheet = one("[data-steps]"), steps = [...sheet.querySelectorAll("[data-step]")], slides = [...sheet.querySelectorAll(".sh-card")], bits = sheet.querySelectorAll(".sh-segs i");
+  let step = 0, started = false, busy = false;
+  // Moves the resume so that the word stands in the middle. Without a word the whole width shows.
+  const look = () => {
+    const w = stage.clientWidth, h = stage.clientHeight, el = started && steps[step], page = pan.querySelector(".bp");
+    if (!el) {
+      const s = (w - 32) / 794;
+      return void (pan.style.transform = `translate(16px, 16px) scale(${s})`);
+    }
+    const p = page.getBoundingClientRect(), m = mark(el.dataset.step).getBoundingClientRect(), s = p.width / 794; // s: the size it has now, also halfway a move
+    const x = Math.min(12, Math.max(w - 806, w / 2 - (m.left + m.width / 2 - p.left) / s)), y = Math.min(16, h * 0.46 - (m.top + m.height / 2 - p.top) / s);
+    pan.style.transform = `translate(${x}px, ${y}px)`;
+  };
+  const drawSteps = () => {
+    const next = steps.findIndex((el) => !state[el.dataset.step]);
+    step = next < 0 ? N : next;
+    slides.forEach((el, i) => { el.classList.toggle("is-next", i > step); el.classList.toggle("is-past", i < step); });
+    bits.forEach((el, i) => el.classList.toggle("is-on", i < step));
+    all("[data-mark]").forEach((m) => m.classList.toggle("is-now", started && m.dataset.mark === steps[step]?.dataset.step));
+    one("[data-step-name]").textContent = steps[step]?.dataset.name ?? one(".ed-name").textContent;
+    one("[data-step-count]").textContent = words.step.replace("{n}", number.format(Math.min(step + 1, N))).replace("{total}", number.format(N));
+  };
+  const answer = async (value) => {
+    if (busy) return;
+    const i = steps[step].dataset.step;
+    started = true;
+    state[i] = value;
+    mark(i).classList.add("is-now");
+    if (value === "fixed") {
+      // The corrected word shows first, then the resume moves on.
+      busy = true;
+      mark(i).classList.add("is-fixed");
+      bits[step].classList.add("is-on");
+      await new Promise((ok) => setTimeout(ok, 650));
+      busy = false;
+    }
+    const focused = sheet.contains(document.activeElement);
+    draw();
+    place();
+    if (focused) focus(slides[step].querySelector(".apply, [data-step-reset]"));
+  };
+
   // Slides the resume under its frame until the corrected word is in view.
   const place = () => {
+    if (phone.matches) return look();
     const frame = stage.getBoundingClientRect(), from = pan.getBoundingClientRect(), page = pan.querySelector(".bp").getBoundingClientRect(), m = mark(at).getBoundingClientRect();
     const x = m.left - from.left, y = m.top - from.top, w = frame.width, h = frame.height; // where the word is, whatever the pan is now
     const center = x + m.width / 2 - w / 2;
@@ -48,6 +92,7 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     one("[data-all]").style.visibility = open.length ? "" : "hidden";
     one("[data-chips]").hidden = !open.length;
     one("[data-ready]").hidden = !!open.length;
+    if (!busy) drawSteps();
   };
   // The corrected word lights up once, then the resume is clean again.
   const flash = (i, nth = 0) => {
@@ -120,6 +165,9 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
   demo.addEventListener("click", (e) => {
     const d = e.target.closest("button")?.dataset;
     if (!d) return;
+    if ("stepFix" in d) return void answer("fixed");
+    if ("stepSkip" in d) return void answer("dismissed");
+    if ("stepReset" in d) { for (const k in state) delete state[k]; draw(); place(); return focus(slides[0].querySelector(".apply")); }
     keys = e.detail === 0; // a click made with Enter or Space
     if (d.fix) { fix(d.fix); focus(cardOf(at).querySelector("[data-undo]")); }
     else if (d.undo) { at = d.undo; quiet(); slide(() => { delete state[at]; draw(); }); go(); focus(cardOf(at).querySelector("[data-fix]")); }
@@ -133,30 +181,41 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     else if ("reset" in d) { quiet(); slide(() => { for (const k in state) delete state[k]; draw(); }); one("[data-list]").scrollTop = 0; focus(one("[data-all]")); }
     else if ("filter" in d) { slide(() => { type = d.filter; draw(); }); one("[data-list]").scrollTop = 0; }
   });
-  addEventListener("resize", place);
-  document.fonts.ready.then(place);
+  // No move on load, on resize or when the layout changes.
+  const still = () => { pan.style.transition = "none"; pan.style.transform = phone.matches ? pan.style.transform : ""; place(); pan.offsetWidth; pan.style.transition = ""; };
+  addEventListener("resize", still);
+  phone.addEventListener("change", () => { started = started || step > 0; draw(); still(); });
+  document.fonts.ready.then(still);
   draw();
+  // The whole resume first, then the first mistake.
+  new IntersectionObserver(([e], self) => {
+    if (!e.isIntersecting) return;
+    self.disconnect();
+    setTimeout(() => { if (started) return; started = true; drawSteps(); if (phone.matches) look(); }, calm.matches ? 0 : 700);
+  }, { threshold: 0.6 }).observe(stage);
 
   // The first fix plays by itself, once, to show what the panel does. Any click, key or scroll in the demo comes first and stops it.
   if (!calm.matches) {
     const stop = new AbortController();
     ["pointerdown", "keydown", "wheel", "touchstart", "focusin"].forEach((e) => demo.addEventListener(e, () => stop.abort(), { signal: stop.signal, passive: true }));
-    const button = one("[data-fix]"), wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
+    const button = one(phone.matches ? "[data-step-fix]" : "[data-fix]"), wait = (ms) => new Promise((ok) => setTimeout(ok, ms));
     const shown = () => document.hidden && new Promise((ok) => document.addEventListener("visibilitychange", ok, { once: true }));
     const seen = new IntersectionObserver(async ([e]) => {
       if (!e.isIntersecting) return;
       seen.disconnect();
-      await wait(1400);
+      await wait(phone.matches ? 2400 : 1400);
       await shown();
       if (stop.signal.aborted) return;
       button.classList.add("is-pressed");
       await wait(180);
       button.classList.remove("is-pressed");
       if (stop.signal.aborted) return;
-      one("[data-count]").setAttribute("aria-live", "off"); // not an action of the visitor, so it is not read out
-      fix(button.dataset.fix);
-      await wait(500);
-      one("[data-count]").setAttribute("aria-live", "polite");
+      const spoken = [one("[data-count]"), one(".sh-head")];
+      spoken.forEach((el) => el.setAttribute("aria-live", "off")); // not an action of the visitor, so it is not read out
+      if (button.dataset.fix) fix(button.dataset.fix);
+      else answer("fixed");
+      await wait(1200);
+      spoken.forEach((el) => el.setAttribute("aria-live", "polite"));
     }, { threshold: 0.9 });
     seen.observe(button);
   }

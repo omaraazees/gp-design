@@ -170,7 +170,7 @@
   --surface-soft-2: #e9ebf0; /* Landing: hover fill of surface-soft chips (fine pointers only). */
   --ink-muted: #5f6675; /* Landing: muted UI marks (dots, small icons, meta text). 5.8:1 on white, so it can carry 13px+ text. */
   --landing-header-bg: #fbfbfd; /* Landing: header fill and the top of the hero background. */
-  --landing-header-button-fg: #4f5e75; /* Landing: label of the white Get started button in the header. 6.58:1 on white. */
+  --landing-header-button-fg: #4f5e75; /* Landing: Login link in the header. 6.58:1 on white. */
   --success-text-strong: #0b7a62; /* Landing: green check marks and Ready labels on white. 5.28:1, passes at any size. */
   --on-dark-muted: #a3a3b5; /* Secondary text on checkout-footer. 7.36:1. */
   --samples-chip-bg: #edf4ff; /* Resume samples hub: category chip fill (live resumedone.co/resume-samples). */

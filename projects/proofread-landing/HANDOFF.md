@@ -24,6 +24,12 @@ Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero i
 - Rejected, Red pen: the headline was a typo corrected in the text ("tpyo"). It needs a new joke in every language, and a crawler reads the wrong word in the H1.
 - Rejected, Before / after slider: it shows the result and not the feature, and it depends on red marks in the resume that the product does not have.
 
+Three sections were compared as variants on 25 Dec 2026:
+
+- **Comparison: Same typo.** Rejected: the table (nothing to see), Versus (a switch hides one rival) and Work left (a score out of 5 that we gave ourselves).
+- **Own checks: Marked.** Rejected: four text columns, a checklist to tick (work that leads nowhere on a landing page) and a split panel.
+- **What does it do: Lens.** A magnifier over the sample resume. The panel is `dashboard-bg` like the other pictures: on brand blue it pulled the eye away from the text. Rejected: Canvas (its connecting lines disappear on tablet and phone), Mosaic (the bento grid every product page has), Flow, Statement and a plain resume (not strong enough as a picture).
+
 ## Files
 
 - `src/resumedone.json`: every word of the page, the demo, the sample resume and the screen reader labels included
@@ -31,7 +37,8 @@ Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero i
 - `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
 - `assets/demo.js`: the demo. It has no text of its own
-- `assets/motion.js`: starts the motion of a section when it comes into view, and shows the upload bar on phones
+- `assets/lens.js`: the magnifier of section 4. It measures the words on the page, so it has no places per language
+- `assets/motion.js`: starts the motion of a section when it comes into view, and shows the bar with the create button on phones
 - `og/render.mjs`: draws the share image from the demo
 - Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
 
@@ -42,27 +49,29 @@ Copy the JSON, translate the values and keep the keys. No text is shared between
 - `lang` and `dir` set the language, the date format, the numbers and the direction.
 - `fixAll`, `left` and `applied` have one text per plural form (`one`, `few`, `many`, `other`, as in `Intl.PluralRules`). `other` is required.
 - `sample.fields` is the resume. A number in a list is the place of that issue in `sample.issues`. A missing field stops the build.
+- `yours.items` ends with the texts to mark in the resume. They must be in `sample.fields` exactly like that, or the build stops.
+- `answer.issues` lists the mistakes the magnifier shows, `answer.tabs` their names, in the same order.
 - Write a real typo of the language in issue 0. Do not translate "releaunch".
 - Issue 3, the missing article, has `"demo": false`: it is only in "What it catches". For a language without articles, take a mistake that language does have, or remove `issue` from that check and it becomes text only.
 - The build makes one file per brand today. A language needs its own route and `hreflang`, as in `cv-templates-geo`.
 
-Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. Not checked: real translations and fonts for other scripts. In RTL the Budapest resume itself is not mirrored. Check what the product does.
+Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. The magnifier was checked at 320 and 1440 px with long German words, Arabic (RTL), Japanese, Hindi and Thai, with Noto Sans: the word stays in the middle of the glass, and a word that is too long is made smaller. Those texts were samples for the layout. Real translations need a native speaker. The font stack names Noto Sans families but the page does not load them: add the font files of a script together with its language. `lang` must be right, because the line breaks of Japanese and Korean depend on it. In RTL the Budapest resume itself is not mirrored. Check what the product does.
 
 ## Sections
 
 1. Hero: H1, lead, upload and create buttons, working demo of the feature
 2. What it catches: one enlarged part of the resume per group
 3. How to proofread your resume in 4 steps
-4. What does the Resumedone resume proofreader do: answer paragraph and facts
-5. Resume proofreader, spell checker or AI chat: table
-6. What you still need to check yourself
+4. What does the Resumedone resume proofreader do: answer paragraph and a magnifier that goes to three mistakes
+5. Resume proofreader, spell checker or AI chat: one typo followed through three tools, with the facts under each
+6. What you still need to check yourself: numbers in the list and on the sample resume
 7. Questions
 8. Closing buttons
 
 ## Demo
 
 - A fix folds its card to one green line with Undo, changes the resume and lights up the new word once.
-- On a phone the resume is above the panel and moves to the corrected word.
+- On a phone (up to 767px) the panel is a sheet with one issue at a time, chosen on 25 Dec 2026 over a list and a stack of cards. The resume above it moves to the mistake, shows the correction for 650 ms and goes to the next one. The sheet has no Apply all, and the word is marked in the resume, which the product does not do. The sheet and the panel share their state.
 - Without JavaScript the resume and the issues are readable and the buttons are hidden.
 - The first fix plays by itself, once, when its button is in view. A click, key or scroll in the demo stops it.
 - After a fix the other cards slide to their new place in 280 ms. A second click starts from the place on screen, so nothing jumps. The old card fades in 120 ms while they move.
@@ -77,9 +86,10 @@ Every section has one, and each shows something about the feature. Titles and pa
 | Hero | Lead and buttons rise, the demo follows from 72px lower and grows to full size. The H1 does not wait, it counts for the loading speed |
 | Demo | A highlighter passes over the corrected word and leaves on the other side. With "Apply all" the marks follow each other. The check is written in its circle, the cards slide to their new place |
 | What it catches | The view moves in on the word, the mistake is marked, the note slides up, the strike line is drawn, the new text appears, then the resume is corrected. Starts when 60% is in view and plays again each time it comes back on screen |
-| Steps | The pictures arrive in reading order. Then the arrow goes up, the proofread mark is drawn, the button is pressed and the word changes, the check is written |
-| Facts, own checks | The items arrive one by one, the first one from furthest away |
-| Table | Our column fills from top to bottom, each check is written as the color passes |
+| Steps | The pictures arrive in reading order. Then the arrow goes up, the proofread mark is drawn, the button is pressed and the word changes, the check is written. Plays again each time the steps come back on screen, and one step plays when you point at it. It does not loop: four loops next to the text pull the eye away from reading |
+| Magnifier | The glass moves to the mistake, and after 1.2 s the word is corrected. The buttons choose the mistake, and a mouse can move the glass freely. On a phone only the buttons move it, so scrolling keeps working |
+| Comparison | The same typo starts in three tools at once. Ours: marked, Apply fix is pressed, the note folds and the resume is corrected. Spell checker: wavy line, menu, one pick. AI chat: question, answer, Copy. It ends on "Copied", because pasting is still to do. Plays again like the steps |
+| Own checks | A marker goes over each place, from top to bottom. Pointing at an item dims the other places |
 | Questions | They only fade in, they are there to be read |
 | Closing | The corrected resume slides up at an angle and settles straight, then its fixes are marked one by one |
 
@@ -100,16 +110,24 @@ The page follows the Great Ponton Design System in `design-system/`.
 - **Components:** SiteHeader, Breadcrumb, CtaButtons, NumberedSteps, Faq, SiteFooter. The demo copies the live Proofread panel and keeps its own sizes.
 - **Text** is `text-secondary` on white. The hero and the tinted sections use `link-muted`, because `text-secondary` is below 4.5:1 there.
 
+Checked on 25 Dec 2026 against the tokens and the component pages, at 1440, 768 and 390 px. Changed: spacing that was not on the scale, 6px button corners to `radius-sm`, hand-written shadows to `shadow-lg` and `shadow-xl`, the panel of section 4 to `radius-lg`, 48px between a heading and its content on phones too, and the line break rules for Japanese, Korean, Thai, Khmer, Hindi and Bengali. The footer no longer makes the page wider than the screen at 320px.
+
+Two pages of the design system disagree on the width of the questions: 800px in Faq, 880px in the README. This page uses 800px.
+
 On purpose different from the system:
 
 | Point | Here | Why |
 | --- | --- | --- |
 | Order of the two buttons | Upload first, create second | The page is for people who already have a resume |
-| Upload below 980px | Shown, also in the sticky bar | See Buttons |
+| Upload below 980px | Shown in the hero and the closing section. The sticky bar on phones has Create new resume (25 Dec 2026) | See Buttons |
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
-| Language switch in the header | Left out | There is one language. Add it with the first translation |
+| Language in the header | A label, no list | There is one language. Connect the language list of the product with the first translation |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
+| Small blue text | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. |
+| Apply buttons | Brand blue `button-primary-bg` with white text, 3.5:1 | Chosen on 25 Dec 2026, so every blue button is the same blue. Below 4.5:1 for 15px text, like the live buttons |
+| Spacing inside the demo panel | 10, 12 and 14px in places | It copies the live Proofread panel |
+| Shadow of the demo | Softer than `shadow-lg` | Asked for in the review: subtle |
 | HeroUpload | Not used | It is the orange CV Elevator zone and would push the demo down |
 
 ## Buttons
@@ -117,18 +135,25 @@ On purpose different from the system:
 **CtaButtons** through the brand slots: upload in blue, create in coral. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site.
 
 - Upload shows at every width. The design system hides it below 980px, but visitors of this page already have a resume, and the CV templates pages show it too. Decided on 24 Dec 2026.
-- At 767px and below a bar with the upload button shows once the hero buttons are out of view, and hides when the closing buttons are on screen.
-- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_upload`.
+- At 767px and below a bar with the create button (coral) shows once the hero buttons are out of view, and hides when the closing buttons are on screen.
+- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_create`.
 
 ## SEO and GEO
 
 - Main query: ai resume proofreader. Second: resume grammar checker, covered in the text and not in the H1.
-- Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The facts under it are a `dl`, the comparison is a real `table`, the steps are an `ol`.
+- Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The formats and the download rule are in the note under the magnifier, each tool in the comparison is a heading with its own `dl`, the steps are an `ol`.
 - Two of the questions come from People also ask for the main query: "Can AI proofread my resume?" and "Can ChatGPT be used as a proofreader?" (Google US, 24 Dec 2026).
 - Everything is in the first HTML response. Keep it that way.
 - JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
 - After launch: add the URL to the sitemap and link to it from the home page and `/ai-resume-translator`. No `hreflang` until the page is translated.
 - `updated` in the JSON is the date on the page. Change it only when the content changes.
+
+## Before going live
+
+- Copy `assets/og/resumedone/ai-resume-proofreader.jpg` to `https://resumedone.co/og/ai-resume-proofreader.jpg`. The share tags point there and it returned a 404 on 25 Dec 2026.
+- The preview server sends `noindex` (`vercel.json`). The live page must not.
+- The favicon comes from the site itself, the page does not set one.
+- All links of the page were checked on 25 Dec 2026 and answer with 200.
 
 ## Confirm before launch
 
@@ -138,10 +163,10 @@ On purpose different from the system:
 | Upload formats | PDF, Word, ODT, TXT, RTF, HTML, JPG, PNG, HEIC | Read from the upload field on 16 Dec 2026 |
 | What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
-| Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
+| Layout stays the same after a fix | Comparison and questions | Longer text can move a line to the next page |
 
 ## Not done
 
 **Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
 
-Other brands, translations, a keyboard and screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.
+Other brands, translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.

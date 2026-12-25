@@ -6,9 +6,16 @@ const ASSETS = "/proofread-landing/assets/resume";
 const src = fs.readFileSync(FILE, "utf8");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
+// English loads only the small Latin part of the two resume fonts, 84 KB instead of 424 KB. The full files load when a letter outside it is used.
+const LATIN = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215";
+const REST = "U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB,U+02DD-1FFF,U+2070-20AB,U+20AD-2121,U+2123-2190,U+2192,U+2194-2211,U+2213-2214,U+2216-FFFF";
+const face = (name, file, range) => `@font-face{font-family:"${name}";src:url(${ASSETS}/${file}.woff2) format("woff2");font-display:swap;unicode-range:${range}}`;
+
 export const css = `
-@font-face{font-family:"Lato";src:url(${ASSETS}/Lato-a75407.woff2) format("woff2");font-display:swap}
-@font-face{font-family:"Lato Bold";src:url(${ASSETS}/Lato-Bold-001a00.woff2) format("woff2");font-display:swap}
+${face("Lato", "resume-latin", LATIN)}
+${face("Lato", "Lato-a75407", REST)}
+${face("Lato Bold", "resume-bold-latin", LATIN)}
+${face("Lato Bold", "Lato-Bold-001a00", REST)}
 @font-face{font-family:"BebasNeue";src:url(${ASSETS}/BebasNeue-66a0b6.woff2) format("woff2");font-display:swap}
 .bp{--light-values-white:white}
 ${src.match(/<style>([\s\S]*?)<\/style>/)[1].split("\n")

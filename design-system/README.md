@@ -120,7 +120,7 @@ Breakpoints used on the landing pages:
 | --- | --- |
 | 1240px / 1100px and below | hero visual stacks under the text, sticky side CTA becomes static |
 | 767px and below | sticky bottom CTA appears ("Create my resume" or "Create my CV", full width, 52px, brand CTA colour) |
-| 640px and below | H1 34 to 44px, H2 26 to 32px, section padding 56px top / 64px bottom, all content buttons full width (min 48px), header keeps only its primary action |
+| 640px and below | H1 34 to 44px, H2 26 to 32px, section padding 56px top / 64px bottom, all content buttons full width (min 48px), header as in **SiteHeader**: logo, language and the Login icon |
 
 ## Accessibility notes
 
