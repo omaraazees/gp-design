@@ -28,7 +28,7 @@ Three sections were compared as variants on 25 Dec 2026:
 
 - **Comparison: Same typo.** Rejected: the table (nothing to see), Versus (a switch hides one rival) and Work left (a score out of 5 that we gave ourselves).
 - **Own checks: Marked.** Rejected: four text columns, a checklist to tick (work that leads nowhere on a landing page) and a split panel.
-- **What does it do: Lens.** A magnifier over the sample resume. Rejected: Canvas (its connecting lines disappear on tablet and phone), Mosaic (the bento grid every product page has), Flow, Statement and a plain resume (not strong enough as a picture).
+- **What does it do: Lens.** A magnifier over the sample resume. The panel is `dashboard-bg` like the other pictures: on brand blue it pulled the eye away from the text. Rejected: Canvas (its connecting lines disappear on tablet and phone), Mosaic (the bento grid every product page has), Flow, Statement and a plain resume (not strong enough as a picture).
 
 ## Files
 

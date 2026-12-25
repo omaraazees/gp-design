@@ -127,9 +127,9 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .l-tabs button b { font-size: 18px; }
 .l-tabs button[aria-pressed="true"] { background: var(--chip-active); }
 .l-note { margin-top: 16px; font-size: 14px; line-height: 20px; color: var(--link-muted); }
-.l-view { grid-area: view; align-self: center; position: relative; height: 660px; overflow: hidden; border-radius: var(--radius-lg); background: var(--button-primary-bg); }
+.l-view { grid-area: view; align-self: center; position: relative; height: 660px; overflow: hidden; border-radius: var(--radius-lg); background: var(--dashboard-bg); }
 .l-page { position: absolute; left: 50%; top: 40px; translate: -50% 0; }
-.l-page .bp { zoom: 0.71; box-shadow: var(--shadow-xl); }
+.l-page .bp { zoom: 0.71; box-shadow: var(--shadow-lg); }
 .l-page .mk:not(.is-fixed) { background: none; color: inherit; }
 .l-glass { position: absolute; left: 0; top: 0; width: 300px; height: 300px; overflow: hidden; border: 8px solid var(--bg-primary); border-radius: 50%; background: var(--bg-primary); box-shadow: var(--shadow-xl); }
 .l-view:not(.is-ready) .l-glass { visibility: hidden; } /* until lens.js has put it on its place */
@@ -370,6 +370,8 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-band-art { position: static; height: 260px; overflow: hidden; }
   .pr-band-art .bp { zoom: 0.4; }
 }
+/* A wide phone or a narrow window has room for a larger resume and glass. */
+@media (min-width: 560px) and (max-width: 767.98px) { .l-view { height: 520px; } .l-page .bp { zoom: 0.62; } .l-glass { width: 270px; height: 270px; } .l-in .bp { zoom: 1.5; } }
 @media (max-width: 379.98px) { .ed-pan .bp { zoom: 0.58; } .l-page .bp { zoom: 0.33; } }
 /* Phones: the upload button stays in reach once the hero buttons are out of view. */
 @media (max-width: 767.98px) {
