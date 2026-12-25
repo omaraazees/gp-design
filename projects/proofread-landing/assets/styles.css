@@ -68,6 +68,7 @@ summary::-webkit-details-marker { display: none; }
 summary h3 { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: 0; }
 summary svg { flex: none; color: var(--text-brand-primary); transition: rotate 200ms var(--ease-out); }
 details[open] summary svg { rotate: 180deg; }
+details p a { color: inherit; text-underline-offset: 0.2em; }
 details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var(--link-muted); }
 .pr-updated { margin-top: 24px; text-align: center; font-size: 14px; color: var(--link-muted); }
 

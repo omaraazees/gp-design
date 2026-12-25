@@ -215,7 +215,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 
     <section class="pr-sec pr-faq" aria-labelledby="pr-faq">
       <h2 id="pr-faq">${esc(t.faq)}</h2>
-      <div>${c.faq.map(([q, a], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}</p></details>`).join("\n      ")}</div>
+      <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${source ? ` <a href="${source[1]}">${esc(source[0])}</a>` : ""}</p></details>`).join("\n      ")}</div>
       <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.lang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
     </section>
 

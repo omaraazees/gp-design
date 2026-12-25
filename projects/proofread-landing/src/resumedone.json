@@ -2,12 +2,12 @@
   "lang": "en",
   "dir": "ltr",
   "doc": "resume",
-  "updated": "2026-12-24",
-  "title": "AI Resume Proofreader: Fix Typos and Grammar | Resumedone",
-  "description": "Upload your resume and check it for spelling, grammar, punctuation and repeated details. See each fix before and after, then apply it in the resume itself.",
+  "updated": "2026-12-25",
+  "title": "AI Resume Proofreader & Grammar Checker | Resumedone",
+  "description": "Proofread your resume with AI. Find spelling, grammar and punctuation mistakes, see each fix before and after, and apply it in the resume itself.",
   "crumb": "Resume proofreader",
   "h1": ["AI resume", "proofreader"],
-  "lead": "See the mistakes in your resume listed by section, each with its correction. Apply them one by one or all at once.",
+  "lead": "Proofread your resume section by section. See each spelling and grammar mistake with its correction, then apply the fixes one by one or all at once.",
   "ctaUpload": "Upload my resume",
   "ctaCreate": "Create new resume",
   "ctaHeader": "Get started",
@@ -19,8 +19,8 @@
     "note": "Works with PDF, Word, ODT, TXT, RTF and HTML files, or a photo of your resume. Download as PDF or Word with a subscription."
   },
   "checks": {
-    "h2": "What it catches in a resume",
-    "intro": "Resumes are written in fragments, so the mistakes are different from those in an email. These are the three groups you see in the results.",
+    "h2": "What the resume proofreader catches",
+    "intro": "It works as a grammar and spell checker for resumes, where most lines are fragments. These are the three groups you see in the results.",
     "items": [
       {
         "type": "spelling",
@@ -73,13 +73,15 @@
     ]
   },
   "faq": [
+    ["How do I proofread my resume?", "Finish the content first, then come back to it after a break. Read for one type of mistake at a time: spelling, then verb tenses, then dates. Run an automatic check for what you missed, and read names, numbers and contact details yourself. Check again each time you change the text for a new job."],
     ["Can AI proofread my resume?", "Yes. AI is good at spelling, missing articles, singular and plural, and details that appear twice. It cannot check whether your dates, figures and job titles are true, so read the resume once yourself before you send it."],
-    ["Is the Resumedone resume proofreader free?", "Downloading your resume as a PDF or Word file requires a subscription. The Starter plan costs $0.60 for the first 3 days, then continues at $29.99 per month."],
+    ["Is the Resumedone resume proofreader free?", "Downloading your resume as a PDF or Word file requires a subscription. The Starter plan costs $0.60 for the first 3 days, then continues at $29.99 per month. In the EU, the UK, Norway, Switzerland and Andorra, the TXT download is free."],
     ["Will the proofreader rewrite my resume?", "No. It corrects mistakes and removes repeated details. You see the text before and after each fix, and nothing changes until you apply it."],
     ["Can I undo a fix?", "Yes. You can undo a single fix or all of them, and you can dismiss a suggestion you do not agree with."],
     ["Can I use ChatGPT to proofread my resume?", "You can, but you paste the text in, ask for each type of check and copy the corrections back into your file. In Resumedone the fixes are applied in the resume itself, so the layout stays as it is."],
     ["Which files can I upload?", "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC."],
-    ["When should I proofread my resume?", "Last, after you have finished the content and picked a template. Run the check again if you change the text for a new job."]
+    ["Do spelling mistakes on a resume matter?", "Yes. In a study published in 2023, 445 recruiters in Belgium rated fictional resumes. With five spelling errors the chance of an interview was 18.5 percentage points lower than with none, and with two errors it was 7.3 points lower.", ["Source: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
+    ["Is a resume proofreader the same as an ATS resume checker?", "No. An ATS resume checker scores how well hiring software can read a resume or how closely it matches a job ad. A resume proofreader corrects the language: spelling, grammar, punctuation and repeated details. The Resumedone proofreader does not give an ATS score."]
   ],
   "band": {
     "title": "Fix it before a recruiter sees it.",
