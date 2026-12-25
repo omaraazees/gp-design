@@ -38,7 +38,7 @@ Three sections were compared as variants on 25 Dec 2026:
 - `assets/styles.css`: layout and components, tokens only
 - `assets/demo.js`: the demo. It has no text of its own
 - `assets/lens.js`: the magnifier of section 4. It measures the words on the page, so it has no places per language
-- `assets/motion.js`: starts the motion of a section when it comes into view, and shows the upload bar on phones
+- `assets/motion.js`: starts the motion of a section when it comes into view, and shows the bar with the create button on phones
 - `og/render.mjs`: draws the share image from the demo
 - Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
 
@@ -119,7 +119,7 @@ On purpose different from the system:
 | Point | Here | Why |
 | --- | --- | --- |
 | Order of the two buttons | Upload first, create second | The page is for people who already have a resume |
-| Upload below 980px | Shown, also in the sticky bar | See Buttons |
+| Upload below 980px | Shown in the hero and the closing section. The sticky bar on phones has Create new resume (25 Dec 2026) | See Buttons |
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
 | Language in the header | A label, no list | There is one language. Connect the language list of the product with the first translation |
@@ -135,8 +135,8 @@ On purpose different from the system:
 **CtaButtons** through the brand slots: upload in blue, create in coral. Coral draws more attention than blue, so compare the clicks on `hero_upload` and `hero_create` after launch. White on coral is 2.74:1 and below AA, kept as on the live site.
 
 - Upload shows at every width. The design system hides it below 980px, but visitors of this page already have a resume, and the CV templates pages show it too. Decided on 24 Dec 2026.
-- At 767px and below a bar with the upload button shows once the hero buttons are out of view, and hides when the closing buttons are on screen.
-- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_upload`.
+- At 767px and below a bar with the create button (coral) shows once the hero buttons are out of view, and hides when the closing buttons are on screen.
+- `data-cta` values: `header_create`, `hero_upload`, `hero_create`, `demo_apply`, `demo_apply_all`, `footer_upload`, `footer_create`, `sticky_create`.
 
 ## SEO and GEO
 

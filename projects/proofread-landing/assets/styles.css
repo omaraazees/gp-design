@@ -424,7 +424,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 @media (max-width: 374.98px) { .pr-band { --z: 0.53; } .pr-yours { --z: 0.56; } }
 @media (max-width: 359.98px) { .pr-band { --z: 0.45; } .pr-yours { --z: 0.49; } }
 @media (max-width: 379.98px) { .l-page .bp { zoom: 0.33; } }
-/* Phones: the upload button stays in reach once the hero buttons are out of view. */
+/* Phones: the create button stays in reach once the hero buttons are out of view. */
 @media (max-width: 767.98px) {
   .pr-sticky { position: fixed; inset: auto 0 0; z-index: 2; display: block; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--bg-primary); box-shadow: 0 -1px 0 var(--rule); visibility: hidden; translate: 0 100%; transition: translate 200ms var(--ease-out), visibility 0s 200ms; }
   .pr-sticky .pr-btn { display: flex; box-shadow: none; }
@@ -450,7 +450,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .i-move { transform-box: fill-box; transform-origin: center; transition: translate 250ms var(--ease-out), rotate 300ms var(--ease-out); }
   .ed-hero .i-up { animation: lift 600ms var(--ease-out) 450ms backwards; }
   .ed-hero .i-plus { animation: turn 600ms var(--ease-out) 540ms backwards; }
-  .pr-sticky.is-on .i-up { animation: lift 500ms var(--ease-out) 120ms backwards; }
+  .pr-sticky.is-on .i-plus { animation: turn 500ms var(--ease-out) 120ms backwards; }
   .ed-undo svg, .ed-ready button svg { transition: rotate 250ms var(--ease-out); }
   @keyframes lift { from { opacity: 0; translate: 0 60px; } }
   @keyframes turn { from { opacity: 0; rotate: -90deg; scale: 0.6; } }
