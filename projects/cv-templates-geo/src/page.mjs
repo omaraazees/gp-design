@@ -144,11 +144,12 @@ function jsonLd(g, p, order, about, brand, title, description, crumbs) {
   ] };
 }
 
-// Phosphor file-arrow-up and plus as strokes, so the arrow and the plus can move on their own. The inner svg is the window the arrow travels through.
+// Phosphor file-arrow-up and file-plus as strokes, so the arrow and the plus can move on their own. The inner svg is the window the arrow travels through.
 const ctaSvg = (parts) => `<svg class="rd-ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${parts}</svg>`;
+const sheet = `<path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/>`;
 const ctaIcon = {
-  upload: ctaSvg(`<path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/><svg x="88" y="96" width="80" height="112" viewBox="88 96 80 112"><g class="rd-ci-go"><path class="rd-ci-old" d="M104 144l24-24 24 24M128 120v64"/><path class="rd-ci-new" d="M104 240l24-24 24 24M128 216v64"/></g></svg>`),
-  create: ctaSvg(`<path class="rd-ci-turn" d="M40 128h176M128 40v176"/>`),
+  upload: ctaSvg(`${sheet}<svg x="88" y="96" width="80" height="112" viewBox="88 96 80 112"><g class="rd-ci-go"><path class="rd-ci-old" d="M104 144l24-24 24 24M128 120v64"/><path class="rd-ci-new" d="M104 240l24-24 24 24M128 216v64"/></g></svg>`),
+  create: ctaSvg(`<g class="rd-ci-file">${sheet}<path class="rd-ci-plus" d="M104 152h48M128 128v48"/></g>`),
 };
 const ctas = (g, brand, where) => `<a href="${brand.site}/upload-resume" class="rd-btn rd-cta" data-cta="${where}_upload">${ctaIcon.upload}${esc(g.ctaUpload)}</a>
             <a href="${brand.site}/onboard/start" class="rd-btn rd-cta-2" data-cta="${where}_create">${ctaIcon.create}Create new ${g.doc}</a>`;
