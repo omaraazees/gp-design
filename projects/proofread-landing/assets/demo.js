@@ -130,7 +130,7 @@ for (const demo of document.querySelectorAll("[data-demo]")) {
     if (keys) return change();
     const ready = one("[data-ready]"), wasReady = !ready.hidden;
     const ghosts = leaving.map((i) => cardOf(i)).filter((c) => !c.hidden).map((c) => ghost(c, c.getBoundingClientRect()));
-    const rows = all("[data-section] > h2, [data-card]"), was = new Map(rows.map((el) => [el, el.getBoundingClientRect()])), folded = new Set(cards.filter((c) => c.classList.contains("is-fixed")));
+    const rows = all(".ed-sec, [data-card]"), was = new Map(rows.map((el) => [el, el.getBoundingClientRect()])), folded = new Set(cards.filter((c) => c.classList.contains("is-fixed")));
     change();
     ghosts.forEach((show) => show());
     if (!calm.matches) move(rows, was);

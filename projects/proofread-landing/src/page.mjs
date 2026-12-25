@@ -36,7 +36,7 @@ const plain = (x) => esc(x.after || x.before);
 // The issue card of the live Proofread panel: open, then folded once the fix is in.
 const context = ([a, b, z]) => `${esc(a)}${b ? `<ins>${esc(b)}</ins>` : ""}${esc(z)}`;
 const box = (x, t) => { const old = x.old ?? x.before, now = x.new ?? x.after; return `<div class="ed-diff"><dl>${old ? `<div><dt>${esc(t.before)}</dt><dd><del>${esc(old)}</del></dd></div>` : ""}<div><dt>${esc(t.after)}</dt><dd>${now ? `<ins>${esc(now)}</ins>` : esc(t.removed)}</dd></div></dl><p>${context(x.context)}</p></div>`; };
-const card = (x, i, t) => `<li data-card="${i}" data-type="${x.type}"><div class="ed-open"><h3>${esc(x.title)}</h3><small>${esc(x.place)}</small><p>${esc(x.why)}</p>${box(x, t)}<div class="ed-acts"><button type="button" class="apply" data-fix="${i}" data-cta="demo_apply" aria-label="${esc(`${t.fix}: ${x.title}, ${x.place}`)}">${icon(I.check, 16)}${esc(t.fix)}</button><button type="button" class="quiet" data-dismiss="${i}" aria-label="${esc(`${t.dismiss}: ${x.title}, ${x.place}`)}">${esc(t.dismiss)}</button></div></div><div class="ed-done"><span class="ed-state">${icon(I.check, 12)}</span><div><p>${context(x.context)}</p><small>${esc(t.before)}: <del>${esc(x.old ?? x.before)}</del></small><small>${esc(x.place)}</small></div><button type="button" class="ed-undo" data-undo="${i}" aria-label="${esc(`${t.undo}: ${x.title}, ${x.place}`)}">${icon(I.undo, 16)}${esc(t.undo)}</button></div></li>`;
+const card = (x, i, t) => `<li data-card="${i}" data-type="${x.type}"><div class="ed-open"><div class="ed-issue">${esc(x.title)}</div><small>${esc(x.place)}</small><p>${esc(x.why)}</p>${box(x, t)}<div class="ed-acts"><button type="button" class="apply" data-fix="${i}" data-cta="demo_apply" aria-label="${esc(`${t.fix}: ${x.title}, ${x.place}`)}">${icon(I.check, 16)}${esc(t.fix)}</button><button type="button" class="quiet" data-dismiss="${i}" aria-label="${esc(`${t.dismiss}: ${x.title}, ${x.place}`)}">${esc(t.dismiss)}</button></div></div><div class="ed-done"><span class="ed-state">${icon(I.check, 12)}</span><div><p>${context(x.context)}</p><small>${esc(t.before)}: <del>${esc(x.old ?? x.before)}</del></small><small>${esc(x.place)}</small></div><button type="button" class="ed-undo" data-undo="${i}" aria-label="${esc(`${t.undo}: ${x.title}, ${x.place}`)}">${icon(I.undo, 16)}${esc(t.undo)}</button></div></li>`;
 
 function demo(c) {
   const t = c.ui, issues = c.sample.issues.filter(inDemo), total = issues.length;
@@ -50,7 +50,7 @@ function demo(c) {
         <div class="ed-chips" data-chips role="group" aria-label="${esc(t.filter)}">${chips.map((k) => `<button type="button" data-filter="${k === "all" ? "" : k}" aria-pressed="${k === "all"}">${esc(t.types[k])} <span>${k === "all" ? total : issues.filter((x) => x.type === k).length}</span></button>`).join("")}</div>
         <div class="ed-list" data-list tabindex="0" role="region" aria-label="${esc(t.list)}">
           <div class="ed-ready" data-ready hidden><span class="ed-state">${icon(I.check, 12)}</span><p><b>${esc(t.done)}</b>${esc(t.doneText)}</p><button type="button" data-reset>${icon(I.undo, 16)}${esc(t.undoAll)}</button></div>
-          ${sections.map((k) => `<section data-section><h2>${product(k)}${esc(t.sections[k])}<small data-left>${esc(count(c, t.left, issues.filter((x) => x.section === k).length))}</small></h2><ol>${c.sample.issues.map((x, i) => (x.section === k && inDemo(x) ? card(x, i, t) : "")).join("")}</ol></section>`).join("\n          ")}
+          ${sections.map((k) => `<section data-section><div class="ed-sec">${product(k)}${esc(t.sections[k])}<small data-left>${esc(count(c, t.left, issues.filter((x) => x.section === k).length))}</small></div><ol>${c.sample.issues.map((x, i) => (x.section === k && inDemo(x) ? card(x, i, t) : "")).join("")}</ol></section>`).join("\n          ")}
         </div>
       </div>
       <div class="ed-stage" role="group" aria-label="${esc(t.preview)}"><div class="ed-pan" data-pan>${resume(c, (x, i) => (inDemo(x) ? `<span class="mk" data-mark="${i}">${words(x)}</span>` : plain(x)))}</div></div>
@@ -104,6 +104,9 @@ const spots = (c) => c.yours.items.reduce((html, [, , parts], i) => parts.reduce
   if (at < 0) throw new Error(`yours.items: "${part}" is not in the sample resume`);
   return `${h.slice(0, at)}<mark data-spot="${i + 1}">${esc(part)}</mark>${h.slice(at + esc(part).length)}`;
 }, html), resume(c, plain));
+
+// A link after a text: [words, address]. An address that starts with a slash is on the site of the brand.
+const more = (to, site) => (to ? ` <a href="${to[1].startsWith("/") ? site : ""}${to[1]}">${esc(to[0])}</a>` : "");
 
 function jsonLd(c, brand, url) {
   const site = brand.site, org = `${site}/#organization`;
@@ -209,13 +212,13 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 
     <section class="pr-sec pr-yours" aria-labelledby="pr-yours">
       <div><h2 id="pr-yours">${esc(c.yours.h2)}</h2><p class="pr-text">${esc(c.yours.intro)}</p>
-        <ol>${c.yours.items.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ol></div>
+        <ol>${c.yours.items.map(([k, v, , to]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}${more(to, SITE)}</p></li>`).join("")}</ol></div>
       <div class="y-page" aria-hidden="true">${spots(c)}</div>
     </section>
 
     <section class="pr-sec pr-faq" aria-labelledby="pr-faq">
       <h2 id="pr-faq">${esc(t.faq)}</h2>
-      <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${source ? ` <a href="${source[1]}">${esc(source[0])}</a>` : ""}</p></details>`).join("\n      ")}</div>
+      <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${more(source, SITE)}</p></details>`).join("\n      ")}</div>
       <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.lang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
     </section>
 
