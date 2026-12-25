@@ -124,6 +124,7 @@
     "done": "All issues resolved",
     "doneText": "No issues left. Your resume is ready to send.",
     "count": "{n} of {total} resolved",
+    "step": "{n} of {total}",
     "fixAll": {
       "one": "Apply {n} fix",
       "other": "Apply {n} fixes"

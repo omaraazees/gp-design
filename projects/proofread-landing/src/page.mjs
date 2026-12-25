@@ -43,7 +43,7 @@ function demo(c) {
   const chips = ["all", ...Object.keys(t.types).filter((k) => issues.some((x) => x.type === k))];
   const sections = Object.keys(t.sections).filter((k) => issues.some((x) => x.section === k));
   return `<div class="ed-app" data-demo>
-      <script type="application/json" data-words>${JSON.stringify({ lang: c.lang, count: t.count, fixAll: t.fixAll, left: t.left }).replace(/</g, "\\u003c")}</script>
+      <script type="application/json" data-words>${JSON.stringify({ lang: c.lang, count: t.count, step: t.step, fixAll: t.fixAll, left: t.left }).replace(/</g, "\\u003c")}</script>
       <div class="ed-panel">
         <div class="ed-top"><div><p class="ed-name">${esc(t.name)}</p><p class="ed-count" data-count aria-live="polite">${esc(fill(t.count, { n: 0, total }))}</p></div><button type="button" class="apply" data-all data-cta="demo_apply_all">${esc(count(c, t.fixAll, total))}</button></div>
         <div class="ed-bar"><i data-bar></i></div>
@@ -54,8 +54,20 @@ function demo(c) {
         </div>
       </div>
       <div class="ed-stage" role="group" aria-label="${esc(t.preview)}"><div class="ed-pan" data-pan>${resume(c, (x, i) => (inDemo(x) ? `<span class="mk" data-mark="${i}">${words(x)}</span>` : plain(x)))}</div></div>
+      ${steps(c)}
     </div>`;
 }
+
+// Phones: the panel becomes a sheet under the resume, with one issue at a time.
+const steps = (c) => {
+  const t = c.ui, order = Object.keys(t.sections).flatMap((k) => c.sample.issues.map((x, i) => ({ ...x, i })).filter((x) => x.section === k && inDemo(x)));
+  const one = (x, n) => `<div class="sh-card${n ? " is-next" : ""}" data-step="${x.i}" data-name="${esc(t.sections[x.section])}"><p class="sh-title">${esc(x.title)}</p><p class="sh-swap"><del>${esc(x.old ?? x.before)}</del> <ins>${esc((x.new ?? x.after) || t.removed)}</ins></p><p class="sh-why">${esc(x.why)}</p><div class="sh-acts"><button type="button" class="quiet" data-step-skip aria-label="${esc(`${t.dismiss}: ${x.title}, ${x.place}`)}">${esc(t.dismiss)}</button><button type="button" class="apply" data-step-fix data-cta="demo_apply" aria-label="${esc(`${t.fix}: ${x.title}, ${x.place}`)}">${esc(t.fix)}</button></div></div>`;
+  return `<div class="sh" data-steps>
+        <p class="sh-head" aria-live="polite"><b data-step-name>${esc(t.sections[order[0].section])}</b> <span data-step-count>${esc(fill(t.step, { n: 1, total: order.length }))}</span></p>
+        <div class="sh-segs" aria-hidden="true">${order.map(() => "<i></i>").join("")}</div>
+        <div class="sh-cards">${order.map(one).join("")}<div class="sh-card sh-end is-next"><span class="ed-state">${icon(I.check, 20)}</span><p class="sh-title">${esc(t.done)}</p><p class="sh-why">${esc(t.doneText)}</p><button type="button" class="quiet" data-step-reset>${esc(t.undoAll)}</button></div></div>
+      </div>`;
+};
 
 // "Apply 1 fix", "Apply 3 fixes": the JSON has one text per plural form of the language (Intl.PluralRules).
 const count = (c, forms, n) => fill(forms[new Intl.PluralRules(c.lang).select(n)] ?? forms.other, { n: new Intl.NumberFormat(c.lang).format(n) });
@@ -154,7 +166,7 @@ export function render(id, brand) {
 <style>${css}</style>
 <link rel="stylesheet" href="${ASSETS}/styles.css">
 <script>if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") document.documentElement.classList.add("is-back");</script>
-<noscript><style>.ed-top .apply, .ed-chips, .ed-acts { display: none; }</style></noscript>
+<noscript><style>.ed-top .apply, .ed-chips, .ed-acts, .sh-acts, .sh-end { display: none !important; } .sh-card.is-next { grid-area: auto; margin-top: 24px; opacity: 1; visibility: visible; translate: none; }</style></noscript>
 <script src="${ASSETS}/demo.js" defer></script>
 <script src="${ASSETS}/lens.js" defer></script>
 <script src="${ASSETS}/motion.js" defer></script>

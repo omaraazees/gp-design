@@ -71,7 +71,7 @@ Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and 
 ## Demo
 
 - A fix folds its card to one green line with Undo, changes the resume and lights up the new word once.
-- On a phone the resume is above the panel and moves to the corrected word.
+- On a phone (up to 767px) the panel is a sheet with one issue at a time, chosen on 25 Dec 2026 over a list and a stack of cards. The resume above it moves to the mistake, shows the correction for 650 ms and goes to the next one. The sheet has no Apply all, and the word is marked in the resume, which the product does not do. The sheet and the panel share their state.
 - Without JavaScript the resume and the issues are readable and the buttons are hidden.
 - The first fix plays by itself, once, when its button is in view. A click, key or scroll in the demo stops it.
 - After a fix the other cards slide to their new place in 280 ms. A second click starts from the place on screen, so nothing jumps. The old card fades in 120 ms while they move.
