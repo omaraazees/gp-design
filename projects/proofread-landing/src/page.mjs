@@ -11,13 +11,20 @@ const fill = (s, v) => s.replace(/\{(\w+)\}/g, (all, k) => v[k] ?? all);
 const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${[d].flat().map((x, i) => `<path${i ? ` class="i-move ${d[2]}"` : ""} d="${x}"/>`).slice(0, 2).join("")}</svg>`;
 const I = {
   upload: ["M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z", "M157.66,138.34a8,8,0,0,1-11.32,11.32L136,139.31V184a8,8,0,0,1-16,0V139.31l-10.34,10.35a8,8,0,0,1-11.32-11.32l24-24a8,8,0,0,1,11.32,0Z", "i-up"],
-  create: ["M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Z", "M160,152a8,8,0,0,1-8,8H136v16a8,8,0,0,1-16,0V160H104a8,8,0,0,1,0-16h16V128a8,8,0,0,1,16,0v16h16A8,8,0,0,1,160,152Z", "i-plus"],
   check: "M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z",
   undo: "M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z",
   globe: "M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z",
   user: "M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z",
   caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
 };
+// The icons of the two main buttons, the same as on the CV templates pages: Phosphor file-arrow-up and file-plus as strokes. The inner svg is the window the arrow travels through.
+const ctaSvg = (parts) => `<svg class="ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${parts}</svg>`;
+const file = `<path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/>`;
+const ctaIcon = {
+  upload: ctaSvg(`${file}<svg x="88" y="96" width="80" height="112" viewBox="88 96 80 112"><g class="ci-go"><path class="ci-old" d="M104 144l24-24 24 24M128 120v64"/><path class="ci-new" d="M104 240l24-24 24 24M128 216v64"/></g></svg>`),
+  create: ctaSvg(`<g class="ci-file">${file}<path class="ci-plus" d="M104 152h48M128 128v48"/></g>`),
+};
+
 // The proofread mark of the product: design-system/icons/proofread.svg.
 const mark = `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path pathLength="1" d="M6 16l6-12 6 12"/><path pathLength="1" d="M8 12h8"/><path pathLength="1" d="M16 20l2 2 4-4"/></svg>`;
 
@@ -138,7 +145,7 @@ const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
 
 export function render(id, brand) {
   const c = JSON.parse(fs.readFileSync(new URL(`${brand.slug}.json`, import.meta.url), "utf8")), t = c.ui, SITE = brand.site, url = SITE + ROUTE;
-  const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${icon(I.create, 22)}${esc(c.ctaCreate)}</a></div>`;
+  const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${ctaIcon.upload}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>`;
   const image = `${SITE}/og/ai-resume-proofreader.jpg`;
   const steps = shots(c), tools = rivals(c);
 
@@ -229,7 +236,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
   </main>
 
   ${footer(c, brand)}
-  <div class="pr-sticky" data-sticky><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="sticky_create">${icon(I.create, 22)}${esc(c.ctaCreate)}</a></div>
+  <div class="pr-sticky" data-sticky><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="sticky_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>
 </body>
 </html>
 `;

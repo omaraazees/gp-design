@@ -93,7 +93,7 @@ Every section has one, and each shows something about the feature. Titles and pa
 | Questions | They only fade in, they are there to be read |
 | Closing | The corrected resume slides up at an angle and settles straight, then its fixes are marked one by one |
 
-**Icons:** only the part that means the action moves. `icon()` takes a list for this: the outline, the moving part and its class (`i-up`, `i-plus`). The arrow goes up and the plus turns, once on arrival and again on hover. Undo turns back on hover. The section icons in the demo stay still: they label a list that people read.
+**Icons:** only the part that means the action moves. The two main buttons have the icons and the hover of the CV templates pages (`ctaIcon`, asked on 25 Dec 2026): a new arrow follows the first one up into the file, and the Create page tips 6 degrees while its plus grows. Change both projects together. The arrow and the plus also move once on arrival. Undo turns back on hover. The section icons in the demo stay still: they label a list that people read.
 
 - `assets/motion.js` hides only parts that are still below the screen, and the examples each time they are fully off screen. Without it, with reduced motion and in print, everything is visible at once.
 - In a group the gaps get shorter, for example 140, 95, 84 ms. Equal gaps look mechanical.
