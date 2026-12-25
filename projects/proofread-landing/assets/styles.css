@@ -68,7 +68,7 @@ summary::-webkit-details-marker { display: none; }
 summary h3 { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: 0; }
 summary svg { flex: none; color: var(--text-brand-primary); transition: rotate 200ms var(--ease-out); }
 details[open] summary svg { rotate: 180deg; }
-details p a { color: inherit; text-underline-offset: 0.2em; }
+details p a, .pr-yours li a { color: inherit; text-underline-offset: 0.2em; }
 details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var(--link-muted); }
 .pr-updated { margin-top: 24px; text-align: center; font-size: 14px; color: var(--link-muted); }
 
@@ -262,15 +262,16 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .ed-chips button[aria-pressed="true"] { background: var(--chip-active); box-shadow: none; color: var(--blue-on-tint); }
 .ed-list { position: relative; flex: 1; min-height: 0; margin-top: 4px; padding: 12px 20px 24px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--thumb) transparent; }
 .ed-list section + section { margin-top: 24px; }
-.ed-list h2 { margin-bottom: 10px; display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: center; font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0; }
-.ed-list h2 svg { width: 20px; height: 20px; justify-self: center; color: var(--link-hover); }
+.ed-sec, .ed-issue { text-wrap: balance; overflow-wrap: break-word; }
+.ed-sec { margin-bottom: 10px; display: grid; grid-template-columns: 22px 1fr auto; gap: 10px; align-items: center; font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0; }
+.ed-sec svg { width: 20px; height: 20px; justify-self: center; color: var(--link-hover); }
 .ed-list small { display: block; font-size: 14px; line-height: 20px; font-weight: 400; color: var(--link-muted); }
 .ed-list ol { display: grid; gap: 10px; }
 .ed-list li { border-radius: 8px; background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); font-size: 15px; line-height: 22px; transition: background-color 200ms ease, box-shadow 200ms ease; }
 /* The old look of a card that folds or leaves. It fades while the others already move up. */
 .ed-list .ed-ghost { position: absolute; margin: 0; list-style: none; pointer-events: none; }
 .ed-open { padding: 18px; }
-.ed-open h3 { font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0; }
+.ed-issue { font-size: 17px; line-height: 24px; font-weight: 600; letter-spacing: 0; }
 .ed-open > small { margin: 2px 0 8px; }
 .ed-diff { margin: 12px 0; padding: 14px; border-radius: 8px; background: var(--dashboard-bg); font-size: 15px; line-height: 22px; font-weight: 400; }
 .ed-diff dl { display: grid; grid-template-columns: minmax(44px, max-content) minmax(0, 1fr); gap: 6px 12px; align-items: baseline; }

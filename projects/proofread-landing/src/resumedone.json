@@ -69,7 +69,7 @@
       ["Facts", "Dates, job titles, figures and company names.", ["Mar 2022 - Present", "14 clients", "20% lift"]],
       ["Contact details", "Call the number and send yourself an email.", ["+1 (212) 555-0193", "emily.carter@example.com"]],
       ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname.", ["Northbeam Studio", "Halden Rowe"]],
-      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job.", ["Senior Brand Designer"]]
+      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job.", ["Senior Brand Designer"], ["See resume samples", "/resume-samples"]]
     ]
   },
   "faq": [
@@ -79,7 +79,7 @@
     ["Will the proofreader rewrite my resume?", "No. It corrects mistakes and removes repeated details. You see the text before and after each fix, and nothing changes until you apply it."],
     ["Can I undo a fix?", "Yes. You can undo a single fix or all of them, and you can dismiss a suggestion you do not agree with."],
     ["Can I use ChatGPT to proofread my resume?", "You can, but you paste the text in, ask for each type of check and copy the corrections back into your file. In Resumedone the fixes are applied in the resume itself, so the layout stays as it is."],
-    ["Which files can I upload?", "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC."],
+    ["Which files can I upload?", "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC.", ["No resume yet? Start with a template", "/resume-templates"]],
     ["Do spelling mistakes on a resume matter?", "Yes. In a study published in 2023, 445 recruiters in Belgium rated fictional resumes. With five spelling errors the chance of an interview was 18.5 percentage points lower than with none, and with two errors it was 7.3 points lower.", ["Source: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
     ["Is a resume proofreader the same as an ATS resume checker?", "No. An ATS resume checker scores how well hiring software can read a resume or how closely it matches a job ad. A resume proofreader corrects the language: spelling, grammar, punctuation and repeated details. The Resumedone proofreader does not give an ATS score."]
   ],

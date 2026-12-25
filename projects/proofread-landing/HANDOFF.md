@@ -148,6 +148,9 @@ On purpose different from the system:
 - Questions from Google US, 25 Dec 2026: "Can AI proofread my resume?" and "How do I proofread my resume?" (People also ask), "can chatgpt proofread my resume" (suggestion).
 - The numbers in "Do spelling mistakes on a resume matter?" come from Sterkens et al. (2023), a survey experiment with fictional resumes. Do not write that they are real hiring results. A question takes a source as its third value in the JSON.
 - After launch, add the page to Key pages in `llms.txt`, for example: `[AI resume proofreader](https://resumedone.co/ai-resume-proofreader): checks a resume for spelling, grammar, punctuation and repeated details and applies the fixes in the resume.` The file does not mention proofreading today.
+- The names in the demo panel are not headings, so the outline of the page starts with its own sections and not with "Contact details, 1 issue".
+- Two links go from the text to other pages: `/resume-samples` and `/resume-templates`.
+- Measured on a slow phone (1.6 Mbit/s, 4x slower processor, local server, 25 Dec 2026): largest text at 1.7 s, layout shift 0.013, 270 KB in total.
 - Everything is in the first HTML response. Keep it that way.
 - JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
 - After launch: add the URL to the sitemap and link to it from the home page and `/ai-resume-translator`. No `hreflang` until the page is translated.
