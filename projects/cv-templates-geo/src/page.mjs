@@ -494,9 +494,11 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
   }).filter(Boolean).join("\n\n");
 
   const h1 = brand.slug === "elegant-cv" ? `<span>${g.h1a.replace(/^(Elegant|ATS)/, "<em>$1</em>")}</span> ${g.h1b}` : `<span>${g.h1a}</span> ${g.h1b}`;
+  // CV Lite: the first words are selected like text in an editor, in the color of the sheet next to them. cv-lite.js keeps the two in step.
+  const picked = lite && !filter ? ` class="lt-pick${colors.pale.includes(hero[0]) ? " is-pale" : ""}" style="--tone:#${colors.templates[hero[0]][first(hero[0])][0]}"` : "";
   const copy = `<div class="rd-hero-copy"${filter ? " data-hero-ctas" : ""}>
         ${crumbNav}
-        <h1 id="rd-h1">${h1}</h1>
+        <h1 id="rd-h1"${picked}>${h1}</h1>
         <p class="rd-lead">${esc(g.lead)}</p>${filter ? "" : `
         <div class="rd-ctas" data-hero-ctas>
             ${ctas(g, brand, "hero")}

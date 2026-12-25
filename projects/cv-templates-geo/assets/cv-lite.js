@@ -6,7 +6,7 @@
   const still = matchMedia("(prefers-reduced-motion: reduce)");
   const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-  const hero = $("[data-hero-tabs]"), art = hero?.parentElement;
+  const hero = $("[data-hero-tabs]"), art = hero?.parentElement, title = $("#rd-h1.lt-pick");
   if (hero) {
     const sheets = $$(".rd-sheet", hero), rails = $$(".lt-rail", hero);
     const state = sheets.map((_, i) => ({ at: Number(rails[i].style.getPropertyValue("--at")), shown: 0, auto: JSON.parse(rails[i].dataset.auto) }));
@@ -14,8 +14,10 @@
 
     const tone = () => {
       const dot = rails[current].children[state[current].at];
-      art.style.setProperty("--tone", dot.style.getPropertyValue("--c"));
-      art.classList.toggle("is-pale", "pale" in rails[current].dataset);
+      for (const el of [art, title]) {
+        el?.style.setProperty("--tone", dot.style.getPropertyValue("--c"));
+        el?.classList.toggle("is-pale", "pale" in rails[current].dataset);
+      }
     };
     const load = (dot) => { const img = new Image(); img.src = dot.dataset.src; return img.decode().then(() => img, () => null); };
     const warm = (rail) => $$("[data-src]", rail).forEach((dot) => { new Image().src = dot.dataset.src; });

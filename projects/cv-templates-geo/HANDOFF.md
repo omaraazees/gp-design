@@ -85,6 +85,8 @@ All brands use the same sections from `page.mjs`, `styles.css` and `motion.css`.
 - Lists, start colors and order are in `src/colors.json`. `tools/samples.py` draws the pictures again, it needs the portrait photos, which are not in this repo.
 - Tried and rejected: notes on a dimmed page (the template got too dark) and a before and after slider (the category cards looked alike).
 
+**Title of the CV Lite hero**: "Write It Once." is selected like text in an editor, with a caret (`.lt-pick`). The selection has the color of the sheet next to it and changes with the swatches: `tone()` in `cv-lite.js`. It is drawn once, with `transform`; with reduced motion it is there from the start. Only on the main page of a country.
+
 **Category cards of CV Lite**
 
 - Each card shows what its question is about. ATS: a line reads the page and the fields come out. Simple: the color leaves the page. Modern: the color moves from the side to the top. Creative: a portrait and a name, still. Word: somebody changes one word in the file.
