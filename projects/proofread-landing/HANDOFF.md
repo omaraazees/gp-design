@@ -24,6 +24,12 @@ Three directions were compared on 24 Dec 2026. **Editor** was chosen: the hero i
 - Rejected, Red pen: the headline was a typo corrected in the text ("tpyo"). It needs a new joke in every language, and a crawler reads the wrong word in the H1.
 - Rejected, Before / after slider: it shows the result and not the feature, and it depends on red marks in the resume that the product does not have.
 
+Two sections were compared as variants on 25 Dec 2026:
+
+- **Comparison: Same typo.** Rejected: the table (nothing to see), Versus (a switch hides one rival) and Work left (a score out of 5 that we gave ourselves).
+- **Own checks: Marked.** Rejected: four text columns, a checklist to tick (work that leads nowhere on a landing page) and a split panel.
+- Section 4 is still open. Its variants are only in the review artifact.
+
 ## Files
 
 - `src/resumedone.json`: every word of the page, the demo, the sample resume and the screen reader labels included
@@ -42,6 +48,7 @@ Copy the JSON, translate the values and keep the keys. No text is shared between
 - `lang` and `dir` set the language, the date format, the numbers and the direction.
 - `fixAll`, `left` and `applied` have one text per plural form (`one`, `few`, `many`, `other`, as in `Intl.PluralRules`). `other` is required.
 - `sample.fields` is the resume. A number in a list is the place of that issue in `sample.issues`. A missing field stops the build.
+- `yours.items` ends with the texts to mark in the resume. They must be in `sample.fields` exactly like that, or the build stops.
 - Write a real typo of the language in issue 0. Do not translate "releaunch".
 - Issue 3, the missing article, has `"demo": false`: it is only in "What it catches". For a language without articles, take a mistake that language does have, or remove `issue` from that check and it becomes text only.
 - The build makes one file per brand today. A language needs its own route and `hreflang`, as in `cv-templates-geo`.
@@ -54,8 +61,8 @@ Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and 
 2. What it catches: one enlarged part of the resume per group
 3. How to proofread your resume in 4 steps
 4. What does the Resumedone resume proofreader do: answer paragraph and facts
-5. Resume proofreader, spell checker or AI chat: table
-6. What you still need to check yourself
+5. Resume proofreader, spell checker or AI chat: one typo followed through three tools, with the facts under each
+6. What you still need to check yourself: numbers in the list and on the sample resume
 7. Questions
 8. Closing buttons
 
@@ -78,8 +85,9 @@ Every section has one, and each shows something about the feature. Titles and pa
 | Demo | A highlighter passes over the corrected word and leaves on the other side. With "Apply all" the marks follow each other. The check is written in its circle, the cards slide to their new place |
 | What it catches | The view moves in on the word, the mistake is marked, the note slides up, the strike line is drawn, the new text appears, then the resume is corrected. Starts when 60% is in view and plays again each time it comes back on screen |
 | Steps | The pictures arrive in reading order. Then the arrow goes up, the proofread mark is drawn, the button is pressed and the word changes, the check is written. Plays again each time the steps come back on screen, and one step plays when you point at it. It does not loop: four loops next to the text pull the eye away from reading |
-| Facts, own checks | The items arrive one by one, the first one from furthest away |
-| Table | Our column fills from top to bottom, each check is written as the color passes |
+| Facts | The items arrive one by one, the first one from furthest away |
+| Comparison | The same typo starts in three tools at once. Ours: marked, Apply fix is pressed, the note folds and the resume is corrected. Spell checker: wavy line, menu, one pick. AI chat: question, answer, Copy. It ends on "Copied", because pasting is still to do. Plays again like the steps |
+| Own checks | A marker goes over each place, from top to bottom. Pointing at an item dims the other places |
 | Questions | They only fade in, they are there to be read |
 | Closing | The corrected resume slides up at an angle and settles straight, then its fixes are marked one by one |
 
@@ -125,7 +133,7 @@ On purpose different from the system:
 ## SEO and GEO
 
 - Main query: ai resume proofreader. Second: resume grammar checker, covered in the text and not in the H1.
-- Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The facts under it are a `dl`, the comparison is a real `table`, the steps are an `ol`.
+- Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The facts under it are a `dl`, each tool in the comparison is a heading with its own `dl`, the steps are an `ol`.
 - Two of the questions come from People also ask for the main query: "Can AI proofread my resume?" and "Can ChatGPT be used as a proofreader?" (Google US, 24 Dec 2026).
 - Everything is in the first HTML response. Keep it that way.
 - JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
@@ -147,7 +155,7 @@ On purpose different from the system:
 | Upload formats | PDF, Word, ODT, TXT, RTF, HTML, JPG, PNG, HEIC | Read from the upload field on 16 Dec 2026 |
 | What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
-| Layout stays the same after a fix | Comparison table and questions | Longer text can move a line to the next page |
+| Layout stays the same after a fix | Comparison and questions | Longer text can move a line to the next page |
 
 ## Not done
 

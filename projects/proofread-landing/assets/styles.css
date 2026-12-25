@@ -21,7 +21,7 @@ h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
 ol, ul { padding: 0; list-style: none; }
 a, button, summary { touch-action: manipulation; }
 h1, h2, h3 { font-weight: 700; text-wrap: balance; overflow-wrap: break-word; }
-p, dd, td { text-wrap: pretty; }
+p, dd { text-wrap: pretty; }
 /* "Landing type steps" of the design system: desktop, tablet, phone. */
 h1 { font-size: 64px; line-height: 72px; letter-spacing: -0.02em; }
 h1 span { color: var(--headline-accent); }
@@ -47,11 +47,6 @@ ins { color: var(--success-text-strong); text-decoration: none; }
 .pr-login::before, .pr-start::before { content: ""; position: absolute; inset: -2px 0; }
 
 /* Table and questions */
-table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.5; }
-th, td { width: 24%; padding: 16px 24px 16px 0; border-bottom: 1px solid var(--rule); text-align: start; vertical-align: top; }
-td { color: var(--link-muted); }
-th { font-weight: 600; }
-thead th { font-weight: 700; }
 tbody td:nth-of-type(1) { color: var(--wordmark); font-weight: 600; }
 
 details { border-bottom: 1px solid var(--border-primary); }
@@ -144,20 +139,63 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .s-done b { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; color: var(--success-text-strong); }
 .s-done span { padding: 8px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--border-primary); text-align: center; font-weight: 600; color: var(--wordmark); }
 
-.pr-scroll { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--thumb) transparent; }
-.pr-vs .pr-scroll { padding: 24px 32px; border: 1px solid var(--border-primary); border-radius: var(--radius-lg); background: var(--bg-primary); }
-.pr-vs table { min-width: 800px; border-collapse: separate; border-spacing: 0; }
-.pr-vs th, .pr-vs td { width: 25%; padding: 18px 24px; border-bottom: 1px solid var(--rule); font-size: 16px; line-height: 24px; }
-.pr-vs th[scope="row"], .pr-vs thead td { padding-inline-start: 0; }
-.pr-vs thead th { font-size: 18px; }
-.pr-vs tr > :nth-child(2) { background: var(--bg-brand-subtle); border-bottom-color: rgb(22 136 254 / 0.16); }
-.pr-vs thead tr > :nth-child(2) { border-radius: 8px 8px 0 0; color: var(--blue-on-tint); }
-.pr-vs tbody tr:last-child > * { border-bottom: 0; }
-.pr-vs tbody tr:last-child > :nth-child(2) { border-radius: 0 0 8px 8px; }
-.pr-vs tbody td:nth-of-type(1) svg { margin-inline-end: 8px; vertical-align: -3px; color: var(--link-hover); }
+/* Comparison: one typo in three tools. c- is the picture on top of each card */
+.pr-vs ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.pr-vs li { padding: 8px 8px 12px; border-radius: var(--radius-lg); background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); }
+.pr-vs li:first-child { box-shadow: 0 0 0 2px var(--border-brand), 0 16px 40px -16px rgb(29 44 67 / 0.2); }
+.pr-vs h3 { margin: 24px 16px 8px; }
+.pr-vs li > dl { margin-inline: 16px; }
+.pr-vs li > dl > div { padding: 12px 0; border-top: 1px solid var(--rule); }
+.pr-vs li > dl > div:first-child { border: 0; }
+.pr-vs li > dl dt { font-size: 14px; line-height: 20px; color: var(--link-muted); }
+.pr-vs li > dl dd { font-size: 16px; line-height: 24px; font-weight: 600; }
+.c-shot { position: relative; height: 340px; overflow: hidden; border-radius: 6px; background: var(--dashboard-bg); font-size: 15px; line-height: 22px; }
+.c-shot i { font-style: normal; }
+/* Both words share one place, so nothing moves when the new one covers the old one. */
+.c-word { display: inline-grid; border-radius: 2px; text-align: center; }
+.c-word > * { grid-area: 1 / 1; margin: 0 -2px; padding: 0 2px; border-radius: 2px; }
+.c-word > span { background: linear-gradient(var(--banner-error-border), var(--banner-error-border)) 0 0 / 100% 100% no-repeat; }
+.c-word > b, .c-chat div b:not(.c-btn b) { background: linear-gradient(var(--banner-success-border), var(--banner-success-border)) 0 0 / 100% 100% no-repeat; font-weight: inherit; color: var(--wordmark); }
+.c-btn { min-height: 36px; padding: 8px 14px; display: inline-grid; border-radius: 6px; background: var(--button-primary-bg_hover); color: var(--text-white); font-size: 14px; line-height: 20px; font-weight: 600; }
+.c-cv { position: absolute; inset: 24px 0 0 24px; overflow: hidden; border-radius: 4px 0 0 0; background: var(--bg-primary); box-shadow: var(--shadow-lg); }
+.c-cv .bp { position: absolute; left: -391px; top: -232px; zoom: 1.12; }
+.c-note, .c-done { position: absolute; inset-inline: 16px; bottom: 16px; padding: 16px; border-radius: 8px; background: var(--bg-primary); box-shadow: var(--shadow-xl); }
+.c-note { opacity: 0; }
+.c-note .ed-diff { margin: 8px 0 12px; }
+.c-note .ed-diff > p { display: none; }
+.c-done { display: grid; grid-template-columns: auto 1fr; gap: 12px; background: var(--banner-success-bg); box-shadow: 0 0 0 1px var(--banner-success-border), var(--shadow-lg); }
+.c-done small { display: block; font-size: 14px; color: var(--link-muted); }
+.c-text { position: absolute; inset: 24px 24px 0; padding: 24px 20px; border-radius: 4px 4px 0 0; background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); font-size: 18px; line-height: 30px; }
+.c-text .c-word > span { background: none; text-decoration: underline wavy var(--text-error-primary) 1.5px; text-underline-offset: 2px; }
+.c-menu { width: 176px; margin-top: 12px; margin-inline-start: 72px; padding: 6px; display: grid; border-radius: 8px; background: var(--bg-primary); box-shadow: var(--shadow-xl); font-size: 16px; line-height: 24px; }
+.c-menu > * { padding: 8px 12px; border-radius: 4px; }
+.c-menu b { background: var(--chip-active); }
+.c-menu span { color: var(--link-muted); }
+.c-chat { height: 100%; padding: 20px; display: grid; gap: 14px; align-content: center; }
+.c-chat > * { max-width: 88%; padding: 12px 14px; border-radius: 14px; }
+.c-chat > p { justify-self: end; background: color-mix(in oklch, var(--wordmark) 10%, var(--bg-primary)); }
+.c-chat > div { background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); }
+.c-chat .c-btn { margin-top: 10px; background: none; box-shadow: inset 0 0 0 1px var(--border-primary); color: var(--link-muted); }
+.c-chat .c-btn > * { grid-area: 1 / 1; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.c-chat .c-btn > span { opacity: 0; }
 
-.pr-yours ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
-.pr-yours li p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--muted); }
+/* Own checks: the numbers in the list are the numbers in the resume */
+.pr-yours { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px 80px; align-items: center; }
+.pr-yours .pr-text { margin-top: 16px; }
+.pr-yours ol { margin-top: 24px; margin-inline-start: -16px; counter-reset: n; }
+.pr-yours li { position: relative; padding: 14px 16px; padding-inline-start: 60px; border-radius: 8px; counter-increment: n; transition: background-color 150ms ease; }
+.pr-yours li::before { content: counter(n); position: absolute; inset-inline-start: 16px; top: 14px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--banner-warning-border); font-size: 15px; font-weight: 700; }
+.pr-yours h3 { font-size: 18px; line-height: 28px; }
+.pr-yours li p { font-size: 16px; line-height: 24px; color: var(--muted); }
+.y-page { position: relative; height: 560px; overflow: hidden; border-radius: var(--radius-lg); background: var(--dashboard-bg); }
+.y-page .bp { position: absolute; left: 32px; top: 32px; zoom: 0.74; box-shadow: var(--shadow-lg); }
+.y-page mark { padding: 1px 2px; border-radius: 2px; background: linear-gradient(var(--banner-warning-border), var(--banner-warning-border)) 0 0 / 100% 100% no-repeat; color: var(--wordmark); transition: opacity 150ms ease; }
+.y-page mark::after { content: attr(data-spot); display: inline-grid; place-items: center; width: 17px; height: 17px; margin-inline-start: 3px; border-radius: 50%; background: var(--wordmark); color: var(--text-white); font: 700 11px/17px var(--font-sans); vertical-align: 1px; }
+/* Pointing at an item leaves only its places in the resume. */
+@media (hover: hover) and (pointer: fine) {
+  .pr-yours li:hover { background: var(--banner-warning-bg); }
+  .pr-yours:has(li:nth-child(1):hover) mark:not([data-spot="1"]), .pr-yours:has(li:nth-child(2):hover) mark:not([data-spot="2"]), .pr-yours:has(li:nth-child(3):hover) mark:not([data-spot="3"]), .pr-yours:has(li:nth-child(4):hover) mark:not([data-spot="4"]) { opacity: 0.3; }
+}
 
 .pr-faq h2 { margin-bottom: 32px; text-align: center; }
 .pr-faq > div { max-width: 800px; margin-inline: auto; border-top: 1px solid var(--border-primary); }
@@ -258,14 +296,19 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-lead { font-size: 18px; line-height: 28px; }
   .ed-catch h3 { font-size: 28px; line-height: 36px; }
   .ed-catch article + article { margin-top: 64px; }
-  .pr-answer, .pr-yours ul, .pr-steps ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pr-answer { grid-template-columns: minmax(0, 1fr); }
+  .pr-steps ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pr-answer, .pr-vs ul, .pr-yours { grid-template-columns: minmax(0, 1fr); }
   .ed-catch article, .ed-catch article:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .ed-catch article:nth-of-type(even) > div:first-child { order: 0; }
   .pr-band { padding-inline-start: 40px; }
 }
 /* The name on the resume stays whole next to the panel. */
 @media (max-width: 819.98px) { .ed-pan .bp { zoom: 0.61; } }
+/* Tablets: picture and facts side by side, so the three tools stay close together. */
+@media (min-width: 768px) and (max-width: 1099.98px) {
+  .pr-vs li { padding: 8px; display: grid; grid-template: auto 1fr / minmax(0, 1fr) minmax(0, 1fr); }
+  .c-shot { grid-row: span 2; }
+}
 @media (max-width: 767.98px) {
   .pr-header { min-height: 64px; }
   .pr-login { display: none; }
@@ -294,9 +337,9 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .crop-grammar .bp { left: -440px; }
   .crop-repeated .bp { left: -500px; }
   .ed-note { inset-inline: 12px; bottom: 12px; width: auto; }
-  .pr-answer dl, .pr-steps ol, .pr-yours ul { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .pr-vs th[scope="row"] { position: static; }
-  .pr-vs .pr-scroll { padding: 8px 16px; }
+  .pr-answer dl, .pr-steps ol { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .y-page { height: 330px; }
+  .y-page .bp { left: 12px; top: 12px; zoom: 0.43; }
   .pr-band { min-height: 0; padding: 40px 20px 0; grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .pr-band-art { position: static; height: 260px; overflow: hidden; }
   .pr-band-art .bp { zoom: 0.4; }
@@ -380,16 +423,52 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .is-waiting .s-done span { opacity: 0; translate: 0 10px; }
 
   /* Lists arrive one by one. The questions only fade: they are there to be read and clicked. */
-  .pr-answer dl > div, .pr-yours li, .pr-faq details { transition: opacity 350ms ease var(--at, 0ms), translate 650ms var(--ease-out) var(--at, 0ms); }
-  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li, .pr-faq .is-waiting > details { opacity: 0; }
-  .pr-answer .is-waiting > div, .pr-yours .is-waiting > li { translate: 0 20px; }
-  .pr-answer .is-waiting > div:first-child, .pr-yours .is-waiting > li:first-child { translate: 0 36px; }
+  .pr-answer dl > div, .pr-faq details { transition: opacity 350ms ease var(--at, 0ms), translate 650ms var(--ease-out) var(--at, 0ms); }
+  .pr-answer .is-waiting > div, .pr-faq .is-waiting > details { opacity: 0; }
+  .pr-answer .is-waiting > div { translate: 0 20px; }
+  .pr-answer .is-waiting > div:first-child { translate: 0 36px; }
 
-  /* Table: only our column moves. It fills from top to bottom and each check is written as the color passes. */
-  .pr-vs tbody tr > :nth-child(2) { background: linear-gradient(var(--bg-brand-subtle), var(--bg-brand-subtle)) 0 0 / 100% 100% no-repeat; transition: background-size 350ms var(--ease-out) var(--at, 0ms); }
-  .pr-vs td svg { transition: clip-path 400ms var(--ease-in-out) calc(150ms + var(--at, 0ms)); }
-  .pr-vs .is-waiting tr > :nth-child(2) { background-size: 100% 0; }
-  .is-waiting :is(td, .s-done b) svg { clip-path: inset(0 100% 0 0); }
+  .s-done b svg, .c-done svg, .c-word > b { clip-path: inset(0); } /* a clip only moves between two insets */
+  .is-waiting .s-done b svg { clip-path: inset(0 100% 0 0); }
+
+  /* Comparison: the same typo starts in three tools at once, and each one does what it has to do to get rid of it.
+     Ours: the mistake is marked, the note slides up, the button is pressed, the note folds and the resume is corrected.
+     Spell checker: the wavy line, the menu from the word, one pick. AI chat: the question, the answer, a copy that still has to be pasted. */
+  .c-shot { --t: var(--at, 0ms); }
+  .c-cv, .c-text { transition: opacity 300ms ease var(--t), translate 700ms var(--ease-out) var(--t); }
+  .c-word > span { transition: background-size 400ms var(--ease-in-out) calc(var(--t) + 450ms), text-decoration-color 300ms ease calc(var(--t) + 450ms); }
+  .c-word > b { transition: clip-path 450ms var(--ease-in-out) calc(var(--t) + 2050ms); }
+  .c-note { transform-origin: 50% 100%; }
+  .c-shot:not(.is-waiting) .c-note { animation: note 1400ms calc(var(--t) + 750ms) backwards; } /* comes, waits for the press, folds */
+  .c-note del { text-decoration-color: transparent; background: linear-gradient(currentColor, currentColor) 0 55% / 100% 1.5px no-repeat; transition: background-size 300ms var(--ease-in-out) calc(var(--t) + 1100ms); }
+  .c-shot:not(.is-waiting) .c-note .c-btn { animation: press 320ms ease calc(var(--t) + 1700ms); }
+  .c-done { transition: opacity 200ms ease calc(var(--t) + 2000ms), translate 450ms var(--ease-out) calc(var(--t) + 2000ms); }
+  .c-done svg { transition: clip-path 300ms var(--ease-in-out) calc(var(--t) + 2200ms); }
+  .c-menu { transform-origin: 0 0; transition: opacity 150ms ease calc(var(--t) + 950ms), scale 220ms var(--ease-out) calc(var(--t) + 950ms); }
+  .c-menu b { transition: background-color 150ms ease calc(var(--t) + 1450ms); }
+  .c-shot:not(.is-waiting) .c-menu b { animation: press 320ms ease calc(var(--t) + 1700ms); }
+  .c-chat > * { transform-origin: 0 100%; transition: opacity 250ms ease calc(var(--t) + 1300ms), translate 500ms var(--ease-out) calc(var(--t) + 1300ms), scale 500ms var(--ease-out) calc(var(--t) + 1300ms); }
+  .c-chat > p { transform-origin: 100% 100%; transition-delay: calc(var(--t) + 200ms); }
+  .c-chat div p b { transition: background-size 400ms var(--ease-in-out) calc(var(--t) + 1700ms); }
+  .c-shot:not(.is-waiting) .c-chat .c-btn { animation: press 320ms ease calc(var(--t) + 2500ms); }
+  .c-chat .c-btn > * { transition: opacity 200ms ease calc(var(--t) + 2650ms), filter 200ms ease calc(var(--t) + 2650ms); }
+  @keyframes note { from { opacity: 0; translate: 0 40px; animation-timing-function: var(--ease-out); } 36%, 86% { opacity: 1; translate: none; scale: 1; animation-timing-function: var(--ease-out); } to { opacity: 0; scale: 0.96; } }
+  .is-waiting :is(.c-cv, .c-text) { opacity: 0; translate: 0 28px; }
+  .is-waiting.is-again :is(.c-cv, .c-text) { opacity: 1; translate: none; }
+  .is-waiting .c-word > span, .is-waiting .c-chat div p b { background-size: 0 100%; text-decoration-color: transparent; }
+  .is-waiting .c-word > b { clip-path: inset(0 100% 0 0); }
+  .is-waiting .c-note del { background-size: 0 1.5px; }
+  .is-waiting .c-done { opacity: 0; translate: 0 12px; }
+  .is-waiting .c-done svg { clip-path: inset(0 100% 0 0); }
+  .is-waiting .c-menu { opacity: 0; scale: 0.95; }
+  .is-waiting .c-menu b { background-color: transparent; }
+  .is-waiting .c-chat > * { opacity: 0; translate: 0 16px; scale: 0.97; }
+  .is-waiting .c-chat .c-btn > span { opacity: 1; }
+  .is-waiting .c-chat .c-btn > b { opacity: 0; filter: blur(2px); }
+
+  /* Own checks: a marker goes over each place, from the top of the resume to the bottom. */
+  .y-page mark { transition: background-size 500ms var(--ease-in-out) calc(200ms + var(--at, 0ms)), opacity 150ms ease; }
+  .y-page.is-waiting mark { background-size: 0 100%; }
 
   /* Closing: the corrected resume slides up like a sheet of paper and settles straight, then its fixes are marked one by one. */
   .pr-band-art .bp { transform-origin: 0 100%; transition: translate 1000ms var(--ease-out), rotate 1000ms var(--ease-out); }

@@ -64,7 +64,6 @@
       ["Where the fix goes", "Into your resume, the layout stays", "Into the text you typed", "Into a reply you copy back"],
       ["Repeated skills or address details", "Checked every time", "Usually not checked", "If you ask for it"],
       ["Shows which section has the issue", "Yes", "Underlines the word", "If you ask for it"],
-      ["Before and after for each change", "Yes", "A suggestion per word", "If you ask for it"],
       ["Best for", "A full resume before you send it", "Typing in any app", "Rewording a sentence"]
     ]
   },
@@ -72,10 +71,10 @@
     "h2": "What you still need to check yourself",
     "intro": "A proofreader sees the text, not your career. It cannot know that these are wrong:",
     "items": [
-      ["Facts", "Dates, job titles, figures and company names."],
-      ["Contact details", "Call the number and send yourself an email."],
-      ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname."],
-      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job."]
+      ["Facts", "Dates, job titles, figures and company names.", ["Mar 2022 - Present", "14 clients", "20% lift"]],
+      ["Contact details", "Call the number and send yourself an email.", ["+1 (212) 555-0193", "emily.carter@example.com"]],
+      ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname.", ["Northbeam Studio", "Halden Rowe"]],
+      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job.", ["Senior Brand Designer"]]
     ]
   },
   "faq": [
@@ -148,6 +147,12 @@
         "other": "{n} fixes applied"
       },
       "formats": ["PDF", "Word"]
+    },
+    "compare": {
+      "ignore": "Ignore",
+      "ask": "Check this line for typos:",
+      "copy": "Copy",
+      "copied": "Copied"
     }
   },
   "sample": {

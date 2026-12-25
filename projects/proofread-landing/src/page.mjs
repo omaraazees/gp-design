@@ -69,6 +69,20 @@ const shots = (c) => { const t = c.ui.steps, x = c.sample.issues[0]; return [
   `<div class="s-done"><b>${icon(I.check, 18)}${esc(count(c, t.applied, c.sample.issues.filter(inDemo).length))}</b>${t.formats.map((f) => `<span>${esc(f)}</span>`).join("")}</div>`,
 ]; };
 
+// The comparison follows one typo through the three tools. Each picture ends where the tool leaves the correction.
+const rivals = (c) => { const t = c.ui, x = c.sample.issues[0], [a, , z] = x.context.map(esc), word = `<span class="c-word"><span>${esc(x.before)}</span><b>${esc(x.after)}</b></span>`; return [
+  `<div class="c-cv">${resume(c, (y) => (y === x ? word : plain(y)))}</div><div class="c-note"><b>${esc(x.title)}</b>${box(x, t)}<i class="c-btn">${esc(t.fix)}</i></div><div class="c-done"><span class="ed-state">${icon(I.check, 12)}</span><p>${context(x.context)}<small>${esc(t.before)}: <del>${esc(x.before)}</del></small></p></div>`,
+  `<div class="c-text"><p>${a}${word}${z}</p><div class="c-menu"><b>${esc(x.after)}</b><span>${esc(t.compare.ignore)}</span></div></div>`,
+  `<div class="c-chat"><p>${esc(t.compare.ask)} ${a}${esc(x.before)}${z}</p><div><p>${a}<b>${esc(x.after)}</b>${z}</p><i class="c-btn"><span>${esc(t.compare.copy)}</span><b>${icon(I.check, 14)}${esc(t.compare.copied)}</b></i></div></div>`,
+]; };
+
+// The resume with the parts that only its owner can check. Each number is the item in the list.
+const spots = (c) => c.yours.items.reduce((html, [, , parts], i) => parts.reduce((h, part) => {
+  const at = h.indexOf(esc(part));
+  if (at < 0) throw new Error(`yours.items: "${part}" is not in the sample resume`);
+  return `${h.slice(0, at)}<mark data-spot="${i + 1}">${esc(part)}</mark>${h.slice(at + esc(part).length)}`;
+}, html), resume(c, plain));
+
 function jsonLd(c, brand, url) {
   const site = brand.site, org = `${site}/#organization`;
   return { "@context": "https://schema.org", "@graph": [
@@ -101,7 +115,7 @@ export function render(id, brand) {
   const c = JSON.parse(fs.readFileSync(new URL(`${brand.slug}.json`, import.meta.url), "utf8")), t = c.ui, SITE = brand.site, url = SITE + ROUTE;
   const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${icon(I.upload, 22)}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${icon(I.create, 22)}${esc(c.ctaCreate)}</a></div>`;
   const image = `${SITE}/og/ai-resume-proofreader.jpg`;
-  const steps = shots(c);
+  const steps = shots(c), tools = rivals(c);
 
   return `<!doctype html>
 <html lang="${c.lang}" dir="${c.dir}" data-brand="${brand.slug}">
@@ -168,17 +182,15 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
       <dl>${c.answer.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
     </section>
 
-    <section class="pr-sec pr-vs">
+    <section class="pr-sec pr-vs" aria-labelledby="pr-compare">
       <div class="pr-head"><h2 id="pr-compare">${esc(c.compare.h2)}</h2><p class="pr-text">${esc(c.compare.intro)}</p></div>
-      <div class="pr-scroll" tabindex="0" role="region" aria-labelledby="pr-compare"><table>
-        <thead><tr><td></td>${c.compare.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead>
-        <tbody>${c.compare.rows.map(([h, ...cells]) => `<tr><th scope="row">${esc(h)}</th>${cells.map((x, i) => `<td>${i ? "" : icon(I.check, 18)}<span>${esc(x)}</span></td>`).join("")}</tr>`).join("")}</tbody>
-      </table></div>
+      <ul>${c.compare.cols.map((tool, i) => `<li><div class="c-shot" aria-hidden="true">${tools[i]}</div><h3>${esc(tool)}</h3><dl>${c.compare.rows.map(([k, ...v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v[i])}</dd></div>`).join("")}</dl></li>`).join("\n        ")}</ul>
     </section>
 
     <section class="pr-sec pr-yours" aria-labelledby="pr-yours">
-      <div class="pr-head"><h2 id="pr-yours">${esc(c.yours.h2)}</h2><p class="pr-text">${esc(c.yours.intro)}</p></div>
-      <ul>${c.yours.items.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ul>
+      <div><h2 id="pr-yours">${esc(c.yours.h2)}</h2><p class="pr-text">${esc(c.yours.intro)}</p>
+        <ol>${c.yours.items.map(([k, v]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}</p></li>`).join("")}</ol></div>
+      <div class="y-page" aria-hidden="true">${spots(c)}</div>
     </section>
 
     <section class="pr-sec pr-faq" aria-labelledby="pr-faq">
