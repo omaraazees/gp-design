@@ -72,13 +72,14 @@
 }
 
 /* Buttons and cards */
-/* Icons act out their button on hover: a new arrow follows the first one up into the file, the plus makes a quarter turn.
+/* Icons act out their button on hover: a new arrow follows the first one up into the file, the new page tips a little and its plus grows. The plus does not turn: halfway it would be a cross, which reads as delete.
    One spring for both, and transitions only, so leaving halfway turns the movement around instead of restarting it. */
 .rd-ci,
 .rd-ci-go,
-.rd-ci-turn {
+.rd-ci-file,
+.rd-ci-plus {
   transition: 260ms var(--ease-out);
-  transition-property: translate, rotate;
+  transition-property: translate, rotate, scale;
 }
 .rd-ci-old,
 .rd-ci-new {
@@ -87,9 +88,13 @@
 .rd-ci-new {
   opacity: 0;
 }
-.rd-ci-turn {
+.rd-ci-file,
+.rd-ci-plus {
   transform-box: view-box;
   transform-origin: 128px 128px;
+}
+.rd-ci-plus {
+  transform-origin: 128px 152px;
 }
 .rd-more svg {
   transition:
@@ -103,7 +108,7 @@
     box-shadow 250ms ease-out;
 }
 @media (hover: hover) and (pointer: fine) {
-  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
+  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-file, .rd-ci-plus),
   .rd-more:hover svg {
     transition-duration: 550ms;
     transition-timing-function: var(--spring-soft);
@@ -121,8 +126,11 @@
     opacity: 1;
     transition: opacity 160ms ease-out 50ms;
   }
-  .rd-btn:hover .rd-ci-turn {
-    rotate: 90deg;
+  .rd-btn:hover .rd-ci-file {
+    rotate: -6deg;
+  }
+  .rd-btn:hover .rd-ci-plus {
+    scale: 1.3;
   }
   .rd-more:hover svg {
     translate: 0 2px;
@@ -994,16 +1002,17 @@
   .rd-foot .rd-page {
     transition: none;
   }
-  .rd-btn :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
+  .rd-btn :is(.rd-ci, .rd-ci-go, .rd-ci-file, .rd-ci-plus),
   .rd-more svg,
   .rd-card .rd-prev img {
     transition: box-shadow 150ms ease-out;
   }
-  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-turn),
+  .rd-btn:hover :is(.rd-ci, .rd-ci-go, .rd-ci-file, .rd-ci-plus),
   .rd-more:hover svg,
   .rd-more[aria-expanded="true"]:hover svg,
   .rd-card:hover .rd-prev img {
     translate: none;
+    rotate: none;
     scale: none;
   }
   .rd-btn:hover .rd-ci-old {
