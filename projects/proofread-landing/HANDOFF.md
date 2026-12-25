@@ -143,7 +143,7 @@ On purpose different from the system:
 - **Main query: ai resume proofreader** (with "resume proofreader" and "proofread my resume"). It names what the tool does, and only one of the results on page one is a page made for it (Resume Worded). It is in the title, the H1, the lead and the URL.
 - **Second: resume grammar checker.** In the title and the text, not in the H1. Enhancv, Resume Worded and Teal have a page for it, next to Grammarly and Scribbr. In Google Trends (worldwide, 5 years) it was the largest of the group until 2025 and fell in 2026, while "resume proofreading" went up. All of them are small, so the lines are noisy. Check the volumes in a keyword tool.
 - **Not a target: resume checker.** Far more searches, but the results are ATS score tools and this tool gives no score. One question explains the difference.
-- "Free" is in most of the suggestions for these queries. The page does not use the word for the check, because it is not confirmed (see Confirm before launch). If the check is free, put it in the title and the hero. That is the biggest gain left.
+- "Free" is in most of the suggestions for these queries, so it is in the title, the H1 and the lead. The check and the fixes are free (confirmed on 25 Dec 2026), PDF and Word downloads are not. Keep the download rule in the lead whenever "free" is there.
 - Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The formats and the download rule are in the note under the magnifier, each tool in the comparison is a heading with its own `dl`, the steps are an `ol`.
 - Questions from Google US, 25 Dec 2026: "Can AI proofread my resume?" and "How do I proofread my resume?" (People also ask), "can chatgpt proofread my resume" (suggestion).
 - The numbers in "Do spelling mistakes on a resume matter?" come from Sterkens et al. (2023), a survey experiment with fictional resumes. Do not write that they are real hiring results. A question takes a source as its third value in the JSON.
@@ -167,7 +167,6 @@ On purpose different from the system:
 | --- | --- | --- |
 | Where an upload lands | "Open the Finish it step" in step 2 | Today the check is on the last step of the builder. A visitor from this page expects the results right after the upload. Best fix: open the proofread results directly |
 | Upload formats | PDF, Word, ODT, TXT, RTF, HTML, JPG, PNG, HEIC | Read from the upload field on 16 Dec 2026 |
-| What is paid | "Downloading requires a subscription" | Can the check and the fixes be used before paying? If yes, say it in the hero |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
 | Layout stays the same after a fix | Comparison and questions | Longer text can move a line to the next page |
 
