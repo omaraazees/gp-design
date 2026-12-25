@@ -376,12 +376,17 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-steps ol { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .y-page { height: 330px; }
   .y-page .bp { left: 12px; top: 12px; zoom: 0.43; }
-  .pr-band { min-height: 0; padding: 40px 20px 0; grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .pr-band-art { position: static; height: 260px; overflow: hidden; }
-  .pr-band-art .bp { zoom: 0.4; }
+  /* The closing section: centered like the hero, and only the main column of the resume, large enough to read the corrected words. */
+  .pr-band { --z: 0.62; min-height: 0; padding: 48px 20px 0; grid-template-columns: minmax(0, 1fr); gap: 40px; text-align: center; }
+  .pr-band-title { margin-inline: auto; }
+  .pr-band-art { position: static; justify-self: center; width: calc(538px * var(--z)); height: 264px; overflow: hidden; border-radius: var(--radius-lg) var(--radius-lg) 0 0; background: var(--bg-primary); box-shadow: var(--shadow-xl); }
+  .pr-band-art .bp { zoom: var(--z); margin-inline-start: -256px; box-shadow: none; }
 }
 /* A wide phone or a narrow window has room for a larger resume and glass. */
-@media (min-width: 560px) and (max-width: 767.98px) { .l-view { height: 520px; } .l-page .bp { zoom: 0.62; } .l-glass { width: 270px; height: 270px; } .l-in .bp { zoom: 1.5; } }
+@media (min-width: 560px) and (max-width: 767.98px) { .pr-band { --z: 0.8; } .l-view { height: 520px; } .l-page .bp { zoom: 0.62; } .l-glass { width: 270px; height: 270px; } .l-in .bp { zoom: 1.5; } }
+@media (max-width: 409.98px) { .pr-band { --z: 0.56; } }
+@media (max-width: 374.98px) { .pr-band { --z: 0.53; } }
+@media (max-width: 359.98px) { .pr-band { --z: 0.45; } }
 @media (max-width: 379.98px) { .ed-pan .bp { zoom: 0.58; } .l-page .bp { zoom: 0.33; } }
 /* Phones: the upload button stays in reach once the hero buttons are out of view. */
 @media (max-width: 767.98px) {
@@ -516,6 +521,11 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-band-art .bp { transform-origin: 0 100%; transition: translate 1000ms var(--ease-out), rotate 1000ms var(--ease-out); }
   .pr-band .mk { --mark: var(--banner-success-border); transition: background-size 450ms var(--ease-in-out) calc(550ms + var(--at, 0ms)); }
   .pr-band.is-waiting .bp { translate: 0 180px; rotate: 4deg; }
+  @media (max-width: 767.98px) {
+    .pr-band-art { transition: translate 1000ms var(--ease-out); }
+    .pr-band.is-waiting .pr-band-art { translate: 0 120px; }
+    .pr-band.is-waiting .bp { translate: none; rotate: none; }
+  }
 
   /* Questions open to their real height, where the browser can do it. */
   @supports (interpolate-size: allow-keywords) {
