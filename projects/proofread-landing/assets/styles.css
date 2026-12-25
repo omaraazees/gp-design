@@ -42,14 +42,24 @@ h3 { font-size: 22px; line-height: 28px; letter-spacing: -0.005em; }
 del { color: var(--text-error-primary); text-decoration: line-through; text-decoration-thickness: 1.5px; }
 ins { color: var(--success-text-strong); text-decoration: none; }
 
-/* Header: SiteHeader without the language switch, there is one language */
-.pr-header { min-height: 80px; padding: 11px max(clamp(16px, 3.1vw, 44px), calc((100% - 1352px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 13px; background: var(--landing-header-bg); }
+/* Header: SiteHeader. The language is a label until there is a second one. */
+.pr-header { min-height: 80px; padding: 11px var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: 13px; background: var(--landing-header-bg); }
 .pr-header nav { display: flex; align-items: center; gap: 24px; }
 .pr-logo { min-height: 44px; display: flex; align-items: center; gap: 11px; font-size: 22px; line-height: 24px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; color: var(--wordmark); }
 .pr-login, .pr-start { position: relative; font-size: 15px; font-weight: 600; text-decoration: none; }
-.pr-login { padding: 9px 8px; color: var(--landing-header-button-fg); }
+.pr-lang { display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; color: var(--text-primary_alt); }
+.pr-login { padding: 9px 8px; padding-inline-start: 20px; color: var(--landing-header-button-fg); }
 .pr-start { height: 40px; padding: 0 20px; border-radius: var(--cta-radius); background: var(--cta-2-bg); color: var(--cta-2-text); box-shadow: inset 0 0 0 2px var(--cta-2-ring); } /* the colors of the upload button */
+.pr-login svg { display: none; }
 .pr-login::before, .pr-start::before { content: ""; position: absolute; inset: -2px 0; }
+
+/* Like the live header: up to 980px Login is an icon and Get started leaves, the hero has both buttons. */
+@media (max-width: 980px) {
+  .pr-header .pr-start, .pr-login span { display: none; }
+  .pr-header nav { gap: 11px; }
+  .pr-login { width: 44px; height: 44px; margin-inline-end: -10px; padding: 0; display: grid; place-items: center; }
+  .pr-login svg { display: block; }
+}
 
 /* Questions */
 details { border-bottom: 1px solid var(--border-primary); }
@@ -110,6 +120,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .apply { min-width: 104px; background: var(--button-primary-bg_hover); color: var(--button-primary-fg); } /* one step darker than the main buttons, so 15px white text has 4.7:1 */
 .quiet { padding: 0 12px; background: none; color: var(--link-muted); }
 @media (hover: hover) and (pointer: fine) {
+  .pr-login:hover { color: var(--link-hover); }
   .pr-cta:hover, .pr-start:hover { background: var(--cta-2-bg-hover); }
   .apply:hover { background: color-mix(in oklch, var(--button-primary-bg_hover) 90%, black); }
   .pr-cta-2:hover { background: color-mix(in oklch, var(--cta-bg) 92%, black); }
@@ -333,7 +344,6 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 }
 @media (max-width: 767.98px) {
   .pr-header { min-height: 64px; }
-  .pr-login { display: none; }
   .pr-lead { font-size: 17px; line-height: 26px; }
   .pr-text { font-size: 16px; line-height: 25px; }
   .pr-ctas { width: 100%; grid-template-columns: minmax(0, 1fr); }

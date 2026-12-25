@@ -122,8 +122,7 @@ On purpose different from the system:
 | Upload below 980px | Shown, also in the sticky bar | See Buttons |
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
-| Language switch in the header | Left out | There is one language. Add it with the first translation |
-| Get started in the header | Blue like the upload button, not white with a shadow | Asked for in the review on 25 Dec 2026. The SiteHeader page of the design system still shows the white one |
+| Language in the header | A label, no list | There is one language. Connect the language list of the product with the first translation |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
 | Small blue text and Apply buttons | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. The two main buttons keep the brand colors, the one exception the design system allows |
 | Spacing inside the demo panel | 10, 12 and 14px in places | It copies the live Proofread panel |
