@@ -152,7 +152,7 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 
 ## Behavior
 
-- **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. "From abroad" has the Upload button only. The header has "Create new CV" on CV Lite. Resumedone has the live header: language, Login and "Get started", as the blue primary button instead of the live white one, 40px high with 12px corners. Up to 980px Login is an icon and "Get started" leaves, as on the live site. The US page says resume. Template cards keep "Use template".
+- **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. "From abroad" has the Upload button only. The header has "Create new CV" on CV Lite. Resumedone has `SiteHeader` of the design system, 80px high: language, Login and "Get started", as the blue primary button instead of the live white one, 40px high with 12px corners. Up to 980px Login is an icon and "Get started" leaves, as on the live site. The US page says resume. Template cards keep "Use template".
 - **Hero templates**: the popular ones, chosen by the client: Budapest, Riga, Vienna, Tokyo. Same order for every brand and country, `hero` in `src/samples.json`.
 - **Table links**: a template name goes to its card. If that card is still folded away, the list opens first. "See all templates" opens the whole list.
 - **Copy buttons** in "from abroad": the icon turns into a check for 1.5 seconds.

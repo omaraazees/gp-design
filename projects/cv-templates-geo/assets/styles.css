@@ -182,7 +182,12 @@ h2,
 .rd-start:hover {
   color: var(--landing-header-button-fg);
 }
-/* Resumedone: the live header, language then Login then Get started. The button is the primary button of the design system. */
+/* Resumedone: SiteHeader of the design system. Language, Login, then Get started as the blue primary button. */
+[data-brand="resumedone"] .rd-header {
+  min-height: 80px;
+  padding-block: 11px;
+  box-sizing: border-box;
+}
 [data-brand="resumedone"] .rd-start {
   min-height: 40px;
   border-radius: var(--radius-lg);
@@ -199,6 +204,7 @@ h2,
   color: var(--text-primary_alt);
 }
 [data-brand="resumedone"] .rd-login {
+  margin-inline-start: 12px;
   padding: 11px 20px;
   font-size: 15px;
   line-height: 22px;
@@ -218,7 +224,7 @@ h2,
   [data-brand="resumedone"] .rd-login {
     width: 44px;
     height: 44px;
-    margin-inline-end: -12px;
+    margin-inline: 0 -10px;
     padding: 0;
     display: grid;
     place-items: center;

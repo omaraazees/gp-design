@@ -547,7 +547,7 @@ ${sections}`;
     "elegant-cv": `${globe}
       <a href="${SITE}/login" class="rd-login">Login</a>`,
     "resumedone": `${globe}
-      <a href="${SITE}/login" class="rd-login" aria-label="Login">${icon("user")}<span>Login</span></a>
+      <a href="${SITE}/login" class="rd-login" aria-label="Login">${icon("user", 24)}<span>Login</span></a>
       <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_start">Get started</a>`,
   }[brand.slug] || `<a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${doc}</a>`;
 
