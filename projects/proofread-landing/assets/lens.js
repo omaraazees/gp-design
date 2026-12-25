@@ -15,14 +15,21 @@ document.querySelectorAll("[data-lens]").forEach((el) => {
     inner.style.transform = `translate(${r - edge - (x - p.left + v.left) * k}px, ${r - edge - (y - p.top + v.top) * k}px) scale(${fit})`;
   }
   // Near an edge the glass stays whole and only its content is on the word.
+  function aim() {
+    const v = box(view), m = box(page.querySelector(`[data-m="${on}"]`)), r = glass.offsetWidth / 2;
+    const x = m.left - v.left + m.width / 2, y = m.top - v.top + m.height / 2, large = m.width * (inner.offsetWidth / box(page).width);
+    put(x, y, clamp(x, r + 8, v.width - r - 8), clamp(y, r + 8, v.height - r - 8), Math.min(1, (glass.clientWidth * 0.86) / large));
+    return m.top;
+  }
   function go() {
     clearTimeout(timer);
     marks.forEach((x) => x.classList.remove("is-fixed"));
     view.classList.remove("is-free");
-    const v = box(view), m = box(page.querySelector(`[data-m="${on}"]`)), r = glass.offsetWidth / 2;
-    const x = m.left - v.left + m.width / 2, y = m.top - v.top + m.height / 2, large = m.width * (inner.offsetWidth / box(page).width);
-    put(x, y, clamp(x, r + 8, v.width - r - 8), clamp(y, r + 8, v.height - r - 8), Math.min(1, (glass.clientWidth * 0.86) / large));
-    timer = setTimeout(() => marks.forEach((x) => x.classList.toggle("is-fixed", x.dataset.m === on)), calm ? 0 : 1200);
+    const top = aim();
+    timer = setTimeout(() => {
+      marks.forEach((x) => x.classList.toggle("is-fixed", x.dataset.m === on));
+      if (Math.abs(box(page.querySelector(`[data-m="${on}"]`)).top - top) > 2 && !view.classList.contains("is-free")) aim(); // the shorter word moved to another line
+    }, calm ? 0 : 1200);
   }
   // Without the movement: for the first place, and after a change of the size.
   function jump(move) {

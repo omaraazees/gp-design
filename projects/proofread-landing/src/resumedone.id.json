@@ -1,0 +1,200 @@
+{
+  "lang": "id",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Koreksi CV dengan AI: Cek Ejaan dan Tata Bahasa | Resumedone",
+  "description": "Koreksi CV dengan AI. Temukan salah ketik, salah ejaan, dan tata bahasa yang keliru, bandingkan tiap perbaikan, lalu terapkan langsung di CV.",
+  "crumb": "Koreksi CV",
+  "h1": ["Koreksi CV", "dengan AI"],
+  "lead": "Periksa CV bagian demi bagian. Setiap salah ejaan dan tata bahasa tampil di samping perbaikannya, lalu Anda terapkan satu per satu atau sekaligus.",
+  "ctaUpload": "Unggah CV saya",
+  "ctaCreate": "Buat CV baru",
+  "ctaHeader": "Memulai",
+  "answer": {
+    "h2": "Apa fungsi koreksi CV Resumedone?",
+    "text": "Koreksi CV Resumedone adalah alat AI yang memeriksa seluruh CV untuk menemukan salah ejaan, tata bahasa, tanda baca, dan data yang berulang, lalu menerapkan perbaikannya langsung di dokumen. Setiap temuan menyebutkan bagian CV, menjelaskan masalahnya, dan menampilkan teks sebelum dan sesudah. Perbaikan bisa diterapkan satu per satu atau sekaligus, dan bisa dibatalkan.",
+    "tabs": "Tampilkan kesalahan di CV",
+    "issues": [2, 0, 3],
+    "note": "Bisa untuk file PDF, Word, ODT, TXT, RTF, dan HTML, atau foto CV Anda. Untuk mengunduh dalam format PDF atau Word diperlukan langganan."
+  },
+  "checks": {
+    "h2": "Kesalahan yang ditemukan di CV",
+    "intro": "Ini pemeriksa ejaan dan tata bahasa khusus untuk CV, yang hampir semua barisnya berupa poin singkat. Hasilnya terbagi dalam tiga kelompok ini.",
+    "items": [
+      { "type": "spelling", "title": "Salah ketik yang luput dari mata", "text": "Setelah dibaca sepuluh kali, mata otomatis melihat kata yang benar. Pemeriksaan ini membaca setiap bagian, termasuk jabatan dan judul.", "issue": 0 },
+      { "type": "grammar", "title": "“Di” yang salah tempat", "text": "Awalan “di” disambung, kata depan “di” dipisah. Dua hal ini sering tertukar di poin yang singkat. Tiap perbaikan menjelaskan alasannya.", "issue": 3 },
+      { "type": "repeated", "title": "Data yang sama dua kali", "text": "Satu keahlian tertulis dua kali, atau nama kota berulang di alamat. Ini sering terjadi saat mengimpor file lama atau memindahkan bagian.", "issue": 2 }
+    ]
+  },
+  "steps": {
+    "h2": "Cara mengoreksi CV dalam 4 langkah",
+    "items": [
+      ["Tambahkan CV Anda", "Unggah file yang sudah ada, atau buat CV baru di editor."],
+      ["Mulai pemeriksaan", "Buka langkah terakhir di editor, lalu pilih koreksi CV. Semua bagian akan dibaca."],
+      ["Tinjau perbaikannya", "Bandingkan sebelum dan sesudah. Terapkan yang cocok, abaikan sisanya, atau terapkan semua."],
+      ["Baca sekali lagi, lalu unduh", "Periksa sendiri nama, tanggal, dan angka. Setelah itu simpan sebagai PDF atau Word."]
+    ]
+  },
+  "compare": {
+    "h2": "Koreksi CV, pemeriksa ejaan, atau chat AI?",
+    "intro": "Ketiganya bisa menemukan salah ketik. Bedanya ada pada seberapa paham mereka tentang CV Anda dan seberapa banyak sisa pekerjaan Anda.",
+    "cols": ["Koreksi Resumedone", "Pemeriksa ejaan", "Chat AI"],
+    "rows": [
+      ["Letak hasil perbaikan", "Di CV Anda, tata letak tetap", "Di teks yang Anda ketik", "Di jawaban yang harus disalin"],
+      ["Keahlian atau alamat berulang", "Selalu diperiksa", "Biasanya tidak", "Kalau Anda minta"],
+      ["Menunjukkan bagian yang salah", "Ya", "Menggarisbawahi kata", "Kalau Anda minta"],
+      ["Paling cocok untuk", "CV lengkap sebelum dikirim", "Menulis di aplikasi apa pun", "Mengubah susunan satu kalimat"]
+    ]
+  },
+  "yours": {
+    "h2": "Yang tetap harus Anda periksa",
+    "intro": "Pemeriksa hanya melihat teks, bukan perjalanan karier Anda. Alat ini tidak tahu apakah hal berikut keliru:",
+    "items": [
+      ["Fakta", "Tanggal, jabatan, angka, dan nama perusahaan.", ["Mar 2022 - Sekarang", "14 klien", "naik 20%"]],
+      ["Data kontak", "Telepon nomornya dan kirim email ke diri sendiri.", ["+62 812 0000 0000", "nadia.prameswari@example.com"]],
+      ["Nama yang tampak seperti salah ketik", "Abaikan perbaikan yang mengubah nama produk, aplikasi, atau nama orang.", ["Studio Nordika", "Halden Roda"]],
+      ["Lowongan kerja", "Pakai kata-kata dari iklan lowongan. CV tanpa salah ketik pun bisa kurang cocok untuk posisinya.", ["Desainer Merek Senior"], ["Lihat contoh CV", "/resume-samples"]]
+    ]
+  },
+  "faq": [
+    ["Bagaimana cara mengoreksi CV?", "Selesaikan isinya dulu, lalu baca lagi setelah jeda. Cari satu jenis kesalahan tiap kali membaca: ejaan, lalu tata bahasa, lalu tanggal. Jalankan pemeriksaan otomatis untuk menemukan yang terlewat, dan periksa sendiri nama, angka, serta data kontak. Ulangi setiap kali Anda menyesuaikan CV untuk lowongan lain."],
+    ["Apakah AI bisa mengoreksi CV saya?", "Bisa. AI cukup andal menemukan salah ejaan, tata bahasa yang keliru, dan data yang tertulis dua kali. AI tidak tahu apakah tanggal, angka, dan jabatan Anda benar, jadi baca sekali lagi sebelum dikirim."],
+    ["Apakah perlu berlangganan?", "Ya, untuk mengunduh CV dalam format PDF atau Word. Paket Starter seharga $0.60 untuk 3 hari pertama, lalu berlanjut $29.99 per bulan."],
+    ["Apakah CV saya akan ditulis ulang?", "Tidak. Alat ini memperbaiki kesalahan dan menghapus data yang berulang. Anda melihat teks sebelum dan sesudah untuk tiap perbaikan, dan tidak ada yang berubah sebelum Anda terapkan."],
+    ["Apakah perbaikan bisa dibatalkan?", "Bisa. Anda dapat membatalkan satu atau semua perbaikan, dan mengabaikan saran yang tidak cocok."],
+    ["Bisakah mengoreksi CV dengan ChatGPT?", "Bisa, tetapi Anda harus menempelkan teksnya, meminta tiap jenis pemeriksaan, lalu menyalin perbaikannya kembali ke file. Di Resumedone, perbaikan diterapkan langsung di CV dan tata letaknya tidak berubah."],
+    ["File apa saja yang bisa diunggah?", "File PDF, Word (DOC atau DOCX), ODT, TXT, RTF, dan HTML, atau foto CV dalam format JPG, PNG, atau HEIC.", ["Belum punya CV? Mulai dari template", "/resume-templates"]],
+    ["Apakah salah ketik di CV berpengaruh?", "Ya. Dalam penelitian yang terbit pada 2023, 445 perekrut di Belgia menilai CV fiktif. Dengan lima salah ejaan, peluang wawancara 18,5 poin persentase lebih rendah dibanding tanpa kesalahan. Dengan dua salah ejaan, 7,3 poin lebih rendah.", ["Sumber: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
+    ["Apakah koreksi CV sama dengan cek ATS?", "Tidak. Cek ATS menilai seberapa mudah CV dibaca sistem rekrutmen atau seberapa cocok dengan sebuah lowongan. Koreksi CV mengurus bahasanya: ejaan, tata bahasa, tanda baca, dan data berulang. Koreksi Resumedone tidak memberi skor ATS."]
+  ],
+  "band": {
+    "title": "Temukan salah ketik sebelum perekrut.",
+    "text": "Jalankan pemeriksaan, terapkan perbaikan, dan kirim versi yang sudah benar."
+  },
+  "footer": {
+    "title": "Majukan karier Anda dengan alat pembuat CV profesional terbaik",
+    "note": "Untuk mengunduh CV dalam format DOCX atau PDF diperlukan langganan.",
+    "plans": [
+      ["Paket Starter:", "Selama 3 hari ke depan, Anda dapat membuat CV sebanyak yang Anda mau dengan berbagai template di editor kami sebagai bagian dari langganan. Tiga hari pertama adalah penawaran perkenalan seharga $0.60, setelah itu langganan berlanjut otomatis seharga $29.99 per bulan."],
+      ["Paket hemat Advanced:", "Paket ini dapat menghemat uang Anda dalam jangka panjang. Ada beberapa keuntungan membuat CV dengan langganan ini. Langganan dimulai dengan penawaran perkenalan bulanan seharga $9.99, lalu berlanjut otomatis dengan biaya tahunan $89.99."]
+    ],
+    "pay": "Kami menerima pembayaran ini:",
+    "navs": ["Footer", "Footer, lanjutan"],
+    "links": [["Masuk", "Hubungi kami", "Batalkan langganan"], ["Syarat dan ketentuan", "Ketentuan penjualan", "Kebijakan privasi", "Kebijakan cookie", "Pemberitahuan hukum"]],
+    "address": "Alamat:"
+  },
+  "ui": {
+    "skip": "Langsung ke isi",
+    "home": "Beranda",
+    "homeLabel": "Beranda {brand}",
+    "breadcrumb": "Navigasi halaman",
+    "account": "Akun",
+    "language": "Pilih bahasa dan wilayah",
+    "close": "Tutup",
+    "login": "Masuk",
+    "updated": "Diperbarui",
+    "faq": "Pertanyaan tentang koreksi CV",
+    "imageAlt": "Panel koreksi berisi kesalahan di sebuah CV, di samping CV tersebut",
+    "appName": "Koreksi CV {brand}",
+    "features": ["Sebelum dan sesudah untuk tiap perbaikan", "Terapkan, abaikan, atau batalkan perbaikan"],
+    "name": "Koreksi",
+    "types": { "all": "Semua", "spelling": "Ejaan", "grammar": "Tata bahasa dan tanda baca", "repeated": "Data berulang" },
+    "sections": { "contact": "Data kontak", "summary": "Ringkasan profil", "employment": "Pengalaman kerja", "skills": "Keahlian" },
+    "before": "Sebelum",
+    "after": "Sesudah",
+    "removed": "Dihapus",
+    "fix": "Terapkan",
+    "dismiss": "Abaikan",
+    "undo": "Batalkan",
+    "undoAll": "Batalkan semua",
+    "filter": "Saring kesalahan",
+    "list": "Kesalahan per bagian",
+    "preview": "Pratinjau contoh CV",
+    "done": "Semua sudah diperbaiki",
+    "doneText": "Tidak ada kesalahan tersisa. CV Anda siap dikirim.",
+    "count": "{n} dari {total} selesai",
+    "step": "{n} dari {total}",
+    "fixAll": { "other": "Terapkan {n} perbaikan" },
+    "left": { "zero": "Tidak ada kesalahan", "other": "{n} kesalahan" },
+    "steps": {
+      "file": "Nadia-Prameswari.pdf",
+      "uploaded": "Terunggah",
+      "tile": "Koreksi CV",
+      "tileText": "Ejaan, tata bahasa, dan lainnya",
+      "applied": { "other": "{n} perbaikan diterapkan" },
+      "formats": ["PDF", "Word"]
+    },
+    "compare": { "ignore": "Abaikan", "ask": "Cek salah ketik di baris ini:", "copy": "Salin", "copied": "Tersalin" }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Nadia",
+      "{last}": "Prameswari",
+      "{title}": "Desainer Merek Senior",
+      "{address}": ["Jl. Cihampelas 88, ", 2, " 40131, Indonesia"],
+      "{phone}": "+62 812 0000 0000",
+      "{email}": "nadia.prameswari@example.com",
+      "{^h.summary}": "PROFIL",
+      "{sum}": "Desainer merek yang membentuk identitas, kemasan, dan produk digital. Berpengalaman memimpin tim desain kecil.",
+      "{^h.links}": "TAUTAN",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/nadia-prameswari",
+      "{w.1.n}:": "Situs web:",
+      "{w.1.u}": "nadia-prameswari.example.com",
+      "{^h.langs}": "BAHASA",
+      "{g.0}": "Indonesia",
+      "{g.1}": "Inggris",
+      "{g.2}": "Sunda",
+      "{^h.hobbies}": "HOBI",
+      "{hob}": "Membatik, Jalan-jalan, Fotografi, Mendaki, Film",
+      "{^h.pubs}": "PUBLIKASI",
+      "{pub.t}": "Peran identitas visual dalam merek digital",
+      "{pub.c}": "Catatan Desain",
+      "{pub.d}": "1 Mei 2021",
+      "{^h.work}": "PENGALAMAN KERJA",
+      "{e.0.c}": "Studio Nordika",
+      "{e.0.l}#0": "Bandung",
+      "{e.0.d}": "Mar 2022 - Sekarang",
+      "{e.0.b.0}": "Memimpin identitas merek 14 klien, ingatan merek naik 20%.",
+      "{e.0.b.1}": ["Mengelola ", 0, " merek untuk digital, cetak, dan kemasan."],
+      "{e.1.c}": "Halden Roda",
+      "{e.0.l}#1": "Bandung",
+      "{e.1.d}": "Jun 2019 - Feb 2022",
+      "{e.1.t}": "Desainer Digital",
+      "{e.1.b.0}": ["Animasi onboarding yang ", 3, " ulang, bounce rate turun 18%."],
+      "{e.1.b.1}": "Menjalankan uji A/B rutin untuk landing page dan email.",
+      "{e.2.c}": "Rumah Kembang",
+      "{e.0.l}#2": "Jakarta",
+      "{e.2.d}": "Jan 2016 - Mei 2019",
+      "{e.2.t}": "Desainer Merek Junior",
+      "{e.2.b.0}": "Membuat pilihan logo dan kemasan untuk klien ritel.",
+      "{e.2.b.1}": "Menyiapkan file cetak dan memeriksa proof bersama percetakan.",
+      "{^h.edu}": "PENDIDIKAN",
+      "{d.0.c}": "Institut Teknologi Bandung",
+      "{d.0.l}#0": "Bandung",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Magister Desain",
+      "{d.0.b.0}": "Fokus pada sistem merek dan tipografi.",
+      "{d.0.b.1}": "Lulus dengan pujian.",
+      "{d.1.c}": "Universitas Sebelas Maret",
+      "{d.0.l}#1": "Surakarta",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Sarjana Desain Komunikasi Visual",
+      "{d.1.b.0}": "Dasar menggambar, cetak, dan tata letak.",
+      "{d.1.b.1}": "Anggota aktif himpunan mahasiswa desain.",
+      "{^h.skills}": "KEAHLIAN",
+      "{s.0}": "Figma",
+      "{s.1}": "Illustrator",
+      "{s.2}": "WordPress",
+      "{s.3}": "Komunikasi",
+      "{s.4}": "Kreativitas",
+      "{s.5}": [1]
+    },
+    "issues": [
+      { "type": "spelling", "section": "employment", "place": "Studio Nordika", "title": "Salah ejaan", "why": "Ejaan bakunya “desain”.", "before": "disain ulang", "after": "desain ulang", "context": ["Mengelola ", "desain ulang", " merek untuk digital, cetak, dan kemasan."] },
+      { "type": "repeated", "section": "skills", "place": "Keahlian", "title": "Keahlian berulang", "why": "“Figma” muncul lebih dari sekali di daftar keahlian.", "before": "Figma", "after": "", "context": ["Figma, Illustrator, WordPress, Komunikasi, Kreativitas", "", ""] },
+      { "type": "repeated", "section": "contact", "place": "Alamat", "title": "Alamat berulang", "why": "Tempat yang sama muncul lebih dari sekali di data kontak.", "before": "Bandung, Bandung", "after": "Bandung", "context": ["Jl. Cihampelas 88, ", "Bandung", " 40131, Indonesia"] },
+      { "type": "grammar", "section": "employment", "place": "Halden Roda", "title": "Salah penulisan “di”", "why": "“Di” di sini adalah awalan, jadi ditulis serangkai.", "before": "di rancang", "after": "dirancang", "context": ["Animasi onboarding yang ", "dirancang", " ulang, bounce rate turun 18%."], "demo": false }
+    ]
+  }
+}

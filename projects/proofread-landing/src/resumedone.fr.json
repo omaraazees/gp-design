@@ -1,0 +1,200 @@
+{
+  "lang": "fr",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Correcteur de CV par IA : orthographe et grammaire | Resumedone",
+  "description": "Corrigez votre CV avec l'IA. Repérez les fautes d'orthographe, de grammaire et de ponctuation, comparez chaque correction et appliquez-la dans le CV.",
+  "crumb": "Correcteur de CV",
+  "h1": ["Correcteur de CV", "par IA"],
+  "lead": "Corrigez votre CV rubrique par rubrique. Chaque faute d'orthographe ou de grammaire s'affiche avec sa correction, que vous appliquez une par une ou toutes à la fois.",
+  "ctaUpload": "Importer mon CV",
+  "ctaCreate": "Créer un nouveau CV",
+  "ctaHeader": "Commencer",
+  "answer": {
+    "h2": "Que fait le correcteur de CV de Resumedone ?",
+    "text": "Le correcteur de CV de Resumedone est un outil d'IA qui relit tout le CV à la recherche de fautes d'orthographe, de grammaire, de ponctuation et d'informations en double, puis applique les corrections dans le document. Chaque alerte indique la rubrique, explique le problème et montre le texte avant et après. Vous appliquez les corrections une par une ou toutes à la fois, et vous pouvez les annuler.",
+    "tabs": "Afficher une faute dans le CV",
+    "issues": [2, 0, 3],
+    "note": "Compatible avec les fichiers PDF, Word, ODT, TXT, RTF et HTML, ou une photo de votre CV. Le téléchargement en PDF ou Word nécessite un abonnement."
+  },
+  "checks": {
+    "h2": "Les fautes que le correcteur repère dans un CV",
+    "intro": "C'est un correcteur d'orthographe et de grammaire pensé pour le CV, où presque toutes les lignes sont des phrases sans verbe. Voici les trois groupes affichés dans les résultats.",
+    "items": [
+      { "type": "spelling", "title": "Les fautes que vous ne voyez plus", "text": "Après dix relectures, l'œil rétablit de lui-même le bon mot. Le correcteur lit chaque rubrique, y compris les intitulés de poste et les titres.", "issue": 0 },
+      { "type": "grammar", "title": "Les accords oubliés", "text": "Dans des lignes courtes, l'accord du participe passé passe souvent inaperçu. Chaque correction explique pourquoi le texte change.", "issue": 3 },
+      { "type": "repeated", "title": "La même information deux fois", "text": "Une compétence citée deux fois, ou une ville répétée dans l'adresse. Cela arrive souvent quand on importe un ancien fichier ou qu'on déplace des rubriques.", "issue": 2 }
+    ]
+  },
+  "steps": {
+    "h2": "Comment corriger votre CV en 4 étapes",
+    "items": [
+      ["Ajoutez votre CV", "Importez votre fichier ou créez un nouveau CV dans l'éditeur."],
+      ["Lancez la correction", "Ouvrez la dernière étape de l'éditeur et choisissez de corriger le CV. Toutes les rubriques sont relues."],
+      ["Passez les corrections en revue", "Comparez l'avant et l'après. Appliquez celles qui vous conviennent, ignorez les autres ou acceptez tout."],
+      ["Relisez une dernière fois, puis téléchargez", "Vérifiez vous-même les noms, les dates et les chiffres. Enregistrez ensuite le CV en PDF ou Word."]
+    ]
+  },
+  "compare": {
+    "h2": "Correcteur de CV, correcteur d'orthographe ou chat IA ?",
+    "intro": "Les trois trouvent des fautes. La différence tient à ce qu'ils savent de votre CV et au travail qu'il vous reste.",
+    "cols": ["Correcteur Resumedone", "Correcteur d'orthographe", "Chat IA"],
+    "rows": [
+      ["Où va la correction", "Dans votre CV, la mise en page reste", "Dans le texte que vous tapez", "Dans une réponse à recopier"],
+      ["Compétences ou adresses en double", "Vérifiées à chaque fois", "Rarement vérifiées", "Si vous le demandez"],
+      ["Indique la rubrique concernée", "Oui", "Souligne le mot", "Si vous le demandez"],
+      ["Idéal pour", "Un CV complet avant l'envoi", "Écrire dans n'importe quel logiciel", "Reformuler une phrase"]
+    ]
+  },
+  "yours": {
+    "h2": "Ce que vous devez vérifier vous-même",
+    "intro": "Un correcteur voit le texte, pas votre parcours. Il ne peut pas savoir si ces éléments sont faux :",
+    "items": [
+      ["Les faits", "Dates, intitulés de poste, chiffres et noms d'entreprise.", ["Mars 2022 - Aujourd'hui", "14 clients", "20 % de notoriété"]],
+      ["Vos coordonnées", "Appelez le numéro et envoyez-vous un e-mail.", ["+33 6 39 98 01 93", "camille.laurent@example.com"]],
+      ["Les noms qui ressemblent à des fautes", "Ignorez une correction qui modifie un produit, un outil ou un nom de famille.", ["Studio Nordelune", "Halden Rohe"]],
+      ["L'offre d'emploi", "Reprenez les mots de l'offre. Un CV sans faute peut quand même ne pas convenir au poste.", ["Designer de marque senior"], ["Voir des exemples de CV", "/resume-samples"]]
+    ]
+  },
+  "faq": [
+    ["Comment corriger mon CV ?", "Terminez d'abord le contenu, puis revenez-y après une pause. Cherchez un seul type de faute à la fois : l'orthographe, puis les accords, puis les dates. Lancez une correction automatique pour trouver ce qui vous a échappé, et vérifiez vous-même les noms, les chiffres et les coordonnées. Recommencez chaque fois que vous adaptez le texte à une nouvelle offre."],
+    ["L'IA peut-elle corriger mon CV ?", "Oui. L'IA repère bien les fautes d'orthographe, les accords manquants et les informations en double. Elle ne peut pas savoir si vos dates, vos chiffres et vos intitulés de poste sont exacts. Relisez donc le CV vous-même avant de l'envoyer."],
+    ["Faut-il un abonnement ?", "Oui, pour télécharger votre CV en PDF ou Word. La formule Starter coûte 0,60 $ les 3 premiers jours, puis 29,99 $ par mois."],
+    ["Le correcteur va-t-il réécrire mon CV ?", "Non. Il corrige les fautes et retire les informations en double. Vous voyez le texte avant et après chaque correction, et rien ne change tant que vous ne l'avez pas appliquée."],
+    ["Puis-je annuler une correction ?", "Oui. Vous pouvez annuler une correction ou toutes, et ignorer une suggestion qui ne vous convient pas."],
+    ["Puis-je corriger mon CV avec ChatGPT ?", "Oui, mais vous devez coller le texte, demander chaque type de vérification et recopier les corrections dans votre fichier. Dans Resumedone, les corrections s'appliquent directement dans le CV et la mise en page ne bouge pas."],
+    ["Quels fichiers puis-je importer ?", "Les fichiers PDF, Word (DOC ou DOCX), ODT, TXT, RTF et HTML, ou une photo de votre CV en JPG, PNG ou HEIC.", ["Pas encore de CV ? Partez d'un modèle", "/resume-templates"]],
+    ["Les fautes d'orthographe comptent-elles dans un CV ?", "Oui. Dans une étude publiée en 2023, 445 recruteurs en Belgique ont évalué des CV fictifs. Avec cinq fautes, la probabilité d'un entretien était inférieure de 18,5 points de pourcentage à celle d'un CV sans faute. Avec deux fautes, l'écart était de 7,3 points.", ["Source : Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
+    ["Un correcteur de CV est-il la même chose qu'un test ATS ?", "Non. Un test ATS note la façon dont un logiciel de recrutement lit votre CV ou sa proximité avec une offre. Un correcteur de CV s'occupe de la langue : orthographe, grammaire, ponctuation et informations en double. Le correcteur de Resumedone ne donne pas de score ATS."]
+  ],
+  "band": {
+    "title": "Corrigez-le avant qu'un recruteur le lise.",
+    "text": "Lancez la correction, appliquez les changements et envoyez la version corrigée."
+  },
+  "footer": {
+    "title": "Faites avancer votre carrière avec le meilleur outil de CV professionnel",
+    "note": "Le téléchargement d'un CV en DOCX ou PDF nécessite un abonnement.",
+    "plans": [
+      ["Formule Starter :", "Pendant les 3 prochains jours, vous pourrez créer autant de CV que vous le souhaitez à partir des modèles de notre éditeur, dans le cadre d'un abonnement. Les 3 premiers jours sont proposés en offre découverte à 0,60 $. L'abonnement se poursuit ensuite automatiquement à 29,99 $ par mois."],
+      ["Formule économique Advanced :", "Cette formule peut vous faire économiser de l'argent sur la durée. Créer un CV avec cet abonnement présente plusieurs avantages. Il commence par une offre découverte mensuelle de 9,99 $, suivie d'un abonnement annuel automatique de 89,99 $."]
+    ],
+    "pay": "Moyens de paiement acceptés :",
+    "navs": ["Pied de page", "Pied de page, suite"],
+    "links": [["Connexion", "Contact", "Résilier l'abonnement"], ["Conditions générales", "Conditions générales de vente", "Politique de confidentialité", "Politique de cookies", "Mentions légales"]],
+    "address": "Adresse :"
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "home": "Accueil",
+    "homeLabel": "Accueil de {brand}",
+    "breadcrumb": "Fil d'Ariane",
+    "account": "Compte",
+    "language": "Sélectionner une langue et une région",
+    "close": "Fermer",
+    "login": "Connexion",
+    "updated": "Mis à jour le",
+    "faq": "Questions sur la correction de votre CV",
+    "imageAlt": "Le panneau de correction avec les fautes d'un CV, à côté du CV",
+    "appName": "Correcteur de CV {brand}",
+    "features": ["Avant et après pour chaque correction", "Appliquer, ignorer ou annuler une correction"],
+    "name": "Correction",
+    "types": { "all": "Tout", "spelling": "Orthographe", "grammar": "Grammaire et ponctuation", "repeated": "Informations en double" },
+    "sections": { "contact": "Coordonnées", "summary": "Profil", "employment": "Expérience professionnelle", "skills": "Compétences" },
+    "before": "Avant",
+    "after": "Après",
+    "removed": "Supprimé",
+    "fix": "Appliquer",
+    "dismiss": "Ignorer",
+    "undo": "Annuler",
+    "undoAll": "Tout annuler",
+    "filter": "Filtrer les fautes",
+    "list": "Fautes par rubrique",
+    "preview": "Aperçu du CV d'exemple",
+    "done": "Tout est corrigé",
+    "doneText": "Il ne reste aucune faute. Votre CV est prêt à être envoyé.",
+    "count": "{n} sur {total} traitées",
+    "step": "{n} sur {total}",
+    "fixAll": { "one": "Appliquer {n} correction", "other": "Appliquer {n} corrections" },
+    "left": { "zero": "Aucune faute", "one": "{n} faute", "other": "{n} fautes" },
+    "steps": {
+      "file": "Camille-Laurent.pdf",
+      "uploaded": "Importé",
+      "tile": "Corriger le CV",
+      "tileText": "Orthographe, grammaire, etc.",
+      "applied": { "one": "{n} correction appliquée", "other": "{n} corrections appliquées" },
+      "formats": ["PDF", "Word"]
+    },
+    "compare": { "ignore": "Ignorer", "ask": "Cherche les fautes dans cette ligne :", "copy": "Copier", "copied": "Copié" }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Camille",
+      "{last}": "Laurent",
+      "{title}": "Designer de marque senior",
+      "{address}": ["24 rue de la République, 69002 ", 2, ", France"],
+      "{phone}": "+33 6 39 98 01 93",
+      "{email}": "camille.laurent@example.com",
+      "{^h.summary}": "PROFIL",
+      "{sum}": "Designer de marque, je crée des identités, des packagings et des produits numériques. Expérience de l'encadrement de petites équipes de design.",
+      "{^h.links}": "LIENS",
+      "{w.0.n}:": "LinkedIn :",
+      "{w.0.u}": "linkedin.com/in/camille-laurent",
+      "{w.1.n}:": "Site web :",
+      "{w.1.u}": "camille-laurent.example.com",
+      "{^h.langs}": "LANGUES",
+      "{g.0}": "Français",
+      "{g.1}": "Anglais",
+      "{g.2}": "Italien",
+      "{^h.hobbies}": "CENTRES D'INTÉRÊT",
+      "{hob}": "Illustration, Voyages, Photographie, Randonnée, Cinéma",
+      "{^h.pubs}": "PUBLICATIONS",
+      "{pub.t}": "Le rôle de l'identité visuelle dans les marques numériques",
+      "{pub.c}": "Cahiers de Design",
+      "{pub.d}": "1er mai 2021",
+      "{^h.work}": "EXPÉRIENCE PROFESSIONNELLE",
+      "{e.0.c}": "Studio Nordelune",
+      "{e.0.l}#0": "Lyon",
+      "{e.0.d}": "Mars 2022 - Aujourd'hui",
+      "{e.0.b.0}": "Identité visuelle de 14 clients, avec 20 % de notoriété en plus.",
+      "{e.0.b.1}": ["Pilotage du ", 0, " de la marque : web, print et packaging."],
+      "{e.1.c}": "Halden Rohe",
+      "{e.0.l}#1": "Lyon",
+      "{e.1.d}": "Juin 2019 - Févr. 2022",
+      "{e.1.t}": "Designer numérique",
+      "{e.1.b.0}": ["Animations d'accueil ", 3, " et testées, taux de rebond réduit de 18 %."],
+      "{e.1.b.1}": "Tests A/B réguliers sur les pages d'atterrissage et les e-mails.",
+      "{e.2.c}": "Maison Champverelle",
+      "{e.0.l}#2": "Paris",
+      "{e.2.d}": "Janv. 2016 - Mai 2019",
+      "{e.2.t}": "Designer de marque junior",
+      "{e.2.b.0}": "Pistes de logos et de packagings pour des enseignes.",
+      "{e.2.b.1}": "Préparation des fichiers d'impression et contrôle des épreuves.",
+      "{^h.edu}": "FORMATION",
+      "{d.0.c}": "École nationale supérieure des Arts Décoratifs",
+      "{d.0.l}#0": "Paris",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master en communication visuelle",
+      "{d.0.b.0}": "Spécialisation en systèmes de marque et en typographie.",
+      "{d.0.b.1}": "Mention très bien.",
+      "{d.1.c}": "Université Lumière Lyon 2",
+      "{d.0.l}#1": "Lyon",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Licence en arts et design graphique",
+      "{d.1.b.0}": "Bases du dessin, de l'impression et de la mise en page.",
+      "{d.1.b.1}": "Membre active de l'association des étudiants en design.",
+      "{^h.skills}": "COMPÉTENCES",
+      "{s.0}": "Figma",
+      "{s.1}": "Illustrator",
+      "{s.2}": "WordPress",
+      "{s.3}": "Communication",
+      "{s.4}": "Créativité",
+      "{s.5}": [1]
+    },
+    "issues": [
+      { "type": "spelling", "section": "employment", "place": "Studio Nordelune", "title": "Faute d'orthographe", "why": "« Développement » ne prend qu'un seul m avant la terminaison.", "before": "développemment", "after": "développement", "context": ["Pilotage du ", "développement", " de la marque : web, print et packaging."] },
+      { "type": "repeated", "section": "skills", "place": "Compétence", "title": "Compétence en double", "why": "« Figma » apparaît plusieurs fois dans vos compétences.", "before": "Figma", "after": "", "context": ["Figma, Illustrator, WordPress, Communication, Créativité", "", ""] },
+      { "type": "repeated", "section": "contact", "place": "Adresse", "title": "Adresse avec une répétition", "why": "Le même lieu apparaît plusieurs fois dans vos coordonnées.", "before": "Lyon, Lyon", "after": "Lyon", "context": ["…République, 69002 ", "Lyon", ", France"] },
+      { "type": "grammar", "section": "employment", "place": "Halden Rohe", "title": "Accord manquant", "why": "« Animations » est féminin pluriel, le participe passé s'accorde.", "before": "créé", "after": "créées", "context": ["Animations d'accueil ", "créées", " et testées, taux de rebond réduit de 18 %."], "demo": false }
+    ]
+  }
+}

@@ -1,6 +1,7 @@
-// Resume proofreader landing. Every word on the page is in <brand>.json, the sample resume included, so a new brand or language needs its own file and no code.
+// Resume proofreader landing. Every word on the page is in <brand>.json and <brand>.<language>.json, the sample resume included, so a new brand or language needs its own file and no code.
 import fs from "node:fs";
 import { css, sheet } from "./budapest.mjs";
+import { LANGUAGES, SCRIPTS } from "./languages.mjs";
 
 const ASSETS = "/proofread-landing/assets";
 const ROUTE = "/ai-resume-proofreader";
@@ -15,6 +16,7 @@ const I = {
   undo: "M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z",
   globe: "M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z",
   user: "M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z",
+  close: "M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z",
   caret: "M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z",
 };
 // The icons of the two main buttons, the same as on the CV templates pages: Phosphor file-arrow-up and file-plus as strokes. The inner svg is the window the arrow travels through.
@@ -36,7 +38,7 @@ const logo = (brand) => (LOGO[brand.slug] ? fs.readFileSync(new URL(`../../../de
 
 // The sample resume with its issues. In the demo the page carries no marks, like the product. In the examples below it does.
 const words = (x) => `<span class="was">${esc(x.before)}</span><span class="now">${esc(x.after)}</span>`;
-const resume = (c, mark) => sheet({ fields: c.sample.fields, mark: (i) => mark(c.sample.issues[i], i) });
+const resume = (c, mark) => sheet({ fields: c.sample.fields, photo: c.photo, rtl: c.dir === "rtl", mark: (i) => mark(c.sample.issues[i], i) });
 const inDemo = (x) => x.demo !== false;
 const plain = (x) => esc(x.after || x.before);
 
@@ -50,7 +52,7 @@ function demo(c) {
   const chips = ["all", ...Object.keys(t.types).filter((k) => issues.some((x) => x.type === k))];
   const sections = Object.keys(t.sections).filter((k) => issues.some((x) => x.section === k));
   return `<div class="ed-app" data-demo>
-      <script type="application/json" data-words>${JSON.stringify({ lang: c.lang, count: t.count, step: t.step, fixAll: t.fixAll, left: t.left }).replace(/</g, "\\u003c")}</script>
+      <script type="application/json" data-words>${JSON.stringify({ lang: c.locale, count: t.count, step: t.step, fixAll: t.fixAll, left: t.left }).replace(/</g, "\\u003c")}</script>
       <div class="ed-panel">
         <div class="ed-top"><div><p class="ed-name">${esc(t.name)}</p><p class="ed-count" data-count aria-live="polite">${esc(fill(t.count, { n: 0, total }))}</p></div><button type="button" class="apply" data-all data-cta="demo_apply_all">${esc(count(c, t.fixAll, total))}</button></div>
         <div class="ed-bar"><i data-bar></i></div>
@@ -77,7 +79,7 @@ const steps = (c) => {
 };
 
 // "Apply 1 fix", "Apply 3 fixes": the JSON has one text per plural form of the language (Intl.PluralRules).
-const count = (c, forms, n) => fill(forms[new Intl.PluralRules(c.lang).select(n)] ?? forms.other, { n: new Intl.NumberFormat(c.lang).format(n) });
+const count = (c, forms, n) => fill(forms[new Intl.PluralRules(c.locale).select(n)] ?? forms.other, { n: new Intl.NumberFormat(c.locale).format(n) });
 
 // A check with an issue shows it in a part of the resume. Without one it is text only, for a language that does not have that kind of mistake.
 const caught = (c, x) => { const y = c.sample.issues[x.issue]; return `<article${y ? "" : ' class="is-text"'}><div><p class="pr-eyebrow">${esc(c.ui.types[x.type])}</p><h3>${esc(x.title)}</h3><p class="pr-text">${esc(x.text)}</p></div>${y ? `<div class="ed-frame"><div class="crop crop-${x.type}" data-crop aria-hidden="true">${resume(c, (z) => (z === y ? `<span class="mk">${words(z)}</span>` : plain(z)))}</div><div class="ed-note" data-note><b>${esc(y.title)}</b>${box(y, c.ui)}</div></div>` : ""}</article>`; };
@@ -115,38 +117,66 @@ const spots = (c) => c.yours.items.reduce((html, [, , parts], i) => parts.reduce
 // A link after a text: [words, address]. An address that starts with a slash is on the site of the brand.
 const more = (to, site) => (to ? ` <a href="${to[1].startsWith("/") ? site : ""}${to[1]}">${esc(to[0])}</a>` : "");
 
-function jsonLd(c, brand, url) {
+function jsonLd(c, brand, url, base) {
   const site = brand.site, org = `${site}/#organization`;
   return { "@context": "https://schema.org", "@graph": [
     { "@type": "Organization", "@id": org, name: brand.name, url: `${site}/` },
     { "@type": "WebSite", "@id": `${site}/#website`, name: brand.name, url: `${site}/`, publisher: { "@id": org } },
     { "@type": "WebPage", "@id": `${url}#webpage`, url, name: c.title, description: c.description, inLanguage: c.lang, dateModified: c.updated, isPartOf: { "@id": `${site}/#website` }, about: { "@id": `${url}#app` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
     { "@type": "WebApplication", "@id": `${url}#app`, name: fill(c.ui.appName, { brand: brand.name }), url, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: c.answer.text, featureList: [...c.checks.items.map((x) => c.ui.types[x.type]), ...c.ui.features], publisher: { "@id": org } },
-    { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: c.ui.home, item: `${site}/` }, { "@type": "ListItem", position: 2, name: c.crumb, item: url }] },
+    { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: c.ui.home, item: `${base}/` }, { "@type": "ListItem", position: 2, name: c.crumb, item: url }] },
     { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
 }
 
-const footer = (c, brand, SITE = brand.site) => `<footer class="pr-footer">
+const footer = (c, brand, base) => { const t = c.footer; return `<footer class="pr-footer">
     <div>
-    <p class="pr-footer-title">Advance your career with the best professional ${c.doc} tool</p>
-    <p>Downloading a ${c.doc} in DOCX or PDF requires a subscription.</p>
+    <p class="pr-footer-title">${esc(t.title)}</p>
+    <p>${esc(t.note)}</p>
     <div class="pr-plans">
-      <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${c.doc}s as you want from multiple ${c.doc} templates in our ${c.doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
-      ${brand.savings ? `<div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${c.doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>` : ""}
+      ${t.plans.slice(0, brand.savings ? 2 : 1).map(([name, text]) => `<div><p>${esc(name)}</p><p>${esc(text)}</p></div>`).join("\n      ")}
     </div>
-    <div class="pr-pay"><p>We accept these payments:</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
+    <div class="pr-pay"><p>${esc(t.pay)}</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
     </div>
     <div>
-    ${brand.footer.map((row, i) => `<nav aria-label="${["Footer", "Footer, continued"][i]}">${row.map(([x, to]) => `<a href="${SITE}${to}">${esc(x)}</a>`).join("")}</nav>`).join("\n    ")}
-    <p class="pr-legal"><b>GREAT PONTON LIMITED</b>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p>
+    ${brand.footer.map((row, i) => `<nav aria-label="${esc(t.navs[i])}">${row.map(([, to], n) => `<a href="${base}${to}">${esc(t.links[i][n])}</a>`).join("")}</nav>`).join("\n    ")}
+    <p class="pr-legal"><b>GREAT PONTON LIMITED</b>${esc(t.address)} <bdi>151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</bdi></p>
     </div>
-  </footer>`;
+  </footer>`; };
+
+// The list of languages. Every entry is a link to the same page in that language, so it works for crawlers too. lang.js opens it.
+const nameOf = (lang, inLang) => { const x = new Intl.DisplayNames([inLang], { type: "language" }).of(lang); return x[0].toLocaleUpperCase(inLang) + x.slice(1); };
+const native = (l) => l.name ?? nameOf(l.lang, l.lang);
+const languages = (c, id, site) => `<dialog class="pr-langs" data-langs aria-labelledby="pr-langs">
+    <div class="pr-langs-head"><p id="pr-langs">${esc(c.ui.language)}</p><button type="button" data-langs-close aria-label="${esc(c.ui.close)}">${icon(I.close)}</button></div>
+    <ul>${LANGUAGES.map((l) => `<li><a href="${site}${l.path}${ROUTE}" hreflang="${l.lang}"${l.id === id ? ' aria-current="page"' : ""}><span>${esc(nameOf(l.lang, c.lang))}</span><small lang="${l.lang}" dir="${l.dir ?? "ltr"}">${esc(native(l))}</small></a></li>`).join("")}</ul>
+  </dialog>`;
+
+// A translation has the keys of the English file. A missing or extra key stops the build, so no English is left on the page.
+const FREE = /^\.(locale|sample\.issues|ui\.(fixAll|left|steps\.applied))$/; // may differ per language: plural forms and the parts of an issue
+function same(en, c, at = "") {
+  if (FREE.test(at)) return;
+  if (typeof en !== typeof c || Array.isArray(en) !== Array.isArray(c)) { if (!at.startsWith(".sample.fields")) throw new Error(`${at || "file"}: not the same kind of value as in English`); return; }
+  if (typeof en === "string" && !c.trim()) throw new Error(`${at}: empty`);
+  if (typeof en === "string" && String(en.match(/\{\w+\}/g)?.sort()) !== String(c.match(/\{\w+\}/g)?.sort())) throw new Error(`${at}: not the same {placeholders} as in English`);
+  if (typeof en !== "object") return;
+  if (at.startsWith(".sample.fields.") || /^\.yours\.items\.\d\.2$/.test(at)) return;
+  const keys = (x) => Object.keys(x).filter((k) => !FREE.test(`${at}.${k}`));
+  const odd = [...keys(en).filter((k) => !(k in c)), ...keys(c).filter((k) => !(k in en))];
+  if (odd.length) throw new Error(`${at || "file"}: missing or extra ${odd.join(", ")}`);
+  for (const k of keys(en)) same(en[k], c[k], `${at}.${k}`);
+}
+const read = (name) => JSON.parse(fs.readFileSync(new URL(`${name}.json`, import.meta.url), "utf8"));
+function load(brand, l) {
+  const en = read(brand.slug), c = l.path ? read(`${brand.slug}.${l.id}`) : en;
+  try { same(en, c); } catch (error) { throw new Error(`${brand.slug}.${l.id}.json ${error.message}`); }
+  return { ...c, locale: c.locale ?? c.lang, photo: l.path ? `photo-${l.id}` : "photo" };
+}
 
 export function render(id, brand) {
-  const c = JSON.parse(fs.readFileSync(new URL(`${brand.slug}.json`, import.meta.url), "utf8")), t = c.ui, SITE = brand.site, url = SITE + ROUTE;
-  const ctas = (at) => `<div class="pr-ctas"><a href="${SITE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${ctaIcon.upload}${esc(c.ctaUpload)}</a><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>`;
-  const image = `${SITE}/og/ai-resume-proofreader.jpg`;
+  const l = LANGUAGES.find((x) => x.id === id), c = load(brand, l), t = c.ui, SITE = brand.site, BASE = SITE + l.path, url = BASE + ROUTE, script = SCRIPTS[l.script];
+  const ctas = (at) => `<div class="pr-ctas"><a href="${BASE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${ctaIcon.upload}${esc(c.ctaUpload)}</a><a href="${BASE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>`;
+  const image = `${SITE}/og/ai-resume-proofreader${l.path && `-${l.id}`}.jpg`;
   const steps = shots(c), tools = rivals(c);
 
   return `<!doctype html>
@@ -158,6 +188,8 @@ export function render(id, brand) {
 <meta name="description" content="${esc(c.description)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="${url}">
+${LANGUAGES.map((x) => `<link rel="alternate" hreflang="${x.lang}" href="${SITE}${x.path}${ROUTE}">`).join("\n")}
+<link rel="alternate" hreflang="x-default" href="${SITE}${ROUTE}">
 <meta property="og:title" content="${esc(c.title)}">
 <meta property="og:description" content="${esc(c.description)}">
 <meta property="og:url" content="${url}">
@@ -173,28 +205,29 @@ export function render(id, brand) {
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
 <link rel="stylesheet" href="/shared/brands.css">
-<style>${css}</style>
+<style>${css(script, c.dir === "rtl")}</style>
 <link rel="stylesheet" href="${ASSETS}/styles.css">
 <script>if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") document.documentElement.classList.add("is-back");</script>
 <noscript><style>.ed-top .apply, .ed-chips, .ed-acts, .sh-acts, .sh-end { display: none !important; } .sh-card.is-next { grid-area: auto; margin-top: 24px; opacity: 1; visibility: visible; translate: none; }</style></noscript>
 <script src="${ASSETS}/demo.js" defer></script>
 <script src="${ASSETS}/lens.js" defer></script>
 <script src="${ASSETS}/motion.js" defer></script>
+<script src="${ASSETS}/lang.js" defer></script>
 <script type="application/ld+json">
-${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
+${JSON.stringify(jsonLd(c, brand, url, BASE), null, 2).replace(/</g, "\\u003c")}
 </script>
 </head>
 <body>
   <a href="#main" class="pr-skip">${esc(t.skip)}</a>
   <header class="pr-header">
-    <a href="${SITE}/" class="pr-logo" aria-label="${esc(fill(t.homeLabel, { brand: brand.name }))}">${logo(brand)}</a>
-    <nav aria-label="${esc(t.account)}"><span class="pr-lang">${icon(I.globe)}${esc(t.language)}</span><a href="${SITE}/login" class="pr-login" aria-label="${esc(t.login)}">${icon(I.user, 24)}<span>${esc(t.login)}</span></a><a href="${SITE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a></nav>
+    <a href="${BASE}/" class="pr-logo" aria-label="${esc(fill(t.homeLabel, { brand: brand.name }))}">${logo(brand)}</a>
+    <nav aria-label="${esc(t.account)}"><button type="button" class="pr-lang" data-langs-open aria-haspopup="dialog" aria-label="${esc(`${t.language}: ${native(l)}`)}">${icon(I.globe)}<span>${esc(native(l))}</span><b>${l.id.toUpperCase()}</b></button><a href="${BASE}/login" class="pr-login" aria-label="${esc(t.login)}">${icon(I.user, 24)}<span>${esc(t.login)}</span></a><a href="${BASE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a></nav>
   </header>
 
   <main id="main">
     <section class="ed-hero" aria-labelledby="pr-h1">
-      <nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${SITE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>
-      <h1 id="pr-h1"><span>${esc(c.h1[0])}</span> ${esc(c.h1[1])}</h1>
+      <nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${BASE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>
+      <h1 id="pr-h1"><span>${esc(c.h1[0])}</span>${l.script === "japanese" ? "" : " "}${esc(c.h1[1])}</h1>
       <p class="pr-lead">${esc(c.lead)}</p>
       ${ctas("hero")}
       ${demo(c)}
@@ -219,14 +252,14 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 
     <section class="pr-sec pr-yours" aria-labelledby="pr-yours">
       <div><h2 id="pr-yours">${esc(c.yours.h2)}</h2><p class="pr-text">${esc(c.yours.intro)}</p>
-        <ol>${c.yours.items.map(([k, v, , to]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}${more(to, SITE)}</p></li>`).join("")}</ol></div>
+        <ol>${c.yours.items.map(([k, v, , to]) => `<li><h3>${esc(k)}</h3><p>${esc(v)}${more(to, BASE)}</p></li>`).join("")}</ol></div>
       <div class="y-page" aria-hidden="true">${spots(c)}</div>
     </section>
 
     <section class="pr-sec pr-faq" aria-labelledby="pr-faq">
       <h2 id="pr-faq">${esc(t.faq)}</h2>
-      <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${more(source, SITE)}</p></details>`).join("\n      ")}</div>
-      <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.lang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
+      <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${more(source, BASE)}</p></details>`).join("\n      ")}</div>
+      <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.locale, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
     </section>
 
     <section class="pr-band" aria-labelledby="pr-band">
@@ -235,8 +268,9 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
     </section>
   </main>
 
-  ${footer(c, brand)}
-  <div class="pr-sticky" data-sticky><a href="${SITE}/onboard/start" class="pr-btn pr-cta-2" data-cta="sticky_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>
+  ${footer(c, brand, BASE)}
+  ${languages(c, id, SITE)}
+  <div class="pr-sticky" data-sticky><a href="${BASE}/onboard/start" class="pr-btn pr-cta-2" data-cta="sticky_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>
 </body>
 </html>
 `;

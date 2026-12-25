@@ -1,0 +1,200 @@
+{
+  "lang": "de",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Lebenslauf mit KI prüfen: Rechtschreibung & Grammatik | Resumedone",
+  "description": "Lebenslauf mit KI prüfen: Rechtschreib-, Grammatik- und Kommafehler finden, jede Korrektur vorher und nachher sehen und direkt im Lebenslauf übernehmen.",
+  "crumb": "Lebenslauf prüfen",
+  "h1": ["Lebenslauf prüfen", "mit KI"],
+  "lead": "Prüfen Sie Ihren Lebenslauf Abschnitt für Abschnitt. Sie sehen jeden Rechtschreib- und Grammatikfehler mit seiner Korrektur und übernehmen sie einzeln oder alle auf einmal.",
+  "ctaUpload": "Lebenslauf hochladen",
+  "ctaCreate": "Lebenslauf erstellen",
+  "ctaHeader": "Loslegen",
+  "answer": {
+    "h2": "Was macht die Lebenslauf-Korrektur von Resumedone?",
+    "text": "Die Lebenslauf-Korrektur von Resumedone ist ein KI-Werkzeug, das den ganzen Lebenslauf auf Rechtschreibung, Grammatik, Zeichensetzung und doppelte Angaben prüft und die Korrekturen direkt im Dokument übernimmt. Jeder Hinweis nennt den Abschnitt, erklärt den Fehler und zeigt den Text vorher und nachher. Sie übernehmen die Korrekturen einzeln oder alle auf einmal und können sie rückgängig machen.",
+    "tabs": "Einen Fehler im Lebenslauf zeigen",
+    "issues": [2, 0, 3],
+    "note": "Funktioniert mit PDF-, Word-, ODT-, TXT-, RTF- und HTML-Dateien oder einem Foto Ihres Lebenslaufs. Für den Download als PDF oder Word brauchen Sie ein Abo."
+  },
+  "checks": {
+    "h2": "Welche Fehler die Prüfung findet",
+    "intro": "Es ist eine Rechtschreib- und Grammatikprüfung für Lebensläufe, in denen fast jede Zeile ein Stichpunkt ist. Diese drei Gruppen sehen Sie im Ergebnis.",
+    "items": [
+      { "type": "spelling", "title": "Tippfehler, die Sie nicht mehr sehen", "text": "Nach dem zehnten Lesen ergänzt das Auge das richtige Wort von selbst. Die Prüfung liest jeden Abschnitt, auch Positionen und Überschriften.", "issue": 0 },
+      { "type": "grammar", "title": "Falsche Fälle in Stichpunkten", "text": "Beim Kürzen von Sätzen stimmen Fall und Endung oft nicht mehr. Jede Korrektur erklärt, warum sich der Text ändert.", "issue": 3 },
+      { "type": "repeated", "title": "Dieselbe Angabe zweimal", "text": "Eine Fähigkeit steht doppelt in der Liste oder der Ort zweimal in der Adresse. Das passiert oft, wenn Sie eine alte Datei importieren oder Abschnitte verschieben.", "issue": 2 }
+    ]
+  },
+  "steps": {
+    "h2": "So prüfen Sie Ihren Lebenslauf in 4 Schritten",
+    "items": [
+      ["Lebenslauf hinzufügen", "Laden Sie Ihre Datei hoch oder erstellen Sie im Editor einen neuen Lebenslauf."],
+      ["Prüfung starten", "Öffnen Sie den letzten Schritt im Editor und wählen Sie die Korrektur. Sie liest jeden Abschnitt."],
+      ["Korrekturen durchgehen", "Vergleichen Sie vorher und nachher. Übernehmen Sie, was passt, verwerfen Sie den Rest oder übernehmen Sie alles."],
+      ["Noch einmal lesen, dann herunterladen", "Prüfen Sie Namen, Daten und Zahlen selbst. Speichern Sie den Lebenslauf danach als PDF oder Word-Datei."]
+    ]
+  },
+  "compare": {
+    "h2": "Lebenslauf-Korrektur, Rechtschreibprüfung oder KI-Chat?",
+    "intro": "Alle drei finden Tippfehler. Sie unterscheiden sich darin, was sie über Ihren Lebenslauf wissen und wie viel Arbeit bei Ihnen bleibt.",
+    "cols": ["Resumedone Korrektur", "Rechtschreibprüfung", "KI-Chat"],
+    "rows": [
+      ["Wo die Korrektur landet", "In Ihrem Lebenslauf, das Layout bleibt", "In dem Text, den Sie tippen", "In einer Antwort zum Kopieren"],
+      ["Doppelte Fähigkeiten oder Adressangaben", "Jedes Mal geprüft", "Meist nicht geprüft", "Wenn Sie danach fragen"],
+      ["Zeigt den betroffenen Abschnitt", "Ja", "Unterstreicht das Wort", "Wenn Sie danach fragen"],
+      ["Am besten für", "Den fertigen Lebenslauf vor dem Versand", "Schreiben in jedem Programm", "Das Umformulieren eines Satzes"]
+    ]
+  },
+  "yours": {
+    "h2": "Was Sie selbst prüfen müssen",
+    "intro": "Eine Korrektur sieht den Text, nicht Ihren Werdegang. Ob diese Angaben stimmen, kann sie nicht wissen:",
+    "items": [
+      ["Fakten", "Daten, Positionen, Zahlen und Firmennamen.", ["März 2022 - heute", "14 Kunden", "20 % mehr"]],
+      ["Kontaktdaten", "Rufen Sie die Nummer an und schicken Sie sich selbst eine E-Mail.", ["+49 30 23125 193", "hannah.vogel@example.com"]],
+      ["Namen, die wie Tippfehler aussehen", "Verwerfen Sie eine Korrektur, die ein Produkt, ein Werkzeug oder einen Nachnamen ändert.", ["Studio Nordbalken", "Halden Rohe"]],
+      ["Die Stellenanzeige", "Verwenden Sie die Begriffe der Anzeige. Auch ein fehlerfreier Lebenslauf kann der falsche für die Stelle sein.", ["Senior Brand Designerin"], ["Lebenslauf-Beispiele ansehen", "/resume-samples"]]
+    ]
+  },
+  "faq": [
+    ["Wie lese ich meinen Lebenslauf Korrektur?", "Stellen Sie zuerst den Inhalt fertig und lesen Sie ihn nach einer Pause noch einmal. Achten Sie pro Durchgang auf eine Fehlerart: erst Rechtschreibung, dann Grammatik, dann Daten. Lassen Sie eine automatische Prüfung laufen und kontrollieren Sie Namen, Zahlen und Kontaktdaten selbst. Prüfen Sie erneut, wenn Sie den Text für eine andere Stelle anpassen."],
+    ["Kann KI meinen Lebenslauf prüfen?", "Ja. KI erkennt Rechtschreibfehler, falsche Fälle und doppelte Angaben gut. Ob Ihre Daten, Zahlen und Positionen stimmen, kann sie nicht wissen. Lesen Sie den Lebenslauf deshalb vor dem Versand einmal selbst."],
+    ["Brauche ich ein Abo?", "Ja, für den Download als PDF oder Word-Datei. Der Starter-Tarif kostet 0,60 $ für die ersten 3 Tage und danach 29,99 $ pro Monat."],
+    ["Schreibt die Korrektur meinen Lebenslauf um?", "Nein. Sie korrigiert Fehler und entfernt doppelte Angaben. Sie sehen den Text vor und nach jeder Korrektur, und nichts ändert sich, bevor Sie zustimmen."],
+    ["Kann ich eine Korrektur rückgängig machen?", "Ja. Sie können einzelne oder alle Korrekturen rückgängig machen und Vorschläge verwerfen, die Ihnen nicht passen."],
+    ["Kann ich meinen Lebenslauf mit ChatGPT prüfen?", "Ja, aber Sie müssen den Text einfügen, nach jeder Fehlerart fragen und die Korrekturen in Ihre Datei zurückkopieren. Bei Resumedone werden sie direkt im Lebenslauf übernommen, und das Layout bleibt gleich."],
+    ["Welche Dateien kann ich hochladen?", "PDF, Word (DOC oder DOCX), ODT, TXT, RTF und HTML oder ein Foto Ihres Lebenslaufs als JPG, PNG oder HEIC.", ["Noch kein Lebenslauf? Mit einer Vorlage beginnen", "/resume-templates"]],
+    ["Sind Rechtschreibfehler im Lebenslauf schlimm?", "Ja. In einer 2023 veröffentlichten Studie bewerteten 445 Personalverantwortliche in Belgien fiktive Lebensläufe. Mit fünf Rechtschreibfehlern lag die Chance auf ein Gespräch um 18,5 Prozentpunkte niedriger als ohne Fehler, mit zwei Fehlern um 7,3 Punkte.", ["Quelle: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
+    ["Ist das dasselbe wie ein ATS-Check?", "Nein. Ein ATS-Check bewertet, wie gut eine Bewerbungssoftware den Lebenslauf lesen kann oder wie genau er zu einer Anzeige passt. Die Lebenslauf-Korrektur kümmert sich um die Sprache: Rechtschreibung, Grammatik, Zeichensetzung und doppelte Angaben. Resumedone vergibt dabei keine ATS-Punkte."]
+  ],
+  "band": {
+    "title": "Finden Sie die Fehler zuerst.",
+    "text": "Starten Sie die Prüfung, übernehmen Sie die Korrekturen und verschicken Sie die richtige Version."
+  },
+  "footer": {
+    "title": "Bringen Sie Ihre Karriere mit dem besten Werkzeug für Lebensläufe voran",
+    "note": "Für den Download eines Lebenslaufs als DOCX oder PDF ist ein Abo erforderlich.",
+    "plans": [
+      ["Starter-Tarif:", "In den nächsten 3 Tagen können Sie im Rahmen eines Abos beliebig viele Lebensläufe mit den Vorlagen unseres Editors erstellen. Die ersten 3 Tage gibt es als Kennenlernangebot für 0,60 $. Danach läuft das Abo automatisch für 29,99 $ pro Monat weiter."],
+      ["Spartarif Advanced:", "Mit diesem Abo können Sie auf lange Sicht Geld sparen. Einen Lebenslauf mit diesem Abo zu erstellen, hat mehrere Vorteile. Es beginnt mit einem Kennenlernangebot von 9,99 $ für einen Monat, danach folgt automatisch ein Jahresabo für 89,99 $."]
+    ],
+    "pay": "Wir akzeptieren diese Zahlungsarten:",
+    "navs": ["Fußzeile", "Fußzeile, Fortsetzung"],
+    "links": [["Anmelden", "Kontakt", "Abo kündigen"], ["Nutzungsbedingungen", "Verkaufsbedingungen", "Datenschutzerklärung", "Cookie-Richtlinie", "Impressum"]],
+    "address": "Adresse:"
+  },
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "home": "Startseite",
+    "homeLabel": "{brand} Startseite",
+    "breadcrumb": "Brotkrümelnavigation",
+    "account": "Konto",
+    "language": "Wählen Sie eine Sprache und eine Region",
+    "close": "Schließen",
+    "login": "Anmelden",
+    "updated": "Aktualisiert am",
+    "faq": "Fragen zur Prüfung Ihres Lebenslaufs",
+    "imageAlt": "Das Korrekturfenster mit den Fehlern eines Lebenslaufs, daneben der Lebenslauf",
+    "appName": "{brand} Lebenslauf-Korrektur",
+    "features": ["Vorher und nachher bei jeder Korrektur", "Korrekturen übernehmen, verwerfen oder rückgängig machen"],
+    "name": "Korrektur",
+    "types": { "all": "Alle", "spelling": "Rechtschreibung", "grammar": "Grammatik und Zeichensetzung", "repeated": "Doppelte Angaben" },
+    "sections": { "contact": "Kontaktdaten", "summary": "Kurzprofil", "employment": "Berufserfahrung", "skills": "Fähigkeiten" },
+    "before": "Vorher",
+    "after": "Nachher",
+    "removed": "Entfernt",
+    "fix": "Übernehmen",
+    "dismiss": "Verwerfen",
+    "undo": "Zurück",
+    "undoAll": "Alles zurück",
+    "filter": "Fehler filtern",
+    "list": "Fehler nach Abschnitt",
+    "preview": "Vorschau des Beispiel-Lebenslaufs",
+    "done": "Alles korrigiert",
+    "doneText": "Keine Fehler mehr. Ihr Lebenslauf ist bereit für den Versand.",
+    "count": "{n} von {total} erledigt",
+    "step": "{n} von {total}",
+    "fixAll": { "one": "{n} übernehmen", "other": "Alle {n} übernehmen" },
+    "left": { "zero": "Keine Fehler", "one": "{n} Fehler", "other": "{n} Fehler" },
+    "steps": {
+      "file": "Hannah-Vogel.pdf",
+      "uploaded": "Hochgeladen",
+      "tile": "Lebenslauf prüfen",
+      "tileText": "Tippfehler, Grammatik und mehr",
+      "applied": { "one": "{n} Korrektur übernommen", "other": "{n} Korrekturen übernommen" },
+      "formats": ["PDF", "Word"]
+    },
+    "compare": { "ignore": "Ignorieren", "ask": "Prüfe diese Zeile auf Tippfehler:", "copy": "Kopieren", "copied": "Kopiert" }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Hannah",
+      "{last}": "Vogel",
+      "{title}": "Senior Brand Designerin",
+      "{address}": ["Kastanienallee 42, 10119 ", 2, ", Deutschland"],
+      "{phone}": "+49 30 23125 193",
+      "{email}": "hannah.vogel@example.com",
+      "{^h.summary}": "KURZPROFIL",
+      "{sum}": "Brand Designerin für Markenauftritte, Verpackungen und digitale Produkte. Erfahrung in der Leitung kleiner Designteams.",
+      "{^h.links}": "LINKS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/hannah-vogel",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "hannah-vogel.example.com",
+      "{^h.langs}": "SPRACHEN",
+      "{g.0}": "Deutsch",
+      "{g.1}": "Englisch",
+      "{g.2}": "Französisch",
+      "{^h.hobbies}": "INTERESSEN",
+      "{hob}": "Keramik, Reisen, Fotografie, Bouldern, Kino",
+      "{^h.pubs}": "VERÖFFENTLICHUNGEN",
+      "{pub.t}": "Die Rolle visueller Identität in digitalen Marken",
+      "{pub.c}": "Design-Notizen",
+      "{pub.d}": "1. Mai 2021",
+      "{^h.work}": "BERUFSERFAHRUNG",
+      "{e.0.c}": "Studio Nordbalken",
+      "{e.0.l}#0": "Berlin",
+      "{e.0.d}": "März 2022 - heute",
+      "{e.0.b.0}": "Markenauftritte für 14 Kunden geleitet, 20 % mehr Markenbekanntheit.",
+      "{e.0.b.1}": ["Neuauftritt für Web, Print und ", 0, " verantwortet."],
+      "{e.1.c}": "Halden Rohe",
+      "{e.0.l}#1": "Berlin",
+      "{e.1.d}": "Juni 2019 - Feb. 2022",
+      "{e.1.t}": "Digital Designerin",
+      "{e.1.b.0}": ["Onboarding animiert, mit ", 3, " der Absprungrate um 18 %."],
+      "{e.1.b.1}": "Laufende A/B-Tests für Landingpages und E-Mails durchgeführt.",
+      "{e.2.c}": "Feldhauser & Kind",
+      "{e.0.l}#2": "Hamburg",
+      "{e.2.d}": "Jan. 2016 - Mai 2019",
+      "{e.2.t}": "Junior Brand Designerin",
+      "{e.2.b.0}": "Logo- und Verpackungsentwürfe für Handelskunden erstellt.",
+      "{e.2.b.1}": "Druckdaten vorbereitet und Proofs mit Druckereien geprüft.",
+      "{^h.edu}": "AUSBILDUNG",
+      "{d.0.c}": "Universität der Künste Berlin",
+      "{d.0.l}#0": "Berlin",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master of Arts, Visuelle Kommunikation",
+      "{d.0.b.0}": "Schwerpunkt Markensysteme und Typografie.",
+      "{d.0.b.1}": "Abschluss mit Auszeichnung.",
+      "{d.1.c}": "Hochschule für Angewandte Wissenschaften Hamburg",
+      "{d.0.l}#1": "Hamburg",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bachelor of Arts, Kommunikationsdesign",
+      "{d.1.b.0}": "Grundlagen in Zeichnung, Druck und Layout.",
+      "{d.1.b.1}": "Aktives Mitglied der Fachschaft Design.",
+      "{^h.skills}": "FÄHIGKEITEN",
+      "{s.0}": "Figma",
+      "{s.1}": "Illustrator",
+      "{s.2}": "WordPress",
+      "{s.3}": "Kommunikation",
+      "{s.4}": "Kreativität",
+      "{s.5}": [1]
+    },
+    "issues": [
+      { "type": "spelling", "section": "employment", "place": "Studio Nordbalken", "title": "Rechtschreibfehler", "why": "„Verpackung“ schreibt man mit ck.", "before": "Verpakung", "after": "Verpackung", "context": ["Neuauftritt für Web, Print und ", "Verpackung", " verantwortet."] },
+      { "type": "repeated", "section": "skills", "place": "Fähigkeit", "title": "Doppelte Fähigkeit", "why": "„Figma“ steht mehr als einmal in Ihren Fähigkeiten.", "before": "Figma", "after": "", "context": ["Figma, Illustrator, WordPress, Kommunikation, Kreativität", "", ""] },
+      { "type": "repeated", "section": "contact", "place": "Adresse", "title": "Doppelte Adressangabe", "why": "Derselbe Ort steht mehr als einmal in Ihren Kontaktdaten.", "before": "Berlin, Berlin", "after": "Berlin", "context": ["…allee 42, 10119 ", "Berlin", ", Deutschland"] },
+      { "type": "grammar", "section": "employment", "place": "Halden Rohe", "title": "Falscher Fall", "why": "Nach „mit“ steht der Dativ.", "before": "ein Rückgang", "after": "einem Rückgang", "context": ["Onboarding animiert, mit ", "einem Rückgang", " der Absprungrate um 18 %."], "demo": false }
+    ]
+  }
+}

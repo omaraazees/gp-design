@@ -1,7 +1,6 @@
 {
   "lang": "en",
   "dir": "ltr",
-  "doc": "resume",
   "updated": "2026-12-25",
   "title": "AI Resume Proofreader & Grammar Checker | Resumedone",
   "description": "Proofread your resume with AI. Find spelling, grammar and punctuation mistakes, see each fix before and after, and apply it in the resume itself.",
@@ -87,13 +86,26 @@
     "title": "Fix it before a recruiter sees it.",
     "text": "Run the check, apply the fixes and send the corrected version."
   },
+  "footer": {
+    "title": "Advance your career with the best professional resume tool",
+    "note": "Downloading a resume in DOCX or PDF requires a subscription.",
+    "plans": [
+      ["Starter plan:", "During the next 3 days, you will have the option of creating as many resumes as you want from multiple resume templates in our resume builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."],
+      ["Advanced savings plan:", "This subscription plan can save you money in the long run. There are multiple advantages to writing a resume with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."]
+    ],
+    "pay": "We accept these payments:",
+    "navs": ["Footer", "Footer, continued"],
+    "links": [["Login", "Contact Us", "Cancel Subscription"], ["Terms & Conditions", "Terms and Conditions of Sale", "Privacy Policy", "Cookie Policy", "Legal Notice"]],
+    "address": "Address:"
+  },
   "ui": {
     "skip": "Skip to content",
     "home": "Home",
     "homeLabel": "{brand} home",
     "breadcrumb": "Breadcrumb",
     "account": "Account",
-    "language": "English",
+    "language": "Choose a language and region",
+    "close": "Close",
     "login": "Login",
     "updated": "Updated",
     "faq": "Questions about proofreading your resume",

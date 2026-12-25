@@ -1,6 +1,6 @@
 # Handoff - Resume proofreader
 
-Landing page for the Proofread resume feature. Resumedone in English only, not final.
+Landing page for the Proofread resume feature. Resumedone in English and seven other languages, not final.
 
 ## Get this project
 
@@ -13,7 +13,7 @@ git sparse-checkout set projects/proofread-landing shared design-system preview
 node serve.mjs   # http://localhost:4810/preview/proofread-landing
 ```
 
-Live route: `/ai-resume-proofreader`, next to `/ai-resume-translator`. It returned a 404 on 24 Dec 2026, so it is free to use.
+Live route: `/ai-resume-proofreader`, other languages at `/<lang>/ai-resume-proofreader`, next to `/ai-resume-translator`. It returned a 404 on 24 Dec 2026, so it is free to use.
 
 ## Decision
 
@@ -32,19 +32,32 @@ Three sections were compared as variants on 25 Dec 2026:
 
 ## Files
 
-- `src/resumedone.json`: every word of the page, the demo, the sample resume and the screen reader labels included
+- `src/resumedone.json`: every word of the English page, the demo, the sample resume, the footer and the screen reader labels included. `src/resumedone.<lang>.json`: the same for each language
+- `src/languages.mjs`: the list of languages, and the extra fonts of Arabic and Japanese
 - `src/page.mjs`: markup, metadata and JSON-LD, built from that text
 - `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
 - `assets/demo.js`: the demo. It has no text of its own
 - `assets/lens.js`: the magnifier of section 4. It measures the words on the page, so it has no places per language
+- `assets/lang.js`: opens and closes the language list
 - `assets/motion.js`: starts the motion of a section when it comes into view, and shows the bar with the create button on phones
-- `og/render.mjs`: draws the share image from the demo
-- Header, footer, prices and payment logos are placeholders for the product's own components. The footer text is still in `page.mjs`
+- `og/render.mjs`: draws the share image of each language from the demo
+- `tools/fonts.py`: cuts Noto Sans Arabic and Noto Sans JP down to the characters the page uses. Run it again after a change in the Japanese text, or new characters fall back to a system font
+- Header, footer, prices and payment logos are placeholders for the product's own components.
+
+## Languages
+
+English, Arabic, French, German, Indonesian, Japanese, Portuguese (Brazil) and Spanish. Each language has its own sample person, city, photo and typing mistakes, and its search words come from the Google suggestions of that language.
+
+- The people are invented and the photos are AI-generated. Nobody in them is a real person.
+- **The translations were written by Claude and no native speaker has checked them.** Do that before launch.
+- **Prices, subscription terms and footer texts are binding.** Use the official translations of the live site, not the ones here.
+- It is not confirmed that the check itself works in these languages. Do not launch a language before it is.
+- Arabic is mirrored, the sample resume too. Check whether the product mirrors the Budapest template.
 
 ## New brand or language
 
-Copy the JSON, translate the values and keep the keys. No text is shared between brands.
+For a language: copy `resumedone.json` to `resumedone.<lang>.json`, translate the values, keep the keys, and add the language to `src/languages.mjs`. The build makes the route, the `hreflang` links and the entry in the language list, and stops on a missing key or an empty text. For a brand: copy the JSON. No text is shared between brands.
 
 - `lang` and `dir` set the language, the date format, the numbers and the direction.
 - `fixAll`, `left` and `applied` have one text per plural form (`one`, `few`, `many`, `other`, as in `Intl.PluralRules`). `other` is required.
@@ -53,9 +66,8 @@ Copy the JSON, translate the values and keep the keys. No text is shared between
 - `answer.issues` lists the mistakes the magnifier shows, `answer.tabs` their names, in the same order.
 - Write a real typo of the language in issue 0. Do not translate "releaunch".
 - Issue 3, the missing article, has `"demo": false`: it is only in "What it catches". For a language without articles, take a mistake that language does have, or remove `issue` from that check and it becomes text only.
-- The build makes one file per brand today. A language needs its own route and `hreflang`, as in `cv-templates-geo`.
 
-Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. The magnifier was checked at 320 and 1440 px with long German words, Arabic (RTL), Japanese, Hindi and Thai, with Noto Sans: the word stays in the middle of the glass, and a word that is too long is made smaller. Those texts were samples for the layout. Real translations need a native speaker. The font stack names Noto Sans families but the page does not load them: add the font files of a script together with its language. `lang` must be right, because the line breaks of Japanese and Korean depend on it. In RTL the Budapest resume itself is not mirrored. Check what the product does.
+Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. The magnifier was checked at 320 and 1440 px with long German words, Arabic (RTL), Japanese, Hindi and Thai, with Noto Sans: the word stays in the middle of the glass, and a word that is too long is made smaller. Only the Arabic and Japanese fonts are loaded: add the font files of another script together with its language. `lang` must be right, because the line breaks of Japanese and Korean depend on it.
 
 ## Sections
 
@@ -122,7 +134,7 @@ On purpose different from the system:
 | Upload below 980px | Shown in the hero and the closing section. The sticky bar on phones has Create new resume (25 Dec 2026) | See Buttons |
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
-| Language in the header | A label, no list | There is one language. Connect the language list of the product with the first translation |
+| Language in the header | Opens a list with links to the eight pages | Connect it to the language list of the product |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
 | Small blue text | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. |
 | Apply buttons | Brand blue `button-primary-bg` with white text, 3.5:1 | Chosen on 25 Dec 2026, so every blue button is the same blue. Below 4.5:1 for 15px text, like the live buttons |
@@ -153,12 +165,12 @@ On purpose different from the system:
 - Measured on a slow phone (1.6 Mbit/s, 4x slower processor, local server, 25 Dec 2026): largest text at 1.7 s, layout shift 0.013, 270 KB in total.
 - Everything is in the first HTML response. Keep it that way.
 - JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
-- After launch: add the URL to the sitemap and link to it from the home page and `/ai-resume-translator`. No `hreflang` until the page is translated.
+- After launch: add the URL to the sitemap and link to it from the home page and `/ai-resume-translator`. Add all language URLs to the sitemap. Remove a language from `src/languages.mjs` if it does not launch, so `hreflang` never points to a missing page.
 - `updated` in the JSON is the date on the page. Change it only when the content changes.
 
 ## Before going live
 
-- Copy `assets/og/resumedone/ai-resume-proofreader.jpg` to `https://resumedone.co/og/ai-resume-proofreader.jpg`. The share tags point there and it returned a 404 on 25 Dec 2026.
+- Copy the images in `assets/og/resumedone/` to `https://resumedone.co/og/`. The share tags point there and it returned a 404 on 25 Dec 2026.
 - The preview server sends `noindex` (`vercel.json`). The live page must not.
 - The favicon comes from the site itself, the page does not set one.
 - All links of the page were checked on 25 Dec 2026 and answer with 200.
@@ -176,4 +188,4 @@ On purpose different from the system:
 
 **Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
 
-Other brands, translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.
+Other brands, more languages, a native check of the translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.
