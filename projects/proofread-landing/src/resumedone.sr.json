@@ -1,0 +1,443 @@
+{
+  "lang": "sr-Latn",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Ispravka CV-a uz AI: Pravopis i Gramatika",
+  "description": "Ispravite CV uz AI. Pronađite pravopisne, gramatičke i interpunkcijske greške, uporedite svaku ispravku pre i posle i primenite je u samom CV-ju.",
+  "crumb": "Ispravka CV-a",
+  "h1": [
+    "Ispravka CV-a",
+    "uz AI"
+  ],
+  "lead": "Proverite CV odeljak po odeljak. Vidite svaku pravopisnu i gramatičku grešku sa ispravkom, a zatim ih primenjujete jednu po jednu ili sve odjednom.",
+  "ctaUpload": "Otpremi moj CV",
+  "ctaCreate": "Kreiraj novi CV",
+  "ctaHeader": "Započnite",
+  "answer": {
+    "h2": "Šta radi Resumedone provera CV-a?",
+    "text": "Resumedone provera CV-a je AI alat koji pregleda ceo CV: pravopis, gramatiku, interpunkciju i podatke koji se ponavljaju, a ispravke unosi direktno u CV. Za svaku grešku vidite u kom je odeljku, šta nije u redu i kako tekst izgleda pre i posle. Ispravke primenjujete jednu po jednu ili sve odjednom, a možete i da ih opozovete.",
+    "tabs": "Prikaži grešku u CV-ju",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Radi sa PDF, Word, ODT, TXT, RTF i HTML datotekama ili sa fotografijom CV-a. Za preuzimanje u PDF-u ili Wordu potrebna je pretplata."
+  },
+  "checks": {
+    "h2": "Šta pronalazi provera CV-a",
+    "intro": "To je provera pravopisa i gramatike za CV, u kome su redovi uglavnom kratke fraze. Rezultate vidite u ove tri grupe.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Greške koje više ne primećujete",
+        "text": "Posle desetog čitanja oko samo ubaci tačnu reč. Provera čita sve odeljke, i nazive pozicija i naslove.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatika koja zapinje u kratkim stavkama",
+        "text": "U kratkim redovima lako se pomešaju padeži i brojevi. Uz svaku ispravku piše zašto se tekst menja.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Isti podatak dva puta",
+        "text": "Veština navedena dva puta ili grad koji se ponavlja u adresi. To se često desi kada uvezete staru datoteku.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kako da ispravite CV u 4 koraka",
+    "items": [
+      [
+        "Dodajte CV",
+        "Otpremite datoteku koju imate ili napravite nov CV u uređivaču."
+      ],
+      [
+        "Pokrenite proveru",
+        "Otvorite poslednji korak uređivača i izaberite lekturu. Čitaju se svi odeljci."
+      ],
+      [
+        "Pregledajte ispravke",
+        "Uporedite pre i posle. Primenite one sa kojima se slažete, ostale odbacite ili primenite sve."
+      ],
+      [
+        "Pročitajte još jednom i preuzmite",
+        "Sami proverite imena, datume i brojeve. Zatim sačuvajte CV kao PDF ili Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Provera CV-a, provera pravopisa ili AI čet?",
+    "intro": "Sve tri pronalaze slovne greške. Razlika je u tome šta znaju o vašem CV-ju i koliko posla ostaje vama.",
+    "cols": [
+      "Resumedone provera",
+      "Provera pravopisa",
+      "AI čet"
+    ],
+    "rows": [
+      [
+        "Gde ide ispravka",
+        "U CV, izgled ostaje isti",
+        "U tekst koji pišete",
+        "U odgovor koji kopirate"
+      ],
+      [
+        "Ponovljene veštine ili adresa",
+        "Proverava se uvek",
+        "Obično ne",
+        "Ako to zatražite"
+      ],
+      [
+        "Pokazuje odeljak sa greškom",
+        "Da",
+        "Podvlači reč",
+        "Ako to zatražite"
+      ],
+      [
+        "Najbolje za",
+        "Ceo CV pre slanja",
+        "Pisanje u bilo kojoj aplikaciji",
+        "Preformulisanje rečenice"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Šta i dalje morate sami da proverite",
+    "intro": "Provera vidi tekst, a ne vašu karijeru. Ne može da zna da li je ovo netačno:",
+    "items": [
+      [
+        "Činjenice",
+        "Datumi, pozicije, brojke i nazivi firmi.",
+        [
+          "Mar. 2022 - danas",
+          "UI/UX Dizajnerka"
+        ]
+      ],
+      [
+        "Kontakt podaci",
+        "Pozovite broj i pošaljite sebi imejl.",
+        [
+          "+381 63 1230000",
+          "anapetrovic@example.com"
+        ]
+      ],
+      [
+        "Imena koja liče na greške",
+        "Odbacite ispravku koja menja proizvod, program ili prezime.",
+        [
+          "Studio Sever",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Oglas za posao",
+        "Koristite reči iz oglasa. I CV bez grešaka može biti pogrešan za taj posao.",
+        [
+          "Umetnička direktorka"
+        ],
+        [
+          "Pogledajte primere CV-a",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kako da proverim svoj CV?",
+      "Prvo završite sadržaj i vratite se posle pauze. Tražite jednu vrstu grešaka po čitanju: pravopis, zatim glagole, zatim datume. Neka automatska provera nađe ono što vam je promaklo, a imena, brojke i kontakt podatke pročitajte sami. Proverite ponovo svaki put kada prilagođavate tekst za nov posao."
+    ],
+    [
+      "Da li AI može da ispravi moj CV?",
+      "Da. AI dobro pronalazi pravopisne greške, pogrešne oblike reči, reči koje nedostaju i podatke navedene dva puta. Ne zna da li su datumi, brojke i pozicije tačni, zato CV pročitajte sami pre slanja."
+    ],
+    [
+      "Da li mi treba pretplata?",
+      "Da, za preuzimanje CV-a u PDF-u ili Wordu. Plan Starter košta $0.60 za prva 3 dana, a zatim se nastavlja po ceni od $29.99 mesečno."
+    ],
+    [
+      "Da li će provera prepisati moj CV?",
+      "Ne. Ispravlja greške i uklanja ponavljanja. Vidite tekst pre i posle svake ispravke i ništa se ne menja dok je ne primenite."
+    ],
+    [
+      "Mogu li da opozovem ispravku?",
+      "Da. Možete da opozovete jednu ispravku ili sve i da odbacite predlog sa kojim se ne slažete."
+    ],
+    [
+      "Mogu li CV da proverim ChatGPT-om?",
+      "Da, ali morate da nalepite tekst, zatražite svaku proveru i kopirate ispravke nazad. U Resumedoneu se unose u sam CV, pa izgled ostaje isti."
+    ],
+    [
+      "Koje datoteke mogu da otpremim?",
+      "PDF, Word (DOC ili DOCX), ODT, TXT, RTF i HTML datoteke ili fotografiju CV-a u formatu JPG, PNG ili HEIC.",
+      [
+        "Još nemate CV? Počnite od šablona",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Da li su pravopisne greške u CV-ju važne?",
+      "Da. U studiji iz 2023. godine 445 regrutera u Belgiji ocenjivalo je izmišljene CV-jeve. Sa pet grešaka verovatnoća razgovora bila je 18,5 procentnih poena manja nego bez njih, a sa dve greške 7,3 poena manja.",
+      [
+        "Izvor: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Da li je to isto što i ATS provera?",
+      "Ne. ATS provera ocenjuje koliko dobro softver za zapošljavanje čita CV ili koliko on odgovara oglasu. Ova provera ispravlja jezik: pravopis, gramatiku, interpunkciju i ponavljanja. Ne daje ATS ocenu."
+    ]
+  ],
+  "band": {
+    "title": "Pronađite grešku pre poslodavca.",
+    "text": "Pokrenite proveru, primenite ispravke i pošaljite ispravljenu verziju."
+  },
+  "footer": {
+    "title": "Unapredite svoju karijeru uz najbolji alat za profesionalni CV",
+    "note": "Preuzimanje CV-ja u DOCX ili PDF formatu zahteva pretplatu.",
+    "plans": [
+      [
+        "Početni plan:",
+        "Tokom naredna 3 dana, imaćete opciju da kreirate onoliko biografija koliko želite iz više šablona u našem kreatoru biografija kao deo pretplate. Prva 3 dana se nude kao promotivna ponuda po ceni od $0.60 nakon čega se pretplata automatski nastavlja po ceni od $29.99 mesečno."
+      ],
+      [
+        "Napredni plan uštede:",
+        "Ovaj plan pretplate može vam uštedeti novac na duže staze. Postoje brojne prednosti pisanja radne biografije uz ovu pretplatu. Pretplata počinje uz promotivnu mesečnu ponudu od $9.99, nakon čega sledi automatska godišnja pretplata od $89.99."
+      ]
+    ],
+    "pay": "Prihvatamo sledeće načine plaćanja:",
+    "navs": [
+      "Podnožje",
+      "Podnožje 2"
+    ],
+    "links": [
+      [
+        "Prijava",
+        "Kontaktirajte nas",
+        "Otkažite pretplatu"
+      ],
+      [
+        "Uslovi i odredbe",
+        "Opšti uslovi prodaje",
+        "Politika privatnosti",
+        "Politika kolačića",
+        "Pravno obaveštenje"
+      ]
+    ],
+    "address": "Adresa:"
+  },
+  "ui": {
+    "skip": "Pređi na sadržaj",
+    "home": "Početna",
+    "homeLabel": "Početna {brand}",
+    "breadcrumb": "Putanja stranice",
+    "account": "Nalog",
+    "language": "Odaberite jezik i region",
+    "close": "Zatvori",
+    "login": "Prijava",
+    "updated": "Ažurirano",
+    "faq": "Pitanja o ispravci CV-a",
+    "imageAlt": "Tabla sa greškama u CV-ju pored samog CV-a",
+    "appName": "{brand} provera CV-a",
+    "features": [
+      "Pre i posle uz svaku ispravku",
+      "Primenite, odbacite ili opozovite ispravku"
+    ],
+    "name": "Provera",
+    "types": {
+      "all": "Sve",
+      "spelling": "Pravopis",
+      "grammar": "Gramatika i interpunkcija",
+      "repeated": "Ponovljeni podaci"
+    },
+    "sections": {
+      "contact": "Kontakt podaci",
+      "summary": "Stručni sažetak",
+      "employment": "Istorijat zaposlenja",
+      "skills": "Veštine"
+    },
+    "before": "Pre",
+    "after": "Posle",
+    "removed": "Uklonjeno",
+    "fix": "Primeni",
+    "dismiss": "Odbaci",
+    "undo": "Opozovi",
+    "undoAll": "Opozovi sve",
+    "filter": "Filtriraj greške",
+    "list": "Greške po odeljcima",
+    "preview": "Pregled primera CV-a",
+    "done": "Sve greške ispravljene",
+    "doneText": "Nema više grešaka. Vaš CV je spreman za slanje.",
+    "count": "Rešeno: {n} od {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Primeni {n} ispravku",
+      "other": "Primeni ispravke ({n})"
+    },
+    "left": {
+      "zero": "Nema grešaka",
+      "one": "{n} greška",
+      "other": "Greške: {n}"
+    },
+    "steps": {
+      "file": "Ana-Petrović.pdf",
+      "uploaded": "Otpremljeno",
+      "tile": "Lektoriši rezime",
+      "tileText": "Slovne greške, gramatika i više",
+      "applied": {
+        "one": "Primenjena {n} ispravka",
+        "other": "Primenjene ispravke: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignoriši",
+      "ask": "Pronađi slovne greške u ovom redu:",
+      "copy": "Kopiraj",
+      "copied": "Kopirano"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Ana",
+      "{last}": "Petrović",
+      "{title}": "Umetnička direktorka",
+      "{address}": [
+        2,
+        ", 11000, Srbija"
+      ],
+      "{phone}": "+381 63 1230000",
+      "{email}": "anapetrovic@example.com",
+      "{^h.summary}": "O MENI",
+      "{sum}": "Kreativna i pedantna dizajnerka sa strašću prema brendiranju, vizuelnom pripovedanju i dizajnu usmerenom na korisnika. Posvećena isporuci radova koji spajaju estetiku sa poslovnim ciljevima.",
+      "{^h.links}": "LINKOVI",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/anapetrovic",
+      "{w.1.n}:": "Vebsajt:",
+      "{w.1.u}": "anapetrovic.example.com",
+      "{^h.langs}": "JEZICI",
+      "{g.0}": "Srpski",
+      "{g.1}": "Engleski",
+      "{g.2}": "Francuski",
+      "{^h.hobbies}": "HOBIJI",
+      "{hob}": "Umetnost, Putovanja, Fotografija, Sport, Filmovi",
+      "{^h.pubs}": "PUBLIKACIJE",
+      "{pub.t}": "Budućnost vizuelnog pripovedanja: Inovacije u grafičkom dizajnu i brendiranju",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Maj 2021",
+      "{^h.work}": "RADNO ISKUSTVO",
+      "{e.0.c}": "Studio Sever",
+      "{e.0.l}#0": "Novi Sad",
+      "{e.0.d}": "Mar. 2022 - danas",
+      "{e.0.b.0}": "Vodila kreativno usmerenje projekata brendiranja i marketinga.",
+      "{e.0.b.1}": [
+        "Mentorirala i ",
+        0,
+        " mlađe članove tima."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Novi Sad",
+      "{e.1.d}": "Jun 2019 - Feb. 2022",
+      "{e.1.t}": "UI/UX Dizajnerka",
+      "{e.1.b.0}": [
+        "Razvijala i sprovodila ",
+        3,
+        " kroz digitalne kanale."
+      ],
+      "{e.1.b.1}": "Koordinirala sa dizajnerima i developerima radi blagovremene isporuke projekata.",
+      "{e.2.c}": "Agencija Lipa",
+      "{e.0.l}#2": "Novi Sad",
+      "{e.2.d}": "Jan. 2016 - Maj 2019",
+      "{e.2.t}": "Mlađa grafička dizajnerka",
+      "{e.2.b.0}": "Podržavala starije osoblje u svakodnevnim operacijama i komunikaciji sa klijentima.",
+      "{e.2.b.1}": "Pripremala izveštaje i prezentacije za menadžment.",
+      "{^h.edu}": "OBRAZOVANJE",
+      "{d.0.c}": "Univerzitet u Beogradu",
+      "{d.0.l}#0": "Beograd",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master umetnosti u oblasti vizuelnih komunikacija",
+      "{d.0.b.0}": "Specijalizovala se za menadžment, marketing i komunikacije.",
+      "{d.0.b.1}": "Diplomirala sa pohvalama; teza o inovacijama u industriji.",
+      "{d.1.c}": "Fakultet primenjenih umetnosti",
+      "{d.0.l}#1": "Beograd",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Diplomirani umetnik primenjenih umetnosti, smer Grafički dizajn",
+      "{d.1.b.0}": "Osnovi poslovne administracije i ekonomije.",
+      "{d.1.b.1}": "Aktivan član studentske asocijacije, organizovala seminare.",
+      "{^h.skills}": "VEŠTINE",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikacija",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Sever",
+        "title": "Pravopisna greška",
+        "why": "U reči “občavala” nedostaje slovo u: ispravno je “obučavala”.",
+        "before": "občavala",
+        "after": "obučavala",
+        "context": [
+          "Mentorirala i ",
+          "obučavala",
+          " mlađe članove tima."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Veština",
+        "title": "Ponovljena veština",
+        "why": "“Adobe Photoshop” se u veštinama navodi više od jednom.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikacija",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresa",
+        "title": "Ponovljena adresa",
+        "why": "Isto mesto navedeno je u adresi više od jednom.",
+        "before": "Beograd, Beograd",
+        "after": "Beograd",
+        "context": [
+          "",
+          "Beograd",
+          ", 11000, Srbija"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Pogrešan broj",
+        "why": "Reč je o više kampanja, pa treba množina.",
+        "before": "marketinške kampanja",
+        "after": "marketinške kampanje",
+        "context": [
+          "Razvijala i sprovodila ",
+          "marketinške kampanje",
+          " kroz digitalne kanale."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

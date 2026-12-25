@@ -6,7 +6,7 @@ import { LANGUAGES, SCRIPTS } from "./languages.mjs";
 const ASSETS = "/proofread-landing/assets";
 const ROUTE = "/ai-resume-proofreader";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const fill = (s, v) => s.replace(/\{(\w+)\}/g, (all, k) => v[k] ?? all);
+const fill = (s, v, locale = "en") => s.replace(/\{(\w+)\}/g, (all, k) => (typeof v[k] === "number" ? new Intl.NumberFormat(locale).format(v[k]) : v[k] ?? all));
 
 // Phosphor regular and bold (MIT), drawn inline so they take the text color. In a list the second path is the part that moves, the third its class.
 const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">${[d].flat().map((x, i) => `<path${i ? ` class="i-move ${d[2]}"` : ""} d="${x}"/>`).slice(0, 2).join("")}</svg>`;
@@ -54,9 +54,9 @@ function demo(c) {
   return `<div class="ed-app" data-demo>
       <script type="application/json" data-words>${JSON.stringify({ lang: c.locale, count: t.count, step: t.step, fixAll: t.fixAll, left: t.left }).replace(/</g, "\\u003c")}</script>
       <div class="ed-panel">
-        <div class="ed-top"><div><p class="ed-name">${esc(t.name)}</p><p class="ed-count" data-count aria-live="polite">${esc(fill(t.count, { n: 0, total }))}</p></div><button type="button" class="apply" data-all data-cta="demo_apply_all">${esc(count(c, t.fixAll, total))}</button></div>
+        <div class="ed-top"><div><p class="ed-name">${esc(t.name)}</p><p class="ed-count" data-count aria-live="polite">${esc(fill(t.count, { n: 0, total }, c.locale))}</p></div><button type="button" class="apply" data-all data-cta="demo_apply_all">${esc(count(c, t.fixAll, total))}</button></div>
         <div class="ed-bar"><i data-bar></i></div>
-        <div class="ed-chips" data-chips role="group" aria-label="${esc(t.filter)}">${chips.map((k) => `<button type="button" data-filter="${k === "all" ? "" : k}" aria-pressed="${k === "all"}">${esc(t.types[k])} <span>${k === "all" ? total : issues.filter((x) => x.type === k).length}</span></button>`).join("")}</div>
+        <div class="ed-chips" data-chips role="group" aria-label="${esc(t.filter)}">${chips.map((k) => `<button type="button" data-filter="${k === "all" ? "" : k}" aria-pressed="${k === "all"}">${esc(t.types[k])} <span>${new Intl.NumberFormat(c.locale).format(k === "all" ? total : issues.filter((x) => x.type === k).length)}</span></button>`).join("")}</div>
         <div class="ed-list" data-list tabindex="0" role="region" aria-label="${esc(t.list)}">
           <div class="ed-ready" data-ready hidden><span class="ed-state">${icon(I.check, 12)}</span><p><b>${esc(t.done)}</b>${esc(t.doneText)}</p><button type="button" data-reset>${icon(I.undo, 16)}${esc(t.undoAll)}</button></div>
           ${sections.map((k) => `<section data-section><div class="ed-sec">${product(k)}${esc(t.sections[k])}<small data-left>${esc(count(c, t.left, issues.filter((x) => x.section === k).length))}</small></div><ol>${c.sample.issues.map((x, i) => (x.section === k && inDemo(x) ? card(x, i, t) : "")).join("")}</ol></section>`).join("\n          ")}
@@ -72,14 +72,14 @@ const steps = (c) => {
   const t = c.ui, order = Object.keys(t.sections).flatMap((k) => c.sample.issues.map((x, i) => ({ ...x, i })).filter((x) => x.section === k && inDemo(x)));
   const one = (x, n) => `<div class="sh-card${n ? " is-next" : ""}" data-step="${x.i}" data-name="${esc(t.sections[x.section])}"><p class="sh-title">${esc(x.title)}</p><p class="sh-swap"><del>${esc(x.old ?? x.before)}</del> <ins>${esc((x.new ?? x.after) || t.removed)}</ins></p><p class="sh-why">${esc(x.why)}</p><div class="sh-acts"><button type="button" class="quiet" data-step-skip aria-label="${esc(`${t.dismiss}: ${x.title}, ${x.place}`)}">${esc(t.dismiss)}</button><button type="button" class="apply" data-step-fix data-cta="demo_apply" aria-label="${esc(`${t.fix}: ${x.title}, ${x.place}`)}">${esc(t.fix)}</button></div></div>`;
   return `<div class="sh" data-steps>
-        <p class="sh-head" aria-live="polite"><b data-step-name>${esc(t.sections[order[0].section])}</b> <span data-step-count>${esc(fill(t.step, { n: 1, total: order.length }))}</span></p>
+        <p class="sh-head" aria-live="polite"><b data-step-name>${esc(t.sections[order[0].section])}</b> <span data-step-count>${esc(fill(t.step, { n: 1, total: order.length }, c.locale))}</span></p>
         <div class="sh-segs" aria-hidden="true">${order.map(() => "<i></i>").join("")}</div>
         <div class="sh-cards">${order.map(one).join("")}<div class="sh-card sh-end is-next"><span class="ed-state">${icon(I.check, 20)}</span><p class="sh-title">${esc(t.done)}</p><p class="sh-why">${esc(t.doneText)}</p><button type="button" class="quiet" data-step-reset>${esc(t.undoAll)}</button></div></div>
       </div>`;
 };
 
 // "Apply 1 fix", "Apply 3 fixes": the JSON has one text per plural form of the language (Intl.PluralRules).
-const count = (c, forms, n) => fill(forms[new Intl.PluralRules(c.locale).select(n)] ?? forms.other, { n: new Intl.NumberFormat(c.locale).format(n) });
+const count = (c, forms, n) => fill(forms[new Intl.PluralRules(c.locale).select(n)] ?? forms.other, { n }, c.locale);
 
 // A check with an issue shows it in a part of the resume. Without one it is text only, for a language that does not have that kind of mistake.
 const caught = (c, x) => { const y = c.sample.issues[x.issue]; return `<article${y ? "" : ' class="is-text"'}><div><p class="pr-eyebrow">${esc(c.ui.types[x.type])}</p><h3>${esc(x.title)}</h3><p class="pr-text">${esc(x.text)}</p></div>${y ? `<div class="ed-frame"><div class="crop crop-${x.type}" data-crop aria-hidden="true">${resume(c, (z) => (z === y ? `<span class="mk">${words(z)}</span>` : plain(z)))}</div><div class="ed-note" data-note><b>${esc(y.title)}</b>${box(y, c.ui)}</div></div>` : ""}</article>`; };
@@ -144,12 +144,13 @@ const footer = (c, brand, base) => { const t = c.footer; return `<footer class="
     </div>
   </footer>`; };
 
-// The list of languages. Every entry is a link to the same page in that language, so it works for crawlers too. lang.js opens it.
-const nameOf = (lang, inLang) => { const x = new Intl.DisplayNames([inLang], { type: "language" }).of(lang); return x[0].toLocaleUpperCase(inLang) + x.slice(1); };
-const native = (l) => l.name ?? nameOf(l.lang, l.lang);
+// The list of languages, like the dialog of the live site. Every entry is a link to the same page in that language, so it works for crawlers too. lang.js opens it.
+// The translated names come from the browser data (CLDR), because some of those on the live site are wrong: Polish is "polishing" in Arabic, Japanese and Kazakh.
+const nameOf = (l, inLang) => { if (inLang === "en" && l.id === "bn") return "Bengali"; const x = new Intl.DisplayNames([inLang], { type: "language", languageDisplay: "standard" }).of(l.code ?? l.lang); return inLang === "ka" ? x : x[0].toLocaleUpperCase(inLang) + x.slice(1); }; // Georgian has no capitals at the start of a word
 const languages = (c, id, site) => `<dialog class="pr-langs" data-langs aria-labelledby="pr-langs">
-    <div class="pr-langs-head"><p id="pr-langs">${esc(c.ui.language)}</p><button type="button" data-langs-close aria-label="${esc(c.ui.close)}">${icon(I.close)}</button></div>
-    <ul>${LANGUAGES.map((l) => `<li><a href="${site}${l.path}${ROUTE}" hreflang="${l.lang}"${l.id === id ? ' aria-current="page"' : ""}><span>${esc(nameOf(l.lang, c.lang))}</span><small lang="${l.lang}" dir="${l.dir ?? "ltr"}">${esc(native(l))}</small></a></li>`).join("")}</ul>
+    <button type="button" class="pr-langs-close" data-langs-close aria-label="${esc(c.ui.close)}">${icon(I.close, 24)}</button>
+    <p class="pr-langs-title" id="pr-langs">${esc(c.ui.language)}</p>
+    <ul>${LANGUAGES.map((l) => `<li><a href="${site}${l.path}${ROUTE}" hreflang="${l.lang}"${l.id === id ? ' aria-current="page"' : ""}><span>${esc(nameOf(l, c.lang))}</span><small lang="${l.lang}" dir="${l.dir ?? "ltr"}">${esc(l.name)}</small></a></li>`).join("")}</ul>
   </dialog>`;
 
 // A translation has the keys of the English file. A missing or extra key stops the build, so no English is left on the page.
@@ -221,13 +222,13 @@ ${JSON.stringify(jsonLd(c, brand, url, BASE), null, 2).replace(/</g, "\\u003c")}
   <a href="#main" class="pr-skip">${esc(t.skip)}</a>
   <header class="pr-header">
     <a href="${BASE}/" class="pr-logo" aria-label="${esc(fill(t.homeLabel, { brand: brand.name }))}">${logo(brand)}</a>
-    <nav aria-label="${esc(t.account)}"><button type="button" class="pr-lang" data-langs-open aria-haspopup="dialog" aria-label="${esc(`${t.language}: ${native(l)}`)}">${icon(I.globe)}<span>${esc(native(l))}</span><b>${l.id.toUpperCase()}</b></button><a href="${BASE}/login" class="pr-login" aria-label="${esc(t.login)}">${icon(I.user, 24)}<span>${esc(t.login)}</span></a><a href="${BASE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a></nav>
+    <nav aria-label="${esc(t.account)}"><button type="button" class="pr-lang" data-langs-open aria-haspopup="dialog" aria-label="${esc(`${t.language}: ${l.name}`)}">${icon(I.globe)}<span>${esc(l.name)}</span><b>${l.id.toUpperCase()}</b></button><a href="${BASE}/login" class="pr-login" aria-label="${esc(t.login)}">${icon(I.user, 24)}<span>${esc(t.login)}</span></a><a href="${BASE}/onboard/start" class="pr-btn pr-start" data-cta="header_create">${esc(c.ctaHeader)}</a></nav>
   </header>
 
   <main id="main">
     <section class="ed-hero" aria-labelledby="pr-h1">
       <nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${BASE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>
-      <h1 id="pr-h1"><span>${esc(c.h1[0])}</span>${l.script === "japanese" ? "" : " "}${esc(c.h1[1])}</h1>
+      <h1 id="pr-h1"><span>${esc(c.h1[0])}</span>${["japanese", "chinese"].includes(l.script) ? "" : " "}${esc(c.h1[1])}</h1>
       <p class="pr-lead">${esc(c.lead)}</p>
       ${ctas("hero")}
       ${demo(c)}

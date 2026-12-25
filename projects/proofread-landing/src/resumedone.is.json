@@ -1,0 +1,443 @@
+{
+  "lang": "is",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Yfirlestur Ferilskrár með Gervigreind: Stafsetning",
+  "description": "Láttu gervigreind lesa ferilskrána yfir. Finndu villur í stafsetningu, málfræði og greinarmerkjum og settu leiðréttingar beint inn í ferilskrána.",
+  "crumb": "Yfirlestur ferilskrár",
+  "h1": [
+    "Yfirlestur ferilskrár",
+    "með gervigreind"
+  ],
+  "lead": "Farðu yfir ferilskrána hluta fyrir hluta. Þú sérð hverja stafsetningar- og málfræðivillu með leiðréttingunni og notar þær eina í einu eða allar í einu.",
+  "ctaUpload": "Hlaða upp ferilskránni minni",
+  "ctaCreate": "Búa til nýja ferilskrá",
+  "ctaHeader": "Byrja",
+  "answer": {
+    "h2": "Hvað gerir yfirlestur Resumedone?",
+    "text": "Yfirlestur Resumedone er gervigreindartól sem fer yfir alla ferilskrána: stafsetningu, málfræði, greinarmerki og endurteknar upplýsingar. Leiðréttingarnar fara beint inn í ferilskrána. Við hverja villu sérðu í hvaða hluta hún er, hvað er að og hvernig textinn er fyrir og eftir. Þú getur notað leiðréttingar eina í einu eða allar í einu og afturkallað þær.",
+    "tabs": "Sýna villu í ferilskránni",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Virkar með PDF, Word, ODT, TXT, RTF og HTML skrám eða mynd af ferilskránni. Áskrift þarf til að sækja PDF eða Word."
+  },
+  "checks": {
+    "h2": "Hvað yfirlesturinn finnur",
+    "intro": "Þetta er stafsetningar- og málfræðiyfirlestur fyrir ferilskrár, þar sem flestar línur eru stutt orðasambönd. Niðurstöðurnar birtast í þessum þremur flokkum.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Innsláttarvillur sem þú sérð ekki lengur",
+        "text": "Eftir tíunda lestur setur augað rétta orðið inn sjálft. Allir hlutar eru lesnir, líka starfsheiti og fyrirsagnir.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Málfræði sem bregst í stuttum línum",
+        "text": "Í stuttum línum ruglast eintala og fleirtala auðveldlega. Við hverja leiðréttingu stendur hvers vegna textinn breytist.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Sömu upplýsingar tvisvar",
+        "text": "Hæfni sem er skráð tvisvar eða borg sem er endurtekin í heimilisfangi. Það gerist oft þegar gömul skrá er flutt inn.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Svona lestu ferilskrána yfir í 4 skrefum",
+    "items": [
+      [
+        "Bættu ferilskránni við",
+        "Hladdu upp skránni sem þú átt eða búðu til nýja í ritlinum."
+      ],
+      [
+        "Byrjaðu yfirlesturinn",
+        "Opnaðu síðasta skrefið í ritlinum og veldu yfirlestur. Allir hlutar eru lesnir."
+      ],
+      [
+        "Farðu yfir leiðréttingarnar",
+        "Berðu saman fyrir og eftir. Notaðu þær sem þú ert sammála, hafnaðu hinum eða notaðu allar."
+      ],
+      [
+        "Lestu einu sinni enn og sæktu skrána",
+        "Athugaðu nöfn, dagsetningar og tölur. Vistaðu svo ferilskrána sem PDF eða Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Yfirlestur, villuleit eða gervigreindarspjall?",
+    "intro": "Öll þrjú finna innsláttarvillur. Munurinn er hvað þau vita um ferilskrána þína og hve mikil vinna er eftir fyrir þig.",
+    "cols": [
+      "Yfirlestur Resumedone",
+      "Villuleit",
+      "Gervigreindarspjall"
+    ],
+    "rows": [
+      [
+        "Hvert leiðréttingin fer",
+        "Í ferilskrána, útlitið helst",
+        "Í textann sem þú skrifar",
+        "Í svar sem þú afritar"
+      ],
+      [
+        "Endurtekin hæfni eða heimilisfang",
+        "Alltaf athugað",
+        "Yfirleitt ekki",
+        "Ef þú biður um það"
+      ],
+      [
+        "Sýnir hlutann þar sem villan er",
+        "Já",
+        "Undirstrikar orðið",
+        "Ef þú biður um það"
+      ],
+      [
+        "Hentar best fyrir",
+        "Heila ferilskrá áður en þú sendir",
+        "Skrif í hvaða forriti sem er",
+        "Að umorða setningu"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Það sem þú þarft sjálf eða sjálfur að athuga",
+    "intro": "Yfirlesturinn sér textann, ekki starfsferilinn. Hann getur ekki vitað hvort þetta er rangt:",
+    "items": [
+      [
+        "Staðreyndir",
+        "Dagsetningar, starfsheiti, tölur og fyrirtækjanöfn.",
+        [
+          "mar 2022 - Núverandi",
+          "UI/UX hönnuður"
+        ]
+      ],
+      [
+        "Samskiptaupplýsingar",
+        "Hringdu í númerið og sendu þér tölvupóst.",
+        [
+          "+354 820 0000",
+          "anna.jonsdottir@example.com"
+        ]
+      ],
+      [
+        "Nöfn sem líkjast villum",
+        "Hafnaðu leiðréttingu sem breytir vöru, forriti eða eftirnafni.",
+        [
+          "Stúdíó Norðurljós",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Starfsauglýsingin",
+        "Notaðu orðin úr auglýsingunni. Villulaus ferilskrá getur samt verið röng fyrir starfið.",
+        [
+          "Listrænn stjórnandi"
+        ],
+        [
+          "Skoða dæmi um ferilskrár",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hvernig les ég ferilskrána mína yfir?",
+      "Kláraðu innihaldið fyrst og komdu aftur eftir hlé. Leitaðu að einni tegund villna í einu: stafsetningu, svo sögnum, svo dagsetningum. Láttu sjálfvirkan yfirlestur finna það sem þér yfirsást og lestu nöfn, tölur og samskiptaupplýsingar á eigin spýtur. Lestu aftur yfir í hvert sinn sem þú breytir textanum fyrir nýtt starf."
+    ],
+    [
+      "Getur gervigreind lesið ferilskrána yfir?",
+      "Já. Gervigreind er góð í stafsetningu, eintölu og fleirtölu, orðum sem vantar og upplýsingum sem koma tvisvar fyrir. Hún veit ekki hvort dagsetningar, tölur og starfsheiti eru rétt, svo lestu ferilskrána áður en þú sendir hana."
+    ],
+    [
+      "Þarf ég áskrift?",
+      "Já, til að sækja ferilskrána sem PDF eða Word. Starter-áskrift kostar $0.60 fyrstu 3 dagana og heldur svo áfram á $29.99 á mánuði."
+    ],
+    [
+      "Er ferilskráin mín endurskrifuð?",
+      "Nei. Yfirlesturinn lagar villur og fjarlægir endurtekningar. Þú sérð textann fyrir og eftir hverja leiðréttingu og ekkert breytist fyrr en þú notar hana."
+    ],
+    [
+      "Get ég afturkallað leiðréttingu?",
+      "Já. Þú getur afturkallað eina leiðréttingu eða allar og hafnað tillögu sem þú ert ósammála."
+    ],
+    [
+      "Get ég notað ChatGPT til að lesa yfir?",
+      "Já, en þá þarftu að líma textann inn, biðja um hverja athugun og afrita leiðréttingarnar til baka. Í Resumedone eru þær gerðar í ferilskránni sjálfri og útlitið helst óbreytt."
+    ],
+    [
+      "Hvaða skrám get ég hlaðið upp?",
+      "PDF, Word (DOC eða DOCX), ODT, TXT, RTF og HTML skrám eða mynd af ferilskránni sem JPG, PNG eða HEIC.",
+      [
+        "Áttu ekki ferilskrá? Byrjaðu á sniðmáti",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Skipta stafsetningarvillur í ferilskrá máli?",
+      "Já. Í rannsókn frá 2023 mátu 445 ráðningaraðilar í Belgíu tilbúnar ferilskrár. Með fimm villum voru líkur á viðtali 18,5 prósentustigum lægri en án villna, og með tveimur villum 7,3 prósentustigum lægri.",
+      [
+        "Heimild: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Er þetta það sama og ATS-athugun?",
+      "Nei. ATS-athugun gefur einkunn fyrir hve vel ráðningarkerfi les ferilskrána eða hve vel hún passar við starf. Þessi yfirlestur lagar málið: stafsetningu, málfræði, greinarmerki og endurtekningar. Engin ATS-einkunn er gefin."
+    ]
+  ],
+  "band": {
+    "title": "Finndu villuna á undan vinnuveitandanum.",
+    "text": "Byrjaðu yfirlesturinn, notaðu leiðréttingarnar og sendu lagfærða útgáfu."
+  },
+  "footer": {
+    "title": "Efldu feril þinn með BESTA faglega ferilskrártólinu",
+    "note": "Að hlaða niður ferilskrá í DOCX eða PDF krefst áskriftar.",
+    "plans": [
+      [
+        "Byrjendaáætlun:",
+        "Á næstu 3 dögum munt þú hafa möguleika á að búa til eins mörg ferilskrár og þú vilt úr mörgum ferilskrámótum í ferilskráargerðinni okkar sem hluti af áskrift. Fyrstu 3 dagarnir eru í boði sem kynningartilboð á $0.60 eftir það heldur áskriftin sjálfkrafa áfram á $29.99 á mánuði."
+      ],
+      [
+        "Ítarleg sparnaðaráætlun:",
+        "Þessi áskriftaráætlun getur sparað þér peninga til lengri tíma litið. Það eru margir kostir við að skrifa ferilskrá með þessari áskrift. Áskriftin byrjar með mánaðarlegu kynningartilboði upp á $9.99, sem fylgt er eftir með sjálfvirkri árlegri áskriftargjaldi upp á $89.99."
+      ]
+    ],
+    "pay": "Við tökum við þessum greiðslum:",
+    "navs": [
+      "Síðufótur",
+      "Síðufótur 2"
+    ],
+    "links": [
+      [
+        "Innskráning",
+        "Hafðu samband",
+        "Hætta við áskrift"
+      ],
+      [
+        "Skilmálar og skilyrði",
+        "Almennir skilmálar og skilyrði sölu",
+        "Persónuverndarstefna",
+        "Kökustefna",
+        "Lagaleg tilkynning"
+      ]
+    ],
+    "address": "Heimilisfang:"
+  },
+  "ui": {
+    "skip": "Fara í efni",
+    "home": "Heim",
+    "homeLabel": "Forsíða {brand}",
+    "breadcrumb": "Brauðmolaslóð",
+    "account": "Aðgangur",
+    "language": "Veldu tungumál og svæði",
+    "close": "Loka",
+    "login": "Innskráning",
+    "updated": "Uppfært",
+    "faq": "Spurningar um yfirlestur ferilskrár",
+    "imageAlt": "Yfirlestrarspjaldið með villum í ferilskrá, við hlið ferilskrárinnar",
+    "appName": "Yfirlestur ferilskrár hjá {brand}",
+    "features": [
+      "Fyrir og eftir við hverja leiðréttingu",
+      "Nota, hafna eða afturkalla leiðréttingu"
+    ],
+    "name": "Yfirlestur",
+    "types": {
+      "all": "Allt",
+      "spelling": "Stafsetning",
+      "grammar": "Málfræði og greinarmerki",
+      "repeated": "Endurteknar upplýsingar"
+    },
+    "sections": {
+      "contact": "Persónuupplýsingar",
+      "summary": "Starfsferilssamantekt",
+      "employment": "Starfsferill",
+      "skills": "Hæfni"
+    },
+    "before": "Fyrir",
+    "after": "Eftir",
+    "removed": "Fjarlægt",
+    "fix": "Nota",
+    "dismiss": "Hafna",
+    "undo": "Afturkalla",
+    "undoAll": "Afturkalla allt",
+    "filter": "Sía villur",
+    "list": "Villur eftir hlutum",
+    "preview": "Forskoðun á sýnishorninu",
+    "done": "Allar villur leiðréttar",
+    "doneText": "Engar villur eftir. Ferilskráin þín er tilbúin til sendingar.",
+    "count": "{n} af {total} leyst",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Nota {n} leiðréttingu",
+      "other": "Nota {n} leiðréttingar"
+    },
+    "left": {
+      "zero": "Engar villur",
+      "one": "{n} villa",
+      "other": "{n} villur"
+    },
+    "steps": {
+      "file": "Anna-Jónsdóttir.pdf",
+      "uploaded": "Hlaðið upp",
+      "tile": "Prófarkalesa ferilskrá",
+      "tileText": "Villur, málfræði og meira",
+      "applied": {
+        "one": "{n} leiðrétting notuð",
+        "other": "{n} leiðréttingar notaðar"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Hunsa",
+      "ask": "Finndu villur í þessari línu:",
+      "copy": "Afrita",
+      "copied": "Afritað"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Anna",
+      "{last}": "Jónsdóttir",
+      "{title}": "Listrænn stjórnandi",
+      "{address}": [
+        2,
+        ", 101, Ísland"
+      ],
+      "{phone}": "+354 820 0000",
+      "{email}": "anna.jonsdottir@example.com",
+      "{^h.summary}": "UM MIG",
+      "{sum}": "Metnaðarfullur sérfræðingur með víðtæka reynslu af stjórnun, markaðssetningu og þjónustu við viðskiptavini. Skuldbundinn til að ná framúrskarandi árangri.",
+      "{^h.links}": "KRÆKJUR",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/anna-jonsdottir",
+      "{w.1.n}:": "Vefsíða:",
+      "{w.1.u}": "anna-jonsdottir.example.com",
+      "{^h.langs}": "TUNGUMÁL",
+      "{g.0}": "Íslenska",
+      "{g.1}": "Enska",
+      "{g.2}": "Franska",
+      "{^h.hobbies}": "ÁHUGAMÁL",
+      "{hob}": "List, Ferðalög, Ljósmyndun, Íþróttir, Kvikmyndir",
+      "{^h.pubs}": "GREINASKRIF",
+      "{pub.t}": "Notendaupplifun og Vörumerkjamyndun: Nýjar Leiðir í Stafrænni Hönnun",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 maí 2021",
+      "{^h.work}": "STARFSFERILL",
+      "{e.0.c}": "Stúdíó Norðurljós",
+      "{e.0.l}#0": "Akureyri",
+      "{e.0.d}": "mar 2022 - Núverandi",
+      "{e.0.b.0}": "Stýrði skapandi stefnu vörumerkja- og markaðsverkefna.",
+      "{e.0.b.1}": [
+        "Leiðbeindi og ",
+        0,
+        " yngri liðsmenn."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Akureyri",
+      "{e.1.d}": "jún 2019 - feb 2022",
+      "{e.1.t}": "UI/UX hönnuður",
+      "{e.1.b.0}": [
+        "Þróaði og framkvæmdi markaðsherferðir á ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Samhæfði við hönnuði og forritara til að skila verkefnum á réttum tíma.",
+      "{e.2.c}": "Bjarkamiðlun",
+      "{e.0.l}#2": "Akureyri",
+      "{e.2.d}": "jan 2016 - maí 2019",
+      "{e.2.t}": "Yngri grafískur hönnuður",
+      "{e.2.b.0}": "Studdi reyndari starfsmenn í daglegum rekstri og samskiptum við viðskiptavini.",
+      "{e.2.b.1}": "Útbjó skýrslur og kynningar fyrir stjórnendur.",
+      "{^h.edu}": "MENNTUN",
+      "{d.0.c}": "Listaháskóli Íslands",
+      "{d.0.l}#0": "Reykjavík",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Meistarapróf í sjónrænum samskiptum",
+      "{d.0.b.0}": "Sérhæfing í stjórnun, markaðsfræði og samskiptum.",
+      "{d.0.b.1}": "Útskrifaðist með láði; lokaritgerð um nýsköpun í greininni.",
+      "{d.1.c}": "Háskóli Íslands",
+      "{d.0.l}#1": "Reykjavík",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bakkalár í grafískri hönnun",
+      "{d.1.b.0}": "Grunnur í viðskiptafræði og hagfræði.",
+      "{d.1.b.1}": "Virkur meðlimur í stúdentafélaginu, skipulagning málstofa.",
+      "{^h.skills}": "HÆFNI",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Samskipti",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Stúdíó Norðurljós",
+        "title": "Stafsetningarvilla",
+        "why": "Í “þjálfaði” á að vera eitt f, ekki tvö.",
+        "before": "þjálffaði",
+        "after": "þjálfaði",
+        "context": [
+          "Leiðbeindi og ",
+          "þjálfaði",
+          " yngri liðsmenn."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Hæfni",
+        "title": "Endurtekin hæfni",
+        "why": "“Adobe Photoshop” kemur oftar en einu sinni fyrir í hæfni.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Samskipti",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Heimilisfang",
+        "title": "Endurtekið heimilisfang",
+        "why": "Sami staður kemur oftar en einu sinni fyrir í heimilisfangi.",
+        "before": "Reykjavík, Reykjavík",
+        "after": "Reykjavík",
+        "context": [
+          "",
+          "Reykjavík",
+          ", 101, Ísland"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Eintala í stað fleirtölu",
+        "why": "Miðlarnir eru fleiri en einn, svo orðið á að vera í fleirtölu.",
+        "before": "stafrænum miðli",
+        "after": "stafrænum miðlum",
+        "context": [
+          "Þróaði og framkvæmdi markaðsherferðir á ",
+          "stafrænum miðlum",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

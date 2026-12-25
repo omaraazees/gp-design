@@ -1,0 +1,443 @@
+{
+  "lang": "az",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "AI ilə CV Yoxlama: Orfoqrafiya və Qrammatika",
+  "description": "CV-nizi AI ilə yoxlayın. Orfoqrafiya, qrammatika və durğu işarəsi səhvlərini tapın, hər düzəlişi əvvəl və sonra görün, birbaşa CV-də tətbiq edin.",
+  "crumb": "CV yoxlama",
+  "h1": [
+    "AI ilə",
+    "CV yoxlama"
+  ],
+  "lead": "CV-nizi bölmə-bölmə yoxlayın. Hər orfoqrafiya və qrammatika səhvini düzəlişi ilə birlikdə görün, sonra bir-bir və ya hamısını birdən tətbiq edin.",
+  "ctaUpload": "CV-mi yüklə",
+  "ctaCreate": "Yeni CV yarat",
+  "ctaHeader": "Başlayın",
+  "answer": {
+    "h2": "Resumedone CV yoxlaması nə edir?",
+    "text": "Resumedone CV yoxlaması bütün CV-ni orfoqrafiya, qrammatika, durğu işarələri və təkrarlanan məlumatlar üzrə yoxlayan və düzəlişləri birbaşa CV-də edən AI alətidir. Hər səhvin hansı bölmədə olduğunu, nəyin yanlış olduğunu, mətnin əvvəlki və sonrakı halını görürsünüz. Düzəlişləri bir-bir və ya hamısını birdən tətbiq edə, sonra geri qaytara bilərsiniz.",
+    "tabs": "CV-də səhvi göstər",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "PDF, Word, ODT, TXT, RTF və HTML faylları və ya CV-nizin şəkli ilə işləyir. PDF və ya Word kimi yükləmək üçün abunəlik lazımdır."
+  },
+  "checks": {
+    "h2": "CV yoxlaması nələri tapır",
+    "intro": "Bu, sətirlərin çoxu qısa ifadə olan CV-lər üçün orfoqrafiya və qrammatika yoxlamasıdır. Nəticələri bu üç qrupda görürsünüz.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Artıq görmədiyiniz yazı səhvləri",
+        "text": "Onuncu oxunuşdan sonra göz düzgün sözü özü tamamlayır. Yoxlama hər bölməni, vəzifə adlarını və başlıqları da oxuyur.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Qısa bəndlərdə pozulan qrammatika",
+        "text": "Qısa sətirlərdə şəkilçilər asanlıqla düşür. Hər düzəlişdə mətnin niyə dəyişdiyi yazılır.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Eyni məlumat iki dəfə",
+        "text": "İki dəfə yazılmış bacarıq və ya ünvanda təkrarlanan şəhər. Köhnə faylı idxal edəndə və ya bölmələrin yerini dəyişəndə tez-tez olur.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "CV-ni 4 addımda necə yoxlamalı",
+    "items": [
+      [
+        "CV-nizi əlavə edin",
+        "Hazır faylınızı yükləyin və ya redaktorda yeni CV yaradın."
+      ],
+      [
+        "Yoxlamanı başladın",
+        "Redaktorun son addımını açın və CV yoxlamasını seçin. Bütün bölmələr oxunur."
+      ],
+      [
+        "Düzəlişlərə baxın",
+        "Əvvəlki və sonrakı halı müqayisə edin. Razı olduqlarınızı tətbiq edin, qalanını rədd edin və ya hamısını tətbiq edin."
+      ],
+      [
+        "Bir də oxuyun, sonra yükləyin",
+        "Adları, tarixləri və rəqəmləri özünüz yoxlayın. Sonra CV-ni PDF və ya Word kimi saxlayın."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV yoxlaması, orfoqrafiya yoxlaması, yoxsa AI söhbəti?",
+    "intro": "Üçü də yazı səhvlərini tapır. Fərq CV-niz haqqında nə bildiklərində və sizə nə qədər iş qaldığındadır.",
+    "cols": [
+      "Resumedone yoxlaması",
+      "Orfoqrafiya yoxlaması",
+      "AI söhbəti"
+    ],
+    "rows": [
+      [
+        "Düzəliş hara yazılır",
+        "CV-nizə, dizayn dəyişmir",
+        "Yazdığınız mətnə",
+        "Kopyaladığınız cavaba"
+      ],
+      [
+        "Təkrarlanan bacarıq və ya ünvan",
+        "Həmişə yoxlanır",
+        "Adətən yoxlanmır",
+        "İstəsəniz"
+      ],
+      [
+        "Səhvin bölməsini göstərir",
+        "Bəli",
+        "Sözün altını xətləyir",
+        "İstəsəniz"
+      ],
+      [
+        "Ən uyğun olduğu iş",
+        "Göndərməzdən əvvəl bütün CV",
+        "İstənilən tətbiqdə yazı",
+        "Bir cümləni dəyişmək"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Yenə də özünüz yoxlamalı olduqlarınız",
+    "intro": "Yoxlama mətni görür, karyeranızı yox. Bunların yanlış olduğunu bilə bilməz:",
+    "items": [
+      [
+        "Faktlar",
+        "Tarixlər, vəzifələr, rəqəmlər və şirkət adları.",
+        [
+          "mar 2022 - Hazırda",
+          "UI/UX dizayneri"
+        ]
+      ],
+      [
+        "Əlaqə məlumatları",
+        "Nömrəyə zəng edin və özünüzə e-poçt göndərin.",
+        [
+          "+994 50 1230000",
+          "aysel.mammadova@example.com"
+        ]
+      ],
+      [
+        "Səhvə bənzəyən adlar",
+        "Məhsul, proqram və ya soyadı dəyişən düzəlişi rədd edin.",
+        [
+          "Studio Şimal",
+          "Halden Rou"
+        ]
+      ],
+      [
+        "Vakansiya elanı",
+        "Elandakı sözlərdən istifadə edin. Səhvsiz CV də həmin iş üçün uyğun olmaya bilər.",
+        [
+          "Bədii rəhbər"
+        ],
+        [
+          "CV nümunələrinə baxın",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "CV-mi necə yoxlayım?",
+      "Əvvəl məzmunu bitirin, fasilədən sonra qayıdın. Hər oxunuşda bir növ səhv axtarın: orfoqrafiya, sonra fellər, sonra tarixlər. Gözdən qaçanlar üçün avtomatik yoxlama edin, adları, rəqəmləri və əlaqə məlumatlarını isə özünüz oxuyun. Mətni yeni iş üçün dəyişəndə yenidən yoxlayın."
+    ],
+    [
+      "AI CV-mi yoxlaya bilər?",
+      "Bəli. AI orfoqrafiyanı, düşmüş şəkilçiləri, tək və cəm formalarını və iki dəfə yazılmış məlumatları yaxşı tapır. Tarixlərin, rəqəmlərin və vəzifələrin doğru olduğunu bilmir, ona görə göndərməzdən əvvəl CV-ni özünüz oxuyun."
+    ],
+    [
+      "Abunəlik lazımdır?",
+      "Bəli, CV-ni PDF və ya Word kimi yükləmək üçün. Starter planı ilk 3 gün üçün $0.60, sonra ayda $29.99-dır."
+    ],
+    [
+      "Yoxlama CV-mi yenidən yazacaq?",
+      "Xeyr. Səhvləri düzəldir və təkrarları silir. Hər düzəlişin əvvəlki və sonrakı mətnini görürsünüz və siz tətbiq edənə qədər heç nə dəyişmir."
+    ],
+    [
+      "Düzəlişi geri qaytara bilərəm?",
+      "Bəli. Bir düzəlişi və ya hamısını geri qaytara, razı olmadığınız təklifi rədd edə bilərsiniz."
+    ],
+    [
+      "CV-ni ChatGPT ilə yoxlaya bilərəm?",
+      "Bəli, amma mətni ora yapışdırmalı, hər yoxlamanı ayrıca istəməli və düzəlişləri fayla köçürməlisiniz. Resumedone-da düzəlişlər CV-nin özündə edilir, dizayn olduğu kimi qalır."
+    ],
+    [
+      "Hansı faylları yükləyə bilərəm?",
+      "PDF, Word (DOC və ya DOCX), ODT, TXT, RTF və HTML faylları və ya CV-nin JPG, PNG və ya HEIC şəkli.",
+      [
+        "Hələ CV-niz yoxdur? Şablonla başlayın",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "CV-də orfoqrafiya səhvləri vacibdir?",
+      "Bəli. 2023-cü ildə dərc olunan araşdırmada Belçikada 445 işəgötürən uydurma CV-ləri qiymətləndirib. Beş səhvlə müsahibə şansı səhvsiz CV-dən 18,5 faiz bəndi, iki səhvlə 7,3 bənd aşağı olub.",
+      [
+        "Mənbə: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Bu, ATS yoxlaması ilə eynidir?",
+      "Xeyr. ATS yoxlaması işə qəbul proqramının CV-ni nə dərəcədə oxuduğunu və ya CV-nin elana uyğunluğunu qiymətləndirir. Bu yoxlama isə dili düzəldir: orfoqrafiya, qrammatika, durğu işarələri və təkrarlar. Resumedone yoxlaması ATS balı vermir."
+    ]
+  ],
+  "band": {
+    "title": "Səhvi işəgötürəndən əvvəl tapın.",
+    "text": "Yoxlamanı başladın, düzəlişləri tətbiq edin və düzəldilmiş CV-ni göndərin."
+  },
+  "footer": {
+    "title": "ƏN YAXŞI rezume aləti ilə karyeranızı inkişaf etdirin",
+    "note": "DOCX və ya PDF formatında rezyumenin yüklənməsi abunəlik tələb edir.",
+    "plans": [
+      [
+        "Başlanğıc Planı:",
+        "Növbəti 3 gün ərzində, abunəliyin bir hissəsi olaraq, rezyume qurucumuzda müxtəlif rezyume şablonlarından istədiyiniz qədər rezyume yaratmaq seçiminiz olacaq. İlk 3 gün $0.60 kəşfiyyat təklifi kimi təklif olunur, bundan sonra abunəlik avtomatik olaraq ayda $29.99 ilə davam edir."
+      ],
+      [
+        "Qabaqcıl qənaət planı:",
+        "Bu abunə planı uzun müddətdə pulunuza qənaət edə bilər. Bu abunə ilə CV yazmağın bir çox üstünlükləri var. Abunə $9.99 kəşfiyyat aylıq təklifindən başlayır, daha sonra $89.99 avtomatik illik abunə haqqı ilə davam edir."
+      ]
+    ],
+    "pay": "Bu ödənişləri qəbul edirik:",
+    "navs": [
+      "Altlıq",
+      "Altlıq 2"
+    ],
+    "links": [
+      [
+        "Giriş",
+        "Bizimlə əlaqə saxlayın",
+        "Abunəliyi ləğv edin"
+      ],
+      [
+        "Şərtlər və Qaydalar",
+        "Satışın ümumi şərtləri və qaydaları",
+        "Gizlilik Siyasəti",
+        "Kuki siyasəti",
+        "Hüquqi bildiriş"
+      ]
+    ],
+    "address": "Ünvan:"
+  },
+  "ui": {
+    "skip": "Məzmuna keç",
+    "home": "Ana səhifə",
+    "homeLabel": "{brand} ana səhifəsi",
+    "breadcrumb": "Səhifə yolu",
+    "account": "Hesab",
+    "language": "Dil və bölgə seçin",
+    "close": "Bağla",
+    "login": "Giriş",
+    "updated": "Yeniləndi",
+    "faq": "CV yoxlaması haqqında suallar",
+    "imageAlt": "CV-nin yanında səhvləri göstərən yoxlama paneli",
+    "appName": "{brand} CV yoxlaması",
+    "features": [
+      "Hər düzəliş üçün əvvəl və sonra",
+      "Düzəlişi tətbiq edin, rədd edin və ya geri qaytarın"
+    ],
+    "name": "Yoxlama",
+    "types": {
+      "all": "Hamısı",
+      "spelling": "Orfoqrafiya",
+      "grammar": "Qrammatika və durğu işarələri",
+      "repeated": "Təkrarlanan detallar"
+    },
+    "sections": {
+      "contact": "Şəxsi məlumat",
+      "summary": "Peşəkar xülasə",
+      "employment": "İş tarixçəsi",
+      "skills": "Bacarıqlar"
+    },
+    "before": "Əvvəl",
+    "after": "Sonra",
+    "removed": "Silindi",
+    "fix": "Tətbiq et",
+    "dismiss": "Rədd et",
+    "undo": "Geri al",
+    "undoAll": "Hamısını geri qaytar",
+    "filter": "Səhvləri süz",
+    "list": "Bölmələr üzrə səhvlər",
+    "preview": "Nümunə CV-nin görünüşü",
+    "done": "Bütün səhvlər düzəldildi",
+    "doneText": "Səhv qalmadı. CV-niz göndərilməyə hazırdır.",
+    "count": "Həll edildi: {n}/{total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "{n} düzəlişi tətbiq edin",
+      "other": "{n} düzəlişi tətbiq edin"
+    },
+    "left": {
+      "zero": "Səhv yoxdur",
+      "one": "{n} səhv",
+      "other": "{n} səhv"
+    },
+    "steps": {
+      "file": "Aysel-Məmmədova.pdf",
+      "uploaded": "Yükləndi",
+      "tile": "Rezyumeni korrektə et",
+      "tileText": "Yazı səhvləri, qrammatika və daha çox",
+      "applied": {
+        "one": "{n} düzəliş tətbiq edildi",
+        "other": "{n} düzəliş tətbiq edildi"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Nəzərə alma",
+      "ask": "Bu sətirdə yazı səhvlərini yoxla:",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Aysel",
+      "{last}": "Məmmədova",
+      "{title}": "Bədii rəhbər",
+      "{address}": [
+        2,
+        ", AZ1000, Azərbaycan"
+      ],
+      "{phone}": "+994 50 1230000",
+      "{email}": "aysel.mammadova@example.com",
+      "{^h.summary}": "HAQQIMDA",
+      "{sum}": "Brendinq, vizual hekayəçilik və istifadəçi yönümlü dizayna həvəsli, yaradıcı və detallara diqqətli dizayn mütəxəssisi. Estetikanı biznes hədəfləri ilə birləşdirməyə sadiqdir.",
+      "{^h.links}": "LİNKLƏR",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/a-mammadova",
+      "{w.1.n}:": "Veb sayt:",
+      "{w.1.u}": "a-mammadova.example.com",
+      "{^h.langs}": "DİLLƏR",
+      "{g.0}": "Azərbaycan dili",
+      "{g.1}": "İngilis dili",
+      "{g.2}": "Fransız dili",
+      "{^h.hobbies}": "HOBBİLƏR",
+      "{hob}": "İncəsənət, Səyahət, Fotoqrafiya, İdman, Filmlər",
+      "{^h.pubs}": "NƏŞRLƏR",
+      "{pub.t}": "Rəqəmsal Dövrün Brend Kimliyini Yenidən Düşünmək",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 may 2021",
+      "{^h.work}": "İŞ TƏCRÜBƏSİ",
+      "{e.0.c}": "Studio Şimal",
+      "{e.0.l}#0": "Gəncə",
+      "{e.0.d}": "mar 2022 - Hazırda",
+      "{e.0.b.0}": "Brendinq və marketinq layihələrinin yaradıcı idarə edilməsi.",
+      "{e.0.b.1}": [
+        "Kiçik ",
+        0,
+        " üzvlərinin mentorluğu və təlimi."
+      ],
+      "{e.1.c}": "Halden Rou",
+      "{e.0.l}#1": "Gəncə",
+      "{e.1.d}": "iyn 2019 - fev 2022",
+      "{e.1.t}": "UI/UX dizayneri",
+      "{e.1.b.0}": [
+        "Rəqəmsal kanallarda marketinq ",
+        3,
+        " və icrası."
+      ],
+      "{e.1.b.1}": "Layihələrin vaxtında təhvili üçün dizayner və proqramçılarla koordinasiya.",
+      "{e.2.c}": "Çöl Media",
+      "{e.0.l}#2": "Gəncə",
+      "{e.2.d}": "yan 2016 - may 2019",
+      "{e.2.t}": "Kiçik qrafik dizayner",
+      "{e.2.b.0}": "Gündəlik əməliyyatlarda və müştəri ünsiyyətində baş əməkdaşlara dəstək.",
+      "{e.2.b.1}": "Rəhbərlik üçün hesabat və təqdimatların hazırlanması.",
+      "{^h.edu}": "TƏHSİL",
+      "{d.0.c}": "Azərbaycan Dövlət Rəssamlıq Akademiyası",
+      "{d.0.l}#0": "Bakı",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Qrafik Dizayn üzrə İncəsənət Magistri",
+      "{d.0.b.0}": "Menecment, marketinq və kommunikasiya üzrə ixtisaslaşma.",
+      "{d.0.b.1}": "Fərqlənmə ilə bitirmə; sənaye innovasiyaları mövzusunda tezis.",
+      "{d.1.c}": "Bakı Dövlət Universiteti",
+      "{d.0.l}#1": "Bakı",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Vizual Kommunikasiya üzrə İncəsənət Bakalavrı",
+      "{d.1.b.0}": "Biznes idarəçiliyi və iqtisadiyyatın əsasları.",
+      "{d.1.b.1}": "Tələbə birliyinin fəal üzvü, seminarların təşkili.",
+      "{^h.skills}": "BACARIQLAR",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikasiya",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Şimal",
+        "title": "Səhv yazılmış söz",
+        "why": "“Komada” sözündə n hərfi çatışmır: “komanda”.",
+        "before": "komada",
+        "after": "komanda",
+        "context": [
+          "Kiçik ",
+          "komanda",
+          " üzvlərinin mentorluğu və təlimi."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Bacarıq",
+        "title": "Təkrarlanan bacarıq",
+        "why": "“Adobe Photoshop” bacarıqlarda bir dəfədən çox yazılıb.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikasiya",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Ünvan",
+        "title": "Ünvanda təkrar",
+        "why": "Eyni yer ünvanda bir dəfədən çox yazılıb.",
+        "before": "Bakı, Bakı",
+        "after": "Bakı",
+        "context": [
+          "",
+          "Bakı",
+          ", AZ1000, Azərbaycan"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rou",
+        "title": "Çatışmayan şəkilçi",
+        "why": "“Kampaniyalar” sözü yiyəlik halda olmalıdır.",
+        "before": "kampaniyaları hazırlanması",
+        "after": "kampaniyalarının hazırlanması",
+        "context": [
+          "Rəqəmsal kanallarda marketinq ",
+          "kampaniyalarının hazırlanması",
+          " və icrası."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

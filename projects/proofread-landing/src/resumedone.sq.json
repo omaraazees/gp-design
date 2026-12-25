@@ -1,0 +1,443 @@
+{
+  "lang": "sq",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Korrigjo CV me AI: Drejtshkrim dhe Gramatikë",
+  "description": "Korrigjo CV-në me AI. Gjej gabime drejtshkrimi, gramatike dhe pikësimi, shiko çdo korrigjim para dhe pas, dhe zbatoje direkt në CV.",
+  "crumb": "Korrigjimi i CV-së",
+  "h1": [
+    "Korrigjo CV-në",
+    "me AI"
+  ],
+  "lead": "Kontrollo CV-në pjesë pas pjese. Shiko çdo gabim drejtshkrimi e gramatike bashkë me korrigjimin, pastaj zbatoji një nga një ose të gjitha njëherësh.",
+  "ctaUpload": "Ngarko CV-në time",
+  "ctaCreate": "Krijo një CV të re",
+  "ctaHeader": "Filloni",
+  "answer": {
+    "h2": "Çfarë bën korrigjuesi i CV-së i Resumedone?",
+    "text": "Korrigjuesi i CV-së i Resumedone është një mjet AI që kontrollon të gjithë CV-në për drejtshkrim, gramatikë, pikësim dhe të dhëna të përsëritura, pastaj i vendos korrigjimet brenda CV-së. Për çdo gabim sheh në cilën pjesë ndodhet, çfarë nuk shkon dhe si është teksti para dhe pas. Korrigjimet i zbaton një nga një ose të gjitha njëherësh, dhe mund t'i zhbësh.",
+    "tabs": "Trego një gabim në CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Punon me skedarë PDF, Word, ODT, TXT, RTF dhe HTML, ose me një foto të CV-së. Shkarkimi si PDF ose Word kërkon abonim."
+  },
+  "checks": {
+    "h2": "Çfarë gjen korrigjuesi i CV-së",
+    "intro": "Është një kontrollues drejtshkrimi dhe gramatike për CV, ku shumica e rreshtave janë fraza të shkurtra. Rezultatet i sheh në këto tri grupe.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Gabime që nuk i sheh më",
+        "text": "Pas leximit të dhjetë, syri e plotëson vetë fjalën e saktë. Kontrolli lexon çdo pjesë, edhe pozicionet dhe titujt.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatikë që prishet në pika të shkurtra",
+        "text": "Në rreshta të shkurtër, njëjësi dhe shumësi ngatërrohen lehtë. Çdo korrigjim tregon pse ndryshon teksti.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "E njëjta e dhënë dy herë",
+        "text": "Një aftësi e shkruar dy herë, ose qyteti i përsëritur në adresë. Ndodh shpesh kur importon një skedar të vjetër ose lëviz pjesët.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Si të korrigjosh CV-në në 4 hapa",
+    "items": [
+      [
+        "Shto CV-në",
+        "Ngarko skedarin që ke, ose krijo një CV të re në redaktor."
+      ],
+      [
+        "Nis kontrollin",
+        "Hap hapin e fundit të redaktorit dhe zgjidh korrigjimin e CV-së. Lexohet çdo pjesë."
+      ],
+      [
+        "Shqyrto korrigjimet",
+        "Krahaso para dhe pas. Zbato ato me të cilat je dakord, shpërfill të tjerat, ose zbatoji të gjitha."
+      ],
+      [
+        "Lexoje edhe një herë, pastaj shkarkoje",
+        "Kontrollo vetë emrat, datat dhe numrat. Pastaj ruaje CV-në si PDF ose Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Korrigjues CV-je, kontroll drejtshkrimi apo chat AI?",
+    "intro": "Të tre gjejnë gabime shtypi. Ndryshojnë në atë që dinë për CV-në tënde dhe sa punë të mbetet ty.",
+    "cols": [
+      "Korrigjuesi Resumedone",
+      "Kontroll drejtshkrimi",
+      "Chat AI"
+    ],
+    "rows": [
+      [
+        "Ku shkon korrigjimi",
+        "Në CV, paraqitja nuk ndryshon",
+        "Në tekstin që shkruan",
+        "Në një përgjigje që e kopjon"
+      ],
+      [
+        "Aftësi ose adresë e përsëritur",
+        "Kontrollohet gjithmonë",
+        "Zakonisht jo",
+        "Nëse e kërkon"
+      ],
+      [
+        "Tregon pjesën ku është gabimi",
+        "Po",
+        "Nënvizon fjalën",
+        "Nëse e kërkon"
+      ],
+      [
+        "Më e mira për",
+        "Një CV të plotë para dërgimit",
+        "Shkrim në çdo aplikacion",
+        "Riformulimin e një fjalie"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Çfarë duhet të kontrollosh ende vetë",
+    "intro": "Korrigjuesi sheh tekstin, jo karrierën tënde. Nuk mund ta dijë nëse këto janë gabim:",
+    "items": [
+      [
+        "Faktet",
+        "Datat, pozicionet, shifrat dhe emrat e kompanive.",
+        [
+          "Mar 2022 - I pranishëm",
+          "Dizajnere UI/UX"
+        ]
+      ],
+      [
+        "Të dhënat e kontaktit",
+        "Telefono numrin dhe dërgoji vetes një email.",
+        [
+          "+355 4 224 0000",
+          "elira.hoxha@example.com"
+        ]
+      ],
+      [
+        "Emra që duken si gabime",
+        "Shpërfill një korrigjim që ndryshon emrin e një produkti, programi ose mbiemri.",
+        [
+          "Studio Veriu",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Njoftimi i punës",
+        "Përdor fjalët e njoftimit. Edhe një CV pa gabime mund të mos jetë e duhura për atë punë.",
+        [
+          "Drejtore Artistike"
+        ],
+        [
+          "Shiko shembuj CV-je",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Si ta korrigjoj CV-në time?",
+      "Përfundo më parë përmbajtjen dhe ktheju pas një pushimi. Kërko një lloj gabimi në çdo lexim: drejtshkrimin, pastaj foljet, pastaj datat. Përdor një kontroll automatik për ato që të kanë shpëtuar dhe lexoji vetë emrat, numrat dhe kontaktet. Kontrollo sërish sa herë e ndryshon tekstin për një punë të re."
+    ],
+    [
+      "A mund ta korrigjojë AI CV-në time?",
+      "Po. AI është e mirë me drejtshkrimin, njëjësin dhe shumësin, fjalët që mungojnë dhe të dhënat që dalin dy herë. Nuk e di nëse datat, shifrat dhe pozicionet janë të vërteta, prandaj lexoje CV-në vetë para se ta dërgosh."
+    ],
+    [
+      "A më duhet abonim?",
+      "Po, për ta shkarkuar CV-në si PDF ose Word. Plani Starter kushton $0.60 për 3 ditët e para, pastaj vazhdon me $29.99 në muaj."
+    ],
+    [
+      "A do ta rishkruajë korrigjuesi CV-në?",
+      "Jo. Ai ndreq gabimet dhe heq të dhënat e përsëritura. E sheh tekstin para dhe pas çdo korrigjimi, dhe asgjë nuk ndryshon derisa ta zbatosh."
+    ],
+    [
+      "A mund ta zhbëj një korrigjim?",
+      "Po. Mund të zhbësh një korrigjim ose të gjitha, dhe të shpërfillësh një sugjerim me të cilin nuk je dakord."
+    ],
+    [
+      "A mund ta korrigjoj CV-në me ChatGPT?",
+      "Po, por duhet ta ngjitësh tekstin, të kërkosh çdo lloj kontrolli dhe t'i kopjosh korrigjimet në skedar. Në Resumedone ato vendosen direkt në CV, prandaj paraqitja mbetet siç është."
+    ],
+    [
+      "Cilët skedarë mund të ngarkoj?",
+      "Skedarë PDF, Word (DOC ose DOCX), ODT, TXT, RTF dhe HTML, ose një foto të CV-së si JPG, PNG ose HEIC.",
+      [
+        "Nuk ke ende CV? Nis me një model",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "A kanë rëndësi gabimet e drejtshkrimit në CV?",
+      "Po. Në një studim të vitit 2023, 445 rekrutues në Belgjikë vlerësuan CV të trilluara. Me pesë gabime, mundësia për intervistë ishte 18,5 pikë përqindjeje më e ulët se pa gabime, dhe me dy gabime 7,3 pikë më e ulët.",
+      [
+        "Burimi: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "A është e njëjta gjë me kontrollin ATS?",
+      "Jo. Kontrolli ATS vlerëson sa mirë e lexon CV-në një program rekrutimi ose sa i përshtatet një njoftimi pune. Korrigjuesi ndreq gjuhën: drejtshkrimin, gramatikën, pikësimin dhe përsëritjet. Korrigjuesi i Resumedone nuk jep pikë ATS."
+    ]
+  ],
+  "band": {
+    "title": "Gjeje gabimin para rekrutuesit.",
+    "text": "Nis kontrollin, zbato korrigjimet dhe dërgo versionin e ndrequr."
+  },
+  "footer": {
+    "title": "Avanconi karrierën tuaj me mjetin më të mirë profesional për CV",
+    "note": "Shkarkimi i një rezymeje në DOCX ose PDF kërkon një abonim.",
+    "plans": [
+      [
+        "Plani Fillestar:",
+        "Gjatë 3 ditëve të ardhshme, do të keni mundësinë të krijoni sa më shumë rezume që dëshironi nga disa modele rezume në ndërtuesin tonë të rezumeve si pjesë e një abonimi. 3 ditët e para ofrohen si një ofertë zbulimi në $0.60 pas së cilës abonimi vazhdon automatikisht në $29.99 në muaj."
+      ],
+      [
+        "Plani i avancuar i kursimeve:",
+        "Ky plan abonimi mund t'ju kursejë para në planin afatgjatë. Ka disa avantazhe për të shkruar një CV me këtë abonim. Abonimi fillon me një ofertë mujore zbulimi prej $9.99, e ndjekur nga një tarifë automatike vjetore e abonimit prej $89.99."
+      ]
+    ],
+    "pay": "Ne pranojmë këto pagesa:",
+    "navs": [
+      "Fundi i faqes",
+      "Fundi i faqes 2"
+    ],
+    "links": [
+      [
+        "Hyrje",
+        "Na Kontaktoni",
+        "Anulo Abonimin"
+      ],
+      [
+        "Kushtet e përdorimit",
+        "Kushtet dhe kushtet e shitjes",
+        "Politika e Privatësisë",
+        "Politika e Cookies",
+        "Njoftim ligjor"
+      ]
+    ],
+    "address": "Adresë:"
+  },
+  "ui": {
+    "skip": "Kalo te përmbajtja",
+    "home": "Kreu",
+    "homeLabel": "Faqja kryesore e {brand}",
+    "breadcrumb": "Shtegu i faqes",
+    "account": "Llogari",
+    "language": "Zgjidhni një gjuhë dhe rajon",
+    "close": "Mbyll",
+    "login": "Hyrje",
+    "updated": "Përditësuar më",
+    "faq": "Pyetje për korrigjimin e CV-së",
+    "imageAlt": "Paneli i korrigjimit me gabimet e një CV-je, pranë CV-së",
+    "appName": "Korrigjuesi i CV-së {brand}",
+    "features": [
+      "Para dhe pas për çdo korrigjim",
+      "Zbato, shpërfill ose zhbëj një korrigjim"
+    ],
+    "name": "Korrigjimi",
+    "types": {
+      "all": "Të gjitha",
+      "spelling": "Drejtshkrimi",
+      "grammar": "Gramatika dhe shenjat e pikësimit",
+      "repeated": "Detaje të përsëritura"
+    },
+    "sections": {
+      "contact": "Informacion personal",
+      "summary": "Përmbledhje profesionale",
+      "employment": "Historia e punësimit",
+      "skills": "Aftësi"
+    },
+    "before": "Para",
+    "after": "Pas",
+    "removed": "U hoq",
+    "fix": "Zbato korrigjimin",
+    "dismiss": "Shpërfill",
+    "undo": "Zhbëj",
+    "undoAll": "Zhbëj të gjitha",
+    "filter": "Filtro gabimet",
+    "list": "Gabimet sipas pjesëve",
+    "preview": "Pamja e CV-së shembull",
+    "done": "Të gjitha gabimet u korrigjuan",
+    "doneText": "Nuk ka më gabime. CV-ja juaj është gati për t'u dërguar.",
+    "count": "{n} nga {total} të zgjidhura",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Zbato {n} korrigjim",
+      "other": "Zbato {n} korrigjime"
+    },
+    "left": {
+      "zero": "Pa gabime",
+      "one": "{n} gabim",
+      "other": "{n} gabime"
+    },
+    "steps": {
+      "file": "Elira-Hoxha.pdf",
+      "uploaded": "U ngarkua",
+      "tile": "Korrigjo rezyme",
+      "tileText": "Gabime shtypi, gramatikë dhe më shumë",
+      "applied": {
+        "one": "{n} korrigjim i zbatuar",
+        "other": "{n} korrigjime të zbatuara"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Injoro",
+      "ask": "Kontrollo gabimet në këtë rresht:",
+      "copy": "Kopjo",
+      "copied": "U kopjua"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Elira",
+      "{last}": "Hoxha",
+      "{title}": "Drejtore Artistike",
+      "{address}": [
+        2,
+        ", 1001, Shqipëri"
+      ],
+      "{phone}": "+355 4 224 0000",
+      "{email}": "elira.hoxha@example.com",
+      "{^h.summary}": "RRETH MEJE",
+      "{sum}": "Profesionist i përkushtuar me përvojë të gjerë në menaxhim, marketing dhe shërbim ndaj klientit. I angazhuar për rezultate të shkëlqyera.",
+      "{^h.links}": "LIDHJE",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/elira-hoxha",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "elira-hoxha.example.com",
+      "{^h.langs}": "GJUHËT",
+      "{g.0}": "Shqip",
+      "{g.1}": "Anglisht",
+      "{g.2}": "Frëngjisht",
+      "{^h.hobbies}": "HOBI",
+      "{hob}": "Arti, Udhëtimet, Fotografia, Sporti, Filmat",
+      "{^h.pubs}": "PUBLIKIME",
+      "{pub.t}": "Rishikimi i Identitetit të Markës në Epokën Dixhitale",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Maj 2021",
+      "{^h.work}": "PËRVOJA E PUNËS",
+      "{e.0.c}": "Studio Veriu",
+      "{e.0.l}#0": "Durrës",
+      "{e.0.d}": "Mar 2022 - I pranishëm",
+      "{e.0.b.0}": "Drejtova drejtimin kreativ të projekteve të brandimit dhe marketingut.",
+      "{e.0.b.1}": [
+        "Mentorova dhe trajnova ",
+        0,
+        " e rinj të ekipit."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Durrës",
+      "{e.1.d}": "Qer 2019 - Shk 2022",
+      "{e.1.t}": "Dizajnere UI/UX",
+      "{e.1.b.0}": [
+        "Zhvillova dhe zbatova fushata marketingu ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinova me dizajnerë dhe zhvillues për dorëzim në kohë.",
+      "{e.2.c}": "Agjencia Fusha",
+      "{e.0.l}#2": "Durrës",
+      "{e.2.d}": "Jan 2016 - Maj 2019",
+      "{e.2.t}": "Dizajnere Grafike Junior",
+      "{e.2.b.0}": "Mbështeta stafin e lartë në operacionet e përditshme dhe komunikimin me klientët.",
+      "{e.2.b.1}": "Përgatita raporte dhe prezantime për menaxhmentin.",
+      "{^h.edu}": "EDUKIMI",
+      "{d.0.c}": "Universiteti i Arteve Tiranë",
+      "{d.0.l}#0": "Tiranë",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master i Arteve të Bukura në Dizajn Grafik",
+      "{d.0.b.0}": "Specializim në menaxhim, marketing dhe komunikim.",
+      "{d.0.b.1}": "Diplomuar me nderime; teza mbi inovacionin në industri.",
+      "{d.1.c}": "Universiteti i Tiranës",
+      "{d.0.l}#1": "Tiranë",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Diplomë Universitare në Arte Vizuale",
+      "{d.1.b.0}": "Bazat e administrimit të biznesit dhe ekonomisë.",
+      "{d.1.b.1}": "Anëtar aktiv i shoqatës studentore, organizimi i seminareve.",
+      "{^h.skills}": "AFTËSI",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikimi",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Veriu",
+        "title": "Fjalë e shkruar gabim",
+        "why": "“Antarët” shkruhet me ë: “anëtarët”.",
+        "before": "antarët",
+        "after": "anëtarët",
+        "context": [
+          "Mentorova dhe trajnova ",
+          "anëtarët",
+          " e rinj të ekipit."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Aftësi",
+        "title": "Aftësi e përsëritur",
+        "why": "“Adobe Photoshop” shfaqet më shumë se një herë te aftësitë.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikimi",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresë",
+        "title": "Adresë me përsëritje",
+        "why": "I njëjti vend shfaqet më shumë se një herë në adresë.",
+        "before": "Tiranë, Tiranë",
+        "after": "Tiranë",
+        "context": [
+          "",
+          "Tiranë",
+          ", 1001, Shqipëri"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Njëjës në vend të shumësit",
+        "why": "Bëhet fjalë për disa kanale, prandaj duhet shumësi.",
+        "before": "në kanalet dixhital",
+        "after": "në kanalet dixhitale",
+        "context": [
+          "Zhvillova dhe zbatova fushata marketingu ",
+          "në kanalet dixhitale",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

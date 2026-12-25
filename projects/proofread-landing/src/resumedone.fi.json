@@ -1,0 +1,442 @@
+{
+  "lang": "fi",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "CV Tarkistus Tekoälyllä: Oikeinkirjoitus ja Kielioppi",
+  "description": "Tarkista CV tekoälyllä. Löydä kirjoitus-, kielioppi- ja välimerkkivirheet, vertaa jokaista korjausta ennen ja jälkeen ja lisää se suoraan CV:hen.",
+  "crumb": "CV tarkistus",
+  "h1": [
+    "CV tarkistus",
+    "tekoälyllä"
+  ],
+  "lead": "Tarkista CV osio kerrallaan. Näet jokaisen kirjoitus- ja kielioppivirheen korjauksineen ja otat korjaukset käyttöön yksitellen tai kaikki kerralla.",
+  "ctaUpload": "Lataa CV:ni",
+  "ctaCreate": "Luo uusi CV",
+  "ctaHeader": "Aloita",
+  "answer": {
+    "h2": "Mitä Resumedonen CV-tarkistus tekee?",
+    "text": "Resumedonen CV-tarkistus on tekoälytyökalu, joka käy koko CV:n läpi: oikeinkirjoitus, kielioppi, välimerkit ja toistuvat tiedot. Korjaukset tehdään suoraan CV:hen. Jokaisesta virheestä näet, missä osiossa se on, mikä on vialla ja miltä teksti näyttää ennen ja jälkeen. Voit ottaa korjaukset käyttöön yksitellen tai kaikki kerralla, ja ne voi kumota.",
+    "tabs": "Näytä virhe CV:ssä",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Toimii PDF-, Word-, ODT-, TXT-, RTF- ja HTML-tiedostoilla tai CV:n valokuvalla. Lataaminen PDF- tai Word-muodossa vaatii tilauksen."
+  },
+  "checks": {
+    "h2": "Mitä CV-tarkistus löytää",
+    "intro": "Se on oikeinkirjoituksen ja kieliopin tarkistus CV:lle, jossa useimmat rivit ovat lyhyitä ilmauksia. Tulokset näkyvät näissä kolmessa ryhmässä.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Virheet, joita et enää huomaa",
+        "text": "Kymmenennen lukukerran jälkeen silmä täydentää oikean sanan itse. Tarkistus lukee kaikki osiot, myös tehtävänimikkeet ja otsikot.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Kielioppi, joka pettää luetteloissa",
+        "text": "Lyhyillä riveillä yksikkö ja monikko menevät helposti sekaisin. Jokaisen korjauksen kohdalla kerrotaan, miksi teksti muuttuu.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Sama tieto kahteen kertaan",
+        "text": "Taito, joka on listattu kahdesti, tai osoitteessa toistuva kaupunki. Näin käy usein, kun tuot vanhan tiedoston.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Näin tarkistat CV:n 4 vaiheessa",
+    "items": [
+      [
+        "Lisää CV",
+        "Lataa olemassa oleva tiedosto tai luo uusi CV editorissa."
+      ],
+      [
+        "Aloita tarkistus",
+        "Avaa editorin viimeinen vaihe ja valitse oikoluku. Kaikki osiot luetaan."
+      ],
+      [
+        "Käy korjaukset läpi",
+        "Vertaa ennen ja jälkeen. Ota käyttöön ne, joista olet samaa mieltä, hylkää muut tai käytä kaikkia."
+      ],
+      [
+        "Lue vielä kerran ja lataa",
+        "Tarkista nimet, päivämäärät ja luvut itse. Tallenna CV sitten PDF- tai Word-muodossa."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV-tarkistus, oikeinkirjoituksen tarkistus vai tekoälychat?",
+    "intro": "Kaikki kolme löytävät kirjoitusvirheitä. Ero on siinä, mitä ne tietävät CV:stäsi ja kuinka paljon työtä sinulle jää.",
+    "cols": [
+      "Resumedonen tarkistus",
+      "Oikeinkirjoituksen tarkistus",
+      "Tekoälychat"
+    ],
+    "rows": [
+      [
+        "Mihin korjaus tehdään",
+        "CV:hen, ulkoasu säilyy",
+        "Tekstiin, jota kirjoitat",
+        "Vastaukseen, jonka kopioit"
+      ],
+      [
+        "Toistuvat taidot tai osoite",
+        "Tarkistetaan aina",
+        "Yleensä ei",
+        "Jos pyydät"
+      ],
+      [
+        "Näyttää osion, jossa virhe on",
+        "Kyllä",
+        "Alleviivaa sanan",
+        "Jos pyydät"
+      ],
+      [
+        "Sopii parhaiten",
+        "Koko CV:lle ennen lähettämistä",
+        "Kirjoittamiseen missä tahansa",
+        "Lauseen muotoiluun"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Mitä sinun pitää yhä tarkistaa itse",
+    "intro": "Tarkistus näkee tekstin, ei uraasi. Se ei voi tietää, ovatko nämä väärin:",
+    "items": [
+      [
+        "Faktat",
+        "Päivämäärät, tehtävänimikkeet, luvut ja yritysten nimet.",
+        [
+          "maalis 2022 - Nykyhetki",
+          "UI/UX-suunnittelija"
+        ]
+      ],
+      [
+        "Yhteystiedot",
+        "Soita numeroon ja lähetä itsellesi sähköposti.",
+        [
+          "+358 50 1230000",
+          "aino.virtanen@example.com"
+        ]
+      ],
+      [
+        "Virheiltä näyttävät nimet",
+        "Hylkää korjaus, joka muuttaa tuotteen, ohjelman tai sukunimen.",
+        [
+          "Studio Revontuli",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Työpaikkailmoitus",
+        "Käytä ilmoituksen sanoja. Virheetönkin CV voi olla väärä kyseiseen työhön.",
+        [
+          "Art Director"
+        ],
+        [
+          "Katso CV-esimerkkejä",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Miten oikoluen CV:ni?",
+      "Tee sisältö ensin valmiiksi ja palaa siihen tauon jälkeen. Etsi yhtä virhetyyppiä kerrallaan: ensin oikeinkirjoitus, sitten verbit, sitten päivämäärät. Anna automaattisen tarkistuksen etsiä ohi menneet virheet ja lue nimet, luvut ja yhteystiedot itse. Tarkista uudelleen aina, kun muokkaat tekstiä uutta työpaikkaa varten."
+    ],
+    [
+      "Voiko tekoäly oikolukea CV:ni?",
+      "Kyllä. Tekoäly löytää hyvin kirjoitusvirheet, yksikön ja monikon sekaannukset, puuttuvat sanat ja kahdesti olevat tiedot. Se ei tiedä, pitävätkö päivämäärät, luvut ja nimikkeet paikkansa, joten lue CV itse ennen lähettämistä."
+    ],
+    [
+      "Tarvitsenko tilauksen?",
+      "Kyllä, CV:n lataamiseen PDF- tai Word-muodossa. Starter-tilaus maksaa $0.60 ensimmäisiltä 3 päivältä ja jatkuu sen jälkeen hintaan $29.99 kuukaudessa."
+    ],
+    [
+      "Kirjoittaako tarkistus CV:ni uusiksi?",
+      "Ei. Se korjaa virheet ja poistaa toistot. Näet tekstin ennen ja jälkeen jokaisen korjauksen, eikä mikään muutu ennen kuin otat korjauksen käyttöön."
+    ],
+    [
+      "Voinko kumota korjauksen?",
+      "Kyllä. Voit kumota yhden korjauksen tai kaikki ja hylätä ehdotuksen, josta olet eri mieltä."
+    ],
+    [
+      "Voinko tarkistaa CV:n ChatGPT:llä?",
+      "Kyllä, mutta sinun pitää liittää teksti, pyytää jokainen tarkistus erikseen ja kopioida korjaukset takaisin. Resumedonessa ne tehdään itse CV:hen, joten ulkoasu pysyy samana."
+    ],
+    [
+      "Mitä tiedostoja voin lisätä?",
+      "PDF-, Word- (DOC tai DOCX), ODT-, TXT-, RTF- ja HTML-tiedostoja tai CV:n valokuvan JPG-, PNG- tai HEIC-muodossa.",
+      [
+        "Eikö CV:tä vielä ole? Aloita mallipohjasta",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Onko kirjoitusvirheillä CV:ssä väliä?",
+      "On. Vuoden 2023 tutkimuksessa 445 rekrytoijaa Belgiassa arvioi keksittyjä CV:itä. Viidellä kirjoitusvirheellä haastattelun todennäköisyys oli 18,5 prosenttiyksikköä pienempi kuin ilman virheitä, kahdella virheellä 7,3 prosenttiyksikköä pienempi.",
+      [
+        "Lähde: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Onko tämä sama kuin ATS-tarkistus?",
+      "Ei. ATS-tarkistus pisteyttää, miten hyvin rekrytointiohjelma lukee CV:n tai miten se vastaa ilmoitusta. Tämä tarkistus korjaa kielen: oikeinkirjoituksen, kieliopin, välimerkit ja toistot. ATS-pisteitä ei anneta."
+    ]
+  ],
+  "band": {
+    "title": "Löydä virhe ennen rekrytoijaa.",
+    "text": "Aloita tarkistus, ota korjaukset käyttöön ja lähetä korjattu versio."
+  },
+  "footer": {
+    "title": "Vauhdita uraasi parhaan ammattimaisen ansioluettelotyökalun avulla",
+    "note": "Ansioluettelon lataaminen DOCX- tai PDF-muodossa vaatii tilauksen.",
+    "plans": [
+      [
+        "Aloitustilaus:",
+        "Seuraavien 3 päivän aikana voit tilauksen osana luoda CV-työkalullamme niin monta ansioluetteloa kuin haluat useista eri malleista. Ensimmäiset 3 päivää ovat kokeilujakso hintaan $0.60, minkä jälkeen tilaus jatkuu automaattisesti hintaan $29.99 kuukaudessa."
+      ],
+      [
+        "Säästötilaus:",
+        "Tällä tilauksella voit säästää rahaa pitkällä aikavälillä, ja se tarjoaa monia etuja ansioluettelon laatimiseen. Tilaus alkaa kuukauden tutustumistarjouksella hintaan $9.99, minkä jälkeen veloitetaan automaattinen vuosimaksu $89.99."
+      ]
+    ],
+    "pay": "Hyväksytyt maksutavat",
+    "navs": [
+      "Alatunniste",
+      "Alatunniste 2"
+    ],
+    "links": [
+      [
+        "Kirjaudu",
+        "Ota yhteyttä",
+        "Peruuta tilaus"
+      ],
+      [
+        "Käyttöehdot",
+        "Myynnin yleiset ehdot",
+        "Tietosuojakäytäntö",
+        "Evästekäytäntö",
+        "Oikeudellinen huomautus"
+      ]
+    ],
+    "address": "Osoite:"
+  },
+  "ui": {
+    "skip": "Siirry sisältöön",
+    "home": "Etusivu",
+    "homeLabel": "{brand} etusivu",
+    "breadcrumb": "Murupolku",
+    "account": "Tili",
+    "language": "Valitse kieli ja alue",
+    "close": "Sulje",
+    "login": "Kirjaudu",
+    "updated": "Päivitetty",
+    "faq": "Kysymyksiä CV:n tarkistuksesta",
+    "imageAlt": "Tarkistuspaneeli ja CV:n virheet CV:n vieressä",
+    "appName": "{brand} CV-tarkistus",
+    "features": [
+      "Ennen ja jälkeen jokaisessa korjauksessa",
+      "Käytä, hylkää tai kumoa korjaus"
+    ],
+    "name": "Tarkistus",
+    "types": {
+      "all": "Kaikki",
+      "spelling": "Oikeinkirjoitus",
+      "grammar": "Kielioppi ja välimerkit",
+      "repeated": "Toistuvat tiedot"
+    },
+    "sections": {
+      "contact": "Yhteystiedot",
+      "summary": "Ammatillinen yhteenveto",
+      "employment": "Työkokemus",
+      "skills": "Taidot"
+    },
+    "before": "Ennen",
+    "after": "Jälkeen",
+    "removed": "Poistettu",
+    "fix": "Käytä korjausta",
+    "dismiss": "Hylkää",
+    "undo": "Kumoa",
+    "undoAll": "Kumoa kaikki",
+    "filter": "Suodata virheet",
+    "list": "Virheet osioittain",
+    "preview": "Esimerkki-CV:n esikatselu",
+    "done": "Kaikki virheet korjattu",
+    "doneText": "Ei enää virheitä. CV:si on valmis lähetettäväksi.",
+    "count": "{n} / {total} ratkaistu",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Käytä {n} korjaus",
+      "other": "Käytä {n} korjausta"
+    },
+    "left": {
+      "zero": "Ei virheitä",
+      "one": "{n} virhe",
+      "other": "{n} virhettä"
+    },
+    "steps": {
+      "file": "Aino-Virtanen.pdf",
+      "uploaded": "Ladattu",
+      "tile": "Oikolue ansioluettelo",
+      "tileText": "Kirjoitusvirheet, kielioppi ja paljon muuta",
+      "applied": {
+        "one": "{n} korjaus käytetty",
+        "other": "{n} korjausta käytetty"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ohita",
+      "ask": "Etsi kirjoitusvirheet tältä riviltä:",
+      "copy": "Kopioi",
+      "copied": "Kopioitu"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Aino",
+      "{last}": "Virtanen",
+      "{title}": "Art Director",
+      "{address}": [
+        2,
+        ", 00100, Suomi"
+      ],
+      "{phone}": "+358 50 1230000",
+      "{email}": "aino.virtanen@example.com",
+      "{^h.summary}": "MINUSTA",
+      "{sum}": "Luova ja yksityiskohtia arvostava designammattilainen, jonka intohimona ovat brändäys, visuaalinen tarinankerronta ja käyttäjälähtöinen suunnittelu. Sitoutunut yhdistämään estetiikan liiketoimintatavoitteisiin.",
+      "{^h.links}": "LINKIT",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/aino-virtanen",
+      "{w.1.n}:": "Verkkosivusto:",
+      "{w.1.u}": "aino-virtanen.example.com",
+      "{^h.langs}": "KIELET",
+      "{g.0}": "Suomi",
+      "{g.1}": "Englanti",
+      "{g.2}": "Ranska",
+      "{^h.hobbies}": "HARRASTUKSET",
+      "{hob}": "Taide, Matkustaminen, Valokuvaus, Urheilu, Elokuvat",
+      "{^h.pubs}": "JULKAISUT",
+      "{pub.t}": "Brändin visuaalinen identiteetti digitaalisessa murroksessa: Uusia näkökulmia ja strategioita",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 touko 2021",
+      "{^h.work}": "TYÖKOKEMUS",
+      "{e.0.c}": "Studio Revontuli",
+      "{e.0.l}#0": "Tampere",
+      "{e.0.d}": "maalis 2022 - Nykyhetki",
+      "{e.0.b.0}": "Brändi- ja markkinointiprojektien luova johtaminen.",
+      "{e.0.b.1}": [
+        "Junioritiimin jäsenten ",
+        0,
+        " ja kouluttaminen."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Tampere",
+      "{e.1.d}": "kesä 2019 - helmi 2022",
+      "{e.1.t}": "UI/UX-suunnittelija",
+      "{e.1.b.0}": [
+        3,
+        " ja toteutus digikanavissa."
+      ],
+      "{e.1.b.1}": "Koordinointi suunnittelijoiden ja kehittäjien kanssa aikataulussa pysymiseksi.",
+      "{e.2.c}": "Koivula Media",
+      "{e.0.l}#2": "Tampere",
+      "{e.2.d}": "tammi 2016 - touko 2019",
+      "{e.2.t}": "Junior graafinen suunnittelija",
+      "{e.2.b.0}": "Senioriasiantuntijoiden tukeminen päivittäisissä tehtävissä ja asiakasviestinnässä.",
+      "{e.2.b.1}": "Raporttien ja esitysten laatiminen johdolle.",
+      "{^h.edu}": "KOULUTUS",
+      "{d.0.c}": "Aalto-yliopisto",
+      "{d.0.l}#0": "Helsinki",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Taiteen maisteri (visuaalinen viestintämuotoilu)",
+      "{d.0.b.0}": "Erikoistuminen johtamiseen, markkinointiin ja viestintään.",
+      "{d.0.b.1}": "Valmistunut kiitettävin arvosanoin; lopputyö alan innovaatioista.",
+      "{d.1.c}": "Helsingin yliopisto",
+      "{d.0.l}#1": "Helsinki",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Taiteen kandidaatti (graafinen suunnittelu)",
+      "{d.1.b.0}": "Liiketalouden ja taloustieteen perusteet.",
+      "{d.1.b.1}": "Opiskelijajärjestön aktiivinen jäsen, seminaarien järjestäminen.",
+      "{^h.skills}": "TAIDOT",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Viestintä",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Revontuli",
+        "title": "Kirjoitusvirhe",
+        "why": "Sanasta “mentoroiti” puuttuu n: oikein on “mentorointi”.",
+        "before": "mentoroiti",
+        "after": "mentorointi",
+        "context": [
+          "Junioritiimin jäsenten ",
+          "mentorointi",
+          " ja kouluttaminen."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Taito",
+        "title": "Toistuva taito",
+        "why": "“Adobe Photoshop” on taidoissa useammin kuin kerran.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Viestintä",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Osoite",
+        "title": "Toistuva osoite",
+        "why": "Sama paikka on osoitteessa useammin kuin kerran.",
+        "before": "Helsinki, Helsinki",
+        "after": "Helsinki",
+        "context": [
+          "",
+          "Helsinki",
+          ", 00100, Suomi"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Yksikkö monikon sijaan",
+        "why": "Kampanjoita on useita, joten sanan pitää olla monikossa.",
+        "before": "Markkinointikampanjan kehittäminen",
+        "after": "Markkinointikampanjoiden kehittäminen",
+        "context": [
+          "",
+          "Markkinointikampanjoiden kehittäminen",
+          " ja toteutus digikanavissa."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

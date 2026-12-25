@@ -1,0 +1,443 @@
+{
+  "lang": "hu",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Önéletrajz Ellenőrzés MI-vel: Helyesírás és Nyelvtan",
+  "description": "Ellenőriztesse önéletrajzát MI-vel. Találja meg a helyesírási, nyelvtani és központozási hibákat, és javítsa ki őket közvetlenül az önéletrajzban.",
+  "crumb": "Önéletrajz ellenőrzés",
+  "h1": [
+    "Önéletrajz ellenőrzés",
+    "MI-vel"
+  ],
+  "lead": "Ellenőrizze önéletrajzát szakaszonként. Minden helyesírási és nyelvtani hiba mellett látja a javítást, és egyenként vagy egyszerre alkalmazhatja őket.",
+  "ctaUpload": "Önéletrajzom feltöltése",
+  "ctaCreate": "Új önéletrajz létrehozása",
+  "ctaHeader": "Kezdés",
+  "answer": {
+    "h2": "Mit csinál a Resumedone önéletrajz-ellenőrzője?",
+    "text": "A Resumedone önéletrajz-ellenőrzője olyan MI-eszköz, amely a teljes önéletrajzot átnézi: a helyesírást, a nyelvtant, a központozást és az ismétlődő adatokat. A javítások magába az önéletrajzba kerülnek. Minden hibánál látja, melyik szakaszban van, mi a gond, és milyen a szöveg előtte és utána. A javításokat egyenként vagy egyszerre alkalmazhatja, és vissza is vonhatja.",
+    "tabs": "Hiba megmutatása az önéletrajzban",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "PDF, Word, ODT, TXT, RTF és HTML fájlokkal vagy az önéletrajz fotójával működik. A PDF vagy Word letöltéséhez előfizetés kell."
+  },
+  "checks": {
+    "h2": "Mit talál meg az ellenőrzés",
+    "intro": "Helyesírás- és nyelvtan-ellenőrző önéletrajzokhoz, ahol a sorok többsége rövid kifejezés. Az eredményeket ebben a három csoportban látja.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Elírások, amelyeket már nem vesz észre",
+        "text": "A tizedik olvasás után a szem magától behelyettesíti a jó szót. Az ellenőrzés minden szakaszt elolvas, a munkaköröket és a címeket is.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Nyelvtan, amely a felsorolásban csúszik el",
+        "text": "Rövid sorokban könnyen lemarad egy rag. Minden javításnál ott áll, miért változik a szöveg.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Ugyanaz az adat kétszer",
+        "text": "Egy kétszer felsorolt készség vagy egy ismétlődő város a címben. Régi fájl importálásakor gyakran előfordul.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Önéletrajz ellenőrzése 4 lépésben",
+    "items": [
+      [
+        "Adja hozzá az önéletrajzát",
+        "Töltse fel a meglévő fájlt, vagy készítsen újat a szerkesztőben."
+      ],
+      [
+        "Indítsa el az ellenőrzést",
+        "Nyissa meg a szerkesztő utolsó lépését, és válassza a lektorálást. Minden szakaszt elolvas."
+      ],
+      [
+        "Nézze át a javításokat",
+        "Hasonlítsa össze az előtte és utána állapotot. Alkalmazza, amivel egyetért, a többit vesse el, vagy alkalmazza mindet."
+      ],
+      [
+        "Olvassa el még egyszer, és töltse le",
+        "A neveket, dátumokat és számokat ellenőrizze saját maga. Ezután mentse PDF vagy Word formátumban."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Önéletrajz-ellenőrző, helyesírás-ellenőrző vagy MI-csevegő?",
+    "intro": "Mindhárom megtalálja az elírásokat. Abban különböznek, mit tudnak az önéletrajzáról, és mennyi munka marad Önre.",
+    "cols": [
+      "Resumedone ellenőrző",
+      "Helyesírás-ellenőrző",
+      "MI-csevegő"
+    ],
+    "rows": [
+      [
+        "Hová kerül a javítás",
+        "Az önéletrajzba, a dizájn marad",
+        "A szövegbe, amelyet ír",
+        "A válaszba, amelyet kimásol"
+      ],
+      [
+        "Ismétlődő készségek vagy cím",
+        "Mindig ellenőrzi",
+        "Általában nem",
+        "Ha kéri"
+      ],
+      [
+        "Megmutatja a hibás szakaszt",
+        "Igen",
+        "Aláhúzza a szót",
+        "Ha kéri"
+      ],
+      [
+        "Mire a legjobb",
+        "Teljes önéletrajz küldés előtt",
+        "Írás bármely alkalmazásban",
+        "Egy mondat átfogalmazása"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Amit továbbra is Önnek kell ellenőriznie",
+    "intro": "Az ellenőrző a szöveget látja, nem a pályafutását. Nem tudhatja, hibásak-e ezek:",
+    "items": [
+      [
+        "Tények",
+        "Dátumok, munkakörök, számok és cégnevek.",
+        [
+          "2022. márc. - Jelenleg",
+          "UI/UX designer"
+        ]
+      ],
+      [
+        "Elérhetőségek",
+        "Hívja fel a számot, és küldjön magának e-mailt.",
+        [
+          "+36 30 123 0000",
+          "eszter.nagy@example.com"
+        ]
+      ],
+      [
+        "Elírásnak tűnő nevek",
+        "Vesse el a javítást, ha megváltoztat egy terméket, programot vagy vezetéknevet.",
+        [
+          "Stúdió Észak",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Az álláshirdetés",
+        "Használja a hirdetés szavait. A hibátlan önéletrajz sem biztos, hogy illik az állásra.",
+        [
+          "Művészeti vezető"
+        ],
+        [
+          "Önéletrajzminták megtekintése",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hogyan ellenőrizzem az önéletrajzomat?",
+      "Először fejezze be a tartalmat, és szünet után térjen vissza. Egyszerre egyféle hibát keressen: helyesírás, aztán igék, aztán dátumok. Az automatikus ellenőrzés keresse meg, ami elkerülte a figyelmét, a neveket, számokat és elérhetőségeket pedig olvassa el saját maga. Ellenőrizze újra, valahányszor új álláshoz igazítja a szöveget."
+    ],
+    [
+      "Kijavíthatja az MI az önéletrajzomat?",
+      "Igen. Az MI jól megtalálja az elírásokat, a hiányzó ragokat és szavakat, valamint a kétszer szereplő adatokat. Azt nem tudja, igazak-e a dátumok, számok és munkakörök, ezért küldés előtt olvassa el az önéletrajzát."
+    ],
+    [
+      "Szükségem van előfizetésre?",
+      "Igen, az önéletrajz PDF vagy Word formátumú letöltéséhez. A Starter csomag az első 3 napra $0.60, utána havi $29.99 áron folytatódik."
+    ],
+    [
+      "Átírja az ellenőrző az önéletrajzomat?",
+      "Nem. Kijavítja a hibákat, és eltávolítja az ismétléseket. Minden javítás előtt és után látja a szöveget, és semmi sem változik, amíg nem alkalmazza."
+    ],
+    [
+      "Visszavonhatom a javítást?",
+      "Igen. Visszavonhat egy javítást vagy az összeset, és elvetheti azt a javaslatot, amellyel nem ért egyet."
+    ],
+    [
+      "Ellenőrizhetem az önéletrajzomat ChatGPT-vel?",
+      "Igen, de be kell illesztenie a szöveget, minden ellenőrzést külön kell kérnie, és vissza kell másolnia a javításokat. A Resumedone magában az önéletrajzban végzi el őket, így a dizájn változatlan marad."
+    ],
+    [
+      "Milyen fájlokat tölthetek fel?",
+      "PDF, Word (DOC vagy DOCX), ODT, TXT, RTF és HTML fájlokat, vagy az önéletrajz fotóját JPG, PNG vagy HEIC formátumban.",
+      [
+        "Még nincs önéletrajza? Kezdje egy sablonnal",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Számítanak a helyesírási hibák az önéletrajzban?",
+      "Igen. Egy 2023-as kutatásban 445 belgiumi toborzó értékelt kitalált önéletrajzokat. Öt hibával az interjú esélye 18,5 százalékponttal volt kisebb, mint hiba nélkül, két hibával pedig 7,3 százalékponttal.",
+      [
+        "Forrás: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Ugyanaz ez, mint az ATS-ellenőrzés?",
+      "Nem. Az ATS-ellenőrzés azt pontozza, mennyire olvasható az önéletrajz a toborzószoftver számára, vagy mennyire illik egy hirdetéshez. Ez az eszköz a nyelvet javítja: a helyesírást, a nyelvtant, a központozást és az ismétléseket. ATS-pontszámot nem ad."
+    ]
+  ],
+  "band": {
+    "title": "Találja meg a hibát a toborzó előtt.",
+    "text": "Indítsa el az ellenőrzést, alkalmazza a javításokat, és küldje el a javított változatot."
+  },
+  "footer": {
+    "title": "Építse karrierjét a legjobb professzionális önéletrajz-készítővel",
+    "note": "Az önéletrajz letöltése DOCX- vagy PDF-formátumban előfizetést igényel.",
+    "plans": [
+      [
+        "Kezdő csomag:",
+        "A következő 3 napban az előfizetés részeként korlátlan számú önéletrajzot készíthetsz különböző sablonokkal az önéletrajz-készítőnkben. Az első 3 nap bevezető ajánlatként $0.60 áron érhető el, ezt követően az előfizetés automatikusan megújul havi $29.99 áron."
+      ],
+      [
+        "Előnyös megtakarítási csomag:",
+        "Ezzel az előfizetési csomaggal hosszú távon pénzt takaríthatsz meg, és számos előnyre tehetsz szert az önéletrajzod elkészítésekor. Az előfizetés egy $9.99-s bevezető havi ajánlattal indul, amelyet automatikusan $89.99-s éves előfizetési díj követ."
+      ]
+    ],
+    "pay": "Elfogadott fizetési módok:",
+    "navs": [
+      "Lábléc",
+      "Lábléc 2"
+    ],
+    "links": [
+      [
+        "Bejelentkezés",
+        "Kapcsolat",
+        "Előfizetés lemondása"
+      ],
+      [
+        "Általános Szerződési Feltételek",
+        "Általános értékesítési feltételek",
+        "Adatvédelmi szabályzat",
+        "Sütiszabályzat",
+        "Jogi nyilatkozat"
+      ]
+    ],
+    "address": "Lakcím:"
+  },
+  "ui": {
+    "skip": "Ugrás a tartalomra",
+    "home": "Főoldal",
+    "homeLabel": "{brand} kezdőlap",
+    "breadcrumb": "Morzsamenü",
+    "account": "Fiók",
+    "language": "Válasszon nyelvet és régiót",
+    "close": "Bezárás",
+    "login": "Bejelentkezés",
+    "updated": "Frissítve",
+    "faq": "Kérdések az önéletrajz ellenőrzéséről",
+    "imageAlt": "Az ellenőrző panel egy önéletrajz hibáival, az önéletrajz mellett",
+    "appName": "{brand} önéletrajz-ellenőrző",
+    "features": [
+      "Előtte és utána minden javításnál",
+      "Javítás alkalmazása, elvetése vagy visszavonása"
+    ],
+    "name": "Ellenőrzés",
+    "types": {
+      "all": "Összes",
+      "spelling": "Helyesírás",
+      "grammar": "Nyelvtan és írásjelek",
+      "repeated": "Ismétlődő adatok"
+    },
+    "sections": {
+      "contact": "Kapcsolati adatok",
+      "summary": "Szakmai összefoglaló",
+      "employment": "Szakmai tapasztalat",
+      "skills": "Készségek"
+    },
+    "before": "Előtte",
+    "after": "Utána",
+    "removed": "Eltávolítva",
+    "fix": "Alkalmazás",
+    "dismiss": "Elvetés",
+    "undo": "Visszavonás",
+    "undoAll": "Összes visszavonása",
+    "filter": "Hibák szűrése",
+    "list": "Hibák szakaszonként",
+    "preview": "A minta önéletrajz előnézete",
+    "done": "Minden hiba javítva",
+    "doneText": "Nincs több hiba. Önéletrajza készen áll a küldésre.",
+    "count": "Megoldva: {n}/{total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "{n} javítás alkalmazása",
+      "other": "{n} javítás alkalmazása"
+    },
+    "left": {
+      "zero": "Nincs hiba",
+      "one": "{n} hiba",
+      "other": "{n} hiba"
+    },
+    "steps": {
+      "file": "Nagy-Eszter.pdf",
+      "uploaded": "Feltöltve",
+      "tile": "Önéletrajz nyelvi ellenőrzése",
+      "tileText": "Elírások, nyelvtan és egyebek",
+      "applied": {
+        "one": "{n} javítás alkalmazva",
+        "other": "{n} javítás alkalmazva"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Mellőzés",
+      "ask": "Keresd meg az elírásokat ebben a sorban:",
+      "copy": "Másolás",
+      "copied": "Másolva"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Nagy",
+      "{last}": "Eszter",
+      "{title}": "Művészeti vezető",
+      "{address}": [
+        2,
+        ", 1016, Magyarország"
+      ],
+      "{phone}": "+36 30 123 0000",
+      "{email}": "eszter.nagy@example.com",
+      "{^h.summary}": "RÓLAM",
+      "{sum}": "Kreatív és precíz dizájnszakember, akit a márkaépítés, a vizuális történetmesélés és a felhasználóközpontú tervezés inspirál. Elkötelezett az esztétika és az üzleti célok összehangolása mellett.",
+      "{^h.links}": "LINKEK",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/eszter-nagy",
+      "{w.1.n}:": "Weboldal:",
+      "{w.1.u}": "eszter-nagy.example.com",
+      "{^h.langs}": "NYELVEK",
+      "{g.0}": "Magyar",
+      "{g.1}": "Angol",
+      "{g.2}": "Francia",
+      "{^h.hobbies}": "HOBBIK",
+      "{hob}": "Művészet, Utazás, Fotózás, Sport, Filmek",
+      "{^h.pubs}": "PUBLIKÁCIÓK",
+      "{pub.t}": "A Márkaidentitás Újragondolása a Digitális Korban",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "2021. máj. 1.",
+      "{^h.work}": "SZAKMAI TAPASZTALAT",
+      "{e.0.c}": "Stúdió Észak",
+      "{e.0.l}#0": "Szeged",
+      "{e.0.d}": "2022. márc. - Jelenleg",
+      "{e.0.b.0}": "Branding és marketing projektek kreatív irányítása.",
+      "{e.0.b.1}": [
+        "Junior csapattagok ",
+        0,
+        " és képzése."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Szeged",
+      "{e.1.d}": "2019. jún. - 2022. feb.",
+      "{e.1.t}": "UI/UX designer",
+      "{e.1.b.0}": [
+        "Marketingkampányok kidolgozása és végrehajtása ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Egyeztetés tervezőkkel és fejlesztőkkel a határidős teljesítésért.",
+      "{e.2.c}": "Hársfa Média",
+      "{e.0.l}#2": "Szeged",
+      "{e.2.d}": "2016. jan. - 2019. máj.",
+      "{e.2.t}": "Junior grafikus tervező",
+      "{e.2.b.0}": "Szenior munkatársak támogatása a napi munkában és az ügyfélkommunikációban.",
+      "{e.2.b.1}": "Jelentések és prezentációk készítése a vezetőség számára.",
+      "{^h.edu}": "TANULMÁNYOK",
+      "{d.0.c}": "Moholy-Nagy Művészeti Egyetem (MOME)",
+      "{d.0.l}#0": "Budapest",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Okleveles vizuális kommunikáció tervezőművész",
+      "{d.0.b.0}": "Szakirány: menedzsment, marketing és kommunikáció.",
+      "{d.0.b.1}": "Kitüntetéssel diplomázott; szakdolgozat az iparági innovációról.",
+      "{d.1.c}": "ELTE",
+      "{d.0.l}#1": "Budapest",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Okleveles grafikus tervező",
+      "{d.1.b.0}": "Üzleti adminisztráció és közgazdaságtan alapjai.",
+      "{d.1.b.1}": "A hallgatói egyesület aktív tagja, szemináriumok szervezése.",
+      "{^h.skills}": "KÉSZSÉGEK",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikáció",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Stúdió Észak",
+        "title": "Elírás",
+        "why": "A “mentorlása” szóból hiányzik egy á: helyesen “mentorálása”.",
+        "before": "mentorlása",
+        "after": "mentorálása",
+        "context": [
+          "Junior csapattagok ",
+          "mentorálása",
+          " és képzése."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Készség",
+        "title": "Ismétlődő készség",
+        "why": "A “Adobe Photoshop” többször szerepel a készségek között.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikáció",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Lakcím",
+        "title": "Ismétlődő cím",
+        "why": "Ugyanaz a hely többször szerepel a címben.",
+        "before": "Budapest, Budapest",
+        "after": "Budapest",
+        "context": [
+          "",
+          "Budapest",
+          ", 1016, Magyarország"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Hiányzó többes szám",
+        "why": "Több csatornáról van szó, ezért többes szám kell.",
+        "before": "digitális csatornán",
+        "after": "digitális csatornákon",
+        "context": [
+          "Marketingkampányok kidolgozása és végrehajtása ",
+          "digitális csatornákon",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

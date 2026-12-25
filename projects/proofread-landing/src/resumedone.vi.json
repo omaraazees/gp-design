@@ -1,0 +1,443 @@
+{
+  "lang": "vi",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Kiểm Tra CV bằng AI: Sửa Lỗi Chính Tả và Ngữ Pháp",
+  "description": "Kiểm tra CV bằng AI. Tìm lỗi chính tả, ngữ pháp và dấu câu, xem từng chỗ sửa trước và sau, rồi áp dụng ngay trong CV của bạn.",
+  "crumb": "Kiểm tra CV",
+  "h1": [
+    "Kiểm tra CV",
+    "bằng AI"
+  ],
+  "lead": "Rà soát CV theo từng phần. Bạn thấy mỗi lỗi chính tả và ngữ pháp kèm cách sửa, rồi áp dụng từng lỗi hoặc tất cả cùng lúc.",
+  "ctaUpload": "Tải CV của tôi lên",
+  "ctaCreate": "Tạo CV mới",
+  "ctaHeader": "Bắt đầu",
+  "answer": {
+    "h2": "Công cụ kiểm tra CV của Resumedone làm gì?",
+    "text": "Công cụ kiểm tra CV của Resumedone dùng AI để đọc toàn bộ CV, tìm lỗi chính tả, ngữ pháp, dấu câu và thông tin bị lặp, rồi sửa ngay trong CV. Với mỗi lỗi, bạn thấy lỗi nằm ở phần nào, sai chỗ nào, và câu chữ trước và sau khi sửa. Bạn có thể áp dụng từng chỗ sửa hoặc tất cả cùng lúc, và có thể hoàn tác.",
+    "tabs": "Xem một lỗi trong CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Dùng được với tệp PDF, Word, ODT, TXT, RTF và HTML, hoặc ảnh chụp CV. Cần gói đăng ký để tải xuống dạng PDF hoặc Word."
+  },
+  "checks": {
+    "h2": "Công cụ kiểm tra CV tìm được gì",
+    "intro": "Đây là công cụ soát chính tả và ngữ pháp dành cho CV, nơi phần lớn các dòng chỉ là cụm từ ngắn. Kết quả được chia thành ba nhóm.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Lỗi gõ mà bạn không còn nhận ra",
+        "text": "Sau lần đọc thứ mười, mắt tự điền từ đúng vào. Mọi phần đều được đọc, kể cả chức danh và tiêu đề.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Ngữ pháp dễ sai trong gạch đầu dòng",
+        "text": "Dòng ngắn rất dễ thiếu từ. Mỗi chỗ sửa đều ghi rõ vì sao câu chữ thay đổi.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Cùng một thông tin hai lần",
+        "text": "Một kỹ năng liệt kê hai lần, hoặc tên thành phố bị lặp trong địa chỉ. Điều này hay xảy ra khi nhập tệp cũ.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Cách kiểm tra CV trong 4 bước",
+    "items": [
+      [
+        "Thêm CV của bạn",
+        "Tải lên tệp có sẵn hoặc tạo CV mới trong trình chỉnh sửa."
+      ],
+      [
+        "Bắt đầu kiểm tra",
+        "Mở bước cuối của trình chỉnh sửa và chọn soát lỗi. Mọi phần đều được đọc."
+      ],
+      [
+        "Xem các chỗ sửa",
+        "So sánh trước và sau. Áp dụng những chỗ bạn đồng ý, bỏ qua phần còn lại, hoặc áp dụng tất cả."
+      ],
+      [
+        "Đọc lại lần nữa rồi tải xuống",
+        "Tự kiểm tra tên, ngày tháng và con số. Sau đó lưu CV dạng PDF hoặc Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Kiểm tra CV, soát chính tả hay chat AI?",
+    "intro": "Cả ba đều tìm được lỗi gõ. Khác nhau ở chỗ chúng biết gì về CV của bạn và bạn còn phải làm bao nhiêu việc.",
+    "cols": [
+      "Resumedone",
+      "Soát chính tả",
+      "Chat AI"
+    ],
+    "rows": [
+      [
+        "Chỗ sửa nằm ở đâu",
+        "Trong CV, bố cục giữ nguyên",
+        "Trong văn bản bạn đang gõ",
+        "Trong câu trả lời để sao chép"
+      ],
+      [
+        "Kỹ năng hoặc địa chỉ bị lặp",
+        "Luôn được kiểm tra",
+        "Thường là không",
+        "Nếu bạn yêu cầu"
+      ],
+      [
+        "Cho biết phần có lỗi",
+        "Có",
+        "Gạch chân từ",
+        "Nếu bạn yêu cầu"
+      ],
+      [
+        "Phù hợp nhất với",
+        "Cả CV trước khi gửi",
+        "Gõ trong mọi ứng dụng",
+        "Viết lại một câu"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Những gì bạn vẫn phải tự kiểm tra",
+    "intro": "Công cụ nhìn thấy câu chữ, không phải sự nghiệp của bạn. Nó không thể biết những điều này có sai không:",
+    "items": [
+      [
+        "Dữ kiện",
+        "Ngày tháng, chức danh, con số và tên công ty.",
+        [
+          "03/2022 - Hiện tại",
+          "Nhà thiết kế UI/UX"
+        ]
+      ],
+      [
+        "Thông tin liên hệ",
+        "Gọi thử số điện thoại và tự gửi email cho mình.",
+        [
+          "+84 912 340 000",
+          "tranthuylinh@example.com"
+        ]
+      ],
+      [
+        "Tên riêng trông như lỗi gõ",
+        "Bỏ qua chỗ sửa làm thay đổi tên sản phẩm, phần mềm hoặc họ tên.",
+        [
+          "Studio Gió Bấc",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Tin tuyển dụng",
+        "Dùng đúng từ trong tin tuyển dụng. CV không có lỗi vẫn có thể không hợp với công việc đó.",
+        [
+          "Giám đốc Sáng tạo"
+        ],
+        [
+          "Xem mẫu CV tham khảo",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Làm sao để tự kiểm tra CV?",
+      "Hoàn thành nội dung trước rồi quay lại sau khi nghỉ. Mỗi lần đọc chỉ tìm một loại lỗi: chính tả, rồi câu chữ, rồi ngày tháng. Để công cụ tự động tìm phần bạn bỏ sót, còn tên, con số và thông tin liên hệ thì tự đọc. Kiểm tra lại mỗi khi bạn sửa nội dung cho công việc mới."
+    ],
+    [
+      "AI có sửa được CV của tôi không?",
+      "Có. AI tìm tốt lỗi chính tả, từ bị thiếu, từ dùng sai và thông tin bị ghi hai lần. AI không biết ngày tháng, con số và chức danh có đúng không, nên hãy đọc lại CV trước khi gửi."
+    ],
+    [
+      "Tôi có cần gói đăng ký không?",
+      "Có, để tải CV dạng PDF hoặc Word. Gói Starter có giá $0.60 cho 3 ngày đầu, sau đó là $29.99 mỗi tháng."
+    ],
+    [
+      "Công cụ có viết lại CV của tôi không?",
+      "Không. Nó sửa lỗi và bỏ phần bị lặp. Bạn thấy câu chữ trước và sau mỗi chỗ sửa, và không có gì thay đổi cho đến khi bạn áp dụng."
+    ],
+    [
+      "Tôi có thể hoàn tác chỗ sửa không?",
+      "Có. Bạn có thể hoàn tác một chỗ sửa hoặc tất cả, và bỏ qua gợi ý mà bạn không đồng ý."
+    ],
+    [
+      "Tôi có thể dùng ChatGPT để kiểm tra CV không?",
+      "Có, nhưng bạn phải dán nội dung, yêu cầu từng loại kiểm tra và chép các chỗ sửa trở lại tệp. Với Resumedone, việc sửa diễn ra ngay trong CV nên bố cục giữ nguyên."
+    ],
+    [
+      "Tôi có thể tải lên những tệp nào?",
+      "Tệp PDF, Word (DOC hoặc DOCX), ODT, TXT, RTF và HTML, hoặc ảnh chụp CV dạng JPG, PNG hoặc HEIC.",
+      [
+        "Chưa có CV? Bắt đầu với một mẫu",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Lỗi chính tả trong CV có quan trọng không?",
+      "Có. Trong một nghiên cứu năm 2023, 445 nhà tuyển dụng ở Bỉ đã đánh giá các CV giả định. Với năm lỗi, khả năng được phỏng vấn thấp hơn 18,5 điểm phần trăm so với CV không lỗi, và với hai lỗi thì thấp hơn 7,3 điểm.",
+      [
+        "Nguồn: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Đây có giống kiểm tra ATS không?",
+      "Không. Kiểm tra ATS chấm điểm phần mềm tuyển dụng đọc CV tốt đến đâu, hoặc CV hợp với tin tuyển dụng thế nào. Công cụ này sửa ngôn ngữ: chính tả, ngữ pháp, dấu câu và phần bị lặp. Nó không cho điểm ATS."
+    ]
+  ],
+  "band": {
+    "title": "Tìm ra lỗi trước nhà tuyển dụng.",
+    "text": "Bắt đầu kiểm tra, áp dụng các chỗ sửa và gửi bản đã chỉnh."
+  },
+  "footer": {
+    "title": "Phát triển sự nghiệp với công cụ tạo CV chuyên nghiệp tốt nhất",
+    "note": "Tải xuống CV ở định dạng DOCX hoặc PDF cần có gói đăng ký.",
+    "plans": [
+      [
+        "Gói khởi đầu:",
+        "Trong 3 ngày tới, gói đăng ký cho phép bạn tạo không giới hạn số lượng CV từ kho mẫu đa dạng của chúng tôi. 3 ngày dùng thử đầu tiên có giá $0.60, sau đó gói đăng ký sẽ tự động gia hạn ở mức $29.99 mỗi tháng."
+      ],
+      [
+        "Gói tiết kiệm nâng cao:",
+        "Gói đăng ký này giúp bạn tiết kiệm chi phí về lâu dài và mang lại nhiều lợi ích khi tạo CV. Gói bắt đầu với mức giá ưu đãi trải nghiệm tháng đầu là $9.99, sau đó tự động gia hạn theo năm với mức phí $89.99/năm."
+      ]
+    ],
+    "pay": "Chấp nhận thanh toán bằng:",
+    "navs": [
+      "Chân trang",
+      "Chân trang 2"
+    ],
+    "links": [
+      [
+        "Đăng nhập",
+        "Liên hệ với chúng tôi",
+        "Hủy đăng ký"
+      ],
+      [
+        "Điều khoản & Điều kiện",
+        "Điều khoản và điều kiện bán hàng chung",
+        "Chính sách bảo mật",
+        "Chính sách Cookie",
+        "Thông báo pháp lý"
+      ]
+    ],
+    "address": "Địa chỉ:"
+  },
+  "ui": {
+    "skip": "Chuyển đến nội dung",
+    "home": "Trang chủ",
+    "homeLabel": "Trang chủ {brand}",
+    "breadcrumb": "Đường dẫn trang",
+    "account": "Tài khoản",
+    "language": "Chọn một ngôn ngữ và khu vực",
+    "close": "Đóng",
+    "login": "Đăng nhập",
+    "updated": "Cập nhật:",
+    "faq": "Câu hỏi về kiểm tra CV",
+    "imageAlt": "Bảng liệt kê lỗi trong một CV, nằm cạnh CV đó",
+    "appName": "Công cụ kiểm tra CV {brand}",
+    "features": [
+      "Trước và sau của mỗi chỗ sửa",
+      "Áp dụng, bỏ qua hoặc hoàn tác chỗ sửa"
+    ],
+    "name": "Kiểm tra CV",
+    "types": {
+      "all": "Tất cả",
+      "spelling": "Chính tả",
+      "grammar": "Ngữ pháp và dấu câu",
+      "repeated": "Thông tin lặp lại"
+    },
+    "sections": {
+      "contact": "Thông tin liên hệ",
+      "summary": "Tóm tắt chuyên môn",
+      "employment": "Lịch sử làm việc",
+      "skills": "Kỹ năng"
+    },
+    "before": "Trước",
+    "after": "Sau",
+    "removed": "Đã xóa",
+    "fix": "Áp dụng",
+    "dismiss": "Bỏ qua",
+    "undo": "Hoàn tác",
+    "undoAll": "Hoàn tác tất cả",
+    "filter": "Lọc lỗi",
+    "list": "Lỗi theo từng phần",
+    "preview": "Xem trước CV mẫu",
+    "done": "Đã sửa hết lỗi",
+    "doneText": "Không còn lỗi nào. CV của bạn đã sẵn sàng để gửi.",
+    "count": "Đã xử lý {n}/{total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Áp dụng {n} chỗ sửa",
+      "other": "Áp dụng {n} chỗ sửa"
+    },
+    "left": {
+      "zero": "Không có lỗi",
+      "one": "{n} lỗi",
+      "other": "{n} lỗi"
+    },
+    "steps": {
+      "file": "Trần-Thùy-Linh.pdf",
+      "uploaded": "Đã tải lên",
+      "tile": "Soát lỗi CV",
+      "tileText": "Lỗi chính tả, ngữ pháp và nhiều lỗi khác",
+      "applied": {
+        "one": "Đã áp dụng {n} chỗ sửa",
+        "other": "Đã áp dụng {n} chỗ sửa"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Bỏ qua",
+      "ask": "Tìm lỗi gõ trong dòng này:",
+      "copy": "Sao chép",
+      "copied": "Đã sao chép"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Trần",
+      "{last}": "Thùy Linh",
+      "{title}": "Giám đốc Sáng tạo",
+      "{address}": [
+        2,
+        ", 10000, Việt Nam"
+      ],
+      "{phone}": "+84 912 340 000",
+      "{email}": "tranthuylinh@example.com",
+      "{^h.summary}": "GIỚI THIỆU",
+      "{sum}": "Chuyên gia thiết kế sáng tạo, tỉ mỉ với niềm đam mê xây dựng thương hiệu, kể chuyện bằng hình ảnh và thiết kế lấy người dùng làm trung tâm. Cam kết mang đến những sản phẩm kết hợp hài hòa giữa yếu tố thẩm mỹ và mục tiêu kinh doanh.",
+      "{^h.links}": "CÁC LIÊN KẾT",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/tranthuylinh",
+      "{w.1.n}:": "Trang web:",
+      "{w.1.u}": "tranthuylinh.example.com",
+      "{^h.langs}": "NGOẠI NGỮ",
+      "{g.0}": "Tiếng Việt",
+      "{g.1}": "Tiếng Anh",
+      "{g.2}": "Tiếng Pháp",
+      "{^h.hobbies}": "SỞ THÍCH",
+      "{hob}": "Nghệ thuật, Du lịch, Nhiếp ảnh, Thể thao, Điện ảnh",
+      "{^h.pubs}": "ẤN PHẨM",
+      "{pub.t}": "Tái định nghĩa nhận diện thương hiệu trong kỷ nguyên số",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01/05/2021",
+      "{^h.work}": "KINH NGHIỆM LÀM VIỆC",
+      "{e.0.c}": "Studio Gió Bấc",
+      "{e.0.l}#0": "Hồ Chí Minh",
+      "{e.0.d}": "03/2022 - Hiện tại",
+      "{e.0.b.0}": "Dẫn dắt định hướng sáng tạo cho các dự án xây dựng thương hiệu và tiếp thị.",
+      "{e.0.b.1}": [
+        "Hướng dẫn và đào tạo các ",
+        0,
+        " cấp dưới."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Hồ Chí Minh",
+      "{e.1.d}": "06/2019 - 02/2022",
+      "{e.1.t}": "Nhà thiết kế UI/UX",
+      "{e.1.b.0}": [
+        "Phát triển và thực hiện các chiến dịch tiếp thị ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Phối hợp với các nhà thiết kế và nhà phát triển để hoàn thành dự án đúng hạn.",
+      "{e.2.c}": "Truyền thông Sen Hồ",
+      "{e.0.l}#2": "Hồ Chí Minh",
+      "{e.2.d}": "01/2016 - 05/2019",
+      "{e.2.t}": "Thiết kế Đồ họa Trẻ",
+      "{e.2.b.0}": "Hỗ trợ nhân viên cấp cao trong các hoạt động hàng ngày và giao tiếp với khách hàng.",
+      "{e.2.b.1}": "Chuẩn bị báo cáo và thuyết trình cho ban quản lý.",
+      "{^h.edu}": "HỌC VẤN",
+      "{d.0.c}": "Đại học Kiến trúc Hà Nội",
+      "{d.0.l}#0": "Hà Nội",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Thạc sĩ Truyền thông Thị giác",
+      "{d.0.b.0}": "Chuyên ngành quản lý, tiếp thị và truyền thông.",
+      "{d.0.b.1}": "Tốt nghiệp loại giỏi; luận văn về đổi mới trong ngành.",
+      "{d.1.c}": "Đại học Mỹ thuật Việt Nam",
+      "{d.0.l}#1": "Hà Nội",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Cử nhân Thiết kế Đồ họa",
+      "{d.1.b.0}": "Nền tảng về quản trị kinh doanh và kinh tế học.",
+      "{d.1.b.1}": "Thành viên tích cực của hội sinh viên, tổ chức các buổi hội thảo.",
+      "{^h.skills}": "KỸ NĂNG",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Giao tiếp",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Gió Bấc",
+        "title": "Sai chính tả",
+        "why": "“Thàn viên” thiếu chữ h: viết đúng là “thành viên”.",
+        "before": "thàn viên",
+        "after": "thành viên",
+        "context": [
+          "Hướng dẫn và đào tạo các ",
+          "thành viên",
+          " cấp dưới."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Kỹ năng",
+        "title": "Kỹ năng bị lặp",
+        "why": "“Adobe Photoshop” xuất hiện nhiều hơn một lần trong phần kỹ năng.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Giao tiếp",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Địa chỉ",
+        "title": "Địa chỉ bị lặp",
+        "why": "Cùng một địa danh xuất hiện nhiều hơn một lần trong địa chỉ.",
+        "before": "Hà Nội, Hà Nội",
+        "after": "Hà Nội",
+        "context": [
+          "",
+          "Hà Nội",
+          ", 10000, Việt Nam"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Thiếu từ",
+        "why": "Có nhiều kênh, nên cần thêm từ “các”.",
+        "before": "trên kênh kỹ thuật số",
+        "after": "trên các kênh kỹ thuật số",
+        "context": [
+          "Phát triển và thực hiện các chiến dịch tiếp thị ",
+          "trên các kênh kỹ thuật số",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

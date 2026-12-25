@@ -1,0 +1,443 @@
+{
+  "lang": "da",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "CV tjek med AI: Stavning og Grammatik",
+  "description": "Få tjekket dit CV med AI. Find fejl i stavning, grammatik og tegnsætning, se hver rettelse før og efter, og anvend den direkte i CV'et.",
+  "crumb": "CV tjek",
+  "h1": [
+    "CV tjek",
+    "med AI"
+  ],
+  "lead": "Tjek dit CV afsnit for afsnit. Du ser hver stave- og grammatikfejl sammen med rettelsen og anvender dem én ad gangen eller alle på én gang.",
+  "ctaUpload": "Upload mit CV",
+  "ctaCreate": "Opret nyt CV",
+  "ctaHeader": "Kom i gang",
+  "answer": {
+    "h2": "Hvad gør Resumedones CV tjek?",
+    "text": "Resumedones CV tjek er et AI-værktøj, der gennemgår hele CV'et for stavning, grammatik, tegnsætning og gentagne oplysninger og sætter rettelserne ind i selve CV'et. For hver fejl kan du se, hvilket afsnit den står i, hvad der er galt, og hvordan teksten ser ud før og efter. Du anvender rettelserne én ad gangen eller alle på én gang, og du kan fortryde dem.",
+    "tabs": "Vis en fejl i CV'et",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Virker med PDF-, Word-, ODT-, TXT-, RTF- og HTML-filer eller et foto af dit CV. Download som PDF eller Word kræver et abonnement."
+  },
+  "checks": {
+    "h2": "Det finder CV tjekket",
+    "intro": "Det er en stave- og grammatikkontrol til CV'er, hvor de fleste linjer er korte sætningsdele. Resultaterne står i disse tre grupper.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Slåfejl, du ikke længere ser",
+        "text": "Efter tiende gennemlæsning sætter øjet selv det rigtige ord ind. Tjekket læser alle afsnit, også jobtitler og overskrifter.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatik, der går galt i punktform",
+        "text": "I korte linjer forsvinder flertalsendelsen let. Ved hver rettelse står der, hvorfor teksten ændres.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Den samme oplysning to gange",
+        "text": "En kompetence, der står to gange, eller en by, der gentages i adressen. Det sker ofte, når du importerer en gammel fil.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Sådan tjekker du dit CV i 4 trin",
+    "items": [
+      [
+        "Tilføj dit CV",
+        "Upload den fil, du har, eller lav et nyt CV i editoren."
+      ],
+      [
+        "Start tjekket",
+        "Åbn det sidste trin i editoren, og vælg korrekturlæsning. Alle afsnit bliver læst."
+      ],
+      [
+        "Gå rettelserne igennem",
+        "Sammenlign før og efter. Anvend dem, du er enig i, afvis resten, eller anvend dem alle."
+      ],
+      [
+        "Læs det en sidste gang, og download",
+        "Tjek selv navne, datoer og tal. Gem derefter CV'et som PDF eller Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV tjek, stavekontrol eller AI-chat?",
+    "intro": "Alle tre finder slåfejl. Forskellen er, hvad de ved om dit CV, og hvor meget arbejde du selv har tilbage.",
+    "cols": [
+      "Resumedones tjek",
+      "Stavekontrol",
+      "AI-chat"
+    ],
+    "rows": [
+      [
+        "Her havner rettelsen",
+        "I dit CV, layoutet bevares",
+        "I den tekst, du skriver",
+        "I et svar, du kopierer"
+      ],
+      [
+        "Gentagne kompetencer eller adresse",
+        "Tjekkes hver gang",
+        "Som regel ikke",
+        "Hvis du beder om det"
+      ],
+      [
+        "Viser afsnittet med fejlen",
+        "Ja",
+        "Understreger ordet",
+        "Hvis du beder om det"
+      ],
+      [
+        "Bedst til",
+        "Et helt CV, før du sender det",
+        "At skrive i alle apps",
+        "At omskrive en sætning"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Det skal du stadig selv tjekke",
+    "intro": "Et tjek ser teksten, ikke din karriere. Det kan ikke vide, om dette er forkert:",
+    "items": [
+      [
+        "Fakta",
+        "Datoer, jobtitler, tal og firmanavne.",
+        [
+          "mar. 2022 - Nu",
+          "UI/UX Designer"
+        ]
+      ],
+      [
+        "Kontaktoplysninger",
+        "Ring til nummeret, og send en e-mail til dig selv.",
+        [
+          "+45 12340000",
+          "mettejensen@example.com"
+        ]
+      ],
+      [
+        "Navne, der ligner slåfejl",
+        "Afvis en rettelse, der ændrer et produkt, et program eller et efternavn.",
+        [
+          "Studio Nordlys",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Jobopslaget",
+        "Brug ordene fra opslaget. Et CV uden fejl kan stadig være det forkerte til jobbet.",
+        [
+          "Kreativ Direktør"
+        ],
+        [
+          "Se CV-eksempler",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hvordan læser jeg korrektur på mit CV?",
+      "Gør først indholdet færdigt, og vend tilbage efter en pause. Læs efter én type fejl ad gangen: stavning, så verber, så datoer. Lad et automatisk tjek finde det, du har overset, og læs selv navne, tal og kontaktoplysninger. Tjek igen, hver gang du tilpasser teksten til et nyt job."
+    ],
+    [
+      "Kan AI læse korrektur på mit CV?",
+      "Ja. AI er god til stavning, ental og flertal, manglende ord og oplysninger, der står to gange. Den ved ikke, om dine datoer, tal og jobtitler er rigtige, så læs selv CV'et, før du sender det."
+    ],
+    [
+      "Skal jeg have et abonnement?",
+      "Ja, for at downloade dit CV som PDF eller Word. Starter-planen koster $0.60 for de første 3 dage og fortsætter derefter til $29.99 om måneden."
+    ],
+    [
+      "Bliver mit CV skrevet om?",
+      "Nej. Tjekket retter fejl og fjerner gentagelser. Du ser teksten før og efter hver rettelse, og intet ændres, før du anvender den."
+    ],
+    [
+      "Kan jeg fortryde en rettelse?",
+      "Ja. Du kan fortryde én rettelse eller dem alle, og du kan afvise et forslag, du ikke er enig i."
+    ],
+    [
+      "Kan jeg bruge ChatGPT til mit CV?",
+      "Ja, men du skal selv indsætte teksten, bede om hver type tjek og kopiere rettelserne tilbage. I Resumedone sker det i selve CV'et, så layoutet er det samme."
+    ],
+    [
+      "Hvilke filer kan jeg uploade?",
+      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- og HTML-filer eller et foto af dit CV som JPG, PNG eller HEIC.",
+      [
+        "Har du ikke et CV endnu? Start med en skabelon",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Betyder stavefejl i et CV noget?",
+      "Ja. I et studie fra 2023 vurderede 445 rekrutteringsfolk i Belgien opdigtede CV'er. Med fem stavefejl var chancen for en samtale 18,5 procentpoint lavere end uden fejl, og med to fejl 7,3 procentpoint lavere.",
+      [
+        "Kilde: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Er det det samme som et ATS-tjek?",
+      "Nej. Et ATS-tjek giver point for, hvor godt rekrutteringssystemer kan læse dit CV, eller hvor godt det passer til et opslag. Dette tjek retter sproget: stavning, grammatik, tegnsætning og gentagelser. Du får ikke en ATS-score."
+    ]
+  ],
+  "band": {
+    "title": "Find fejlen, før arbejdsgiveren gør.",
+    "text": "Start tjekket, anvend rettelserne, og send den rettede version."
+  },
+  "footer": {
+    "title": "Styrk din karriere med det bedste professionelle CV-værktøj",
+    "note": "Download af et CV i DOCX eller PDF kræver et abonnement.",
+    "plans": [
+      [
+        "Startplan:",
+        "I løbet af de næste 3 dage kan du oprette lige så mange CV'er, som du vil, med vores CV-skabeloner og CV-generator som en del af et abonnement. De første 3 dage er et introduktionstilbud til $0.60, hvorefter abonnementet automatisk fortsætter til $29.99 pr. måned."
+      ],
+      [
+        "Udvidet rabatplan:",
+        "Med dette abonnement kan du spare penge på lang sigt, og du får flere fordele, når du skriver dit CV. Abonnementet starter med et månedligt tilbud på $9.99, efterfulgt af en automatisk årlig betaling på $89.99."
+      ]
+    ],
+    "pay": "Vi accepterer disse betalinger:",
+    "navs": [
+      "Sidefod",
+      "Sidefod 2"
+    ],
+    "links": [
+      [
+        "Log ind",
+        "Kontakt os",
+        "Annuller abonnement"
+      ],
+      [
+        "Vilkår og betingelser",
+        "Generelle salgsbetingelser",
+        "Fortrolighedspolitik",
+        "Cookiepolitik",
+        "Juridisk meddelelse"
+      ]
+    ],
+    "address": "Adresse:"
+  },
+  "ui": {
+    "skip": "Gå til indhold",
+    "home": "Forside",
+    "homeLabel": "{brand} forside",
+    "breadcrumb": "Brødkrumme",
+    "account": "Konto",
+    "language": "Vælg sprog og region",
+    "close": "Luk",
+    "login": "Log ind",
+    "updated": "Opdateret",
+    "faq": "Spørgsmål om CV tjek",
+    "imageAlt": "Panelet med fejlene i et CV ved siden af CV'et",
+    "appName": "{brand} CV tjek",
+    "features": [
+      "Før og efter ved hver rettelse",
+      "Anvend, afvis eller fortryd en rettelse"
+    ],
+    "name": "Korrektur",
+    "types": {
+      "all": "Alle",
+      "spelling": "Stavning",
+      "grammar": "Grammatik og tegnsætning",
+      "repeated": "Gentagne detaljer"
+    },
+    "sections": {
+      "contact": "Kontaktoplysninger",
+      "summary": "Profil",
+      "employment": "Erhvervserfaring",
+      "skills": "Kompetencer"
+    },
+    "before": "Før",
+    "after": "Efter",
+    "removed": "Fjernet",
+    "fix": "Anvend rettelse",
+    "dismiss": "Afvis",
+    "undo": "Fortryd",
+    "undoAll": "Fortryd alt",
+    "filter": "Filtrer fejl",
+    "list": "Fejl pr. afsnit",
+    "preview": "Eksempel på CV'et",
+    "done": "Alle fejl rettet",
+    "doneText": "Ingen fejl tilbage. Dit CV er klar til at blive sendt.",
+    "count": "{n} af {total} løst",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Anvend {n} rettelse",
+      "other": "Anvend {n} rettelser"
+    },
+    "left": {
+      "zero": "Ingen fejl",
+      "one": "{n} fejl",
+      "other": "{n} fejl"
+    },
+    "steps": {
+      "file": "Mette-Jensen.pdf",
+      "uploaded": "Uploadet",
+      "tile": "Korrekturlæs CV",
+      "tileText": "Tastefejl, grammatik og mere",
+      "applied": {
+        "one": "{n} rettelse anvendt",
+        "other": "{n} rettelser anvendt"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignorer",
+      "ask": "Find slåfejl i denne linje:",
+      "copy": "Kopiér",
+      "copied": "Kopieret"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Mette",
+      "{last}": "Jensen",
+      "{title}": "Kreativ Direktør",
+      "{address}": [
+        2,
+        ", 1307, Danmark"
+      ],
+      "{phone}": "+45 12340000",
+      "{email}": "mettejensen@example.com",
+      "{^h.summary}": "OM MIG",
+      "{sum}": "Kreativ og detaljeorienteret designprofessionel med en passion for branding, visuel historiefortælling og brugercentreret design. Engageret i at levere arbejde, der kombinerer æstetik med forretningsmål.",
+      "{^h.links}": "LINKS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/mettejensen",
+      "{w.1.n}:": "Websted:",
+      "{w.1.u}": "mettejensen.example.com",
+      "{^h.langs}": "SPROG",
+      "{g.0}": "Dansk",
+      "{g.1}": "Engelsk",
+      "{g.2}": "Fransk",
+      "{^h.hobbies}": "HOBBYER",
+      "{hob}": "Kunst, Rejser, Fotografi, Sport, Film",
+      "{^h.pubs}": "PUBLIKATIONER",
+      "{pub.t}": "Genovervejelse af Brandidentitet i den Digitale Tidsalder",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 maj 2021",
+      "{^h.work}": "ERHVERVSERFARING",
+      "{e.0.c}": "Studio Nordlys",
+      "{e.0.l}#0": "Aarhus",
+      "{e.0.d}": "mar. 2022 - Nu",
+      "{e.0.b.0}": "Ledede den kreative retning for branding- og marketingprojekter.",
+      "{e.0.b.1}": [
+        "Vejledte og trænede junior ",
+        0,
+        "."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Aarhus",
+      "{e.1.d}": "juni 2019 - feb. 2022",
+      "{e.1.t}": "UI/UX Designer",
+      "{e.1.b.0}": [
+        "Udviklede og udførte marketingkampagner på tværs af ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinerede med designere og udviklere for at levere projekter til tiden.",
+      "{e.2.c}": "Markhus Medier",
+      "{e.0.l}#2": "Aarhus",
+      "{e.2.d}": "jan. 2016 - maj 2019",
+      "{e.2.t}": "Junior Grafisk Designer",
+      "{e.2.b.0}": "Støttede seniorpersonale i daglige operationer og kundekommunikation.",
+      "{e.2.b.1}": "Udarbejdede rapporter og præsentationer til ledelsen.",
+      "{^h.edu}": "UDDANNELSE",
+      "{d.0.c}": "Designskolen Kolding",
+      "{d.0.l}#0": "Kolding",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Kandidat i Visuel Kommunikation",
+      "{d.0.b.0}": "Specialiserede sig i ledelse, marketing og kommunikation.",
+      "{d.0.b.1}": "Dimitterede med udmærkelse; speciale om innovation i branchen.",
+      "{d.1.c}": "Københavns Universitet",
+      "{d.0.l}#1": "København",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bachelor i Grafisk Design",
+      "{d.1.b.0}": "Grundlag i virksomhedsøkonomi og økonomi.",
+      "{d.1.b.1}": "Aktivt medlem af studenterforeningen, hvor seminarer blev organiseret.",
+      "{^h.skills}": "KOMPETENCER",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikation",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Nordlys",
+        "title": "Stavefejl",
+        "why": "“Teamedlemmer” mangler et m: det hedder “teammedlemmer”.",
+        "before": "teamedlemmer",
+        "after": "teammedlemmer",
+        "context": [
+          "Vejledte og trænede junior ",
+          "teammedlemmer",
+          "."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Kompetence",
+        "title": "Gentaget kompetence",
+        "why": "“Adobe Photoshop” står mere end én gang under dine kompetencer.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikation",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresse",
+        "title": "Gentaget adresse",
+        "why": "Det samme sted står mere end én gang i din adresse.",
+        "before": "København, København",
+        "after": "København",
+        "context": [
+          "",
+          "København",
+          ", 1307, Danmark"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Flertal mangler",
+        "why": "Der er flere kanaler, så ordet skal stå i flertal.",
+        "before": "digitale kanal",
+        "after": "digitale kanaler",
+        "context": [
+          "Udviklede og udførte marketingkampagner på tværs af ",
+          "digitale kanaler",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

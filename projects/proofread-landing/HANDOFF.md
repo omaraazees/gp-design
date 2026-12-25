@@ -1,6 +1,6 @@
 # Handoff - Resume proofreader
 
-Landing page for the Proofread resume feature. Resumedone in English and seven other languages, not final.
+Landing page for the Proofread resume feature. Resumedone in the 54 languages of the live site, not final.
 
 ## Get this project
 
@@ -33,7 +33,7 @@ Three sections were compared as variants on 25 Dec 2026:
 ## Files
 
 - `src/resumedone.json`: every word of the English page, the demo, the sample resume, the footer and the screen reader labels included. `src/resumedone.<lang>.json`: the same for each language
-- `src/languages.mjs`: the list of languages, and the extra fonts of Arabic and Japanese
+- `src/languages.mjs`: the 54 languages in the order of the live dialog, and the extra font of each script
 - `src/page.mjs`: markup, metadata and JSON-LD, built from that text
 - `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
@@ -42,18 +42,20 @@ Three sections were compared as variants on 25 Dec 2026:
 - `assets/lang.js`: opens and closes the language list
 - `assets/motion.js`: starts the motion of a section when it comes into view, and shows the bar with the create button on phones
 - `og/render.mjs`: draws the share image of each language from the demo
-- `tools/fonts.py`: cuts Noto Sans Arabic and Noto Sans JP down to the characters the page uses. Run it again after a change in the Japanese text, or new characters fall back to a system font
+- `tools/fonts.py`: cuts the Noto and Oswald files down, one file per script, loaded only by the languages that need it. The Japanese, Chinese and Korean files hold only the characters of the page: run it again after a change in those texts (`python3 tools/fonts.py <folder with the source fonts> noto-japanese`), or new characters fall back to a system font
 - Header, footer, prices and payment logos are placeholders for the product's own components.
 
 ## Languages
 
-English, Arabic, French, German, Indonesian, Japanese, Portuguese (Brazil) and Spanish. Each language has its own sample person, city, photo and typing mistakes, and its search words come from the Google suggestions of that language.
+All 54 languages of the live site, with the same codes in the URL (`zh-cn`, `tj`, `tl`, `no`, `pt-br`). Each language has its own sample person, city, photo and typing mistakes. The search words of English, Arabic, French, German, Indonesian, Japanese, Portuguese (Brazil) and Spanish come from Google suggestions. Those of the other 46 are a translation of the same intent and were not researched.
 
 - The people are invented and the photos are AI-generated. Nobody in them is a real person.
 - **The translations were written by Claude and no native speaker has checked them.** Do that before launch.
+- The name of the feature, the footer and the title of the language dialog come from the live language files (`/i18n/<lang>.json`, read 25 Dec 2026), except for a few with a clear mistake.
+- The names in the language dialog come from the browser standard (CLDR), not from the live files: some there are wrong, such as Polish translated as "polishing" in Arabic, Japanese and Kazakh.
 - **Prices, subscription terms and footer texts are binding.** Use the official translations of the live site, not the ones here.
 - It is not confirmed that the check itself works in these languages. Do not launch a language before it is.
-- Arabic is mirrored, the sample resume too. Check whether the product mirrors the Budapest template.
+- Arabic, Persian and Hebrew are mirrored, the sample resume too. Check whether the product mirrors the Budapest template.
 
 ## New brand or language
 
@@ -134,7 +136,7 @@ On purpose different from the system:
 | Upload below 980px | Shown in the hero and the closing section. The sticky bar on phones has Create new resume (25 Dec 2026) | See Buttons |
 | Icons in the buttons | Yes | Design choice for this page |
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
-| Language in the header | Opens a list with links to the eight pages | Connect it to the language list of the product |
+| Language in the header | Opens a list with links to the 54 pages | Connect it to the language list of the product |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
 | Small blue text | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. |
 | Apply buttons | Brand blue `button-primary-bg` with white text, 3.5:1 | Chosen on 25 Dec 2026, so every blue button is the same blue. Below 4.5:1 for 15px text, like the live buttons |
@@ -188,4 +190,4 @@ On purpose different from the system:
 
 **Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
 
-Other brands, more languages, a native check of the translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.
+Other brands, search word research for 46 languages, a native check of the translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.

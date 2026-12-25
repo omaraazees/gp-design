@@ -1,0 +1,442 @@
+{
+  "lang": "uz",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "AI bilan Rezyume Tekshirish: Imlo va Grammatika",
+  "description": "Rezyumeni AI bilan tekshiring. Imlo, grammatika va tinish belgilaridagi xatolarni toping va tuzatishlarni bevosita rezyumeda qo'llang.",
+  "crumb": "Rezyume tekshirish",
+  "h1": [
+    "Rezyumeni tekshirish",
+    "AI yordamida"
+  ],
+  "lead": "Rezyumeni bo'limma-bo'lim tekshiring. Har bir imlo va grammatika xatosini tuzatishi bilan ko'rasiz, ularni bittalab yoki birdaniga qo'llaysiz.",
+  "ctaUpload": "Rezyumemni yuklash",
+  "ctaCreate": "Yangi rezyume yaratish",
+  "ctaHeader": "Boshlash",
+  "answer": {
+    "h2": "Resumedone rezyume tekshiruvi nima qiladi?",
+    "text": "Resumedone rezyume tekshiruvi butun rezyumeni imlo, grammatika, tinish belgilari va takroriy ma'lumotlar bo'yicha ko'rib chiqadigan AI vositasidir. Tuzatishlar rezyumening o'zida bajariladi. Har bir xato qaysi bo'limda ekanini, nima noto'g'riligini, matnning oldingi va keyingi holatini ko'rasiz. Tuzatishlarni bittalab yoki birdaniga qo'llash va bekor qilish mumkin.",
+    "tabs": "Rezyumedagi xatoni ko'rsatish",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "PDF, Word, ODT, TXT, RTF va HTML fayllari yoki rezyume surati bilan ishlaydi. PDF yoki Word shaklida yuklab olish uchun obuna kerak."
+  },
+  "checks": {
+    "h2": "Rezyume tekshiruvi nimalarni topadi",
+    "intro": "Bu rezyume uchun imlo va grammatika tekshiruvi, chunki undagi satrlarning ko'pi qisqa iboralardir. Natijalar uch guruhga bo'linadi.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Endi ko'zingiz ilg'amaydigan xatolar",
+        "text": "O'ninchi o'qishdan keyin ko'z to'g'ri so'zni o'zi qo'yib oladi. Barcha bo'limlar, lavozim va sarlavhalar ham o'qiladi.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Qisqa bandlarda buziladigan grammatika",
+        "text": "Qisqa satrlarda qo'shimchalar oson tushib qoladi. Har bir tuzatishda matn nega o'zgargani yoziladi.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Bir ma'lumot ikki marta",
+        "text": "Ikki marta yozilgan ko'nikma yoki manzilda takrorlangan shahar. Eski fayl yuklanganda tez-tez uchraydi.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Rezyumeni 4 qadamda tekshirish",
+    "items": [
+      [
+        "Rezyumeni qo'shing",
+        "Tayyor faylni yuklang yoki muharrirda yangi rezyume yarating."
+      ],
+      [
+        "Tekshiruvni boshlang",
+        "Muharrirning oxirgi qadamini oching va matn tekshiruvini tanlang. Barcha bo'limlar o'qiladi."
+      ],
+      [
+        "Tuzatishlarni ko'rib chiqing",
+        "Oldingi va keyingi holatni solishtiring. Ma'qulini qo'llang, qolganini rad eting yoki hammasini qo'llang."
+      ],
+      [
+        "Yana bir o'qing va yuklab oling",
+        "Ism, sana va raqamlarni o'zingiz tekshiring. So'ng rezyumeni PDF yoki Word shaklida saqlang."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Rezyume tekshiruvi, imlo tekshiruvi yoki AI suhbati?",
+    "intro": "Uchalasi ham xatolarni topadi. Farqi rezyumengiz haqida nimani bilishi va sizga qancha ish qolishida.",
+    "cols": [
+      "Resumedone tekshiruvi",
+      "Imlo tekshiruvi",
+      "AI suhbati"
+    ],
+    "rows": [
+      [
+        "Tuzatish qayerga yoziladi",
+        "Rezyumega, dizayn o'zgarmaydi",
+        "Siz yozayotgan matnga",
+        "Siz nusxalaydigan javobga"
+      ],
+      [
+        "Takroriy ko'nikma yoki manzil",
+        "Doim tekshiriladi",
+        "Odatda yo'q",
+        "So'rasangiz"
+      ],
+      [
+        "Xato bo'limini ko'rsatadi",
+        "Ha",
+        "So'z tagiga chizadi",
+        "So'rasangiz"
+      ],
+      [
+        "Eng mos ish",
+        "Yuborishdan oldin butun rezyume",
+        "Istalgan ilovada yozish",
+        "Bitta gapni qayta yozish"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Baribir o'zingiz tekshirishingiz kerak bo'lganlar",
+    "intro": "Tekshiruv matnni ko'radi, faoliyatingizni emas. Bular noto'g'ri ekanini bila olmaydi:",
+    "items": [
+      [
+        "Faktlar",
+        "Sanalar, lavozimlar, raqamlar va kompaniya nomlari.",
+        [
+          "mar 2022 - Hozir",
+          "UI/UX Dizayner"
+        ]
+      ],
+      [
+        "Aloqa ma'lumotlari",
+        "Raqamga qo'ng'iroq qiling va o'zingizga xat yuboring.",
+        [
+          "+998 71 2340000",
+          "dilnozakarimova@example.com"
+        ]
+      ],
+      [
+        "Xatoga o'xshash nomlar",
+        "Mahsulot, dastur yoki familiyani o'zgartiradigan tuzatishni rad eting.",
+        [
+          "Shimol studiyasi",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Ish e'loni",
+        "E'londagi so'zlardan foydalaning. Xatosiz rezyume ham o'sha ishga mos kelmasligi mumkin.",
+        [
+          "Badiiy direktor"
+        ],
+        [
+          "Rezyume namunalarini ko'ring",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Rezyumemni qanday tekshiraman?",
+      "Avval mazmunni tugating va tanaffusdan keyin qayting. Har o'qishda bir turdagi xatoni qidiring: imlo, keyin fe'llar, keyin sanalar. O'tkazib yuborganlaringizni avtomatik tekshiruv topsin, ism, raqam va aloqa ma'lumotlarini esa o'zingiz o'qing. Matnni yangi ish uchun o'zgartirganda qayta tekshiring."
+    ],
+    [
+      "AI rezyumemni tekshira oladimi?",
+      "Ha. AI imlo xatolari, tushib qolgan qo'shimcha va so'zlar hamda ikki marta yozilgan ma'lumotlarni yaxshi topadi. Sana, raqam va lavozimlar rostligini bilmaydi, shuning uchun yuborishdan oldin rezyumeni o'qib chiqing."
+    ],
+    [
+      "Menga obuna kerakmi?",
+      "Ha, rezyumeni PDF yoki Word shaklida yuklab olish uchun. Starter tarifi dastlabki 3 kun uchun $0.60, keyin oyiga $29.99."
+    ],
+    [
+      "Tekshiruv rezyumemni qayta yozadimi?",
+      "Yo'q. U xatolarni tuzatadi va takrorlarni olib tashlaydi. Har bir tuzatishdan oldingi va keyingi matnni ko'rasiz, siz qo'llamaguningizcha hech narsa o'zgarmaydi."
+    ],
+    [
+      "Tuzatishni bekor qila olamanmi?",
+      "Ha. Bitta tuzatishni yoki hammasini bekor qilish va ma'qul bo'lmagan taklifni rad etish mumkin."
+    ],
+    [
+      "Rezyumeni ChatGPT bilan tekshirsam bo'ladimi?",
+      "Ha, lekin matnni joylash, har bir tekshiruvni so'rash va tuzatishlarni faylga qaytarib ko'chirish kerak. Resumedone'da ular rezyumening o'zida bajariladi, dizayn o'zgarmaydi."
+    ],
+    [
+      "Qanday fayllarni yuklay olaman?",
+      "PDF, Word (DOC yoki DOCX), ODT, TXT, RTF va HTML fayllari yoki rezyumening JPG, PNG yoki HEIC surati.",
+      [
+        "Hali rezyume yo'qmi? Shablondan boshlang",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Rezyumedagi imlo xatolari muhimmi?",
+      "Ha. 2023-yilgi tadqiqotda Belgiyadagi 445 nafar yollovchi o'ylab topilgan rezyumelarni baholagan. Beshta xato bilan suhbatga chaqirilish ehtimoli xatosiz rezyumedan 18,5 foiz punkti, ikkita xato bilan 7,3 punkt past bo'lgan.",
+      [
+        "Manba: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Bu ATS tekshiruvi bilan bir xilmi?",
+      "Yo'q. ATS tekshiruvi yollash dasturi rezyumeni qanchalik yaxshi o'qishini yoki uning e'longa mosligini baholaydi. Bu tekshiruv tilni tuzatadi: imlo, grammatika, tinish belgilari va takrorlar. ATS bahosini bermaydi."
+    ]
+  ],
+  "band": {
+    "title": "Xatoni ish beruvchidan oldin toping.",
+    "text": "Tekshiruvni boshlang, tuzatishlarni qo'llang va tuzatilgan nusxani yuboring."
+  },
+  "footer": {
+    "title": "ENG YAXSHI professional rezyume vositasi bilan karyerangizni oshiring",
+    "note": "DOCX yoki PDF formatida rezyumeni yuklab olish uchun obuna talab qilinadi.",
+    "plans": [
+      [
+        "Boshlang'ich reja:",
+        "Keyingi 3 kun ichida siz obuna qismi sifatida bizning rezyume yaratuvchimizdagi bir nechta rezyume shablonlaridan xohlagancha ko‘p rezyumelar yaratish imkoniyatiga ega bo‘lasiz. Dastlabki 3 kun $0.60 kashf qilish taklifi sifatida taklif etiladi, shundan so‘ng obuna avtomatik ravishda oyiga $29.99 davom etadi."
+      ],
+      [
+        "Kengaytirilgan tejash rejasi:",
+        "Ushbu obuna rejasi uzoq muddatda pulingizni tejashga yordam beradi. Ushbu obuna bilan rezyume yozishning bir nechta afzalliklari bor. Obuna $9.99 oylik kashfiyot taklifi bilan boshlanadi, so'ngra $89.99 avtomatik yillik obuna to'lovi bilan davom etadi."
+      ]
+    ],
+    "pay": "Biz ushbu to'lovlarni qabul qilamiz:",
+    "navs": [
+      "Sahifa osti",
+      "Sahifa osti 2"
+    ],
+    "links": [
+      [
+        "Kirish",
+        "Biz bilan bog'lanish",
+        "Obunani bekor qilish"
+      ],
+      [
+        "Shart va talablar",
+        "Savdo bo'yicha umumiy shartlar va qoidalar",
+        "Maxfiylik siyosati",
+        "Cookie siyosati",
+        "Huquqiy bildirishnoma"
+      ]
+    ],
+    "address": "Manzil:"
+  },
+  "ui": {
+    "skip": "Mazmunga o'tish",
+    "home": "Bosh sahifa",
+    "homeLabel": "{brand} bosh sahifasi",
+    "breadcrumb": "Sahifa yo'li",
+    "account": "Hisob",
+    "language": "Til va mintaqani tanlang",
+    "close": "Yopish",
+    "login": "Kirish",
+    "updated": "Yangilandi:",
+    "faq": "Rezyume tekshiruvi haqida savollar",
+    "imageAlt": "Rezyume yonidagi xatolar paneli",
+    "appName": "{brand} rezyume tekshiruvi",
+    "features": [
+      "Har bir tuzatishning oldi va keyini",
+      "Tuzatishni qo'llash, rad etish yoki bekor qilish"
+    ],
+    "name": "Tekshiruv",
+    "types": {
+      "all": "Barchasi",
+      "spelling": "Imlo",
+      "grammar": "Grammatika va tinish belgilari",
+      "repeated": "Takroriy ma'lumotlar"
+    },
+    "sections": {
+      "contact": "Shaxsiy ma'lumot",
+      "summary": "Kasbiy xulosa",
+      "employment": "Mehnat tarixi",
+      "skills": "Ko'nikmalar"
+    },
+    "before": "Oldin",
+    "after": "Keyin",
+    "removed": "Olib tashlandi",
+    "fix": "Qo'llash",
+    "dismiss": "Rad etish",
+    "undo": "Qaytarish",
+    "undoAll": "Barchasini qaytarish",
+    "filter": "Xatolarni saralash",
+    "list": "Bo'limlar bo'yicha xatolar",
+    "preview": "Namuna rezyume ko'rinishi",
+    "done": "Barcha xatolar tuzatildi",
+    "doneText": "Xato qolmadi. Rezyumengiz yuborishga tayyor.",
+    "count": "{total} tadan {n} tasi hal qilindi",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "{n} ta tuzatishni qo'llash",
+      "other": "{n} ta tuzatishni qo'llash"
+    },
+    "left": {
+      "zero": "Xato yo'q",
+      "one": "{n} ta xato",
+      "other": "{n} ta xato"
+    },
+    "steps": {
+      "file": "Dilnoza-Karimova.pdf",
+      "uploaded": "Yuklandi",
+      "tile": "Rezyumeni tahrirlash",
+      "tileText": "Xatolar, grammatika va boshqalar",
+      "applied": {
+        "one": "{n} ta tuzatish qo'llandi",
+        "other": "{n} ta tuzatish qo'llandi"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "E'tiborsiz qoldirish",
+      "ask": "Shu satrdagi xatolarni top:",
+      "copy": "Nusxalash",
+      "copied": "Nusxa olindi"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Dilnoza",
+      "{last}": "Karimova",
+      "{title}": "Badiiy direktor",
+      "{address}": [
+        2,
+        ", 100070, O'zbekiston"
+      ],
+      "{phone}": "+998 71 2340000",
+      "{email}": "dilnozakarimova@example.com",
+      "{^h.summary}": "MEN HAQIMDA",
+      "{sum}": "Brending, vizual hikoya yaratish va foydalanuvchiga yo'naltirilgan dizaynga ishtiyoqli, ijodkor va detallarga e'tiborli dizayn mutaxassisi. Estetika va biznes maqsadlarini uyg'unlashtirgan ishlarni taqdim etishga intiladi.",
+      "{^h.links}": "HAVOLALAR",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/dilnozakarimova",
+      "{w.1.n}:": "Veb-sayt:",
+      "{w.1.u}": "dilnozakarimova.example.com",
+      "{^h.langs}": "TILLAR",
+      "{g.0}": "O‘zbekcha",
+      "{g.1}": "Ingliz tili",
+      "{g.2}": "Fransuz tili",
+      "{^h.hobbies}": "XOBBILAR",
+      "{hob}": "San'at, Sayohat, Fotografiya, Sport, Kinolar",
+      "{^h.pubs}": "NASHRLAR",
+      "{pub.t}": "Raqamli davrda brend identifikatsiyasini qayta ko'rib chiqish",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 may 2021",
+      "{^h.work}": "ISH TAJRIBASI",
+      "{e.0.c}": "Shimol studiyasi",
+      "{e.0.l}#0": "Samarqand",
+      "{e.0.d}": "mar 2022 - Hozir",
+      "{e.0.b.0}": "Brending va marketing loyihalarining ijodiy yo'nalishini boshqardi.",
+      "{e.0.b.1}": [
+        "Kichik ",
+        0,
+        " a'zolariga murabbiylik qildi va ularni o'qitdi."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Samarqand",
+      "{e.1.d}": "iyn 2019 - fev 2022",
+      "{e.1.t}": "UI/UX Dizayner",
+      "{e.1.b.0}": [
+        3,
+        " marketing kampaniyalarini ishlab chiqdi va amalga oshirdi."
+      ],
+      "{e.1.b.1}": "Loyihalarni o'z vaqtida yetkazib berish uchun dizaynerlar va dasturchilar bilan muvofiqlashtirdi.",
+      "{e.2.c}": "Chinor Media",
+      "{e.0.l}#2": "Samarqand",
+      "{e.2.d}": "yan 2016 - may 2019",
+      "{e.2.t}": "Kichik grafik dizayner",
+      "{e.2.b.0}": "Katta xodimlarga kundalik operatsiyalar va mijozlar bilan muloqotda yordam berdi.",
+      "{e.2.b.1}": "Rahbariyat uchun hisobotlar va taqdimotlar tayyorladi.",
+      "{^h.edu}": "TA'LIM",
+      "{d.0.c}": "Kamaliddin Behzod nomidagi Milliy rassomlik va dizayn instituti",
+      "{d.0.l}#0": "Toshkent",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Grafik dizayn yo'nalishi bo'yicha tasviriy san'at magistri",
+      "{d.0.b.0}": "Menejment, marketing va kommunikatsiya bo'yicha ixtisoslashgan.",
+      "{d.0.b.1}": "Imtiyozli diplom bilan tugatgan; sanoat innovatsiyalari bo'yicha dissertatsiya.",
+      "{d.1.c}": "Toshkent arxitektura-qurilish instituti",
+      "{d.0.l}#1": "Toshkent",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Vizual kommunikatsiya bo'yicha san'at bakalavri",
+      "{d.1.b.0}": "Biznes boshqaruvi va iqtisodiyot bo'yicha asosiy bilimlar.",
+      "{d.1.b.1}": "Talabalar uyushmasining faol a'zosi, seminarlar tashkil etgan.",
+      "{^h.skills}": "MAHORATLAR",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Muloqot",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Shimol studiyasi",
+        "title": "Imlo xatosi",
+        "why": "“Jaoma” so'zida harflar o'rni almashgan: to'g'risi “jamoa”.",
+        "before": "jaoma",
+        "after": "jamoa",
+        "context": [
+          "Kichik ",
+          "jamoa",
+          " a'zolariga murabbiylik qildi va ularni o'qitdi."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Ko'nikma",
+        "title": "Takroriy ko'nikma",
+        "why": "“Adobe Photoshop” ko'nikmalarda bir martadan ko'p yozilgan.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Muloqot",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Manzil",
+        "title": "Takroriy manzil",
+        "why": "Bir joy manzilda bir martadan ko'p yozilgan.",
+        "before": "Toshkent, Toshkent",
+        "after": "Toshkent",
+        "context": [
+          "",
+          "Toshkent",
+          ", 100070, O'zbekiston"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Qo'shimcha tushib qolgan",
+        "why": "Kanallar bir nechta, shuning uchun ko'plik qo'shimchasi kerak.",
+        "before": "Raqamli kanal bo'ylab",
+        "after": "Raqamli kanallar bo'ylab",
+        "context": [
+          "",
+          "Raqamli kanallar bo'ylab",
+          " marketing kampaniyalarini ishlab chiqdi va amalga oshirdi."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

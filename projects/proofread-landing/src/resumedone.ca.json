@@ -1,0 +1,443 @@
+{
+  "lang": "ca",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Corrector de Currículum amb IA: Ortografia i Gramàtica",
+  "description": "Corregeix el currículum amb IA. Troba errors d'ortografia, gramàtica i puntuació, compara cada correcció i aplica-la al mateix currículum.",
+  "crumb": "Corrector de currículum",
+  "h1": [
+    "Corrector de currículum",
+    "amb IA"
+  ],
+  "lead": "Corregeix el currículum secció per secció. Veus cada error d'ortografia i gramàtica amb la correcció, i les apliques d'una en una o totes alhora.",
+  "ctaUpload": "Puja el meu currículum",
+  "ctaCreate": "Crea un currículum nou",
+  "ctaHeader": "Comença",
+  "answer": {
+    "h2": "Què fa el corrector de currículum de Resumedone?",
+    "text": "El corrector de currículum de Resumedone és una eina d'IA que revisa tot el currículum per trobar errors d'ortografia, gramàtica, puntuació i dades repetides, i aplica les correccions dins del document. De cada error veus a quina secció és, què falla i com queda el text abans i després. Apliques les correccions d'una en una o totes alhora, i les pots desfer.",
+    "tabs": "Mostra un error al currículum",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Funciona amb fitxers PDF, Word, ODT, TXT, RTF i HTML, o amb una foto del currículum. Per baixar-lo en PDF o Word cal una subscripció."
+  },
+  "checks": {
+    "h2": "Què troba el corrector de currículum",
+    "intro": "És un corrector ortogràfic i gramatical per a currículums, on gairebé totes les línies són frases curtes. Veus els resultats en aquests tres grups.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Errors que ja no veus",
+        "text": "Després de deu lectures, l'ull posa sol la paraula correcta. La revisió llegeix totes les seccions, també els càrrecs i els títols.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Concordances que fallen",
+        "text": "En frases curtes és fàcil barrejar singular i plural. Cada correcció explica per què canvia el text.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "La mateixa dada dues vegades",
+        "text": "Una habilitat repetida o la ciutat escrita dues vegades a l'adreça. Passa sovint quan importes un fitxer antic o mous seccions.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Com corregir el currículum en 4 passos",
+    "items": [
+      [
+        "Afegeix el currículum",
+        "Puja el fitxer que tens o crea'n un de nou a l'editor."
+      ],
+      [
+        "Inicia la revisió",
+        "Obre l'últim pas de l'editor i tria revisar el currículum. Es llegeixen totes les seccions."
+      ],
+      [
+        "Repassa les correccions",
+        "Compara l'abans i el després. Aplica les que et convencin, descarta la resta o aplica-les totes."
+      ],
+      [
+        "Llegeix-lo un cop més i baixa'l",
+        "Comprova tu els noms, les dates i les xifres. Després desa'l en PDF o Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Corrector de currículum, corrector ortogràfic o xat d'IA?",
+    "intro": "Tots tres troben errors de tecleig. Es diferencien en què saben del teu currículum i en la feina que et deixen.",
+    "cols": [
+      "Corrector de Resumedone",
+      "Corrector ortogràfic",
+      "Xat d'IA"
+    ],
+    "rows": [
+      [
+        "On va la correcció",
+        "Al currículum, el disseny no canvia",
+        "Al text que escrius",
+        "A una resposta que copies"
+      ],
+      [
+        "Habilitats o adreça repetides",
+        "Sempre es revisa",
+        "Normalment no",
+        "Si ho demanes"
+      ],
+      [
+        "Indica la secció de l'error",
+        "Sí",
+        "Subratlla la paraula",
+        "Si ho demanes"
+      ],
+      [
+        "Ideal per a",
+        "Un currículum sencer abans d'enviar-lo",
+        "Escriure en qualsevol app",
+        "Reformular una frase"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Què has de comprovar tu",
+    "intro": "El corrector veu el text, no la teva carrera. No pot saber si això és incorrecte:",
+    "items": [
+      [
+        "Fets",
+        "Dates, càrrecs, xifres i noms d'empreses.",
+        [
+          "Març 2022 - actualitat",
+          "Dissenyadora UI/UX"
+        ]
+      ],
+      [
+        "Dades de contacte",
+        "Truca al número i envia't un correu.",
+        [
+          "+376 830 000",
+          "laia.puig@example.com"
+        ]
+      ],
+      [
+        "Noms que semblen errors",
+        "Descarta una correcció que canviï un producte, un programa o un cognom.",
+        [
+          "Estudi Nord",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "L'oferta de feina",
+        "Fes servir les paraules de l'oferta. Un currículum sense errors pot no ser l'adequat per a la feina.",
+        [
+          "Directora d'Art"
+        ],
+        [
+          "Mira exemples de currículum",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Com puc corregir el meu currículum?",
+      "Acaba primer el contingut i torna-hi després d'una pausa. Busca un tipus d'error a cada lectura: ortografia, després verbs, després dates. Passa una revisió automàtica per al que se t'ha escapat i llegeix tu els noms, les xifres i el contacte. Repeteix-ho cada cop que canviïs el text per a una feina nova."
+    ],
+    [
+      "La IA pot corregir el meu currículum?",
+      "Sí. La IA va bé per a l'ortografia, la concordança, les paraules que falten i les dades repetides. No sap si les dates, les xifres i els càrrecs són certs, així que llegeix el currículum abans d'enviar-lo."
+    ],
+    [
+      "Necessito una subscripció?",
+      "Sí, per baixar el currículum en PDF o Word. El pla Starter costa $0.60 els primers 3 dies i després continua a $29.99 al mes."
+    ],
+    [
+      "El corrector reescriurà el meu currículum?",
+      "No. Corregeix errors i elimina dades repetides. Veus el text abans i després de cada correcció, i res no canvia fins que l'apliques."
+    ],
+    [
+      "Puc desfer una correcció?",
+      "Sí. Pots desfer-ne una o totes, i descartar un suggeriment que no et convenci."
+    ],
+    [
+      "Puc corregir el currículum amb ChatGPT?",
+      "Sí, però has d'enganxar-hi el text, demanar cada tipus de revisió i copiar les correccions al fitxer. A Resumedone s'apliquen al mateix currículum i el disseny queda igual."
+    ],
+    [
+      "Quins fitxers puc pujar?",
+      "Fitxers PDF, Word (DOC o DOCX), ODT, TXT, RTF i HTML, o una foto del currículum en JPG, PNG o HEIC.",
+      [
+        "Encara no tens currículum? Comença amb una plantilla",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Importen les faltes d'ortografia en un currículum?",
+      "Sí. En un estudi publicat el 2023, 445 reclutadors de Bèlgica van valorar currículums ficticis. Amb cinc faltes, la probabilitat d'entrevista era 18,5 punts percentuals més baixa que sense cap, i amb dues faltes, 7,3 punts.",
+      [
+        "Font: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "És el mateix que un verificador ATS?",
+      "No. Un verificador ATS puntua si el programari de selecció llegeix bé el currículum o si encaixa amb una oferta. El corrector arregla la llengua: ortografia, gramàtica, puntuació i repeticions. El de Resumedone no dona cap puntuació ATS."
+    ]
+  ],
+  "band": {
+    "title": "Troba l'error abans que el reclutador.",
+    "text": "Inicia la revisió, aplica les correccions i envia la versió corregida."
+  },
+  "footer": {
+    "title": "Fes avançar la teva carrera amb la MILLOR eina de currículums professional",
+    "note": "Descarregar un currículum en DOCX o PDF requereix una subscripció.",
+    "plans": [
+      [
+        "Pla d'inici:",
+        "Durant els propers 3 dies, tindreu l'opció de crear tants currículums com vulgueu a partir de múltiples plantilles de currículum al nostre creador de currículums com a part d'una subscripció. Els primers 3 dies s'ofereixen com a oferta de descoberta a $0.60 després de la qual la subscripció continua automàticament a $29.99 al mes."
+      ],
+      [
+        "Pla d'estalvi avançat:",
+        "Aquest pla de subscripció pot estalviar-te diners a llarg termini. Hi ha múltiples avantatges d'escriure un currículum amb aquesta subscripció. La subscripció comença amb una oferta mensual de descobriment de $9.99, seguida d'una quota de subscripció anual automàtica de $89.99."
+      ]
+    ],
+    "pay": "Acceptem aquests pagaments:",
+    "navs": [
+      "Peu de pàgina",
+      "Peu de pàgina 2"
+    ],
+    "links": [
+      [
+        "Inicia la sessió",
+        "Contacta amb nosaltres",
+        "Cancel·la la subscripció"
+      ],
+      [
+        "Termes i condicions",
+        "Condicions generals de venda",
+        "Política de privacitat",
+        "Política de galetes",
+        "Avís legal"
+      ]
+    ],
+    "address": "Adreça:"
+  },
+  "ui": {
+    "skip": "Ves al contingut",
+    "home": "Inici",
+    "homeLabel": "Inici de {brand}",
+    "breadcrumb": "Ruta de navegació",
+    "account": "Compte",
+    "language": "Trieu un idioma i una regió",
+    "close": "Tanca",
+    "login": "Inicia la sessió",
+    "updated": "Actualitzat",
+    "faq": "Preguntes sobre la correcció del currículum",
+    "imageAlt": "El tauler de correcció amb els errors d'un currículum, al costat del currículum",
+    "appName": "Corrector de currículum de {brand}",
+    "features": [
+      "Abans i després de cada correcció",
+      "Aplica, descarta o desfés una correcció"
+    ],
+    "name": "Correcció",
+    "types": {
+      "all": "Tots",
+      "spelling": "Ortografia",
+      "grammar": "Gramàtica i puntuació",
+      "repeated": "Detalls repetits"
+    },
+    "sections": {
+      "contact": "Dades de contacte",
+      "summary": "Resum professional",
+      "employment": "Experiència laboral",
+      "skills": "Habilitats"
+    },
+    "before": "Abans",
+    "after": "Després",
+    "removed": "Eliminat",
+    "fix": "Aplica",
+    "dismiss": "Descarta",
+    "undo": "Desfés",
+    "undoAll": "Desfés-ho tot",
+    "filter": "Filtra els errors",
+    "list": "Errors per secció",
+    "preview": "Vista prèvia del currículum d'exemple",
+    "done": "Tots els errors corregits",
+    "doneText": "No queda cap error. El teu currículum està a punt per enviar.",
+    "count": "{n} de {total} resolts",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Aplica {n} correcció",
+      "other": "Aplica {n} correccions"
+    },
+    "left": {
+      "zero": "Cap error",
+      "one": "{n} error",
+      "other": "{n} errors"
+    },
+    "steps": {
+      "file": "Laia-Puig.pdf",
+      "uploaded": "Pujat",
+      "tile": "Revisar el currículum",
+      "tileText": "Errors tipogràfics, gramàtica i més",
+      "applied": {
+        "one": "{n} correcció aplicada",
+        "other": "{n} correccions aplicades"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignora",
+      "ask": "Busca errors en aquesta línia:",
+      "copy": "Copia",
+      "copied": "Copiat"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Laia",
+      "{last}": "Puig",
+      "{title}": "Directora d'Art",
+      "{address}": [
+        2,
+        ", AD500, Andorra"
+      ],
+      "{phone}": "+376 830 000",
+      "{email}": "laia.puig@example.com",
+      "{^h.summary}": "SOBRE MI",
+      "{sum}": "Professional creativa i detallista, apassionada pel branding, la narrativa visual i el disseny centrat en l’usuari. Compromesa a unir estètica i objectius de negoci.",
+      "{^h.links}": "ENLLAÇOS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/laia-puig",
+      "{w.1.n}:": "Lloc web:",
+      "{w.1.u}": "laia-puig.example.com",
+      "{^h.langs}": "IDIOMES",
+      "{g.0}": "Català",
+      "{g.1}": "Anglès",
+      "{g.2}": "Francès",
+      "{^h.hobbies}": "AFICIONS",
+      "{hob}": "Art, Viatges, Fotografia, Esport, Cinema",
+      "{^h.pubs}": "PUBLICACIONS",
+      "{pub.t}": "Repensant la Identitat de Marca a l'Era Digital",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Maig 2021",
+      "{^h.work}": "EXPERIÈNCIA LABORAL",
+      "{e.0.c}": "Estudi Nord",
+      "{e.0.l}#0": "Escaldes-Engordany",
+      "{e.0.d}": "Març 2022 - actualitat",
+      "{e.0.b.0}": "Direcció creativa de projectes de marca i màrqueting.",
+      "{e.0.b.1}": [
+        "Mentoria i formació dels membres júniors de l'",
+        0,
+        "."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Escaldes-Engordany",
+      "{e.1.d}": "Juny 2019 - Febr. 2022",
+      "{e.1.t}": "Dissenyadora UI/UX",
+      "{e.1.b.0}": [
+        "Desenvolupament i execució de campanyes de màrqueting en ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Coordinació amb dissenyadors i desenvolupadors per lliurar a temps.",
+      "{e.2.c}": "Camp Obert",
+      "{e.0.l}#2": "Escaldes-Engordany",
+      "{e.2.d}": "Gen. 2016 - Maig 2019",
+      "{e.2.t}": "Dissenyadora Gràfica Júnior",
+      "{e.2.b.0}": "Suport al personal sènior en les operacions diàries i la comunicació amb clients.",
+      "{e.2.b.1}": "Preparació d'informes i presentacions per a la direcció.",
+      "{^h.edu}": "FORMACIÓ",
+      "{d.0.c}": "EINA Barcelona",
+      "{d.0.l}#0": "Barcelona",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Màster en Disseny de Comunicació Visual",
+      "{d.0.b.0}": "Especialització en gestió, màrqueting i comunicació.",
+      "{d.0.b.1}": "Graduat amb honors; tesi sobre innovació del sector.",
+      "{d.1.c}": "Universitat de Barcelona",
+      "{d.0.l}#1": "Barcelona",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Grau en Disseny Gràfic",
+      "{d.1.b.0}": "Fonaments d'administració d'empreses i economia.",
+      "{d.1.b.1}": "Membre actiu de l'associació d'estudiants, organitzant seminaris.",
+      "{^h.skills}": "HABILITATS",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Comunicació",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Estudi Nord",
+        "title": "Paraula mal escrita",
+        "why": "A “equp” hi falta una i: s'escriu “equip”.",
+        "before": "equp",
+        "after": "equip",
+        "context": [
+          "Mentoria i formació dels membres júniors de l'",
+          "equip",
+          "."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Habilitat",
+        "title": "Habilitat repetida",
+        "why": "“Adobe Photoshop” surt més d'una vegada a les habilitats.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Comunicació",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adreça",
+        "title": "Adreça amb repeticions",
+        "why": "El mateix lloc surt més d'una vegada a l'adreça.",
+        "before": "Andorra la Vella, Andorra la Vella",
+        "after": "Andorra la Vella",
+        "context": [
+          "",
+          "Andorra la Vella",
+          ", AD500, Andorra"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Falta de concordança",
+        "why": "“Canals” és plural, així que l'adjectiu també.",
+        "before": "canals digital",
+        "after": "canals digitals",
+        "context": [
+          "Desenvolupament i execució de campanyes de màrqueting en ",
+          "canals digitals",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

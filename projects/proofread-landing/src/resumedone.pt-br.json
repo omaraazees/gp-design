@@ -5,7 +5,10 @@
   "title": "Corretor de currículo com IA: ortografia e gramática | Resumedone",
   "description": "Corrija seu currículo com IA. Encontre erros de ortografia, gramática e pontuação, compare cada correção e aplique direto no currículo.",
   "crumb": "Corretor de currículo",
-  "h1": ["Corretor de currículo", "com IA"],
+  "h1": [
+    "Corretor de currículo",
+    "com IA"
+  ],
   "lead": "Corrija seu currículo seção por seção. Cada erro de ortografia e gramática aparece ao lado da correção, e você aplica uma por uma ou todas de uma vez.",
   "ctaUpload": "Enviar meu currículo",
   "ctaCreate": "Criar novo currículo",
@@ -14,73 +17,217 @@
     "h2": "O que faz o corretor de currículo da Resumedone?",
     "text": "O corretor de currículo da Resumedone é uma ferramenta de IA que revisa o currículo inteiro em busca de erros de ortografia, gramática, pontuação e informações repetidas, e aplica as correções no próprio documento. Cada aviso mostra a seção, explica o problema e traz o texto antes e depois. Você aplica as correções uma por uma ou todas de uma vez, e pode desfazer.",
     "tabs": "Mostrar um erro no currículo",
-    "issues": [2, 0, 3],
+    "issues": [
+      2,
+      0,
+      3
+    ],
     "note": "Funciona com arquivos PDF, Word, ODT, TXT, RTF e HTML, ou com uma foto do currículo. O download em PDF ou Word exige uma assinatura."
   },
   "checks": {
     "h2": "Quais erros ele encontra no seu currículo",
     "intro": "É um corretor ortográfico e gramatical feito para currículos, em que quase toda linha é uma frase curta. Estes são os três grupos que aparecem no resultado.",
     "items": [
-      { "type": "spelling", "title": "Erros que você já não enxerga", "text": "Depois da décima leitura, o olho completa a palavra certa sozinho. A revisão lê todas as seções, inclusive cargos e títulos.", "issue": 0 },
-      { "type": "grammar", "title": "Frases que não concordam", "text": "Ao cortar e colar frases, o plural e o gênero costumam ficar para trás. Cada correção explica por que o texto muda.", "issue": 3 },
-      { "type": "repeated", "title": "A mesma informação duas vezes", "text": "Uma habilidade listada duas vezes ou a cidade repetida no endereço. Isso acontece muito ao importar um arquivo antigo ou mudar seções de lugar.", "issue": 2 }
+      {
+        "type": "spelling",
+        "title": "Erros que você já não enxerga",
+        "text": "Depois da décima leitura, o olho completa a palavra certa sozinho. A revisão lê todas as seções, inclusive cargos e títulos.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Frases que não concordam",
+        "text": "Ao cortar e colar frases, o plural e o gênero costumam ficar para trás. Cada correção explica por que o texto muda.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "A mesma informação duas vezes",
+        "text": "Uma habilidade listada duas vezes ou a cidade repetida no endereço. Isso acontece muito ao importar um arquivo antigo ou mudar seções de lugar.",
+        "issue": 2
+      }
     ]
   },
   "steps": {
     "h2": "Como corrigir seu currículo em 4 passos",
     "items": [
-      ["Adicione seu currículo", "Envie o arquivo que você já tem ou crie um novo no editor."],
-      ["Inicie a revisão", "Abra a última etapa do editor e escolha corrigir o currículo. Todas as seções são lidas."],
-      ["Confira as correções", "Compare o antes e o depois. Aplique as que fazem sentido, descarte o resto ou aplique tudo."],
-      ["Leia mais uma vez e baixe", "Confira você mesmo os nomes, as datas e os números. Depois salve em PDF ou Word."]
+      [
+        "Adicione seu currículo",
+        "Envie o arquivo que você já tem ou crie um novo no editor."
+      ],
+      [
+        "Inicie a revisão",
+        "Abra a última etapa do editor e escolha corrigir o currículo. Todas as seções são lidas."
+      ],
+      [
+        "Confira as correções",
+        "Compare o antes e o depois. Aplique as que fazem sentido, descarte o resto ou aplique tudo."
+      ],
+      [
+        "Leia mais uma vez e baixe",
+        "Confira você mesmo os nomes, as datas e os números. Depois salve em PDF ou Word."
+      ]
     ]
   },
   "compare": {
     "h2": "Corretor de currículo, corretor ortográfico ou chat de IA?",
     "intro": "Os três encontram erros. A diferença está no que eles sabem do seu currículo e no trabalho que sobra para você.",
-    "cols": ["Corretor da Resumedone", "Corretor ortográfico", "Chat de IA"],
+    "cols": [
+      "Corretor da Resumedone",
+      "Corretor ortográfico",
+      "Chat de IA"
+    ],
     "rows": [
-      ["Onde fica a correção", "No seu currículo, com o mesmo layout", "No texto que você digita", "Em uma resposta para copiar"],
-      ["Habilidades ou endereços repetidos", "Verificados sempre", "Em geral, não", "Se você pedir"],
-      ["Mostra a seção com o erro", "Sim", "Sublinha a palavra", "Se você pedir"],
-      ["Ideal para", "Um currículo completo antes do envio", "Escrever em qualquer programa", "Reescrever uma frase"]
+      [
+        "Onde fica a correção",
+        "No seu currículo, com o mesmo layout",
+        "No texto que você digita",
+        "Em uma resposta para copiar"
+      ],
+      [
+        "Habilidades ou endereços repetidos",
+        "Verificados sempre",
+        "Em geral, não",
+        "Se você pedir"
+      ],
+      [
+        "Mostra a seção com o erro",
+        "Sim",
+        "Sublinha a palavra",
+        "Se você pedir"
+      ],
+      [
+        "Ideal para",
+        "Um currículo completo antes do envio",
+        "Escrever em qualquer programa",
+        "Reescrever uma frase"
+      ]
     ]
   },
   "yours": {
     "h2": "O que você precisa conferir",
     "intro": "Um corretor vê o texto, não a sua trajetória. Ele não tem como saber se isto está errado:",
     "items": [
-      ["Os fatos", "Datas, cargos, números e nomes de empresas.", ["Mar 2022 - Atual", "14 clientes", "20% mais"]],
-      ["Os dados de contato", "Ligue para o número e mande um e-mail para você.", ["+55 41 90000-0000", "mariana.azevedo@example.com"]],
-      ["Nomes que parecem erros", "Descarte uma correção que mude um produto, uma ferramenta ou um sobrenome.", ["Estúdio Nortela", "Halden Rocha"]],
-      ["A vaga", "Use as palavras do anúncio. Um currículo sem erros ainda pode ser o errado para a vaga.", ["Designer de marca sênior"], ["Ver exemplos de currículo", "/resume-samples"]]
+      [
+        "Os fatos",
+        "Datas, cargos, números e nomes de empresas.",
+        [
+          "Mar 2022 - Atual",
+          "14 clientes",
+          "20% mais"
+        ]
+      ],
+      [
+        "Os dados de contato",
+        "Ligue para o número e mande um e-mail para você.",
+        [
+          "+55 41 90000-0000",
+          "mariana.azevedo@example.com"
+        ]
+      ],
+      [
+        "Nomes que parecem erros",
+        "Descarte uma correção que mude um produto, uma ferramenta ou um sobrenome.",
+        [
+          "Estúdio Nortela",
+          "Halden Rocha"
+        ]
+      ],
+      [
+        "A vaga",
+        "Use as palavras do anúncio. Um currículo sem erros ainda pode ser o errado para a vaga.",
+        [
+          "Designer de marca sênior"
+        ],
+        [
+          "Ver exemplos de currículo",
+          "/resume-samples"
+        ]
+      ]
     ]
   },
   "faq": [
-    ["Como corrigir meu currículo?", "Termine o conteúdo primeiro e volte a ele depois de uma pausa. Procure um tipo de erro por leitura: ortografia, depois concordância, depois datas. Faça uma revisão automática para achar o que passou e confira você mesmo nomes, números e contatos. Revise de novo sempre que adaptar o texto para outra vaga."],
-    ["A IA consegue corrigir meu currículo?", "Sim. A IA é boa em achar erros de ortografia, de concordância e informações repetidas. Ela não tem como saber se datas, números e cargos são verdadeiros, então leia o currículo uma vez antes de enviar."],
-    ["Preciso de uma assinatura?", "Sim, para baixar o currículo em PDF ou Word. O plano Starter custa US$ 0,60 nos 3 primeiros dias e depois continua por US$ 29,99 por mês."],
-    ["O corretor vai reescrever meu currículo?", "Não. Ele corrige erros e remove informações repetidas. Você vê o texto antes e depois de cada correção, e nada muda até você aplicar."],
-    ["Posso desfazer uma correção?", "Sim. Você pode desfazer uma correção ou todas, e descartar qualquer sugestão que não sirva."],
-    ["Posso corrigir meu currículo no ChatGPT?", "Pode, mas você precisa colar o texto, pedir cada tipo de revisão e copiar as correções de volta para o arquivo. Na Resumedone, elas são aplicadas no próprio currículo e o layout continua igual."],
-    ["Quais arquivos posso enviar?", "Arquivos PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma foto do currículo em JPG, PNG ou HEIC.", ["Ainda não tem currículo? Comece por um modelo", "/resume-templates"]],
-    ["Erros de português no currículo fazem diferença?", "Fazem. Em um estudo publicado em 2023, 445 recrutadores da Bélgica avaliaram currículos fictícios. Com cinco erros de ortografia, a chance de entrevista foi 18,5 pontos percentuais menor do que sem erros. Com dois erros, foi 7,3 pontos menor.", ["Fonte: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
-    ["Corretor de currículo é o mesmo que analisador ATS?", "Não. Um analisador ATS dá uma nota para a leitura do currículo por um sistema de seleção ou para a semelhança com uma vaga. O corretor de currículo cuida do idioma: ortografia, gramática, pontuação e informações repetidas. O corretor da Resumedone não dá nota ATS."]
+    [
+      "Como corrigir meu currículo?",
+      "Termine o conteúdo primeiro e volte a ele depois de uma pausa. Procure um tipo de erro por leitura: ortografia, depois concordância, depois datas. Faça uma revisão automática para achar o que passou e confira você mesmo nomes, números e contatos. Revise de novo sempre que adaptar o texto para outra vaga."
+    ],
+    [
+      "A IA consegue corrigir meu currículo?",
+      "Sim. A IA é boa em achar erros de ortografia, de concordância e informações repetidas. Ela não tem como saber se datas, números e cargos são verdadeiros, então leia o currículo uma vez antes de enviar."
+    ],
+    [
+      "Preciso de uma assinatura?",
+      "Sim, para baixar o currículo em PDF ou Word. O plano Starter custa US$ 0,60 nos 3 primeiros dias e depois continua por US$ 29,99 por mês."
+    ],
+    [
+      "O corretor vai reescrever meu currículo?",
+      "Não. Ele corrige erros e remove informações repetidas. Você vê o texto antes e depois de cada correção, e nada muda até você aplicar."
+    ],
+    [
+      "Posso desfazer uma correção?",
+      "Sim. Você pode desfazer uma correção ou todas, e descartar qualquer sugestão que não sirva."
+    ],
+    [
+      "Posso corrigir meu currículo no ChatGPT?",
+      "Pode, mas você precisa colar o texto, pedir cada tipo de revisão e copiar as correções de volta para o arquivo. Na Resumedone, elas são aplicadas no próprio currículo e o layout continua igual."
+    ],
+    [
+      "Quais arquivos posso enviar?",
+      "Arquivos PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma foto do currículo em JPG, PNG ou HEIC.",
+      [
+        "Ainda não tem currículo? Comece por um modelo",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Erros de português no currículo fazem diferença?",
+      "Fazem. Em um estudo publicado em 2023, 445 recrutadores da Bélgica avaliaram currículos fictícios. Com cinco erros de ortografia, a chance de entrevista foi 18,5 pontos percentuais menor do que sem erros. Com dois erros, foi 7,3 pontos menor.",
+      [
+        "Fonte: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Corretor de currículo é o mesmo que analisador ATS?",
+      "Não. Um analisador ATS dá uma nota para a leitura do currículo por um sistema de seleção ou para a semelhança com uma vaga. O corretor de currículo cuida do idioma: ortografia, gramática, pontuação e informações repetidas. O corretor da Resumedone não dá nota ATS."
+    ]
   ],
   "band": {
     "title": "Corrija antes que o recrutador leia.",
     "text": "Faça a revisão, aplique as correções e envie a versão certa."
   },
   "footer": {
-    "title": "Avance na carreira com a melhor ferramenta profissional de currículos",
-    "note": "Para baixar um currículo em DOCX ou PDF é preciso ter uma assinatura.",
+    "title": "Avance na sua carreira com a melhor ferramenta de currículos profissionais",
+    "note": "Baixar um currículo em DOCX ou PDF requer uma assinatura.",
     "plans": [
-      ["Plano Starter:", "Durante os próximos 3 dias, você poderá criar quantos currículos quiser com os vários modelos do nosso editor, como parte de uma assinatura. Os 3 primeiros dias são uma oferta de teste por US$ 0,60. Depois, a assinatura continua automaticamente por US$ 29,99 por mês."],
-      ["Plano econômico Advanced:", "Este plano pode poupar dinheiro a longo prazo. Criar um currículo com esta assinatura tem várias vantagens. Ela começa com uma oferta de teste mensal de US$ 9,99 e continua com uma cobrança anual automática de US$ 89,99."]
+      [
+        "Plano Inicial:",
+        "Durante os próximos 3 dias, você terá a opção de criar quantos currículos quiser a partir de vários modelos em nosso criador de currículos como parte de uma assinatura. Os primeiros 3 dias são oferecidos como uma oferta de descoberta por $0.60, após o que a assinatura continua automaticamente por $29.99 por mês."
+      ],
+      [
+        "Plano Econômico Avançado:",
+        "Este plano de assinatura pode economizar dinheiro a longo prazo. Existem múltiplas vantagens em escrever um currículo com esta assinatura. A assinatura começa com uma oferta mensal de descoberta de $9.99, seguida por uma taxa anual de assinatura automática de $89.99."
+      ]
     ],
-    "pay": "Aceitamos estas formas de pagamento:",
-    "navs": ["Rodapé", "Rodapé, continuação"],
-    "links": [["Entrar", "Fale conosco", "Cancelar assinatura"], ["Termos e condições", "Condições de venda", "Política de privacidade", "Política de cookies", "Aviso legal"]],
+    "pay": "Aceitamos as seguintes formas de pagamento:",
+    "navs": [
+      "Rodapé",
+      "Rodapé, continuação"
+    ],
+    "links": [
+      [
+        "Entrar",
+        "Entre em contato",
+        "Cancelar a assinatura"
+      ],
+      [
+        "Termos e condições",
+        "Termos e condições gerais de venda",
+        "Política de privacidade",
+        "Política de cookies",
+        "Aviso legal"
+      ]
+    ],
     "address": "Endereço:"
   },
   "ui": {
@@ -96,10 +243,23 @@
     "faq": "Perguntas sobre a correção do currículo",
     "imageAlt": "O painel de correção com os erros de um currículo, ao lado do currículo",
     "appName": "Corretor de currículo da {brand}",
-    "features": ["Antes e depois de cada correção", "Aplicar, descartar ou desfazer uma correção"],
+    "features": [
+      "Antes e depois de cada correção",
+      "Aplicar, descartar ou desfazer uma correção"
+    ],
     "name": "Correção",
-    "types": { "all": "Tudo", "spelling": "Ortografia", "grammar": "Gramática e pontuação", "repeated": "Informações repetidas" },
-    "sections": { "contact": "Dados de contato", "summary": "Resumo profissional", "employment": "Experiência profissional", "skills": "Habilidades" },
+    "types": {
+      "all": "Tudo",
+      "spelling": "Ortografia",
+      "grammar": "Gramática e pontuação",
+      "repeated": "Informações repetidas"
+    },
+    "sections": {
+      "contact": "Dados de contato",
+      "summary": "Resumo profissional",
+      "employment": "Experiência profissional",
+      "skills": "Habilidades"
+    },
     "before": "Antes",
     "after": "Depois",
     "removed": "Removido",
@@ -114,24 +274,46 @@
     "doneText": "Não sobrou nenhum erro. Seu currículo está pronto para enviar.",
     "count": "{n} de {total} resolvidos",
     "step": "{n} de {total}",
-    "fixAll": { "one": "Aplicar {n} correção", "other": "Aplicar {n} correções" },
-    "left": { "zero": "Nenhum erro", "one": "{n} erro", "other": "{n} erros" },
+    "fixAll": {
+      "one": "Aplicar {n} correção",
+      "other": "Aplicar {n} correções"
+    },
+    "left": {
+      "zero": "Nenhum erro",
+      "one": "{n} erro",
+      "other": "{n} erros"
+    },
     "steps": {
       "file": "Mariana-Azevedo.pdf",
       "uploaded": "Enviado",
       "tile": "Corrigir currículo",
       "tileText": "Ortografia, gramática e mais",
-      "applied": { "one": "{n} correção aplicada", "other": "{n} correções aplicadas" },
-      "formats": ["PDF", "Word"]
+      "applied": {
+        "one": "{n} correção aplicada",
+        "other": "{n} correções aplicadas"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
     },
-    "compare": { "ignore": "Ignorar", "ask": "Procure erros nesta linha:", "copy": "Copiar", "copied": "Copiado" }
+    "compare": {
+      "ignore": "Ignorar",
+      "ask": "Procure erros nesta linha:",
+      "copy": "Copiar",
+      "copied": "Copiado"
+    }
   },
   "sample": {
     "fields": {
       "{first}": "Mariana",
       "{last}": "Azevedo",
       "{title}": "Designer de marca sênior",
-      "{address}": ["Rua XV de Novembro 920, 80060-000 ", 2, ", Brasil"],
+      "{address}": [
+        "Rua XV de Novembro 920, 80060-000 ",
+        2,
+        ", Brasil"
+      ],
       "{phone}": "+55 41 90000-0000",
       "{email}": "mariana.azevedo@example.com",
       "{^h.summary}": "RESUMO",
@@ -156,12 +338,20 @@
       "{e.0.l}#0": "Curitiba",
       "{e.0.d}": "Mar 2022 - Atual",
       "{e.0.b.0}": "Direção de identidade para 14 clientes, com 20% mais lembrança de marca.",
-      "{e.0.b.1}": ["Novo visual da marca no digital, em impressos e ", 0, "."],
+      "{e.0.b.1}": [
+        "Novo visual da marca no digital, em impressos e ",
+        0,
+        "."
+      ],
       "{e.1.c}": "Halden Rocha",
       "{e.0.l}#1": "Curitiba",
       "{e.1.d}": "Jun 2019 - Fev 2022",
       "{e.1.t}": "Designer digital",
-      "{e.1.b.0}": ["Animações de boas-vindas ", 3, " do zero, com 18% menos rejeição."],
+      "{e.1.b.0}": [
+        "Animações de boas-vindas ",
+        3,
+        " do zero, com 18% menos rejeição."
+      ],
       "{e.1.b.1}": "Testes A/B contínuos em páginas de destino e e-mails.",
       "{e.2.c}": "Casa Campo Belo",
       "{e.0.l}#2": "São Paulo",
@@ -188,13 +378,68 @@
       "{s.2}": "WordPress",
       "{s.3}": "Comunicação",
       "{s.4}": "Criatividade",
-      "{s.5}": [1]
+      "{s.5}": [
+        1
+      ]
     },
     "issues": [
-      { "type": "spelling", "section": "employment", "place": "Estúdio Nortela", "title": "Erro de ortografia", "why": "“Embalagens” se escreve com g.", "before": "embalajens", "after": "embalagens", "context": ["Novo visual da marca no digital, em impressos e ", "embalagens", "."] },
-      { "type": "repeated", "section": "skills", "place": "Habilidade", "title": "Habilidade repetida", "why": "“Figma” aparece mais de uma vez nas suas habilidades.", "before": "Figma", "after": "", "context": ["Figma, Illustrator, WordPress, Comunicação, Criatividade", "", ""] },
-      { "type": "repeated", "section": "contact", "place": "Endereço", "title": "Endereço com repetição", "why": "O mesmo lugar aparece mais de uma vez nos seus dados de contato.", "before": "Curitiba, Curitiba", "after": "Curitiba", "context": ["…920, 80060-000 ", "Curitiba", ", Brasil"] },
-      { "type": "grammar", "section": "employment", "place": "Halden Rocha", "title": "Erro de concordância", "why": "“Animações” é feminino e plural, então a palavra é “refeitas”.", "before": "refeito", "after": "refeitas", "context": ["Animações de boas-vindas ", "refeitas", " do zero, com 18% menos rejeição."], "demo": false }
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Estúdio Nortela",
+        "title": "Erro de ortografia",
+        "why": "“Embalagens” se escreve com g.",
+        "before": "embalajens",
+        "after": "embalagens",
+        "context": [
+          "Novo visual da marca no digital, em impressos e ",
+          "embalagens",
+          "."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Habilidade",
+        "title": "Habilidade repetida",
+        "why": "“Figma” aparece mais de uma vez nas suas habilidades.",
+        "before": "Figma",
+        "after": "",
+        "context": [
+          "Figma, Illustrator, WordPress, Comunicação, Criatividade",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Endereço",
+        "title": "Endereço com repetição",
+        "why": "O mesmo lugar aparece mais de uma vez nos seus dados de contato.",
+        "before": "Curitiba, Curitiba",
+        "after": "Curitiba",
+        "context": [
+          "…920, 80060-000 ",
+          "Curitiba",
+          ", Brasil"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rocha",
+        "title": "Erro de concordância",
+        "why": "“Animações” é feminino e plural, então a palavra é “refeitas”.",
+        "before": "refeito",
+        "after": "refeitas",
+        "context": [
+          "Animações de boas-vindas ",
+          "refeitas",
+          " do zero, com 18% menos rejeição."
+        ],
+        "demo": false
+      }
     ]
   }
 }

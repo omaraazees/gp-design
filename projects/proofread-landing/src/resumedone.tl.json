@@ -1,0 +1,444 @@
+{
+  "lang": "tl",
+  "locale": "fil-PH",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "AI Resume Proofreader: Iwasto ang Baybay at Gramatika",
+  "description": "Ipasuri ang iyong resume sa AI. Hanapin ang mali sa baybay, gramatika at bantas, tingnan ang bawat pagwawasto, at ilapat ito mismo sa resume.",
+  "crumb": "Pagsusuri ng resume",
+  "h1": [
+    "AI Resume Proofreader",
+    "sa Filipino"
+  ],
+  "lead": "Suriin ang iyong resume bawat seksyon. Makikita mo ang bawat mali sa baybay at gramatika kasama ang tamang bersyon, at mailalapat mo ito isa-isa o sabay-sabay.",
+  "ctaUpload": "I-upload ang aking resume",
+  "ctaCreate": "Gumawa ng bagong resume",
+  "ctaHeader": "Magsimula",
+  "answer": {
+    "h2": "Ano ang ginagawa ng resume proofreader ng Resumedone?",
+    "text": "Ang resume proofreader ng Resumedone ay isang AI tool na sumusuri sa buong resume para sa baybay, gramatika, bantas at inuulit na detalye, at inilalagay ang pagwawasto sa mismong resume. Sa bawat mali, makikita mo kung saang seksyon ito, ano ang problema, at ang teksto bago at pagkatapos. Mailalapat mo ang mga pagwawasto isa-isa o sabay-sabay, at maaari mo itong bawiin.",
+    "tabs": "Ipakita ang mali sa resume",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Gumagana sa mga file na PDF, Word, ODT, TXT, RTF at HTML, o sa larawan ng iyong resume. Kailangan ng subscription para ma-download bilang PDF o Word."
+  },
+  "checks": {
+    "h2": "Ano ang nahahanap ng resume proofreader",
+    "intro": "Ito ay pagsusuri ng baybay at gramatika para sa resume, kung saan maiikling parirala ang karamihan ng linya. Nakahati ang resulta sa tatlong grupong ito.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Mga typo na hindi mo na napapansin",
+        "text": "Pagkatapos ng ikasampung basa, kusang inilalagay ng mata ang tamang salita. Binabasa ang bawat seksyon, pati ang mga titulo at pamagat.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatikang nasisira sa maiikling linya",
+        "text": "Madaling mawala ang “mga” o “ng” sa maiikling linya. Nakasulat sa bawat pagwawasto kung bakit nagbago ang teksto.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Parehong detalye nang dalawang beses",
+        "text": "Kasanayang dalawang beses nailista, o lungsod na inulit sa address. Madalas itong mangyari kapag nag-import ka ng lumang file.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Paano suriin ang resume sa 4 na hakbang",
+    "items": [
+      [
+        "Idagdag ang iyong resume",
+        "I-upload ang file na mayroon ka, o gumawa ng bagong resume sa editor."
+      ],
+      [
+        "Simulan ang pagsusuri",
+        "Buksan ang huling hakbang ng editor at piliin ang proofreading. Babasahin ang lahat ng seksyon."
+      ],
+      [
+        "Tingnan ang mga pagwawasto",
+        "Ihambing ang bago at pagkatapos. Ilapat ang mga sang-ayon ka, balewalain ang iba, o ilapat lahat."
+      ],
+      [
+        "Basahin muli, saka i-download",
+        "Ikaw mismo ang tumingin sa mga pangalan, petsa at numero. Pagkatapos, i-save ang resume bilang PDF o Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Resume proofreader, spell checker o AI chat?",
+    "intro": "Nakakahanap ng typo ang tatlo. Magkaiba sila sa alam nila tungkol sa resume mo at sa trabahong naiiwan sa iyo.",
+    "cols": [
+      "Proofreader ng Resumedone",
+      "Spell checker",
+      "AI chat"
+    ],
+    "rows": [
+      [
+        "Saan napupunta ang pagwawasto",
+        "Sa resume, hindi nagbabago ang layout",
+        "Sa tekstong tina-type mo",
+        "Sa sagot na kokopyahin mo"
+      ],
+      [
+        "Inuulit na kasanayan o address",
+        "Laging sinusuri",
+        "Kadalasang hindi",
+        "Kung hihilingin mo"
+      ],
+      [
+        "Ipinapakita ang seksyong may mali",
+        "Oo",
+        "Sinasalungguhitan ang salita",
+        "Kung hihilingin mo"
+      ],
+      [
+        "Pinakabagay sa",
+        "Buong resume bago ipadala",
+        "Pagta-type sa anumang app",
+        "Pagbago ng isang pangungusap"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Ano ang kailangan mo pa ring suriin",
+    "intro": "Teksto ang nakikita ng proofreader, hindi ang karera mo. Hindi nito alam kung mali ang mga ito:",
+    "items": [
+      [
+        "Mga katotohanan",
+        "Petsa, titulo, numero at pangalan ng kumpanya.",
+        [
+          "Mar 2022 - Kasalukuyan",
+          "UI/UX Designer"
+        ]
+      ],
+      [
+        "Detalye ng contact",
+        "Tawagan ang numero at padalhan ng email ang sarili mo.",
+        [
+          "+63 917 123 0000",
+          "sofiasantos@example.com"
+        ]
+      ],
+      [
+        "Mga pangalang mukhang typo",
+        "Balewalain ang pagwawastong nagbabago ng produkto, programa o apelyido.",
+        [
+          "Studio Amihan",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Ang job post",
+        "Gamitin ang mga salita sa job post. Kahit walang mali ang resume, maaaring hindi ito bagay sa trabaho.",
+        [
+          "Art Director"
+        ],
+        [
+          "Tingnan ang mga halimbawa ng resume",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Paano ko susuriin ang resume ko?",
+      "Tapusin muna ang nilalaman, saka balikan pagkatapos magpahinga. Isang uri ng mali ang hanapin sa bawat basa: baybay, saka pandiwa, saka petsa. Ipaubaya sa awtomatikong pagsusuri ang nakaligtaan mo, at ikaw mismo ang magbasa ng mga pangalan, numero at contact. Suriin muli tuwing binabago mo ang teksto para sa bagong trabaho."
+    ],
+    [
+      "Kaya bang i-proofread ng AI ang resume ko?",
+      "Oo. Mahusay ang AI sa baybay, kulang na salita, maling anyo ng salita at detalyeng dalawang beses nailagay. Hindi nito alam kung totoo ang mga petsa, numero at titulo, kaya basahin ang resume bago ipadala."
+    ],
+    [
+      "Kailangan ko ba ng subscription?",
+      "Oo, para ma-download ang resume bilang PDF o Word. Ang Starter plan ay $0.60 para sa unang 3 araw, pagkatapos ay $29.99 bawat buwan."
+    ],
+    [
+      "Isusulat ba nitong muli ang resume ko?",
+      "Hindi. Itinatama nito ang mali at inaalis ang inuulit. Makikita mo ang teksto bago at pagkatapos ng bawat pagwawasto, at walang magbabago hangga't hindi mo ito inilalapat."
+    ],
+    [
+      "Maaari ko bang bawiin ang pagwawasto?",
+      "Oo. Maaari mong bawiin ang isa o lahat, at balewalain ang mungkahing hindi ka sang-ayon."
+    ],
+    [
+      "Maaari ko bang gamitin ang ChatGPT para dito?",
+      "Oo, pero kailangan mong i-paste ang teksto, hilingin ang bawat uri ng pagsusuri, at kopyahin pabalik ang mga pagwawasto. Sa Resumedone, sa mismong resume ito ginagawa kaya hindi nagbabago ang layout."
+    ],
+    [
+      "Anong mga file ang puwede kong i-upload?",
+      "Mga file na PDF, Word (DOC o DOCX), ODT, TXT, RTF at HTML, o larawan ng resume bilang JPG, PNG o HEIC.",
+      [
+        "Wala pang resume? Magsimula sa isang template",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Mahalaga ba ang maling baybay sa resume?",
+      "Oo. Sa isang pag-aaral noong 2023, 445 recruiter sa Belgium ang nagsuri ng mga kathang-isip na resume. Sa limang mali, 18.5 percentage points na mas mababa ang tsansa sa interview kaysa sa walang mali, at sa dalawang mali ay 7.3 na mas mababa.",
+      [
+        "Pinagmulan: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Pareho ba ito ng ATS checker?",
+      "Hindi. Binibigyan ng ATS checker ng puntos kung gaano kahusay nababasa ng recruiting software ang resume o kung gaano ito tugma sa trabaho. Wika ang itinatama nito: baybay, gramatika, bantas at pag-uulit. Hindi ito nagbibigay ng ATS score."
+    ]
+  ],
+  "band": {
+    "title": "Hanapin ang typo bago ito makita ng recruiter.",
+    "text": "Simulan ang pagsusuri, ilapat ang mga pagwawasto, at ipadala ang naitamang bersyon."
+  },
+  "footer": {
+    "title": "Isulong ang iyong karera gamit ang aming PINAKAMAHUSAY na propesyonal na tool sa resume",
+    "note": "Ang pag-download ng resume sa DOCX o PDF ay nangangailangan ng subscription.",
+    "plans": [
+      [
+        "Panimulang plano:",
+        "Sa susunod na 3 na araw, magkakaroon ka ng opsyon na gumawa ng maraming resume hangga't gusto mo mula sa iba't ibang template ng resume sa aming resume builder bilang bahagi ng isang subscription. Ang unang 3 na araw ay inaalok bilang isang discovery offer sa $0.60 pagkatapos nito, ang subscription ay awtomatikong magpapatuloy sa $29.99 kada buwan."
+      ],
+      [
+        "Advanced na plano sa pagtitipid:",
+        "Ang planong pang-subskripsyon na ito ay makakatipid sa iyo ng pera sa paglipas ng panahon. Maraming mga benepisyo sa pagsulat ng resume gamit ang subskripsyon na ito. Ang subskripsyon ay nagsisimula sa isang discovery monthly offer na $9.99, na sinusundan ng isang awtomatikong taunang bayad sa subskripsyon na $89.99."
+      ]
+    ],
+    "pay": "Tinatanggap namin ang mga kabayaran na ito:",
+    "navs": [
+      "Footer",
+      "Footer 2"
+    ],
+    "links": [
+      [
+        "Login",
+        "Makipag-ugnayan sa amin",
+        "Kanselahin ang subskripsyon"
+      ],
+      [
+        "Mga Tuntunin at Kundisyon",
+        "Pangkalahatang mga tuntunin at kundisyon ng pagbebenta",
+        "Patakaran sa Pagkapribado",
+        "Patakaran sa Cookie",
+        "Legal na paunawa"
+      ]
+    ],
+    "address": "Address:"
+  },
+  "ui": {
+    "skip": "Lumaktaw sa nilalaman",
+    "home": "Home",
+    "homeLabel": "Home ng {brand}",
+    "breadcrumb": "Landas ng pahina",
+    "account": "Account",
+    "language": "Pumili ng wika at rehiyon",
+    "close": "Isara",
+    "login": "Login",
+    "updated": "Na-update noong",
+    "faq": "Mga tanong tungkol sa pagsusuri ng resume",
+    "imageAlt": "Ang panel na may mga mali sa isang resume, katabi ng resume",
+    "appName": "{brand} resume proofreader",
+    "features": [
+      "Bago at pagkatapos ng bawat pagwawasto",
+      "Ilapat, balewalain o bawiin ang pagwawasto"
+    ],
+    "name": "Pagsusuri",
+    "types": {
+      "all": "Lahat",
+      "spelling": "Baybay",
+      "grammar": "Gramatika at bantas",
+      "repeated": "Mga inulit na detalye"
+    },
+    "sections": {
+      "contact": "Personal na impormasyon",
+      "summary": "Buod ng Propesyonal",
+      "employment": "Kasaysayan sa trabaho",
+      "skills": "Mga kasanayan"
+    },
+    "before": "Bago",
+    "after": "Pagkatapos",
+    "removed": "Inalis",
+    "fix": "Ilapat",
+    "dismiss": "Balewalain",
+    "undo": "Bawiin",
+    "undoAll": "Bawiin lahat",
+    "filter": "Salain ang mga mali",
+    "list": "Mga mali bawat seksyon",
+    "preview": "Preview ng halimbawang resume",
+    "done": "Naayos ang lahat ng mali",
+    "doneText": "Wala nang mali. Handa nang ipadala ang iyong resume.",
+    "count": "{n} sa {total} ang nalutas",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Ilapat ang {n} pagwawasto",
+      "other": "Ilapat ang {n} pagwawasto"
+    },
+    "left": {
+      "zero": "Walang mali",
+      "one": "{n} mali",
+      "other": "{n} mali"
+    },
+    "steps": {
+      "file": "Sofia-Santos.pdf",
+      "uploaded": "Na-upload",
+      "tile": "I-proofread ang resume",
+      "tileText": "Mga typo, gramatika at iba pa",
+      "applied": {
+        "one": "{n} pagwawasto ang nailapat",
+        "other": "{n} pagwawasto ang nailapat"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Balewalain",
+      "ask": "Hanapin ang mga typo sa linyang ito:",
+      "copy": "Kopyahin",
+      "copied": "Nakopya"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Sofia",
+      "{last}": "Santos",
+      "{title}": "Art Director",
+      "{address}": [
+        2,
+        ", 1000, Pilipinas"
+      ],
+      "{phone}": "+63 917 123 0000",
+      "{email}": "sofiasantos@example.com",
+      "{^h.summary}": "TUNGKOL SA AKIN",
+      "{sum}": "Isang malikhain at detalyadong propesyonal sa disenyo na may pagkahilig sa pagba-brand, biswal na pagkukuwento, at disenyo na nakasentro sa gumagamit. Nakatuon sa paghahatid ng gawaing pinagsasama ang ganda at mga layunin ng negosyo.",
+      "{^h.links}": "MGA LINK",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/sofiasantos",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "sofiasantos.example.com",
+      "{^h.langs}": "MGA WIKA",
+      "{g.0}": "Filipino",
+      "{g.1}": "Ingles",
+      "{g.2}": "Pranses",
+      "{^h.hobbies}": "MGA LIBANGAN",
+      "{hob}": "Sining, Paglalakbay, Potograpiya, Palakasan, Pelikula",
+      "{^h.pubs}": "MGA PUBLIKASYON",
+      "{pub.t}": "Muling Pagsusuri sa Pagkakakilanlan ng Tatak sa Digital na Panahon",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 May 2021",
+      "{^h.work}": "KARANASAN SA TRABAHO",
+      "{e.0.c}": "Studio Amihan",
+      "{e.0.l}#0": "Quezon City",
+      "{e.0.d}": "Mar 2022 - Kasalukuyan",
+      "{e.0.b.0}": "Pinangunahan ang direksyong malikhain ng mga proyekto sa pagba-brand at marketing.",
+      "{e.0.b.1}": [
+        "Ginabayan at sinanay ang mga nakababatang ",
+        0,
+        " ng koponan."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Quezon City",
+      "{e.1.d}": "Jun 2019 - Feb 2022",
+      "{e.1.t}": "UI/UX Designer",
+      "{e.1.b.0}": "Binuo at isinagawa ang mga kampanya sa marketing sa iba't ibang digital na channel.",
+      "{e.1.b.1}": [
+        "Nakipag-ugnayan ",
+        3,
+        " upang maihatid ang mga proyekto sa takdang oras."
+      ],
+      "{e.2.c}": "Narra Media",
+      "{e.0.l}#2": "Quezon City",
+      "{e.2.d}": "Jan 2016 - May 2019",
+      "{e.2.t}": "Junior Graphic Designer",
+      "{e.2.b.0}": "Sinusuportahan ang mga nakakataas na kawani sa pang-araw-araw na operasyon at komunikasyon sa kliyente.",
+      "{e.2.b.1}": "Naghahanda ng mga ulat at presentasyon para sa pamamahala.",
+      "{^h.edu}": "EDUKASYON",
+      "{d.0.c}": "University of the Philippines Diliman",
+      "{d.0.l}#0": "Quezon City",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Masterado ng Sining sa Komunikasyong Biswal",
+      "{d.0.b.0}": "Nagpakadalubhasa sa pamamahala, marketing, at komunikasyon.",
+      "{d.0.b.1}": "Nagtapos na may karangalan; tesis tungkol sa inobasyon sa industriya.",
+      "{d.1.c}": "De La Salle-College of Saint Benilde",
+      "{d.0.l}#1": "Maynila",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Batsilyer ng Pinong Sining sa Disenyong Grapiko",
+      "{d.1.b.0}": "Pundasyon sa pangangasiwa ng negosyo at ekonomiya.",
+      "{d.1.b.1}": "Aktibong miyembro ng samahan ng mga mag-aaral, nag-oorganisa ng mga seminar.",
+      "{^h.skills}": "MGA KASANAYAN",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikasyon",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Amihan",
+        "title": "Maling baybay",
+        "why": "Kulang ng titik r ang “miyembo”: ang tama ay “miyembro”.",
+        "before": "miyembo",
+        "after": "miyembro",
+        "context": [
+          "Ginabayan at sinanay ang mga nakababatang ",
+          "miyembro",
+          " ng koponan."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Kasanayan",
+        "title": "Inulit na kasanayan",
+        "why": "Higit sa isang beses lumabas ang “Adobe Photoshop” sa mga kasanayan.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikasyon",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Address",
+        "title": "Inulit na address",
+        "why": "Higit sa isang beses lumabas ang parehong lugar sa address.",
+        "before": "Maynila, Maynila",
+        "after": "Maynila",
+        "context": [
+          "",
+          "Maynila",
+          ", 1000, Pilipinas"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Kulang na “mga”",
+        "why": "Higit sa isa ang designer at developer, kaya kailangan ang “mga”.",
+        "before": "sa designer at developer",
+        "after": "sa mga designer at developer",
+        "context": [
+          "Nakipag-ugnayan ",
+          "sa mga designer at developer",
+          " upang maihatid ang mga proyekto sa takdang oras."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

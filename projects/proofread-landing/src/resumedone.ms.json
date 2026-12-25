@@ -1,0 +1,443 @@
+{
+  "lang": "ms",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Semak Resume dengan AI: Ejaan dan Tatabahasa",
+  "description": "Semak resume anda dengan AI. Cari kesalahan ejaan, tatabahasa dan tanda baca, lihat setiap pembetulan sebelum dan selepas, dan gunakan terus dalam resume.",
+  "crumb": "Semak resume",
+  "h1": [
+    "Semak resume",
+    "dengan AI"
+  ],
+  "lead": "Semak resume anda bahagian demi bahagian. Lihat setiap kesalahan ejaan dan tatabahasa bersama pembetulannya, kemudian gunakan satu demi satu atau semuanya sekali.",
+  "ctaUpload": "Muat naik resume saya",
+  "ctaCreate": "Cipta resume baharu",
+  "ctaHeader": "Mulakan",
+  "answer": {
+    "h2": "Apakah yang dilakukan oleh penyemak resume Resumedone?",
+    "text": "Penyemak resume Resumedone ialah alat AI yang menyemak seluruh resume dari segi ejaan, tatabahasa, tanda baca dan butiran berulang, lalu membuat pembetulan dalam resume itu sendiri. Bagi setiap kesalahan, anda nampak bahagiannya, apa yang salah, serta teks sebelum dan selepas. Pembetulan boleh digunakan satu demi satu atau semuanya sekali, dan boleh dibuat asal.",
+    "tabs": "Tunjukkan kesalahan dalam resume",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Berfungsi dengan fail PDF, Word, ODT, TXT, RTF dan HTML, atau foto resume anda. Langganan diperlukan untuk muat turun sebagai PDF atau Word."
+  },
+  "checks": {
+    "h2": "Apa yang ditemui oleh penyemak resume",
+    "intro": "Ini ialah semakan ejaan dan tatabahasa untuk resume, yang kebanyakan barisnya hanyalah frasa pendek. Hasilnya dibahagikan kepada tiga kumpulan ini.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Salah taip yang anda tidak nampak lagi",
+        "text": "Selepas bacaan kesepuluh, mata mengisi sendiri perkataan yang betul. Setiap bahagian dibaca, termasuk jawatan dan tajuk.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Tatabahasa yang tersasar dalam senarai",
+        "text": "Dalam baris pendek, imbuhan dan kata sendi mudah tertinggal. Setiap pembetulan menerangkan sebab teks berubah.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Butiran yang sama dua kali",
+        "text": "Kemahiran yang disenaraikan dua kali, atau bandar yang berulang dalam alamat. Ini kerap berlaku apabila fail lama diimport.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Cara menyemak resume dalam 4 langkah",
+    "items": [
+      [
+        "Tambah resume anda",
+        "Muat naik fail yang ada, atau bina resume baharu dalam editor."
+      ],
+      [
+        "Mulakan semakan",
+        "Buka langkah terakhir editor dan pilih semakan pruf. Semua bahagian dibaca."
+      ],
+      [
+        "Teliti pembetulan",
+        "Bandingkan sebelum dan selepas. Gunakan yang anda setuju, abaikan yang lain, atau gunakan semuanya."
+      ],
+      [
+        "Baca sekali lagi, kemudian muat turun",
+        "Semak sendiri nama, tarikh dan nombor. Kemudian simpan resume sebagai PDF atau Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Penyemak resume, penyemak ejaan atau sembang AI?",
+    "intro": "Ketiga-tiganya boleh mencari salah taip. Bezanya ialah apa yang diketahui tentang resume anda dan berapa banyak kerja yang tinggal.",
+    "cols": [
+      "Penyemak Resumedone",
+      "Penyemak ejaan",
+      "Sembang AI"
+    ],
+    "rows": [
+      [
+        "Tempat pembetulan dibuat",
+        "Dalam resume, reka letak kekal",
+        "Dalam teks yang anda taip",
+        "Dalam jawapan yang anda salin"
+      ],
+      [
+        "Kemahiran atau alamat berulang",
+        "Sentiasa disemak",
+        "Biasanya tidak",
+        "Jika anda minta"
+      ],
+      [
+        "Menunjukkan bahagian yang salah",
+        "Ya",
+        "Menggariskan perkataan",
+        "Jika anda minta"
+      ],
+      [
+        "Paling sesuai untuk",
+        "Resume penuh sebelum dihantar",
+        "Menaip dalam mana-mana aplikasi",
+        "Menulis semula satu ayat"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Apa yang masih perlu anda semak sendiri",
+    "intro": "Penyemak melihat teks, bukan kerjaya anda. Ia tidak tahu sama ada perkara ini salah:",
+    "items": [
+      [
+        "Fakta",
+        "Tarikh, jawatan, angka dan nama syarikat.",
+        [
+          "Mac 2022 - Semasa",
+          "Pereka UI/UX"
+        ]
+      ],
+      [
+        "Maklumat hubungan",
+        "Hubungi nombor itu dan hantar e-mel kepada diri sendiri.",
+        [
+          "+60 12 345 0000",
+          "aisyah.ahmad@example.com"
+        ]
+      ],
+      [
+        "Nama yang kelihatan seperti salah taip",
+        "Abaikan pembetulan yang mengubah nama produk, program atau keluarga.",
+        [
+          "Studio Monsun",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Iklan jawatan",
+        "Gunakan perkataan dalam iklan. Resume tanpa kesalahan pun mungkin tidak sesuai untuk jawatan itu.",
+        [
+          "Pengarah Seni"
+        ],
+        [
+          "Lihat contoh resume",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Bagaimana cara menyemak resume saya?",
+      "Siapkan kandungan dahulu dan kembali selepas berehat. Cari satu jenis kesalahan setiap kali: ejaan, kemudian kata kerja, kemudian tarikh. Biarkan semakan automatik mencari apa yang terlepas, dan baca sendiri nama, angka serta maklumat hubungan. Semak semula setiap kali anda mengubah teks untuk jawatan baharu."
+    ],
+    [
+      "Bolehkah AI menyemak resume saya?",
+      "Ya. AI bagus dalam mencari salah ejaan, imbuhan yang salah, perkataan yang tertinggal dan butiran yang ditulis dua kali. Ia tidak tahu sama ada tarikh, angka dan jawatan itu benar, jadi baca resume anda sebelum menghantarnya."
+    ],
+    [
+      "Adakah saya perlukan langganan?",
+      "Ya, untuk memuat turun resume sebagai PDF atau Word. Pelan Starter berharga $0.60 untuk 3 hari pertama, kemudian $29.99 sebulan."
+    ],
+    [
+      "Adakah resume saya akan ditulis semula?",
+      "Tidak. Ia membetulkan kesalahan dan membuang ulangan. Anda nampak teks sebelum dan selepas setiap pembetulan, dan tiada apa berubah sehingga anda menggunakannya."
+    ],
+    [
+      "Bolehkah saya buat asal pembetulan?",
+      "Ya. Anda boleh membuat asal satu atau semua pembetulan, dan mengabaikan cadangan yang anda tidak setuju."
+    ],
+    [
+      "Bolehkah saya menyemak resume dengan ChatGPT?",
+      "Ya, tetapi anda perlu menampal teks, meminta setiap jenis semakan dan menyalin pembetulan kembali ke fail. Di Resumedone, semuanya dibuat dalam resume itu sendiri, jadi reka letaknya kekal."
+    ],
+    [
+      "Fail apakah yang boleh saya muat naik?",
+      "Fail PDF, Word (DOC atau DOCX), ODT, TXT, RTF dan HTML, atau foto resume dalam format JPG, PNG atau HEIC.",
+      [
+        "Belum ada resume? Mulakan dengan templat",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Adakah kesalahan ejaan dalam resume penting?",
+      "Ya. Dalam kajian pada tahun 2023, 445 perekrut di Belgium menilai resume rekaan. Dengan lima kesalahan, peluang temu duga 18.5 mata peratusan lebih rendah berbanding tanpa kesalahan, dan dengan dua kesalahan 7.3 mata lebih rendah.",
+      [
+        "Sumber: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Adakah ini sama dengan semakan ATS?",
+      "Tidak. Semakan ATS memberi markah tentang sejauh mana perisian pengambilan pekerja dapat membaca resume atau sepadan dengan jawatan. Penyemak ini membetulkan bahasa: ejaan, tatabahasa, tanda baca dan ulangan. Ia tidak memberi skor ATS."
+    ]
+  ],
+  "band": {
+    "title": "Cari kesalahan sebelum perekrut menemuinya.",
+    "text": "Mulakan semakan, gunakan pembetulan dan hantar versi yang telah dibetulkan."
+  },
+  "footer": {
+    "title": "Majukan kerjaya anda dengan alat resume profesional TERBAIK",
+    "note": "Memuat turun resume dalam DOCX atau PDF memerlukan langganan.",
+    "plans": [
+      [
+        "Pelan Permulaan:",
+        "Sepanjang 3 hari pertama langganan, anda boleh mencipta seberapa banyak resume yang anda mahukan menggunakan pelbagai templat dalam pembina resume kami. Harga pengenalan untuk 3 hari pertama ialah $0.60. Selepas itu, langganan akan diteruskan secara automatik pada harga $29.99 sebulan."
+      ],
+      [
+        "Pelan penjimatan lanjutan:",
+        "Pelan langganan ini membantu anda berjimat dalam jangka panjang dan menawarkan pelbagai manfaat untuk mencipta resume. Anda menikmati harga pengenalan sebanyak $9.99 untuk bulan pertama. Selepas itu, langganan akan diperbaharui secara automatik pada kadar tahunan sebanyak $89.99."
+      ]
+    ],
+    "pay": "Kaedah pembayaran yang kami terima:",
+    "navs": [
+      "Pengaki",
+      "Pengaki 2"
+    ],
+    "links": [
+      [
+        "Log masuk",
+        "Hubungi Kami",
+        "Batalkan Langganan"
+      ],
+      [
+        "Terma & Syarat",
+        "Terma dan Syarat Jualan",
+        "Dasar Privasi",
+        "Dasar Kuki",
+        "Notis undang-undang"
+      ]
+    ],
+    "address": "Alamat:"
+  },
+  "ui": {
+    "skip": "Langkau ke kandungan",
+    "home": "Laman utama",
+    "homeLabel": "Laman utama {brand}",
+    "breadcrumb": "Laluan halaman",
+    "account": "Akaun",
+    "language": "Pilih bahasa dan rantau",
+    "close": "Tutup",
+    "login": "Log masuk",
+    "updated": "Dikemas kini",
+    "faq": "Soalan tentang semakan resume",
+    "imageAlt": "Panel dengan kesalahan dalam resume, di sebelah resume itu",
+    "appName": "Penyemak resume {brand}",
+    "features": [
+      "Sebelum dan selepas bagi setiap pembetulan",
+      "Gunakan, abaikan atau buat asal pembetulan"
+    ],
+    "name": "Semakan",
+    "types": {
+      "all": "Semua",
+      "spelling": "Ejaan",
+      "grammar": "Tatabahasa dan tanda baca",
+      "repeated": "Butiran berulang"
+    },
+    "sections": {
+      "contact": "Maklumat hubungan",
+      "summary": "Ringkasan profesional",
+      "employment": "Sejarah pekerjaan",
+      "skills": "Kemahiran"
+    },
+    "before": "Sebelum",
+    "after": "Selepas",
+    "removed": "Dibuang",
+    "fix": "Gunakan",
+    "dismiss": "Abaikan",
+    "undo": "Buat asal",
+    "undoAll": "Buat asal semua",
+    "filter": "Tapis kesalahan",
+    "list": "Kesalahan mengikut bahagian",
+    "preview": "Pratonton contoh resume",
+    "done": "Semua kesalahan dibetulkan",
+    "doneText": "Tiada lagi kesalahan. Resume anda sedia untuk dihantar.",
+    "count": "{n} daripada {total} selesai",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Gunakan {n} pembetulan",
+      "other": "Gunakan {n} pembetulan"
+    },
+    "left": {
+      "zero": "Tiada kesalahan",
+      "one": "{n} kesalahan",
+      "other": "{n} kesalahan"
+    },
+    "steps": {
+      "file": "Nur-Aisyah-Ahmad.pdf",
+      "uploaded": "Dimuat naik",
+      "tile": "Semak semula resume",
+      "tileText": "Kesilapan taip, tatabahasa dan lain-lain",
+      "applied": {
+        "one": "{n} pembetulan digunakan",
+        "other": "{n} pembetulan digunakan"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Abaikan",
+      "ask": "Cari salah taip dalam baris ini:",
+      "copy": "Salin",
+      "copied": "Disalin"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Nur Aisyah",
+      "{last}": "Ahmad",
+      "{title}": "Pengarah Seni",
+      "{address}": [
+        2,
+        ", 50480, Malaysia"
+      ],
+      "{phone}": "+60 12 345 0000",
+      "{email}": "aisyah.ahmad@example.com",
+      "{^h.summary}": "RINGKASAN",
+      "{sum}": "Profesional reka bentuk yang kreatif dan teliti, meminati penjenamaan, penceritaan visual dan reka bentuk berpaksikan pengguna. Komited menggabungkan estetika dengan matlamat perniagaan.",
+      "{^h.links}": "PAUTAN",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/aisyah-ahmad",
+      "{w.1.n}:": "Laman web:",
+      "{w.1.u}": "aisyah-ahmad.example.com",
+      "{^h.langs}": "BAHASA",
+      "{g.0}": "Bahasa Melayu",
+      "{g.1}": "Bahasa Inggeris",
+      "{g.2}": "Bahasa Perancis",
+      "{^h.hobbies}": "HOBI",
+      "{hob}": "Seni, Mengembara, Fotografi, Sukan, Filem",
+      "{^h.pubs}": "PENERBITAN",
+      "{pub.t}": "Strategi Penjenamaan Visual dalam Landskap Digital yang Berubah",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Mei 2021",
+      "{^h.work}": "PENGALAMAN KERJA",
+      "{e.0.c}": "Studio Monsun",
+      "{e.0.l}#0": "Penang",
+      "{e.0.d}": "Mac 2022 - Semasa",
+      "{e.0.b.0}": "Mengetuai arah kreatif projek penjenamaan dan pemasaran.",
+      "{e.0.b.1}": [
+        "Membimbing dan melatih ahli ",
+        0,
+        " junior."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Penang",
+      "{e.1.d}": "Jun 2019 - Feb 2022",
+      "{e.1.t}": "Pereka UI/UX",
+      "{e.1.b.0}": [
+        "Membangun ",
+        3,
+        " pemasaran di saluran digital."
+      ],
+      "{e.1.b.1}": "Menyelaras dengan pereka dan pembangun untuk penghantaran tepat pada masa.",
+      "{e.2.c}": "Meranti Media",
+      "{e.0.l}#2": "Penang",
+      "{e.2.d}": "Jan 2016 - Mei 2019",
+      "{e.2.t}": "Pereka Grafik Junior",
+      "{e.2.b.0}": "Menyokong kakitangan senior dalam operasi harian dan komunikasi pelanggan.",
+      "{e.2.b.1}": "Menyediakan laporan dan pembentangan untuk pengurusan.",
+      "{^h.edu}": "PENDIDIKAN",
+      "{d.0.c}": "Universiti Malaya",
+      "{d.0.l}#0": "Kuala Lumpur",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Sarjana Komunikasi Visual",
+      "{d.0.b.0}": "Pengkhususan dalam pengurusan, pemasaran dan komunikasi.",
+      "{d.0.b.1}": "Bergraduat dengan kepujian; tesis mengenai inovasi industri.",
+      "{d.1.c}": "Universiti Teknologi MARA (UiTM)",
+      "{d.0.l}#1": "Kuala Lumpur",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Sarjana Muda Seni Reka Grafik",
+      "{d.1.b.0}": "Asas pentadbiran perniagaan dan ekonomi.",
+      "{d.1.b.1}": "Ahli aktif persatuan pelajar, menganjurkan seminar.",
+      "{^h.skills}": "KEMAHIRAN",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikasi",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Monsun",
+        "title": "Salah ejaan",
+        "why": "“Pasuakn” tersusun salah: ejaan yang betul ialah “pasukan”.",
+        "before": "pasuakn",
+        "after": "pasukan",
+        "context": [
+          "Membimbing dan melatih ahli ",
+          "pasukan",
+          " junior."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Kemahiran",
+        "title": "Kemahiran berulang",
+        "why": "“Adobe Photoshop” muncul lebih daripada sekali dalam kemahiran.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikasi",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Alamat",
+        "title": "Alamat berulang",
+        "why": "Tempat yang sama muncul lebih daripada sekali dalam alamat.",
+        "before": "Kuala Lumpur, Kuala Lumpur",
+        "after": "Kuala Lumpur",
+        "context": [
+          "",
+          "Kuala Lumpur",
+          ", 50480, Malaysia"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Imbuhan tertinggal",
+        "why": "Selepas “dan” perlu kata kerja yang selari: “melaksanakan”.",
+        "before": "dan laksana kempen",
+        "after": "dan melaksanakan kempen",
+        "context": [
+          "Membangun ",
+          "dan melaksanakan kempen",
+          " pemasaran di saluran digital."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

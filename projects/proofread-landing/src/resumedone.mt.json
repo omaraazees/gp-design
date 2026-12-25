@@ -1,0 +1,443 @@
+{
+  "lang": "mt",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Iċċekkja s-CV bl-AI: Ortografija u Grammatika",
+  "description": "Iċċekkja s-CV tiegħek bl-AI. Sib żbalji tal-ortografija, tal-grammatika u tal-punteġġjatura, ara kull korrezzjoni u applikaha direttament fis-CV.",
+  "crumb": "Iċċekkjar tas-CV",
+  "h1": [
+    "Iċċekkja s-CV",
+    "bl-AI"
+  ],
+  "lead": "Iċċekkja s-CV taqsima b'taqsima. Tara kull żball tal-ortografija u tal-grammatika bil-korrezzjoni tiegħu, u tapplikahom wieħed wieħed jew kollha f'daqqa.",
+  "ctaUpload": "Tella' s-CV tiegħi",
+  "ctaCreate": "Oħloq CV ġdid",
+  "ctaHeader": "Ibda",
+  "answer": {
+    "h2": "X'jagħmel l-iċċekkjar tas-CV ta' Resumedone?",
+    "text": "L-iċċekkjar tas-CV ta' Resumedone huwa għodda tal-AI li taqra s-CV kollu: ortografija, grammatika, punteġġjatura u dettalji ripetuti. Il-korrezzjonijiet isiru fis-CV innifsu. Għal kull żball tara f'liema taqsima jinsab, x'inhu ħażin u kif ikun it-test qabel u wara. Tista' tapplika l-korrezzjonijiet waħda waħda jew kollha f'daqqa, u tħassarhom jekk tbiddel fehmtek.",
+    "tabs": "Uri żball fis-CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Jaħdem ma' fajls PDF, Word, ODT, TXT, RTF u HTML, jew ma' ritratt tas-CV. Biex tniżżlu bħala PDF jew Word trid abbonament."
+  },
+  "checks": {
+    "h2": "X'isib l-iċċekkjar tas-CV",
+    "intro": "Huwa ċċekkjar tal-ortografija u tal-grammatika għas-CV, fejn il-biċċa l-kbira tal-linji huma frażijiet qosra. Ir-riżultati jidhru f'dawn it-tliet gruppi.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Żbalji li m'għadekx tara",
+        "text": "Wara l-għaxar qarja, l-għajn iddaħħal waħedha l-kelma t-tajba. Tinqara kull taqsima, anke t-titli tax-xogħol u l-intestaturi.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatika li tfalli fil-punti",
+        "text": "F'linji qosra huwa faċli tħallat is-singular mal-plural. Ma' kull korrezzjoni hemm miktub għaliex jinbidel it-test.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "L-istess dettall darbtejn",
+        "text": "Ħila miktuba darbtejn, jew belt ripetuta fl-indirizz. Jiġri spiss meta timporta fajl antik.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kif tiċċekkja s-CV f'4 passi",
+    "items": [
+      [
+        "Żid is-CV",
+        "Tella' l-fajl li għandek jew oħloq CV ġdid fl-editur."
+      ],
+      [
+        "Ibda l-iċċekkjar",
+        "Iftaħ l-aħħar pass tal-editur u agħżel il-qari tal-provi. Jinqraw it-taqsimiet kollha."
+      ],
+      [
+        "Ara l-korrezzjonijiet",
+        "Qabbel qabel u wara. Applika dawk li taqbel magħhom, injora l-oħrajn jew applika kollox."
+      ],
+      [
+        "Aqrah darb'oħra u niżżlu",
+        "Iċċekkja int l-ismijiet, id-dati u n-numri. Imbagħad issejvja s-CV bħala PDF jew Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Iċċekkjar tas-CV, spell checker jew chat tal-AI?",
+    "intro": "It-tlieta jsibu żbalji. Id-differenza hi x'jafu dwar is-CV tiegħek u kemm jibqagħlek xogħol.",
+    "cols": [
+      "Iċċekkjar Resumedone",
+      "Spell checker",
+      "Chat tal-AI"
+    ],
+    "rows": [
+      [
+        "Fejn tmur il-korrezzjoni",
+        "Fis-CV, id-disinn jibqa'",
+        "Fit-test li qed tikteb",
+        "F'risposta li tikkopja"
+      ],
+      [
+        "Ħiliet jew indirizz ripetuti",
+        "Dejjem jiġu ċċekkjati",
+        "Normalment le",
+        "Jekk titlob"
+      ],
+      [
+        "Juri t-taqsima bl-iżball",
+        "Iva",
+        "Jagħmel sing taħt il-kelma",
+        "Jekk titlob"
+      ],
+      [
+        "L-aħjar għal",
+        "CV sħiħ qabel tibagħtu",
+        "Kitba fi kwalunkwe app",
+        "Biex tibdel sentenza"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "X'għad trid tiċċekkja int",
+    "intro": "L-iċċekkjar jara t-test, mhux il-karriera tiegħek. Ma jistax ikun jaf jekk dawn humiex ħżiena:",
+    "items": [
+      [
+        "Fatti",
+        "Dati, titli tax-xogħol, numri u ismijiet ta' kumpaniji.",
+        [
+          "Mar 2022 - Preżenti",
+          "Disinjatur UI/UX"
+        ]
+      ],
+      [
+        "Dettalji ta' kuntatt",
+        "Ċempel in-numru u ibgħat email lilek innifsek.",
+        [
+          "+356 2123 0000",
+          "maria.borg@example.com"
+        ]
+      ],
+      [
+        "Ismijiet li jixbhu żbalji",
+        "Injora korrezzjoni li tibdel prodott, programm jew kunjom.",
+        [
+          "Studio Majjistral",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Ir-reklam tax-xogħol",
+        "Uża l-kliem tar-reklam. CV mingħajr żbalji xorta jista' ma jkunx tajjeb għax-xogħol.",
+        [
+          "Direttur Artistiku"
+        ],
+        [
+          "Ara eżempji ta' CV",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kif niċċekkja s-CV tiegħi?",
+      "L-ewwel lesti l-kontenut u erġa' lura wara pawża. Fittex tip wieħed ta' żball kull darba: ortografija, imbagħad verbi, imbagħad dati. Ħalli ċċekkjar awtomatiku jsib dak li ħarablek, u aqra int l-ismijiet, in-numri u l-kuntatti. Erġa' ċċekkja kull darba li tibdel it-test għal xogħol ġdid."
+    ],
+    [
+      "L-AI tista' tiċċekkja s-CV tiegħi?",
+      "Iva. L-AI tajba biex issib żbalji tal-ortografija, singular u plural imħalltin, kliem nieqes u dettalji miktuba darbtejn. Ma tafx jekk id-dati, in-numri u t-titli humiex veri, għalhekk aqra s-CV qabel tibagħtu."
+    ],
+    [
+      "Għandi bżonn abbonament?",
+      "Iva, biex tniżżel is-CV bħala PDF jew Word. Il-pjan Starter jiswa $0.60 għall-ewwel 3 ijiem, imbagħad ikompli bi $29.99 fix-xahar."
+    ],
+    [
+      "Is-CV tiegħi jinkiteb mill-ġdid?",
+      "Le. L-iċċekkjar jirranġa żbalji u jneħħi ripetizzjonijiet. Tara t-test qabel u wara kull korrezzjoni, u ma jinbidel xejn qabel ma tapplikaha."
+    ],
+    [
+      "Nista' nħassar korrezzjoni?",
+      "Iva. Tista' treġġa' lura korrezzjoni waħda jew kollha, u tinjora suġġeriment li ma taqbilx miegħu."
+    ],
+    [
+      "Nista' niċċekkja s-CV b'ChatGPT?",
+      "Iva, imma trid tippejstja t-test, titlob kull tip ta' ċċekkjar u tikkopja l-korrezzjonijiet lura. F'Resumedone jsiru fis-CV innifsu, għalhekk id-disinn jibqa' l-istess."
+    ],
+    [
+      "Liema fajls nista' ntella'?",
+      "Fajls PDF, Word (DOC jew DOCX), ODT, TXT, RTF u HTML, jew ritratt tas-CV bħala JPG, PNG jew HEIC.",
+      [
+        "Għad m'għandekx CV? Ibda b'mudell",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "L-iżbalji tal-ortografija fis-CV jimpurtaw?",
+      "Iva. Fi studju tal-2023, 445 reklutatur fil-Belġju vvalutaw CVs ivvintati. B'ħames żbalji, iċ-ċans ta' intervista kien 18.5 punti perċentwali inqas milli mingħajr żbalji, u b'żewġ żbalji 7.3 punti inqas.",
+      [
+        "Sors: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Huwa l-istess bħal ċekk ATS?",
+      "Le. Ċekk ATS jagħti punteġġ skont kemm is-softwer tar-reklutaġġ jaqra tajjeb is-CV jew kemm jaqbel ma' xogħol. Dan l-iċċekkjar jirranġa l-lingwa: ortografija, grammatika, punteġġjatura u ripetizzjonijiet. Ma jagħtix punteġġ ATS."
+    ]
+  ],
+  "band": {
+    "title": "Sib l-iżball qabel ma jsibu r-reklutatur.",
+    "text": "Ibda l-iċċekkjar, applika l-korrezzjonijiet u ibgħat il-verżjoni rranġata."
+  },
+  "footer": {
+    "title": "Avvanza l-karriera tiegħek bl-aħjar għodda għall-professjoni tar-reżumè",
+    "note": "It-tniżżil ta' resume f'DOCX jew PDF jirrikjedi abbonament.",
+    "plans": [
+      [
+        "Pjan Starter:",
+        "Matul il-3 ijiem li ġejjin, ikollok l-għażla li toħloq kemm trid resumes minn diversi mudelli ta' resume fil-bennej tal-resume tagħna bħala parti minn abbonament. L-ewwel 3 ijiem huma offruti bħala offerta ta' skoperta għal $0.60 wara li l-abbonament awtomatikament ikompli għal $29.99 kull xahar."
+      ],
+      [
+        "Pjan ta' tfaddil avvanzat:",
+        "Dan il-pjan ta' abbonament jista' jiffrankalek flus fit-tul. Hemm diversi vantaġġi biex tikteb CV b'dan l-abbonament. L-abbonament jibda b'offerta ta' skoperta ta' kull xahar ta' $9.99, segwita minn ħlas ta' abbonament annwali awtomatiku ta' $89.99."
+      ]
+    ],
+    "pay": "Nirċievu dawn il-pagamenti:",
+    "navs": [
+      "Qiegħ il-paġna",
+      "Qiegħ il-paġna 2"
+    ],
+    "links": [
+      [
+        "Idħol",
+        "Ikkuntatjana",
+        "Ikkanċella s-sottoskrizzjoni"
+      ],
+      [
+        "Termini u Kundizzjonijiet",
+        "Termini u kundizzjonijiet tal-bejgħ",
+        "Politika tal-Privatezza",
+        "Politika tal-Cookies",
+        "Avviż legali"
+      ]
+    ],
+    "address": "Indirizz:"
+  },
+  "ui": {
+    "skip": "Mur għall-kontenut",
+    "home": "Paġna ewlenija",
+    "homeLabel": "Paġna ewlenija ta' {brand}",
+    "breadcrumb": "Il-post fis-sit",
+    "account": "Kont",
+    "language": "Agħżel lingwa u reġjun",
+    "close": "Agħlaq",
+    "login": "Idħol",
+    "updated": "Aġġornat:",
+    "faq": "Mistoqsijiet dwar l-iċċekkjar tas-CV",
+    "imageAlt": "Il-pannell bl-iżbalji ta' CV, ħdejn is-CV",
+    "appName": "Iċċekkjar tas-CV ta' {brand}",
+    "features": [
+      "Qabel u wara għal kull korrezzjoni",
+      "Applika, injora jew ħassar korrezzjoni"
+    ],
+    "name": "Iċċekkjar",
+    "types": {
+      "all": "Kollha",
+      "spelling": "Ortografija",
+      "grammar": "Grammatika u punteġġjatura",
+      "repeated": "Dettalji ripetuti"
+    },
+    "sections": {
+      "contact": "Informazzjoni Personali",
+      "summary": "Sommarju Professjonali",
+      "employment": "Storja tal-Impjieg",
+      "skills": "Ħiliet"
+    },
+    "before": "Qabel",
+    "after": "Wara",
+    "removed": "Imneħħi",
+    "fix": "Applika",
+    "dismiss": "Injora",
+    "undo": "Ħassar",
+    "undoAll": "Ħassar kollox",
+    "filter": "Iffiltra l-iżbalji",
+    "list": "Żbalji skont it-taqsima",
+    "preview": "Dehra tas-CV ta' eżempju",
+    "done": "L-iżbalji kollha kkoreġuti",
+    "doneText": "M'hemmx iżjed żbalji. Is-CV tiegħek lest biex jintbagħat.",
+    "count": "{n} minn {total} solvuti",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Applika {n} korrezzjoni",
+      "other": "Applika {n} korrezzjonijiet"
+    },
+    "left": {
+      "zero": "L-ebda żball",
+      "one": "{n} żball",
+      "other": "{n} żbalji"
+    },
+    "steps": {
+      "file": "Maria-Borg.pdf",
+      "uploaded": "Imtella'",
+      "tile": "Iċċekkja s-CV",
+      "tileText": "Żbalji, grammatika u aktar",
+      "applied": {
+        "one": "{n} korrezzjoni applikata",
+        "other": "{n} korrezzjonijiet applikati"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Injora",
+      "ask": "Sib l-iżbalji f'din il-linja:",
+      "copy": "Ikkopja",
+      "copied": "Ikkupjat"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Maria",
+      "{last}": "Borg",
+      "{title}": "Direttur Artistiku",
+      "{address}": [
+        2,
+        ", VLT 1000, Malta"
+      ],
+      "{phone}": "+356 2123 0000",
+      "{email}": "maria.borg@example.com",
+      "{^h.summary}": "DWAR DWARI",
+      "{sum}": "Professjonist dedikat b'esperjenza wiesgħa fil-maniġment, il-marketing u s-servizz tal-klijenti. Impenjat li nikseb riżultati eċċellenti.",
+      "{^h.links}": "ĦOLOQ",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/maria-borg",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "maria-borg.example.com",
+      "{^h.langs}": "LINGWI",
+      "{g.0}": "Malti",
+      "{g.1}": "Ingliż",
+      "{g.2}": "Franċiż",
+      "{^h.hobbies}": "PASSATEMPI",
+      "{hob}": "Arti, Ivvjaġġar, Fotografija, Sport, Films",
+      "{^h.pubs}": "PUBBLIKAZZJONIJIET",
+      "{pub.t}": "L-Evoluzzjoni tal-Branding u d-Disinn fl-Era Diġitali",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Mej 2021",
+      "{^h.work}": "ESPERJENZA TAX-XOGĦOL",
+      "{e.0.c}": "Studio Majjistral",
+      "{e.0.l}#0": "Birkirkara",
+      "{e.0.d}": "Mar 2022 - Preżenti",
+      "{e.0.b.0}": "Mexxejt id-direzzjoni kreattiva ta' proġetti ta' branding u marketing.",
+      "{e.0.b.1}": [
+        "Iggwidajt u ħarriġt ",
+        0,
+        " żgħażagħ tat-tim."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Birkirkara",
+      "{e.1.d}": "Ġun 2019 - Fra 2022",
+      "{e.1.t}": "Disinjatur UI/UX",
+      "{e.1.b.0}": [
+        "Żviluppajt u implimentajt kampanji ta' marketing ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Ikkoordinajt ma' disinjaturi u żviluppaturi biex il-proġetti jitwasslu fil-ħin.",
+      "{e.2.c}": "Aġenzija Ħarruba",
+      "{e.0.l}#2": "Birkirkara",
+      "{e.2.d}": "Jan 2016 - Mej 2019",
+      "{e.2.t}": "Disinjatur Grafiku Junior",
+      "{e.2.b.0}": "Appoġġjajt l-istaff anzjan fl-operat ta' kuljum u fil-komunikazzjoni mal-klijenti.",
+      "{e.2.b.1}": "Ħejjejt rapporti u preżentazzjonijiet għall-maniġment.",
+      "{^h.edu}": "EDUKAZZJONI",
+      "{d.0.c}": "University of Malta",
+      "{d.0.l}#0": "Msida",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master tal-Arti fil-Komunikazzjoni Viżiva",
+      "{d.0.b.0}": "Speċjalizzazzjoni fil-maniġment, marketing u komunikazzjoni.",
+      "{d.0.b.1}": "Iggradwajt b'unuri; teżi dwar l-innovazzjoni fl-industrija.",
+      "{d.1.c}": "MCAST",
+      "{d.0.l}#1": "Paola",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Baċċellerat tal-Arti fil-Disinn Grafiku",
+      "{d.1.b.0}": "Bażi fl-amministrazzjoni tan-negozju u l-ekonomija.",
+      "{d.1.b.1}": "Membru attiv tal-għaqda tal-istudenti, norganizza seminars.",
+      "{^h.skills}": "ĦILIET",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikazzjoni",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Majjistral",
+        "title": "Żball tal-ortografija",
+        "why": "“Memri” hija nieqsa minn b: il-kelma hija “membri”.",
+        "before": "memri",
+        "after": "membri",
+        "context": [
+          "Iggwidajt u ħarriġt ",
+          "membri",
+          " żgħażagħ tat-tim."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Ħila",
+        "title": "Ħila ripetuta",
+        "why": "“Adobe Photoshop” tidher aktar minn darba fil-ħiliet.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikazzjoni",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Indirizz",
+        "title": "Indirizz ripetut",
+        "why": "L-istess post jidher aktar minn darba fl-indirizz.",
+        "before": "Valletta, Valletta",
+        "after": "Valletta",
+        "context": [
+          "",
+          "Valletta",
+          ", VLT 1000, Malta"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Plural nieqes",
+        "why": "Hemm aktar minn kanal wieħed, għalhekk trid il-plural.",
+        "before": "fuq kanal diġitali",
+        "after": "fuq kanali diġitali",
+        "context": [
+          "Żviluppajt u implimentajt kampanji ta' marketing ",
+          "fuq kanali diġitali",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

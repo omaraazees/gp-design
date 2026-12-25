@@ -1,0 +1,443 @@
+{
+  "lang": "cs",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Kontrola Životopisu s AI: Pravopis a Gramatika",
+  "description": "Nechte si zkontrolovat životopis pomocí AI. Najděte chyby v pravopisu, gramatice a interpunkci a každou opravu použijte přímo v životopisu.",
+  "crumb": "Kontrola životopisu",
+  "h1": [
+    "Kontrola životopisu",
+    "s AI"
+  ],
+  "lead": "Projděte životopis sekci po sekci. U každé pravopisné a gramatické chyby vidíte opravu a použijete je jednu po druhé, nebo všechny najednou.",
+  "ctaUpload": "Nahrát můj životopis",
+  "ctaCreate": "Vytvořit nový životopis",
+  "ctaHeader": "Začít",
+  "answer": {
+    "h2": "Co dělá kontrola životopisu Resumedone?",
+    "text": "Kontrola životopisu Resumedone je nástroj s AI, který projde celý životopis: pravopis, gramatiku, interpunkci a opakované údaje. Opravy vloží přímo do životopisu. U každé chyby vidíte, ve které sekci je, co je špatně a jak text vypadá před a po. Opravy použijete jednu po druhé, nebo všechny najednou, a můžete je vrátit zpět.",
+    "tabs": "Ukázat chybu v životopisu",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Funguje se soubory PDF, Word, ODT, TXT, RTF a HTML nebo s fotkou životopisu. Ke stažení v PDF nebo Wordu je potřeba předplatné."
+  },
+  "checks": {
+    "h2": "Co kontrola životopisu najde",
+    "intro": "Je to kontrola pravopisu a gramatiky pro životopisy, kde většinu řádků tvoří krátké fráze. Výsledky uvidíte v těchto třech skupinách.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Překlepy, které už nevidíte",
+        "text": "Po desátém čtení si oko správné slovo doplní samo. Kontrola čte všechny sekce, i názvy pozic a nadpisy.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatika, která v odrážkách selhává",
+        "text": "V krátkých řádcích se snadno poplete pád nebo číslo. U každé opravy je uvedeno, proč se text mění.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Stejný údaj dvakrát",
+        "text": "Dovednost uvedená dvakrát nebo město, které se v adrese opakuje. Často se to stane při importu starého souboru.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Jak zkontrolovat životopis ve 4 krocích",
+    "items": [
+      [
+        "Přidejte životopis",
+        "Nahrajte soubor, který máte, nebo si v editoru vytvořte nový životopis."
+      ],
+      [
+        "Spusťte kontrolu",
+        "Otevřete poslední krok editoru a zvolte korekturu. Přečtou se všechny sekce."
+      ],
+      [
+        "Projděte opravy",
+        "Porovnejte před a po. Použijte ty, se kterými souhlasíte, ostatní zamítněte, nebo použijte všechny."
+      ],
+      [
+        "Přečtěte si ho ještě jednou a stáhněte",
+        "Jména, data a čísla zkontrolujte sami. Pak životopis uložte jako PDF nebo Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Kontrola životopisu, kontrola pravopisu, nebo AI chat?",
+    "intro": "Všechny tři najdou překlepy. Liší se tím, co vědí o vašem životopisu a kolik práce zbude na vás.",
+    "cols": [
+      "Kontrola Resumedone",
+      "Kontrola pravopisu",
+      "AI chat"
+    ],
+    "rows": [
+      [
+        "Kam se oprava vloží",
+        "Do životopisu, vzhled zůstane",
+        "Do textu, který píšete",
+        "Do odpovědi, kterou kopírujete"
+      ],
+      [
+        "Opakované dovednosti nebo adresa",
+        "Kontroluje se vždy",
+        "Obvykle ne",
+        "Když o to požádáte"
+      ],
+      [
+        "Ukáže sekci s chybou",
+        "Ano",
+        "Podtrhne slovo",
+        "Když o to požádáte"
+      ],
+      [
+        "Nejlepší pro",
+        "Celý životopis před odesláním",
+        "Psaní v jakékoli aplikaci",
+        "Přeformulování věty"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Co musíte pořád zkontrolovat sami",
+    "intro": "Kontrola vidí text, ne vaši kariéru. Nemůže vědět, jestli je špatně tohle:",
+    "items": [
+      [
+        "Fakta",
+        "Data, pracovní pozice, čísla a názvy firem.",
+        [
+          "bře 2022 - Současnost",
+          "UI/UX Designérka"
+        ]
+      ],
+      [
+        "Kontaktní údaje",
+        "Zavolejte na číslo a pošlete si e-mail.",
+        [
+          "+420 777 880 000",
+          "tereza.novakova@example.com"
+        ]
+      ],
+      [
+        "Jména, která vypadají jako překlepy",
+        "Zamítněte opravu, která mění produkt, program nebo příjmení.",
+        [
+          "Studio Severka",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Pracovní inzerát",
+        "Použijte slova z inzerátu. I životopis bez chyb může být pro danou práci špatný.",
+        [
+          "Art Directorka"
+        ],
+        [
+          "Podívejte se na vzory životopisů",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Jak si zkontroluji životopis?",
+      "Nejdřív dokončete obsah a vraťte se k němu po pauze. Při každém čtení hledejte jeden druh chyb: pravopis, pak slovesa, pak data. Automatická kontrola ať najde, co vám uniklo, jména, čísla a kontakty si přečtěte sami. Zkontrolujte ho znovu pokaždé, když text upravíte pro jinou pozici."
+    ],
+    [
+      "Umí AI zkontrolovat můj životopis?",
+      "Ano. AI dobře najde překlepy, chyby v pádech a čísle, chybějící slova i údaje uvedené dvakrát. Neví, jestli jsou data, čísla a pozice pravdivé, takže si životopis před odesláním přečtěte."
+    ],
+    [
+      "Potřebuji předplatné?",
+      "Ano, ke stažení životopisu v PDF nebo Wordu. Tarif Starter stojí $0.60 za první 3 dny a pak pokračuje za $29.99 měsíčně."
+    ],
+    [
+      "Přepíše kontrola můj životopis?",
+      "Ne. Opraví chyby a odstraní opakování. Vidíte text před každou opravou i po ní a nic se nezmění, dokud ji nepoužijete."
+    ],
+    [
+      "Můžu opravu vrátit zpět?",
+      "Ano. Vrátit zpět můžete jednu opravu nebo všechny a návrh, se kterým nesouhlasíte, můžete zamítnout."
+    ],
+    [
+      "Můžu životopis zkontrolovat v ChatGPT?",
+      "Ano, ale musíte vložit text, požádat o každou kontrolu a opravy zkopírovat zpátky. V Resumedone se udělají přímo v životopisu, takže vzhled zůstane stejný."
+    ],
+    [
+      "Jaké soubory můžu nahrát?",
+      "Soubory PDF, Word (DOC nebo DOCX), ODT, TXT, RTF a HTML nebo fotku životopisu ve formátu JPG, PNG nebo HEIC.",
+      [
+        "Životopis ještě nemáte? Začněte se šablonou",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Vadí pravopisné chyby v životopisu?",
+      "Ano. Ve studii z roku 2023 hodnotilo 445 náborářů v Belgii smyšlené životopisy. S pěti chybami byla šance na pohovor o 18,5 procentního bodu nižší než bez chyb, se dvěma chybami o 7,3 bodu nižší.",
+      [
+        "Zdroj: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Je to totéž co kontrola ATS?",
+      "Ne. Kontrola ATS hodnotí, jak dobře životopis přečte náborový software nebo jak odpovídá inzerátu. Tato kontrola opravuje jazyk: pravopis, gramatiku, interpunkci a opakování. Skóre ATS neukazuje."
+    ]
+  ],
+  "band": {
+    "title": "Najděte chybu dřív než náborář.",
+    "text": "Spusťte kontrolu, použijte opravy a pošlete opravenou verzi."
+  },
+  "footer": {
+    "title": "Posuňte svou kariéru dál s nejlepším nástrojem na tvorbu profesionálních životopisů",
+    "note": "Stahování životopisu ve formátu DOCX nebo PDF vyžaduje předplatné.",
+    "plans": [
+      [
+        "Startovací plán:",
+        "Během prvních 3 dnů předplatného můžete v našem online editoru vytvářet neomezený počet životopisů s využitím různých šablon. Toto zkušební období získáte za zvýhodněnou cenu $0.60. Po jeho uplynutí bude předplatné automaticky pokračovat za $29.99 měsíčně."
+      ],
+      [
+        "Pokročilý úsporný plán:",
+        "Tento plán předplatného vám pomůže z dlouhodobého hlediska ušetřit a nabízí řadu výhod při tvorbě životopisů. První měsíc získáte za zvýhodněnou cenu $9.99. Po jeho uplynutí se předplatné automaticky obnoví za roční poplatek ve výši $89.99."
+      ]
+    ],
+    "pay": "Přijímáme tyto platební metody:",
+    "navs": [
+      "Zápatí",
+      "Zápatí 2"
+    ],
+    "links": [
+      [
+        "Přihlásit se",
+        "Kontaktujte nás",
+        "Zrušit předplatné"
+      ],
+      [
+        "Podmínky užívání",
+        "Všeobecné obchodní podmínky",
+        "Zásady ochrany osobních údajů",
+        "Zásady používání cookies",
+        "Právní upozornění"
+      ]
+    ],
+    "address": "Adresa:"
+  },
+  "ui": {
+    "skip": "Přejít na obsah",
+    "home": "Domů",
+    "homeLabel": "Úvod {brand}",
+    "breadcrumb": "Drobečková navigace",
+    "account": "Účet",
+    "language": "Vyberte jazyk a region",
+    "close": "Zavřít",
+    "login": "Přihlásit se",
+    "updated": "Aktualizováno",
+    "faq": "Otázky ke kontrole životopisu",
+    "imageAlt": "Panel s chybami v životopisu vedle samotného životopisu",
+    "appName": "{brand} kontrola životopisu",
+    "features": [
+      "Před a po u každé opravy",
+      "Použít, zamítnout nebo vrátit opravu"
+    ],
+    "name": "Kontrola",
+    "types": {
+      "all": "Vše",
+      "spelling": "Pravopis",
+      "grammar": "Gramatika a interpunkce",
+      "repeated": "Opakované údaje"
+    },
+    "sections": {
+      "contact": "Kontaktní údaje",
+      "summary": "Profesní shrnutí",
+      "employment": "Pracovní zkušenosti",
+      "skills": "Dovednosti"
+    },
+    "before": "Před",
+    "after": "Po",
+    "removed": "Odstraněno",
+    "fix": "Použít opravu",
+    "dismiss": "Zamítnout",
+    "undo": "Vrátit",
+    "undoAll": "Vrátit vše",
+    "filter": "Filtrovat chyby",
+    "list": "Chyby podle sekcí",
+    "preview": "Náhled ukázkového životopisu",
+    "done": "Všechny chyby opraveny",
+    "doneText": "Žádné další chyby. Váš životopis je připraven k odeslání.",
+    "count": "Vyřešeno: {n} z {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Použít {n} opravu",
+      "other": "Použít opravy ({n})"
+    },
+    "left": {
+      "zero": "Žádné chyby",
+      "one": "{n} chyba",
+      "other": "Chyby: {n}"
+    },
+    "steps": {
+      "file": "Tereza-Nováková.pdf",
+      "uploaded": "Nahráno",
+      "tile": "Korektura životopisu",
+      "tileText": "Překlepy, gramatika a další",
+      "applied": {
+        "one": "{n} oprava použita",
+        "other": "Použité opravy: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignorovat",
+      "ask": "Najdi překlepy v tomto řádku:",
+      "copy": "Kopírovat",
+      "copied": "Zkopírováno"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Tereza",
+      "{last}": "Nováková",
+      "{title}": "Art Directorka",
+      "{address}": [
+        2,
+        ", 110 00, Česká republika"
+      ],
+      "{phone}": "+420 777 880 000",
+      "{email}": "tereza.novakova@example.com",
+      "{^h.summary}": "PROFESNÍ SHRNUTÍ",
+      "{sum}": "Kreativní a pečlivá designová profesionálka se zápalem pro branding, vizuální vyprávění a design zaměřený na uživatele. Usiluje o propojení estetiky s obchodními cíli.",
+      "{^h.links}": "ODKAZY",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/tereza-novakova",
+      "{w.1.n}:": "Web:",
+      "{w.1.u}": "tereza-novakova.example.com",
+      "{^h.langs}": "JAZYKY",
+      "{g.0}": "Čeština",
+      "{g.1}": "Angličtina",
+      "{g.2}": "Francouzština",
+      "{^h.hobbies}": "KONÍČKY",
+      "{hob}": "Umění, Cestování, Fotografie, Sport, Filmy",
+      "{^h.pubs}": "PUBLIKACE",
+      "{pub.t}": "Budoucnost vizuálního vyprávění: Jak design mění komunikaci",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 kvě 2021",
+      "{^h.work}": "PRACOVNÍ ZKUŠENOSTI",
+      "{e.0.c}": "Studio Severka",
+      "{e.0.l}#0": "Brno",
+      "{e.0.d}": "bře 2022 - Současnost",
+      "{e.0.b.0}": "Kreativní vedení brandingových a marketingových projektů.",
+      "{e.0.b.1}": [
+        "Mentoring a ",
+        0,
+        " juniorních členů týmu."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Brno",
+      "{e.1.d}": "čvn 2019 - úno 2022",
+      "{e.1.t}": "UI/UX Designérka",
+      "{e.1.b.0}": [
+        "Vývoj a realizace marketingových kampaní ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinace s designéry a vývojáři pro včasné dodání projektů.",
+      "{e.2.c}": "Agentura Lípa",
+      "{e.0.l}#2": "Brno",
+      "{e.2.d}": "led 2016 - kvě 2019",
+      "{e.2.t}": "Junior Grafická Designérka",
+      "{e.2.b.0}": "Podpora seniorních kolegů v každodenním provozu a komunikaci s klienty.",
+      "{e.2.b.1}": "Příprava reportů a prezentací pro vedení.",
+      "{^h.edu}": "VZDĚLÁNÍ",
+      "{d.0.c}": "UMPRUM Praha",
+      "{d.0.l}#0": "Praha",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Magistr umění v oboru Grafický design",
+      "{d.0.b.0}": "Specializace na management, marketing a komunikaci.",
+      "{d.0.b.1}": "Absolvování s vyznamenáním; diplomová práce o inovacích v oboru.",
+      "{d.1.c}": "Univerzita Karlova",
+      "{d.0.l}#1": "Praha",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bakalář v oboru Vizuální komunikace",
+      "{d.1.b.0}": "Základy podnikové ekonomiky a ekonomie.",
+      "{d.1.b.1}": "Aktivní člen studentského spolku, organizace seminářů.",
+      "{^h.skills}": "DOVEDNOSTI",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikace",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Severka",
+        "title": "Překlep",
+        "why": "Slovu “školní” chybí písmeno e: správně je “školení”.",
+        "before": "školní",
+        "after": "školení",
+        "context": [
+          "Mentoring a ",
+          "školení",
+          " juniorních členů týmu."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Dovednost",
+        "title": "Opakovaná dovednost",
+        "why": "“Adobe Photoshop” je v dovednostech uvedeno vícekrát.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikace",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresa",
+        "title": "Opakovaná adresa",
+        "why": "Stejné místo je v adrese uvedeno vícekrát.",
+        "before": "Praha, Praha",
+        "after": "Praha",
+        "context": [
+          "",
+          "Praha",
+          ", 110 00, Česká republika"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Špatné číslo",
+        "why": "Kanálů je víc, takže patří množné číslo.",
+        "before": "v digitálních kanálu",
+        "after": "v digitálních kanálech",
+        "context": [
+          "Vývoj a realizace marketingových kampaní ",
+          "v digitálních kanálech",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

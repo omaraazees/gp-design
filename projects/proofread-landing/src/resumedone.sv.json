@@ -1,0 +1,443 @@
+{
+  "lang": "sv",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Granska CV med AI: Stavning och Grammatik",
+  "description": "Granska ditt CV med AI. Hitta fel i stavning, grammatik och skiljetecken, se varje rättning före och efter och inför den direkt i ditt CV.",
+  "crumb": "CV granskning",
+  "h1": [
+    "Granska CV",
+    "med AI"
+  ],
+  "lead": "Granska ditt CV del för del. Du ser varje stav- och grammatikfel tillsammans med rättningen och inför dem en i taget eller alla på en gång.",
+  "ctaUpload": "Ladda upp mitt CV",
+  "ctaCreate": "Skapa nytt CV",
+  "ctaHeader": "Kom igång",
+  "answer": {
+    "h2": "Vad gör Resumedones CV-granskning?",
+    "text": "Resumedones CV-granskning är ett AI-verktyg som går igenom hela CV:t efter fel i stavning, grammatik, skiljetecken och upprepade uppgifter, och för in rättningarna i själva CV:t. För varje fel ser du vilken del det står i, vad som är fel och hur texten ser ut före och efter. Du inför rättningarna en i taget eller alla på en gång, och du kan ångra dem.",
+    "tabs": "Visa ett fel i CV:t",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Fungerar med PDF-, Word-, ODT-, TXT-, RTF- och HTML-filer, eller ett foto av ditt CV. För nedladdning som PDF eller Word krävs ett abonnemang."
+  },
+  "checks": {
+    "h2": "Det här hittar CV-granskningen",
+    "intro": "Det är en stavnings- och grammatikkontroll för CV:n, där de flesta rader är korta fraser. Resultaten visas i de här tre grupperna.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Skrivfel du inte längre ser",
+        "text": "Efter tionde genomläsningen fyller ögat själv i rätt ord. Granskningen läser alla delar, även jobbtitlar och rubriker.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatik som brister i punktlistor",
+        "text": "I korta rader försvinner pluraländelsen lätt. Vid varje rättning står varför texten ändras.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Samma uppgift två gånger",
+        "text": "En färdighet som står två gånger, eller en stad som upprepas i adressen. Det händer ofta när du importerar en gammal fil.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Så granskar du ditt CV i 4 steg",
+    "items": [
+      [
+        "Lägg till ditt CV",
+        "Ladda upp filen du har, eller skapa ett nytt CV i redigeraren."
+      ],
+      [
+        "Starta granskningen",
+        "Öppna sista steget i redigeraren och välj korrekturläsning. Alla delar läses."
+      ],
+      [
+        "Gå igenom rättningarna",
+        "Jämför före och efter. Inför dem du håller med om, avvisa resten, eller inför alla."
+      ],
+      [
+        "Läs en gång till och ladda ner",
+        "Kontrollera namn, datum och siffror själv. Spara sedan ditt CV som PDF eller Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV-granskning, stavningskontroll eller AI-chatt?",
+    "intro": "Alla tre hittar skrivfel. Skillnaden är vad de vet om ditt CV och hur mycket arbete du själv har kvar.",
+    "cols": [
+      "Resumedones granskning",
+      "Stavningskontroll",
+      "AI-chatt"
+    ],
+    "rows": [
+      [
+        "Var rättningen hamnar",
+        "I ditt CV, layouten behålls",
+        "I texten du skriver",
+        "I ett svar du kopierar"
+      ],
+      [
+        "Upprepade färdigheter eller adress",
+        "Kontrolleras alltid",
+        "Oftast inte",
+        "Om du ber om det"
+      ],
+      [
+        "Visar delen där felet finns",
+        "Ja",
+        "Stryker under ordet",
+        "Om du ber om det"
+      ],
+      [
+        "Bäst för",
+        "Ett helt CV innan du skickar det",
+        "Skrivande i alla appar",
+        "Att formulera om en mening"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Det här måste du fortfarande kontrollera själv",
+    "intro": "En granskning ser texten, inte din karriär. Den kan inte veta om det här är fel:",
+    "items": [
+      [
+        "Fakta",
+        "Datum, jobbtitlar, siffror och företagsnamn.",
+        [
+          "mar 2022 - Pågående",
+          "UI/UX Designer"
+        ]
+      ],
+      [
+        "Kontaktuppgifter",
+        "Ring numret och mejla dig själv.",
+        [
+          "+46 70 123 0000",
+          "astridlindqvist@example.com"
+        ]
+      ],
+      [
+        "Namn som liknar skrivfel",
+        "Avvisa en rättning som ändrar en produkt, ett program eller ett efternamn.",
+        [
+          "Studio Norrsken",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Jobbannonsen",
+        "Använd orden i annonsen. Ett CV utan fel kan ändå vara fel för jobbet.",
+        [
+          "Art Director"
+        ],
+        [
+          "Se CV-exempel",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hur korrekturläser jag mitt CV?",
+      "Gör klart innehållet först och kom tillbaka efter en paus. Leta efter en typ av fel i taget: stavning, sedan verb, sedan datum. Låt en automatisk granskning hitta det du missat, och läs namn, siffror och kontaktuppgifter själv. Granska igen varje gång du anpassar texten till ett nytt jobb."
+    ],
+    [
+      "Kan AI korrekturläsa mitt CV?",
+      "Ja. AI är bra på stavning, singular och plural, saknade ord och uppgifter som står två gånger. Den vet inte om datum, siffror och jobbtitlar stämmer, så läs ditt CV själv innan du skickar det."
+    ],
+    [
+      "Behöver jag ett abonnemang?",
+      "Ja, för att ladda ner ditt CV som PDF eller Word. Starter-planen kostar $0.60 för de första 3 dagarna och fortsätter sedan för $29.99 per månad."
+    ],
+    [
+      "Skrivs mitt CV om?",
+      "Nej. Granskningen rättar fel och tar bort upprepningar. Du ser texten före och efter varje rättning, och inget ändras förrän du inför den."
+    ],
+    [
+      "Kan jag ångra en rättning?",
+      "Ja. Du kan ångra en rättning eller alla, och avvisa ett förslag du inte håller med om."
+    ],
+    [
+      "Kan jag använda ChatGPT för mitt CV?",
+      "Ja, men du måste klistra in texten, be om varje typ av kontroll och kopiera tillbaka rättningarna. I Resumedone görs de i själva CV:t, så layouten är densamma."
+    ],
+    [
+      "Vilka filer kan jag ladda upp?",
+      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- och HTML-filer, eller ett foto av ditt CV som JPG, PNG eller HEIC.",
+      [
+        "Inget CV än? Börja med en mall",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Spelar stavfel i ett CV någon roll?",
+      "Ja. I en studie från 2023 bedömde 445 rekryterare i Belgien påhittade CV:n. Med fem stavfel var chansen till intervju 18,5 procentenheter lägre än utan fel, och med två fel 7,3 procentenheter lägre.",
+      [
+        "Källa: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Är det samma sak som en ATS-kontroll?",
+      "Nej. En ATS-kontroll ger poäng för hur väl rekryteringssystem kan läsa ditt CV eller hur väl det passar en annons. Den här granskningen rättar språket: stavning, grammatik, skiljetecken och upprepningar. Du får inga ATS-poäng."
+    ]
+  ],
+  "band": {
+    "title": "Hitta felet innan rekryteraren gör det.",
+    "text": "Starta granskningen, inför rättningarna och skicka den rättade versionen."
+  },
+  "footer": {
+    "title": "Ta nästa steg i karriären med det bästa professionella CV-verktyget",
+    "note": "Att ladda ner ett CV i DOCX eller PDF kräver en prenumeration.",
+    "plans": [
+      [
+        "Startplan:",
+        "Under de första 3 dagarna kan du skapa så många CV:n du vill och välja bland flera mallar i vårt CV-verktyg. Provperioden kostar $0.60. Därefter fortsätter prenumerationen automatiskt för $29.99 per månad."
+      ],
+      [
+        "Förmånspaket:",
+        "Med den här prenumerationen kan du spara pengar på sikt och dra nytta av flera fördelar när du skriver ditt CV. Den första månaden kostar $9.99. Därefter förnyas prenumerationen automatiskt för $89.99 per år."
+      ]
+    ],
+    "pay": "Vi accepterar dessa betalningsmetoder:",
+    "navs": [
+      "Sidfot",
+      "Sidfot 2"
+    ],
+    "links": [
+      [
+        "Logga in",
+        "Kontakta oss",
+        "Avsluta prenumerationen"
+      ],
+      [
+        "Användarvillkor",
+        "Allmänna försäljningsvillkor",
+        "Integritetspolicy",
+        "Cookiepolicy",
+        "Juridiskt meddelande"
+      ]
+    ],
+    "address": "Adress:"
+  },
+  "ui": {
+    "skip": "Hoppa till innehållet",
+    "home": "Hem",
+    "homeLabel": "{brand} startsida",
+    "breadcrumb": "Brödsmulor",
+    "account": "Konto",
+    "language": "Välj språk och region",
+    "close": "Stäng",
+    "login": "Logga in",
+    "updated": "Uppdaterat",
+    "faq": "Frågor om CV-granskning",
+    "imageAlt": "Granskningspanelen med felen i ett CV, bredvid CV:t",
+    "appName": "{brand} CV-granskning",
+    "features": [
+      "Före och efter vid varje rättning",
+      "Inför, avvisa eller ångra en rättning"
+    ],
+    "name": "Granskning",
+    "types": {
+      "all": "Alla",
+      "spelling": "Stavning",
+      "grammar": "Grammatik och interpunktion",
+      "repeated": "Upprepade uppgifter"
+    },
+    "sections": {
+      "contact": "Kontaktuppgifter",
+      "summary": "Professionell sammanfattning",
+      "employment": "Arbetslivserfarenhet",
+      "skills": "Färdigheter"
+    },
+    "before": "Före",
+    "after": "Efter",
+    "removed": "Borttaget",
+    "fix": "Inför",
+    "dismiss": "Avvisa",
+    "undo": "Ångra",
+    "undoAll": "Ångra allt",
+    "filter": "Filtrera fel",
+    "list": "Fel per del",
+    "preview": "Exempel på CV:t",
+    "done": "Alla fel rättade",
+    "doneText": "Inga fel kvar. Ditt CV är klart att skicka.",
+    "count": "{n} av {total} lösta",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Inför {n} rättning",
+      "other": "Inför {n} rättningar"
+    },
+    "left": {
+      "zero": "Inga fel",
+      "one": "{n} fel",
+      "other": "{n} fel"
+    },
+    "steps": {
+      "file": "Astrid-Lindqvist.pdf",
+      "uploaded": "Uppladdad",
+      "tile": "Korrekturläs CV",
+      "tileText": "Stavfel, grammatik och mer",
+      "applied": {
+        "one": "{n} rättning införd",
+        "other": "{n} rättningar införda"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignorera",
+      "ask": "Hitta skrivfel i den här raden:",
+      "copy": "Kopiera",
+      "copied": "Kopierad"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Astrid",
+      "{last}": "Lindqvist",
+      "{title}": "Art Director",
+      "{address}": [
+        2,
+        ", 113 62, Sverige"
+      ],
+      "{phone}": "+46 70 123 0000",
+      "{email}": "astridlindqvist@example.com",
+      "{^h.summary}": "OM MIG",
+      "{sum}": "Kreativ och detaljorienterad designprofessionell med en passion för varumärkesbyggande, visuell storytelling och användarcentrerad design. Engagerad i att leverera arbete som kombinerar estetik med affärsmål.",
+      "{^h.links}": "LÄNKAR",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/astridlindqvist",
+      "{w.1.n}:": "Webbplats:",
+      "{w.1.u}": "astridlindqvist.example.com",
+      "{^h.langs}": "SPRÅK",
+      "{g.0}": "Svenska",
+      "{g.1}": "Engelska",
+      "{g.2}": "Franska",
+      "{^h.hobbies}": "HOBBYS",
+      "{hob}": "Konst, Resor, Fotografi, Sport, Film",
+      "{^h.pubs}": "PUBLIKATIONER",
+      "{pub.t}": "Det nya varumärkeslandskapet: Designstrategier för en digitaliserad värld",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 maj 2021",
+      "{^h.work}": "ARBETSLIVSERFARENHET",
+      "{e.0.c}": "Studio Norrsken",
+      "{e.0.l}#0": "Göteborg",
+      "{e.0.d}": "mar 2022 - Pågående",
+      "{e.0.b.0}": "Ledde den kreativa riktningen för varumärkes- och marknadsföringsprojekt.",
+      "{e.0.b.1}": [
+        "Mentorerade och ",
+        0,
+        " juniora teammedlemmar."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Göteborg",
+      "{e.1.d}": "jun 2019 - feb 2022",
+      "{e.1.t}": "UI/UX Designer",
+      "{e.1.b.0}": [
+        "Utvecklade och genomförde marknadsföringskampanjer över ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinerade med designers och utvecklare för att leverera projekt i tid.",
+      "{e.2.c}": "Markhed Media",
+      "{e.0.l}#2": "Göteborg",
+      "{e.2.d}": "jan 2016 - maj 2019",
+      "{e.2.t}": "Junior Grafisk Designer",
+      "{e.2.b.0}": "Stödde senior personal i daglig drift och kundkommunikation.",
+      "{e.2.b.1}": "Förberedde rapporter och presentationer för ledningen.",
+      "{^h.edu}": "EXAMEN",
+      "{d.0.c}": "Konstfack",
+      "{d.0.l}#0": "Stockholm",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Konstnärlig masterexamen i visuell kommunikation",
+      "{d.0.b.0}": "Specialiserade sig inom ledning, marknadsföring och kommunikation.",
+      "{d.0.b.1}": "Utexaminerades med utmärkelse; examensarbete om branschinnovation.",
+      "{d.1.c}": "Beckmans Designhögskola",
+      "{d.0.l}#1": "Stockholm",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Kandidatexamen i grafisk design",
+      "{d.1.b.0}": "Grundläggande utbildning inom företagsekonomi och nationalekonomi.",
+      "{d.1.b.1}": "Aktiv medlem i studentföreningen, där jag organiserade seminarier.",
+      "{^h.skills}": "KOMPETENS",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikation",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Norrsken",
+        "title": "Stavfel",
+        "why": "“Utblidade” har bokstäver i fel ordning: det ska vara “utbildade”.",
+        "before": "utblidade",
+        "after": "utbildade",
+        "context": [
+          "Mentorerade och ",
+          "utbildade",
+          " juniora teammedlemmar."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Färdighet",
+        "title": "Upprepad färdighet",
+        "why": "“Adobe Photoshop” står mer än en gång bland dina färdigheter.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikation",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adress",
+        "title": "Upprepad adress",
+        "why": "Samma ort står mer än en gång i din adress.",
+        "before": "Stockholm, Stockholm",
+        "after": "Stockholm",
+        "context": [
+          "",
+          "Stockholm",
+          ", 113 62, Sverige"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Plural saknas",
+        "why": "Det är flera kanaler, så ordet ska stå i plural.",
+        "before": "digitala kanal",
+        "after": "digitala kanaler",
+        "context": [
+          "Utvecklade och genomförde marknadsföringskampanjer över ",
+          "digitala kanaler",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

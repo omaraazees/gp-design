@@ -1,0 +1,443 @@
+{
+  "lang": "pt",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Corrigir Currículo com IA: Ortografia e Gramática",
+  "description": "Corrija o currículo com IA. Encontre erros de ortografia, gramática e pontuação, compare cada correção e aplique-a diretamente no seu CV.",
+  "crumb": "Corretor de currículo",
+  "h1": [
+    "Corrigir currículo",
+    "com IA"
+  ],
+  "lead": "Reveja o currículo secção a secção. Vê cada erro de ortografia e gramática com a respetiva correção e aplica-as uma a uma ou todas de uma vez.",
+  "ctaUpload": "Carregar o meu currículo",
+  "ctaCreate": "Criar novo currículo",
+  "ctaHeader": "Começar",
+  "answer": {
+    "h2": "O que faz o corretor de currículo da Resumedone?",
+    "text": "O corretor de currículo da Resumedone é uma ferramenta de IA que verifica todo o CV: ortografia, gramática, pontuação e dados repetidos. As correções são feitas no próprio currículo. Em cada erro vê em que secção está, o que está errado e como fica o texto antes e depois. Pode aplicar as correções uma a uma ou todas de uma vez, e anulá-las.",
+    "tabs": "Mostrar um erro no CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Funciona com ficheiros PDF, Word, ODT, TXT, RTF e HTML, ou com uma fotografia do currículo. Para o transferir em PDF ou Word é necessária uma subscrição."
+  },
+  "checks": {
+    "h2": "O que o corretor de currículo encontra",
+    "intro": "É um corretor ortográfico e gramatical para currículos, em que quase todas as linhas são frases curtas. Os resultados aparecem nestes três grupos.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Gralhas que já não vê",
+        "text": "Depois da décima leitura, o olho põe sozinho a palavra certa. A verificação lê todas as secções, incluindo cargos e títulos.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Concordância que falha nos tópicos",
+        "text": "Em linhas curtas é fácil trocar o singular e o plural. Cada correção explica porque muda o texto.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "O mesmo dado duas vezes",
+        "text": "Uma competência repetida ou uma cidade duplicada na morada. Acontece muito ao importar um ficheiro antigo.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Como corrigir o currículo em 4 passos",
+    "items": [
+      [
+        "Adicione o currículo",
+        "Carregue o ficheiro que tem ou crie um CV novo no editor."
+      ],
+      [
+        "Inicie a verificação",
+        "Abra o último passo do editor e escolha a revisão. São lidas todas as secções."
+      ],
+      [
+        "Reveja as correções",
+        "Compare o antes e o depois. Aplique as que fazem sentido, ignore as restantes ou aplique todas."
+      ],
+      [
+        "Leia mais uma vez e transfira",
+        "Confirme nomes, datas e números. Depois guarde o CV em PDF ou Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Corretor de currículo, corretor ortográfico ou chat de IA?",
+    "intro": "Os três encontram gralhas. A diferença está no que sabem sobre o seu CV e no trabalho que lhe deixam.",
+    "cols": [
+      "Corretor Resumedone",
+      "Corretor ortográfico",
+      "Chat de IA"
+    ],
+    "rows": [
+      [
+        "Onde fica a correção",
+        "No CV, o design mantém-se",
+        "No texto que escreve",
+        "Numa resposta que copia"
+      ],
+      [
+        "Competências ou morada repetidas",
+        "Sempre verificadas",
+        "Normalmente não",
+        "Se pedir"
+      ],
+      [
+        "Indica a secção do erro",
+        "Sim",
+        "Sublinha a palavra",
+        "Se pedir"
+      ],
+      [
+        "Ideal para",
+        "Um CV inteiro antes do envio",
+        "Escrever em qualquer aplicação",
+        "Reformular uma frase"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "O que continua a ter de confirmar",
+    "intro": "O corretor vê o texto, não a sua carreira. Não pode saber se isto está errado:",
+    "items": [
+      [
+        "Factos",
+        "Datas, cargos, números e nomes de empresas.",
+        [
+          "mar 2022 - Presente",
+          "Designer UI/UX"
+        ]
+      ],
+      [
+        "Contactos",
+        "Ligue para o número e envie um email a si mesmo.",
+        [
+          "+351 21 123 0000",
+          "ana.ferreira@example.com"
+        ]
+      ],
+      [
+        "Nomes que parecem gralhas",
+        "Ignore uma correção que altere um produto, um programa ou um apelido.",
+        [
+          "Estúdio Nortada",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "O anúncio de emprego",
+        "Use as palavras do anúncio. Um CV sem erros pode não ser o certo para a vaga.",
+        [
+          "Diretora de Arte"
+        ],
+        [
+          "Ver exemplos de currículo",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Como corrijo o meu currículo?",
+      "Termine primeiro o conteúdo e volte depois de uma pausa. Procure um tipo de erro por leitura: ortografia, depois verbos, depois datas. Use uma verificação automática para o que lhe escapou e leia nomes, números e contactos pessoalmente. Repita sempre que adaptar o texto a uma nova vaga."
+    ],
+    [
+      "A IA pode corrigir o meu currículo?",
+      "Sim. A IA encontra bem gralhas, falhas de concordância, palavras em falta e dados repetidos. Não sabe se as datas, os números e os cargos são verdadeiros, por isso leia o CV antes de o enviar."
+    ],
+    [
+      "Preciso de uma subscrição?",
+      "Sim, para transferir o CV em PDF ou Word. O plano Starter custa $0.60 nos primeiros 3 dias e continua depois a $29.99 por mês."
+    ],
+    [
+      "O corretor reescreve o meu CV?",
+      "Não. Corrige erros e remove repetições. Vê o texto antes e depois de cada correção, e nada muda até a aplicar."
+    ],
+    [
+      "Posso anular uma correção?",
+      "Sim. Pode anular uma ou todas, e ignorar uma sugestão com que não concorde."
+    ],
+    [
+      "Posso corrigir o CV com o ChatGPT?",
+      "Sim, mas tem de colar o texto, pedir cada tipo de verificação e copiar as correções para o ficheiro. Na Resumedone são feitas no próprio CV, por isso o design mantém-se."
+    ],
+    [
+      "Que ficheiros posso carregar?",
+      "Ficheiros PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma fotografia do CV em JPG, PNG ou HEIC.",
+      [
+        "Ainda não tem CV? Comece com um modelo",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Os erros de ortografia num CV têm importância?",
+      "Sim. Num estudo de 2023, 445 recrutadores na Bélgica avaliaram currículos fictícios. Com cinco erros, a probabilidade de entrevista era 18,5 pontos percentuais mais baixa do que sem erros, e com dois erros 7,3 pontos mais baixa.",
+      [
+        "Fonte: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "É o mesmo que um verificador ATS?",
+      "Não. Um verificador ATS avalia se o software de recrutamento lê bem o CV ou se este corresponde a uma vaga. Este corretor trata da língua: ortografia, gramática, pontuação e repetições. Não dá uma pontuação ATS."
+    ]
+  ],
+  "band": {
+    "title": "Encontre o erro antes do recrutador.",
+    "text": "Inicie a verificação, aplique as correções e envie a versão corrigida."
+  },
+  "footer": {
+    "title": "Avance na sua carreira com a melhor ferramenta de currículos profissional",
+    "note": "Descarregar um currículo em DOCX ou PDF requer uma subscrição.",
+    "plans": [
+      [
+        "Plano inicial:",
+        "Durante os próximos 3 dias, poderá criar quantos currículos desejar a partir de vários modelos no nosso criador de currículos, no âmbito de uma subscrição. Os primeiros 3 dias estão disponíveis como oferta inicial por $0.60, após os quais a subscrição continua automaticamente por $29.99 por mês."
+      ],
+      [
+        "Plano de poupança avançado:",
+        "Este plano de subscrição permite poupar a longo prazo e oferece várias vantagens na criação do seu currículo. A subscrição começa com um mês experimental por $9.99, renovando-se depois automaticamente pelo valor anual de $89.99."
+      ]
+    ],
+    "pay": "Aceitamos estas formas de pagamento:",
+    "navs": [
+      "Rodapé",
+      "Rodapé 2"
+    ],
+    "links": [
+      [
+        "Iniciar sessão",
+        "Contacte-nos",
+        "Cancelar subscrição"
+      ],
+      [
+        "Termos e condições",
+        "Termos e condições gerais de venda",
+        "Política de privacidade",
+        "Política de cookies",
+        "Aviso legal"
+      ]
+    ],
+    "address": "Morada:"
+  },
+  "ui": {
+    "skip": "Saltar para o conteúdo",
+    "home": "Início",
+    "homeLabel": "Início da {brand}",
+    "breadcrumb": "Caminho de navegação",
+    "account": "Conta",
+    "language": "Escolha uma língua e uma região",
+    "close": "Fechar",
+    "login": "Iniciar sessão",
+    "updated": "Atualizado a",
+    "faq": "Perguntas sobre corrigir o currículo",
+    "imageAlt": "O painel com os erros de um CV, ao lado do CV",
+    "appName": "Corretor de currículo {brand}",
+    "features": [
+      "Antes e depois em cada correção",
+      "Aplicar, ignorar ou anular uma correção"
+    ],
+    "name": "Correção",
+    "types": {
+      "all": "Todos",
+      "spelling": "Ortografia",
+      "grammar": "Gramática e pontuação",
+      "repeated": "Dados repetidos"
+    },
+    "sections": {
+      "contact": "Dados de contacto",
+      "summary": "Perfil profissional",
+      "employment": "Experiência profissional",
+      "skills": "Competências"
+    },
+    "before": "Antes",
+    "after": "Depois",
+    "removed": "Removido",
+    "fix": "Aplicar",
+    "dismiss": "Ignorar",
+    "undo": "Anular",
+    "undoAll": "Anular tudo",
+    "filter": "Filtrar erros",
+    "list": "Erros por secção",
+    "preview": "Pré-visualização do CV de exemplo",
+    "done": "Todos os erros corrigidos",
+    "doneText": "Não restam erros. O seu currículo está pronto a enviar.",
+    "count": "{n} de {total} resolvidos",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Aplicar {n} correção",
+      "other": "Aplicar {n} correções"
+    },
+    "left": {
+      "zero": "Sem erros",
+      "one": "{n} erro",
+      "other": "{n} erros"
+    },
+    "steps": {
+      "file": "Ana-Ferreira.pdf",
+      "uploaded": "Carregado",
+      "tile": "Rever currículo",
+      "tileText": "Gralhas, gramática e muito mais",
+      "applied": {
+        "one": "{n} correção aplicada",
+        "other": "{n} correções aplicadas"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignorar",
+      "ask": "Procura gralhas nesta linha:",
+      "copy": "Copiar",
+      "copied": "Copiado"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Ana",
+      "{last}": "Ferreira",
+      "{title}": "Diretora de Arte",
+      "{address}": [
+        2,
+        ", 1200-109, Portugal"
+      ],
+      "{phone}": "+351 21 123 0000",
+      "{email}": "ana.ferreira@example.com",
+      "{^h.summary}": "RESUMO",
+      "{sum}": "Profissional criativa e detalhista, apaixonada por branding, narrativa visual e design centrado no utilizador. Empenhada em aliar estética e objetivos de negócio.",
+      "{^h.links}": "LIGAÇÕES",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/ana-ferreira",
+      "{w.1.n}:": "Site web:",
+      "{w.1.u}": "ana-ferreira.example.com",
+      "{^h.langs}": "LÍNGUAS",
+      "{g.0}": "Português",
+      "{g.1}": "Inglês",
+      "{g.2}": "Francês",
+      "{^h.hobbies}": "PASSATEMPOS",
+      "{hob}": "Arte, Viajar, Fotografia, Desporto, Cinema",
+      "{^h.pubs}": "PUBLICAÇÕES",
+      "{pub.t}": "A Evolução do Branding: Da Identidade Estática à Experiência Dinâmica",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 mai 2021",
+      "{^h.work}": "EXPERIÊNCIA PROFISSIONAL",
+      "{e.0.c}": "Estúdio Nortada",
+      "{e.0.l}#0": "Porto",
+      "{e.0.d}": "mar 2022 - Presente",
+      "{e.0.b.0}": "Direção criativa de projetos de branding e marketing.",
+      "{e.0.b.1}": [
+        "Mentoria e ",
+        0,
+        " dos membros juniores da equipa."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Porto",
+      "{e.1.d}": "jun 2019 - fev 2022",
+      "{e.1.t}": "Designer UI/UX",
+      "{e.1.b.0}": [
+        "Desenvolvimento e execução de campanhas de marketing ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Coordenação com designers e programadores para entregar projetos a tempo.",
+      "{e.2.c}": "Agência Tília",
+      "{e.0.l}#2": "Porto",
+      "{e.2.d}": "jan 2016 - mai 2019",
+      "{e.2.t}": "Designer Gráfica Júnior",
+      "{e.2.b.0}": "Apoio à equipa sénior nas operações diárias.",
+      "{e.2.b.1}": "Preparação de relatórios e apresentações para a gestão.",
+      "{^h.edu}": "FORMAÇÃO",
+      "{d.0.c}": "Faculdade de Belas-Artes da Universidade de Lisboa",
+      "{d.0.l}#0": "Lisboa",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Mestrado em Comunicação Visual",
+      "{d.0.b.0}": "Especialização em gestão, marketing e comunicação.",
+      "{d.0.b.1}": "Licenciado com distinção; tese sobre inovação do setor.",
+      "{d.1.c}": "ESAD Matosinhos",
+      "{d.0.l}#1": "Matosinhos",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Licenciatura em Design Gráfico",
+      "{d.1.b.0}": "Formação em administração de empresas e economia.",
+      "{d.1.b.1}": "Membro ativo da associação de estudantes, organizando seminários.",
+      "{^h.skills}": "COMPETÊNCIAS",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Comunicação",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Estúdio Nortada",
+        "title": "Gralha",
+        "why": "Em “fomação” falta um r: escreve-se “formação”.",
+        "before": "fomação",
+        "after": "formação",
+        "context": [
+          "Mentoria e ",
+          "formação",
+          " dos membros juniores da equipa."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Competência",
+        "title": "Competência repetida",
+        "why": "“Adobe Photoshop” aparece mais de uma vez nas competências.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Comunicação",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Morada",
+        "title": "Morada com repetições",
+        "why": "O mesmo local aparece mais de uma vez na morada.",
+        "before": "Lisboa, Lisboa",
+        "after": "Lisboa",
+        "context": [
+          "",
+          "Lisboa",
+          ", 1200-109, Portugal"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Falta de concordância",
+        "why": "“Canais” está no plural, por isso o adjetivo também.",
+        "before": "em canais digital",
+        "after": "em canais digitais",
+        "context": [
+          "Desenvolvimento e execução de campanhas de marketing ",
+          "em canais digitais",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

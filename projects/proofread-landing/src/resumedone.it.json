@@ -1,0 +1,443 @@
+{
+  "lang": "it",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Correggere il Curriculum con l'IA: Ortografia e Grammatica",
+  "description": "Correggi il curriculum con l'IA. Trova errori di ortografia, grammatica e punteggiatura, confronta ogni correzione e applicala direttamente nel CV.",
+  "crumb": "Correttore di curriculum",
+  "h1": [
+    "Correggi il curriculum",
+    "con l'IA"
+  ],
+  "lead": "Controlla il curriculum sezione per sezione. Vedi ogni errore di ortografia e grammatica con la sua correzione, poi le applichi una alla volta o tutte insieme.",
+  "ctaUpload": "Carica il mio CV",
+  "ctaCreate": "Crea nuovo curriculum",
+  "ctaHeader": "Inizia",
+  "answer": {
+    "h2": "Cosa fa il correttore di curriculum di Resumedone?",
+    "text": "Il correttore di curriculum di Resumedone è uno strumento di IA che controlla tutto il CV: ortografia, grammatica, punteggiatura e dati ripetuti. Le correzioni vengono fatte direttamente nel curriculum. Per ogni errore vedi in quale sezione si trova, cosa non va e com'è il testo prima e dopo. Applichi le correzioni una alla volta o tutte insieme, e puoi annullarle.",
+    "tabs": "Mostra un errore nel CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Funziona con file PDF, Word, ODT, TXT, RTF e HTML, o con una foto del curriculum. Per scaricarlo in PDF o Word serve un abbonamento."
+  },
+  "checks": {
+    "h2": "Cosa trova il correttore di curriculum",
+    "intro": "È un correttore ortografico e grammaticale per CV, dove quasi tutte le righe sono frasi brevi. I risultati sono divisi in questi tre gruppi.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Refusi che non vedi più",
+        "text": "Dopo dieci letture l'occhio inserisce da solo la parola giusta. Il controllo legge ogni sezione, anche ruoli e titoli.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Concordanze che saltano negli elenchi",
+        "text": "Nelle righe brevi è facile confondere singolare e plurale. Ogni correzione spiega perché il testo cambia.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Lo stesso dato due volte",
+        "text": "Una competenza elencata due volte o una città ripetuta nell'indirizzo. Succede spesso quando importi un vecchio file.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Come correggere il curriculum in 4 passaggi",
+    "items": [
+      [
+        "Aggiungi il curriculum",
+        "Carica il file che hai o crea un nuovo CV nell'editor."
+      ],
+      [
+        "Avvia il controllo",
+        "Apri l'ultimo passaggio dell'editor e scegli la correzione. Vengono lette tutte le sezioni."
+      ],
+      [
+        "Rivedi le correzioni",
+        "Confronta prima e dopo. Applica quelle che ti convincono, ignora le altre o applicale tutte."
+      ],
+      [
+        "Rileggi un'ultima volta e scarica",
+        "Controlla di persona nomi, date e numeri. Poi salva il CV in PDF o Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Correttore di curriculum, controllo ortografico o chat IA?",
+    "intro": "Tutti e tre trovano i refusi. Cambia quello che sanno del tuo CV e quanto lavoro resta a te.",
+    "cols": [
+      "Correttore Resumedone",
+      "Controllo ortografico",
+      "Chat IA"
+    ],
+    "rows": [
+      [
+        "Dove va la correzione",
+        "Nel CV, il layout resta uguale",
+        "Nel testo che scrivi",
+        "In una risposta da copiare"
+      ],
+      [
+        "Competenze o indirizzo ripetuti",
+        "Sempre controllati",
+        "Di solito no",
+        "Se lo chiedi"
+      ],
+      [
+        "Indica la sezione dell'errore",
+        "Sì",
+        "Sottolinea la parola",
+        "Se lo chiedi"
+      ],
+      [
+        "Ideale per",
+        "Un CV intero prima dell'invio",
+        "Scrivere in qualsiasi app",
+        "Riformulare una frase"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Cosa devi comunque controllare tu",
+    "intro": "Il correttore vede il testo, non la tua carriera. Non può sapere se questi dati sono sbagliati:",
+    "items": [
+      [
+        "Fatti",
+        "Date, ruoli, numeri e nomi delle aziende.",
+        [
+          "mar 2022 - In corso",
+          "UI/UX Designer"
+        ]
+      ],
+      [
+        "Contatti",
+        "Chiama il numero e inviati un'email.",
+        [
+          "+39 06 1230000",
+          "giulia.rossi@example.com"
+        ]
+      ],
+      [
+        "Nomi che sembrano refusi",
+        "Ignora una correzione che cambia un prodotto, un programma o un cognome.",
+        [
+          "Studio Tramontana",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "L'annuncio di lavoro",
+        "Usa le parole dell'annuncio. Un CV senza errori può comunque non essere quello giusto.",
+        [
+          "Direttrice Artistica"
+        ],
+        [
+          "Guarda gli esempi di curriculum",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Come correggo il mio curriculum?",
+      "Prima completa il contenuto, poi torna a leggerlo dopo una pausa. Cerca un tipo di errore per volta: ortografia, poi verbi, poi date. Usa un controllo automatico per ciò che ti è sfuggito e rileggi di persona nomi, numeri e contatti. Ripeti il controllo ogni volta che adatti il testo a un nuovo lavoro."
+    ],
+    [
+      "L'IA può correggere il mio curriculum?",
+      "Sì. L'IA riconosce bene refusi, concordanze sbagliate, parole mancanti e dati inseriti due volte. Non sa se date, numeri e ruoli sono veri, quindi rileggi il CV prima di inviarlo."
+    ],
+    [
+      "Mi serve un abbonamento?",
+      "Sì, per scaricare il CV in PDF o Word. Il piano Starter costa $0.60 per i primi 3 giorni, poi continua a $29.99 al mese."
+    ],
+    [
+      "Il correttore riscrive il mio CV?",
+      "No. Corregge gli errori ed elimina le ripetizioni. Vedi il testo prima e dopo ogni correzione, e niente cambia finché non la applichi."
+    ],
+    [
+      "Posso annullare una correzione?",
+      "Sì. Puoi annullarne una o tutte, e ignorare un suggerimento che non ti convince."
+    ],
+    [
+      "Posso correggere il CV con ChatGPT?",
+      "Sì, ma devi incollare il testo, chiedere ogni tipo di controllo e ricopiare le correzioni nel file. In Resumedone vengono fatte nel CV stesso, quindi il layout non cambia."
+    ],
+    [
+      "Quali file posso caricare?",
+      "File PDF, Word (DOC o DOCX), ODT, TXT, RTF e HTML, o una foto del CV in JPG, PNG o HEIC.",
+      [
+        "Non hai ancora un CV? Parti da un modello",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Gli errori di ortografia nel CV contano?",
+      "Sì. In uno studio del 2023, 445 recruiter in Belgio hanno valutato CV fittizi. Con cinque errori la probabilità di un colloquio era più bassa di 18,5 punti percentuali rispetto a un CV senza errori, con due errori di 7,3 punti.",
+      [
+        "Fonte: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "È come un controllo ATS?",
+      "No. Un controllo ATS valuta quanto bene i software di selezione leggono il CV o quanto è adatto a un annuncio. Questo correttore sistema la lingua: ortografia, grammatica, punteggiatura e ripetizioni. Non assegna un punteggio ATS."
+    ]
+  ],
+  "band": {
+    "title": "Trova l'errore prima del recruiter.",
+    "text": "Avvia il controllo, applica le correzioni e invia la versione corretta."
+  },
+  "footer": {
+    "title": "Fai carriera con il MIGLIOR strumento per curriculum professionali",
+    "note": "Scaricare un curriculum in DOCX o PDF richiede un abbonamento.",
+    "plans": [
+      [
+        "Piano iniziale:",
+        "Durante i prossimi 3 giorni, avrai la possibilità di creare quanti più curriculum desideri da più modelli di curriculum nel nostro costruttore di curriculum come parte di un abbonamento. I primi 3 giorni sono offerti come offerta di scoperta a $0.60 dopo di che l'abbonamento continua automaticamente a $29.99 al mese."
+      ],
+      [
+        "Piano di risparmio avanzato:",
+        "Questo piano di abbonamento può farti risparmiare denaro a lungo termine. Ci sono molti vantaggi nello scrivere un curriculum con questo abbonamento. L'abbonamento inizia con un'offerta mensile di scoperta di $9.99, seguita da una tariffa di abbonamento annuale automatica di $89.99."
+      ]
+    ],
+    "pay": "Accettiamo questi pagamenti:",
+    "navs": [
+      "Piè di pagina",
+      "Piè di pagina 2"
+    ],
+    "links": [
+      [
+        "Accedi",
+        "Contattaci",
+        "Annulla abbonamento"
+      ],
+      [
+        "Termini e condizioni",
+        "Termini e condizioni generali di vendita",
+        "Informativa sulla privacy",
+        "Politica sui cookie",
+        "Avviso legale"
+      ]
+    ],
+    "address": "Indirizzo:"
+  },
+  "ui": {
+    "skip": "Vai al contenuto",
+    "home": "Home",
+    "homeLabel": "Home di {brand}",
+    "breadcrumb": "Percorso di navigazione",
+    "account": "Account",
+    "language": "Scelga una lingua e un paese",
+    "close": "Chiudi",
+    "login": "Accedi",
+    "updated": "Aggiornato il",
+    "faq": "Domande sulla correzione del curriculum",
+    "imageAlt": "Il pannello con gli errori di un CV, accanto al CV",
+    "appName": "Correttore di curriculum {brand}",
+    "features": [
+      "Prima e dopo per ogni correzione",
+      "Applica, ignora o annulla una correzione"
+    ],
+    "name": "Correzione",
+    "types": {
+      "all": "Tutti",
+      "spelling": "Ortografia",
+      "grammar": "Grammatica e punteggiatura",
+      "repeated": "Dettagli ripetuti"
+    },
+    "sections": {
+      "contact": "Dati di contatto",
+      "summary": "Riepilogo professionale",
+      "employment": "Esperienza lavorativa",
+      "skills": "Competenze"
+    },
+    "before": "Prima",
+    "after": "Dopo",
+    "removed": "Rimosso",
+    "fix": "Applica",
+    "dismiss": "Ignora",
+    "undo": "Annulla",
+    "undoAll": "Annulla tutto",
+    "filter": "Filtra gli errori",
+    "list": "Errori per sezione",
+    "preview": "Anteprima del CV di esempio",
+    "done": "Tutti gli errori corretti",
+    "doneText": "Nessun altro errore. Il suo curriculum è pronto da inviare.",
+    "count": "{n} di {total} risolti",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Applica {n} correzione",
+      "other": "Applica {n} correzioni"
+    },
+    "left": {
+      "zero": "Nessun errore",
+      "one": "{n} errore",
+      "other": "{n} errori"
+    },
+    "steps": {
+      "file": "Giulia-Rossi.pdf",
+      "uploaded": "Caricato",
+      "tile": "Correggi il curriculum",
+      "tileText": "Refusi, grammatica e altro",
+      "applied": {
+        "one": "{n} correzione applicata",
+        "other": "{n} correzioni applicate"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignora",
+      "ask": "Trova i refusi in questa riga:",
+      "copy": "Copia",
+      "copied": "Copiato"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Giulia",
+      "{last}": "Rossi",
+      "{title}": "Direttrice Artistica",
+      "{address}": [
+        2,
+        ", 00118, Italia"
+      ],
+      "{phone}": "+39 06 1230000",
+      "{email}": "giulia.rossi@example.com",
+      "{^h.summary}": "SU DI ME",
+      "{sum}": "Professionista creativa e attenta ai dettagli, appassionata di branding, storytelling visivo e design centrato sull’utente. Impegnata a unire estetica e obiettivi di business.",
+      "{^h.links}": "LINK",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/giulia-rossi",
+      "{w.1.n}:": "Sito web:",
+      "{w.1.u}": "giulia-rossi.example.com",
+      "{^h.langs}": "LINGUE",
+      "{g.0}": "Italiano",
+      "{g.1}": "Inglese",
+      "{g.2}": "Francese",
+      "{^h.hobbies}": "HOBBY",
+      "{hob}": "Arte, Viaggi, Fotografia, Sport, Cinema",
+      "{^h.pubs}": "PUBBLICAZIONI",
+      "{pub.t}": "Ripensare l'Identità di Marca nell'Era Digitale: Sfide e Opportunità per i Designer",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 mag 2021",
+      "{^h.work}": "ESPERIENZA LAVORATIVA",
+      "{e.0.c}": "Studio Tramontana",
+      "{e.0.l}#0": "Milano",
+      "{e.0.d}": "mar 2022 - In corso",
+      "{e.0.b.0}": "Direzione creativa di progetti di branding e marketing.",
+      "{e.0.b.1}": [
+        "Mentoring e ",
+        0,
+        " dei membri junior del team."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Milano",
+      "{e.1.d}": "giu 2019 - feb 2022",
+      "{e.1.t}": "UI/UX Designer",
+      "{e.1.b.0}": [
+        "Sviluppo ed esecuzione di campagne di marketing ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Coordinamento con designer e sviluppatori per consegnare i progetti nei tempi.",
+      "{e.2.c}": "Agenzia Tiglio",
+      "{e.0.l}#2": "Milano",
+      "{e.2.d}": "gen 2016 - mag 2019",
+      "{e.2.t}": "Junior Designer Grafica",
+      "{e.2.b.0}": "Supporto al personale senior nelle operazioni quotidiane.",
+      "{e.2.b.1}": "Preparazione di report e presentazioni per la direzione.",
+      "{^h.edu}": "ISTRUZIONE",
+      "{d.0.c}": "Politecnico di Milano",
+      "{d.0.l}#0": "Milano",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Laurea Magistrale in Design della Comunicazione Visiva",
+      "{d.0.b.0}": "Specializzazione in management, marketing e comunicazione.",
+      "{d.0.b.1}": "Laureato con lode; tesi sull'innovazione del settore.",
+      "{d.1.c}": "NABA - Nuova Accademia di Belle Arti",
+      "{d.0.l}#1": "Milano",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Laurea Triennale in Graphic Design",
+      "{d.1.b.0}": "Formazione in amministrazione aziendale ed economia.",
+      "{d.1.b.1}": "Membro attivo dell'associazione studentesca, organizzazione di seminari.",
+      "{^h.skills}": "COMPETENZE",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Comunicazione",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Tramontana",
+        "title": "Refuso",
+        "why": "In “fomazione” manca una r: si scrive “formazione”.",
+        "before": "fomazione",
+        "after": "formazione",
+        "context": [
+          "Mentoring e ",
+          "formazione",
+          " dei membri junior del team."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Competenza",
+        "title": "Competenza ripetuta",
+        "why": "“Adobe Photoshop” compare più di una volta tra le competenze.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Comunicazione",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Indirizzo",
+        "title": "Indirizzo con ripetizioni",
+        "why": "Lo stesso luogo compare più di una volta nell'indirizzo.",
+        "before": "Roma, Roma",
+        "after": "Roma",
+        "context": [
+          "",
+          "Roma",
+          ", 00118, Italia"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Concordanza sbagliata",
+        "why": "“Canali” è plurale, quindi lo è anche l'aggettivo.",
+        "before": "sui canali digitale",
+        "after": "sui canali digitali",
+        "context": [
+          "Sviluppo ed esecuzione di campagne di marketing ",
+          "sui canali digitali",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

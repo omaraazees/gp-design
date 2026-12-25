@@ -1,0 +1,443 @@
+{
+  "lang": "nl",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Cv nakijken met AI: Spelling en Grammatica",
+  "description": "Laat je cv nakijken door AI. Vind fouten in spelling, grammatica en leestekens, zie elke verbetering ervoor en erna, en pas die toe in je cv.",
+  "crumb": "Cv nakijken",
+  "h1": [
+    "Cv nakijken",
+    "met AI"
+  ],
+  "lead": "Controleer je cv onderdeel voor onderdeel. Je ziet elke spel- en grammaticafout met de verbetering, en past ze één voor één of allemaal tegelijk toe.",
+  "ctaUpload": "Mijn cv uploaden",
+  "ctaCreate": "Nieuw cv maken",
+  "ctaHeader": "Aan de slag",
+  "answer": {
+    "h2": "Wat doet de cv-controle van Resumedone?",
+    "text": "De cv-controle van Resumedone is een AI-tool die een heel cv nakijkt op spelling, grammatica, leestekens en dubbele gegevens, en de verbeteringen in het cv zelf doorvoert. Bij elke fout zie je in welk onderdeel die staat, wat er mis is en hoe de tekst ervoor en erna luidt. Je past verbeteringen één voor één of allemaal tegelijk toe en kunt ze ongedaan maken.",
+    "tabs": "Toon een fout in het cv",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Werkt met PDF-, Word-, ODT-, TXT-, RTF- en HTML-bestanden, of met een foto van je cv. Downloaden als PDF of Word kan met een abonnement."
+  },
+  "checks": {
+    "h2": "Wat de cv-controle vindt",
+    "intro": "Het is een spelling- en grammaticacontrole voor cv's, waar de meeste regels korte zinsdelen zijn. De resultaten staan in deze drie groepen.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Typefouten die je niet meer ziet",
+        "text": "Na de tiende keer lezen vult je oog het juiste woord zelf in. De controle leest elk onderdeel, ook functietitels en kopjes.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatica die misgaat in opsommingen",
+        "text": "In korte regels verdwijnt een meervoud snel. Bij elke verbetering staat waarom de tekst verandert.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Hetzelfde gegeven twee keer",
+        "text": "Een vaardigheid die er twee keer staat, of een plaatsnaam dubbel in je adres. Dat gebeurt vaak als je een oud bestand importeert.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Je cv nakijken in 4 stappen",
+    "items": [
+      [
+        "Voeg je cv toe",
+        "Upload het bestand dat je hebt, of maak een nieuw cv in de editor."
+      ],
+      [
+        "Start de controle",
+        "Open de laatste stap van de editor en kies voor proeflezen. Elk onderdeel wordt gelezen."
+      ],
+      [
+        "Bekijk de verbeteringen",
+        "Vergelijk ervoor en erna. Pas toe waar je het mee eens bent, negeer de rest, of pas alles toe."
+      ],
+      [
+        "Lees het nog één keer en download",
+        "Controleer zelf namen, datums en cijfers. Sla je cv daarna op als PDF of Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Cv-controle, spellingcontrole of AI-chat?",
+    "intro": "Alle drie vinden typefouten. Het verschil zit in wat ze van je cv weten en hoeveel werk jij nog hebt.",
+    "cols": [
+      "Resumedone-controle",
+      "Spellingcontrole",
+      "AI-chat"
+    ],
+    "rows": [
+      [
+        "Waar de verbetering komt",
+        "In je cv, de opmaak blijft",
+        "In de tekst die je typt",
+        "In een antwoord dat je kopieert"
+      ],
+      [
+        "Dubbele vaardigheden of adres",
+        "Altijd gecontroleerd",
+        "Meestal niet",
+        "Als je erom vraagt"
+      ],
+      [
+        "Toont het onderdeel met de fout",
+        "Ja",
+        "Onderstreept het woord",
+        "Als je erom vraagt"
+      ],
+      [
+        "Geschikt voor",
+        "Een heel cv voor je het verstuurt",
+        "Typen in elke app",
+        "Een zin anders schrijven"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Wat je zelf moet nakijken",
+    "intro": "Een controle ziet de tekst, niet je loopbaan. Of dit klopt, weet alleen jij:",
+    "items": [
+      [
+        "Feiten",
+        "Datums, functietitels, cijfers en bedrijfsnamen.",
+        [
+          "mrt 2022 - tot heden",
+          "UI/UX Designer"
+        ]
+      ],
+      [
+        "Contactgegevens",
+        "Bel het nummer en stuur jezelf een e-mail.",
+        [
+          "+31 20 1230000",
+          "emma.devries@example.com"
+        ]
+      ],
+      [
+        "Namen die op typefouten lijken",
+        "Negeer een verbetering die een product, programma of achternaam verandert.",
+        [
+          "Studio Noorderlicht",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "De vacature",
+        "Gebruik de woorden uit de vacature. Een cv zonder fouten kan nog steeds niet bij de baan passen.",
+        [
+          "Art Director"
+        ],
+        [
+          "Bekijk cv-voorbeelden",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hoe kijk ik mijn cv na?",
+      "Maak eerst de inhoud af en kom na een pauze terug. Zoek per keer naar één soort fout: spelling, dan werkwoordstijden, dan datums. Laat een automatische controle zoeken wat je hebt gemist en lees namen, cijfers en contactgegevens zelf. Kijk alles opnieuw na als je de tekst aanpast voor een andere baan."
+    ],
+    [
+      "Kan AI mijn cv nakijken?",
+      "Ja. AI is goed in spelling, enkelvoud en meervoud, ontbrekende woorden en gegevens die dubbel staan. Of je datums, cijfers en functietitels kloppen weet AI niet, dus lees je cv zelf nog eens voor je het verstuurt."
+    ],
+    [
+      "Heb ik een abonnement nodig?",
+      "Ja, om je cv als PDF of Word te downloaden. Het Starter-abonnement kost $0.60 voor de eerste 3 dagen en loopt daarna door voor $29.99 per maand."
+    ],
+    [
+      "Wordt mijn cv herschreven?",
+      "Nee. De controle verbetert fouten en verwijdert dubbele gegevens. Je ziet de tekst voor en na elke verbetering, en er verandert niets tot jij die toepast."
+    ],
+    [
+      "Kan ik een verbetering ongedaan maken?",
+      "Ja. Dat kan met één verbetering of met alle, en een voorstel waar je het niet mee eens bent kun je negeren."
+    ],
+    [
+      "Kan ik mijn cv nakijken met ChatGPT?",
+      "Dat kan, maar je plakt de tekst erin, vraagt om elke soort controle en kopieert de verbeteringen terug. In Resumedone gebeurt dat in het cv zelf, dus de opmaak blijft hetzelfde."
+    ],
+    [
+      "Welke bestanden kan ik uploaden?",
+      "PDF-, Word- (DOC of DOCX), ODT-, TXT-, RTF- en HTML-bestanden, of een foto van je cv als JPG, PNG of HEIC.",
+      [
+        "Nog geen cv? Begin met een sjabloon",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Zijn spelfouten in een cv erg?",
+      "Ja. In een onderzoek uit 2023 beoordeelden 445 recruiters in België fictieve cv's. Met vijf spelfouten was de kans op een gesprek 18,5 procentpunt lager dan zonder fouten, met twee fouten 7,3 procentpunt lager.",
+      [
+        "Bron: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Is dit hetzelfde als een ATS-check?",
+      "Nee. Een ATS-check geeft een score voor hoe goed wervingssoftware je cv leest of hoe goed het bij een vacature past. Deze controle verbetert de taal: spelling, grammatica, leestekens en herhalingen. Je krijgt geen ATS-score."
+    ]
+  ],
+  "band": {
+    "title": "Vind de fout voordat de recruiter dat doet.",
+    "text": "Start de controle, pas de verbeteringen toe en verstuur het verbeterde cv."
+  },
+  "footer": {
+    "title": "Geef je carrière een boost met de BESTE professionele cv-tool",
+    "note": "Het downloaden van een cv in DOCX of PDF vereist een abonnement.",
+    "plans": [
+      [
+        "Startersplan:",
+        "Tijdens de komende 3 dagen heb je de mogelijkheid om zoveel cv's te maken als je wilt, vanuit meerdere cv-sjablonen in onze cv-bouwer als onderdeel van een abonnement. De eerste 3 dagen worden aangeboden als een ontdekkingsaanbod voor $0.60, waarna het abonnement automatisch doorgaat voor $29.99 per maand."
+      ],
+      [
+        "Geavanceerd spaarplan:",
+        "Dit abonnement kan je op de lange termijn geld besparen. Er zijn meerdere voordelen aan het schrijven van een cv met dit abonnement. Het abonnement begint met een maandelijks aanbod van $9.99, gevolgd door een automatische jaarlijkse abonnementsvergoeding van $89.99."
+      ]
+    ],
+    "pay": "Wij accepteren deze betalingen:",
+    "navs": [
+      "Voettekst",
+      "Voettekst 2"
+    ],
+    "links": [
+      [
+        "Inloggen",
+        "Neem contact met ons op",
+        "Abonnement opzeggen"
+      ],
+      [
+        "Algemene voorwaarden",
+        "Algemene verkoopvoorwaarden",
+        "Privacybeleid",
+        "Cookiebeleid",
+        "Juridische informatie"
+      ]
+    ],
+    "address": "Adres:"
+  },
+  "ui": {
+    "skip": "Naar de inhoud",
+    "home": "Home",
+    "homeLabel": "Startpagina van {brand}",
+    "breadcrumb": "Kruimelpad",
+    "account": "Account",
+    "language": "Kies een taal en regio",
+    "close": "Sluiten",
+    "login": "Inloggen",
+    "updated": "Bijgewerkt",
+    "faq": "Vragen over je cv nakijken",
+    "imageAlt": "Het controlepaneel met de fouten in een cv, naast het cv",
+    "appName": "{brand} cv-controle",
+    "features": [
+      "Ervoor en erna bij elke verbetering",
+      "Verbetering toepassen, negeren of ongedaan maken"
+    ],
+    "name": "Controle",
+    "types": {
+      "all": "Alles",
+      "spelling": "Spelling",
+      "grammar": "Grammatica en interpunctie",
+      "repeated": "Dubbele gegevens"
+    },
+    "sections": {
+      "contact": "Contactgegevens",
+      "summary": "Professioneel overzicht",
+      "employment": "Werkervaring",
+      "skills": "Vaardigheden"
+    },
+    "before": "Ervoor",
+    "after": "Erna",
+    "removed": "Verwijderd",
+    "fix": "Toepassen",
+    "dismiss": "Negeren",
+    "undo": "Terug",
+    "undoAll": "Alles terug",
+    "filter": "Fouten filteren",
+    "list": "Fouten per onderdeel",
+    "preview": "Voorbeeld van het cv",
+    "done": "Alle fouten opgelost",
+    "doneText": "Geen fouten meer. Je cv is klaar om te versturen.",
+    "count": "{n} van {total} opgelost",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "{n} verbetering toepassen",
+      "other": "{n} verbeteringen toepassen"
+    },
+    "left": {
+      "zero": "Geen fouten",
+      "one": "{n} fout",
+      "other": "{n} fouten"
+    },
+    "steps": {
+      "file": "Emma-de-Vries.pdf",
+      "uploaded": "Geüpload",
+      "tile": "Cv proeflezen",
+      "tileText": "Typfouten, grammatica en meer",
+      "applied": {
+        "one": "{n} verbetering toegepast",
+        "other": "{n} verbeteringen toegepast"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Negeren",
+      "ask": "Zoek typefouten in deze regel:",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Emma",
+      "{last}": "de Vries",
+      "{title}": "Art Director",
+      "{address}": [
+        2,
+        ", 1011 AA, Nederland"
+      ],
+      "{phone}": "+31 20 1230000",
+      "{email}": "emma.devries@example.com",
+      "{^h.summary}": "OVER MIJ",
+      "{sum}": "Creatieve en nauwkeurige designprofessional met passie voor branding, visuele storytelling en gebruikersgericht ontwerp. Gericht op werk dat esthetiek en zakelijke doelen verenigt.",
+      "{^h.links}": "LINKS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/emma-devries",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "emma-devries.example.com",
+      "{^h.langs}": "TALEN",
+      "{g.0}": "Nederlands",
+      "{g.1}": "Engels",
+      "{g.2}": "Frans",
+      "{^h.hobbies}": "HOBBY'S",
+      "{hob}": "Kunst, Reizen, Fotografie, Sport, Films",
+      "{^h.pubs}": "PUBLICATIES",
+      "{pub.t}": "De Toekomst van Visuele Verhalen: Navigeren door het Digitale Landschap",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 mei 2021",
+      "{^h.work}": "WERKERVARING",
+      "{e.0.c}": "Studio Noorderlicht",
+      "{e.0.l}#0": "Rotterdam",
+      "{e.0.d}": "mrt 2022 - tot heden",
+      "{e.0.b.0}": "Creatieve leiding van branding- en marketingprojecten.",
+      "{e.0.b.1}": [
+        "Mentoring en ",
+        0,
+        " van junior teamleden."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Rotterdam",
+      "{e.1.d}": "jun 2019 - feb 2022",
+      "{e.1.t}": "UI/UX Designer",
+      "{e.1.b.0}": [
+        "Ontwikkeling en uitvoering van marketingcampagnes via ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Coördinatie met designers en developers voor tijdige oplevering.",
+      "{e.2.c}": "Veldhuis Media",
+      "{e.0.l}#2": "Rotterdam",
+      "{e.2.d}": "jan 2016 - mei 2019",
+      "{e.2.t}": "Junior Grafisch Ontwerper",
+      "{e.2.b.0}": "Ondersteuning van senior collega's bij dagelijkse werkzaamheden.",
+      "{e.2.b.1}": "Opstellen van rapporten en presentaties voor het management.",
+      "{^h.edu}": "OPLEIDING",
+      "{d.0.c}": "Design Academy Eindhoven",
+      "{d.0.l}#0": "Eindhoven",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master of Arts in Visuele Communicatie",
+      "{d.0.b.0}": "Specialisatie in management, marketing en communicatie.",
+      "{d.0.b.1}": "Afgestudeerd met onderscheiding; scriptie over innovatie in de sector.",
+      "{d.1.c}": "Gerrit Rietveld Academie",
+      "{d.0.l}#1": "Amsterdam",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bachelor of Arts in Grafisch Ontwerp",
+      "{d.1.b.0}": "Opleiding in bedrijfskunde en economie.",
+      "{d.1.b.1}": "Actief lid van de studievereniging, organisatie van seminars.",
+      "{^h.skills}": "VAARDIGHEDEN",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Communicatie",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Noorderlicht",
+        "title": "Verkeerd gespeld woord",
+        "why": "“Traning” mist een i: het is “training”.",
+        "before": "traning",
+        "after": "training",
+        "context": [
+          "Mentoring en ",
+          "training",
+          " van junior teamleden."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Vaardigheid",
+        "title": "Dubbele vaardigheid",
+        "why": "“Adobe Photoshop” staat meer dan één keer bij je vaardigheden.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Communicatie",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adres",
+        "title": "Dubbele adresgegevens",
+        "why": "Dezelfde plaats staat meer dan één keer in je adres.",
+        "before": "Amsterdam, Amsterdam",
+        "after": "Amsterdam",
+        "context": [
+          "",
+          "Amsterdam",
+          ", 1011 AA, Nederland"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Meervoud ontbreekt",
+        "why": "Het gaat om meer dan één kanaal, dus het meervoud is nodig.",
+        "before": "digitale kanaal",
+        "after": "digitale kanalen",
+        "context": [
+          "Ontwikkeling en uitvoering van marketingcampagnes via ",
+          "digitale kanalen",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

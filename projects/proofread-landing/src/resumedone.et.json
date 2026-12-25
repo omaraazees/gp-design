@@ -1,0 +1,443 @@
+{
+  "lang": "et",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "CV Kontroll Tehisaruga: Õigekiri ja Grammatika",
+  "description": "Kontrolli oma CV-d tehisaruga. Leia õigekirja-, grammatika- ja kirjavahemärgivead, võrdle iga parandust enne ja pärast ning lisa see otse CV-sse.",
+  "crumb": "CV kontroll",
+  "h1": [
+    "CV kontroll",
+    "tehisaruga"
+  ],
+  "lead": "Kontrolli CV-d osade kaupa. Näed iga õigekirja- ja grammatikaviga koos parandusega ning rakendad need ükshaaval või kõik korraga.",
+  "ctaUpload": "Laadi minu CV üles",
+  "ctaCreate": "Loo uus CV",
+  "ctaHeader": "Alusta",
+  "answer": {
+    "h2": "Mida teeb Resumedone'i CV kontroll?",
+    "text": "Resumedone'i CV kontroll on tehisarul põhinev tööriist, mis vaatab üle kogu CV õigekirja, grammatika, kirjavahemärgid ja korduvad andmed ning teeb parandused otse CV-s. Iga vea juures näed, millises osas see on, mis on valesti ning milline on tekst enne ja pärast. Parandusi saad rakendada ükshaaval või kõik korraga ja need ka tagasi võtta.",
+    "tabs": "Näita viga CV-s",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Toimib PDF-, Wordi-, ODT-, TXT-, RTF- ja HTML-failide või CV fotoga. PDF-i või Wordina allalaadimiseks on vaja tellimust."
+  },
+  "checks": {
+    "h2": "Mida CV kontroll leiab",
+    "intro": "See on õigekirja ja grammatika kontroll CV jaoks, kus enamik ridu on lühikesed fraasid. Tulemused on jaotatud kolme rühma.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Trükivead, mida sa enam ei märka",
+        "text": "Pärast kümnendat lugemist paneb silm õige sõna ise paika. Kontroll loeb kõiki osi, ka ametinimetusi ja pealkirju.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatika, mis loeteludes veab alt",
+        "text": "Lühikestes ridades läheb ainsus ja mitmus kergesti segi. Iga paranduse juures on kirjas, miks tekst muutub.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Samad andmed kaks korda",
+        "text": "Oskus, mis on kirjas kaks korda, või aadressis korduv linn. Nii juhtub tihti vana faili importimisel.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kuidas CV-d 4 sammuga kontrollida",
+    "items": [
+      [
+        "Lisa oma CV",
+        "Laadi üles olemasolev fail või koosta redaktoris uus CV."
+      ],
+      [
+        "Käivita kontroll",
+        "Ava redaktori viimane samm ja vali korrektuur. Loetakse läbi kõik osad."
+      ],
+      [
+        "Vaata parandused üle",
+        "Võrdle enne ja pärast. Rakenda need, millega nõustud, ülejäänud lükka tagasi või rakenda kõik."
+      ],
+      [
+        "Loe veel kord läbi ja laadi alla",
+        "Kontrolli nimed, kuupäevad ja arvud ise üle. Seejärel salvesta CV PDF-i või Wordina."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV kontroll, õigekirjakontroll või tehisaru vestlus?",
+    "intro": "Kõik kolm leiavad trükivigu. Erinevus on selles, mida nad su CV kohta teavad ja kui palju tööd sulle jääb.",
+    "cols": [
+      "Resumedone'i kontroll",
+      "Õigekirjakontroll",
+      "Tehisaru vestlus"
+    ],
+    "rows": [
+      [
+        "Kuhu parandus läheb",
+        "CV-sse, kujundus jääb samaks",
+        "Teksti, mida kirjutad",
+        "Vastusesse, mille kopeerid"
+      ],
+      [
+        "Korduvad oskused või aadress",
+        "Kontrollitakse alati",
+        "Tavaliselt mitte",
+        "Kui seda palud"
+      ],
+      [
+        "Näitab vea asukohta osa kaupa",
+        "Jah",
+        "Joonib sõna alla",
+        "Kui seda palud"
+      ],
+      [
+        "Sobib kõige paremini",
+        "Tervele CV-le enne saatmist",
+        "Kirjutamiseks igas rakenduses",
+        "Lause ümbersõnastamiseks"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Mida pead ikka ise kontrollima",
+    "intro": "Kontroll näeb teksti, mitte sinu karjääri. See ei saa teada, kas need on valed:",
+    "items": [
+      [
+        "Faktid",
+        "Kuupäevad, ametinimetused, arvud ja ettevõtete nimed.",
+        [
+          "märts 2022 - Praegu",
+          "UI/UX disainer"
+        ]
+      ],
+      [
+        "Kontaktandmed",
+        "Helista numbrile ja saada endale e-kiri.",
+        [
+          "+372 5120000",
+          "liis.tamm@example.com"
+        ]
+      ],
+      [
+        "Nimed, mis näivad vigadena",
+        "Lükka tagasi parandus, mis muudab toote, programmi või perekonnanime.",
+        [
+          "Stuudio Virmaline",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Töökuulutus",
+        "Kasuta kuulutuse sõnu. Ka vigadeta CV võib selle töö jaoks vale olla.",
+        [
+          "Kunstiline juht"
+        ],
+        [
+          "Vaata CV näidiseid",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kuidas oma CV-d ise kontrollida?",
+      "Tee sisu kõigepealt valmis ja tule pärast pausi tagasi. Otsi korraga ühte liiki vigu: õigekiri, siis verbid, siis kuupäevad. Lase automaatsel kontrollil leida see, mis jäi kahe silma vahele, ning loe nimed, arvud ja kontaktid ise üle. Kontrolli uuesti iga kord, kui kohandad teksti uue töökoha jaoks."
+    ],
+    [
+      "Kas tehisaru saab mu CV-d kontrollida?",
+      "Jah. Tehisaru leiab hästi õigekirjavead, ainsuse ja mitmuse vead, puuduvad sõnad ja topelt andmed. See ei tea, kas kuupäevad, arvud ja ametinimetused on õiged, nii et loe CV enne saatmist ise läbi."
+    ],
+    [
+      "Kas mul on vaja tellimust?",
+      "Jah, CV allalaadimiseks PDF-i või Wordina. Starteri pakett maksab esimese 3 päeva eest $0.60 ja jätkub seejärel hinnaga $29.99 kuus."
+    ],
+    [
+      "Kas kontroll kirjutab mu CV ümber?",
+      "Ei. See parandab vead ja eemaldab kordused. Näed teksti enne ja pärast iga parandust ning midagi ei muutu enne, kui selle rakendad."
+    ],
+    [
+      "Kas parandust saab tagasi võtta?",
+      "Jah. Saad tagasi võtta ühe paranduse või kõik ning lükata tagasi soovituse, millega sa ei nõustu."
+    ],
+    [
+      "Kas CV-d saab kontrollida ChatGPT-ga?",
+      "Jah, aga pead teksti sinna kleepima, iga kontrolli eraldi küsima ja parandused tagasi kopeerima. Resumedone'is tehakse need CV-s endas, nii et kujundus jääb samaks."
+    ],
+    [
+      "Milliseid faile saan üles laadida?",
+      "PDF-, Wordi (DOC või DOCX), ODT-, TXT-, RTF- ja HTML-faile või CV fotot JPG-, PNG- või HEIC-vormingus.",
+      [
+        "CV-d veel pole? Alusta mallist",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Kas kirjavead CV-s on olulised?",
+      "Jah. 2023. aasta uuringus hindas 445 värbajat Belgias väljamõeldud CV-sid. Viie kirjaveaga oli vestlusele pääsemise tõenäosus 18,5 protsendipunkti väiksem kui vigadeta, kahe veaga 7,3 protsendipunkti väiksem.",
+      [
+        "Allikas: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Kas see on sama mis ATS-i kontroll?",
+      "Ei. ATS-i kontroll hindab, kui hästi värbamistarkvara CV-d loeb või kui hästi see kuulutusega sobib. See kontroll parandab keelt: õigekirja, grammatikat, kirjavahemärke ja kordusi. ATS-i punkte ei anta."
+    ]
+  ],
+  "band": {
+    "title": "Leia viga enne värbajat.",
+    "text": "Käivita kontroll, rakenda parandused ja saada parandatud versioon."
+  },
+  "footer": {
+    "title": "Edendage oma karjääri PARIMA professionaalse elulookirjelduse tööriistaga",
+    "note": "CV allalaadimine DOCX või PDF vormingus nõuab tellimust.",
+    "plans": [
+      [
+        "Stardiplaan:",
+        "Järgmise 3 päeva jooksul võimaldab tellimus teil luua meie CV-koostajas eri mallidega nii palju CV-sid, kui soovite. Esimesed 3 päeva kehtib tutvumispakett hinnaga $0.60, misjärel jätkub tellimus automaatselt hinnaga $29.99 kuus."
+      ],
+      [
+        "Täiustatud säästuplaan:",
+        "See tellimiskava võib pikemas perspektiivis raha säästa. Selle tellimusega CV kirjutamisel on mitmeid eeliseid. Tellimus algab avastamispakkumisega kuusummas $9.99, millele järgneb automaatne iga-aastane tellimustasu $89.99."
+      ]
+    ],
+    "pay": "Aktsepteerime järgmisi makseviise:",
+    "navs": [
+      "Jalus",
+      "Jalus 2"
+    ],
+    "links": [
+      [
+        "Logi sisse",
+        "Võta meiega ühendust",
+        "Tühista tellimus"
+      ],
+      [
+        "Tingimused ja põhimõtted",
+        "Üldised müügitingimused",
+        "Privaatsuseeskirjad",
+        "Küpsiste poliitika",
+        "Õiguslik teade"
+      ]
+    ],
+    "address": "Aadress:"
+  },
+  "ui": {
+    "skip": "Liigu sisu juurde",
+    "home": "Avaleht",
+    "homeLabel": "{brand} avaleht",
+    "breadcrumb": "Asukoht lehel",
+    "account": "Konto",
+    "language": "Vali keel ja piirkond",
+    "close": "Sulge",
+    "login": "Logi sisse",
+    "updated": "Uuendatud",
+    "faq": "Küsimused CV kontrolli kohta",
+    "imageAlt": "Kontrollipaneel CV vigadega CV kõrval",
+    "appName": "{brand} CV kontroll",
+    "features": [
+      "Enne ja pärast iga paranduse juures",
+      "Rakenda, lükka tagasi või võta parandus tagasi"
+    ],
+    "name": "Kontroll",
+    "types": {
+      "all": "Kõik",
+      "spelling": "Õigekiri",
+      "grammar": "Grammatika ja kirjavahemärgid",
+      "repeated": "Korduvad andmed"
+    },
+    "sections": {
+      "contact": "Isikuandmed",
+      "summary": "Professionaalne kokkuvõte",
+      "employment": "Töökogemus",
+      "skills": "Oskused"
+    },
+    "before": "Enne",
+    "after": "Pärast",
+    "removed": "Eemaldatud",
+    "fix": "Rakenda parandus",
+    "dismiss": "Lükka tagasi",
+    "undo": "Võta tagasi",
+    "undoAll": "Võta kõik tagasi",
+    "filter": "Filtreeri vigu",
+    "list": "Vead osade kaupa",
+    "preview": "Näidis-CV eelvaade",
+    "done": "Kõik vead parandatud",
+    "doneText": "Vigu enam ei ole. Sinu CV on saatmiseks valmis.",
+    "count": "Lahendatud: {n}/{total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Rakenda {n} parandus",
+      "other": "Rakenda {n} parandust"
+    },
+    "left": {
+      "zero": "Vigu pole",
+      "one": "{n} viga",
+      "other": "{n} viga"
+    },
+    "steps": {
+      "file": "Liis-Tamm.pdf",
+      "uploaded": "Üles laaditud",
+      "tile": "Kontrollige CV õigekirja",
+      "tileText": "Trükivead, grammatika ja palju muud",
+      "applied": {
+        "one": "{n} parandus rakendatud",
+        "other": "{n} parandust rakendatud"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignoreeri",
+      "ask": "Leia sellest reast trükivead:",
+      "copy": "Kopeeri",
+      "copied": "Kopeeritud"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Liis",
+      "{last}": "Tamm",
+      "{title}": "Kunstiline juht",
+      "{address}": [
+        2,
+        ", 10132, Eesti"
+      ],
+      "{phone}": "+372 5120000",
+      "{email}": "liis.tamm@example.com",
+      "{^h.summary}": "MINUST",
+      "{sum}": "Loov ja detailitäpne disainispetsialist, kelle kirg on bränding, visuaalne jutustamine ja kasutajakeskne disain. Pühendunud esteetika ja äriliste eesmärkide ühendamisele.",
+      "{^h.links}": "LINGID",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/liis-tamm",
+      "{w.1.n}:": "Veebisait:",
+      "{w.1.u}": "liis-tamm.example.com",
+      "{^h.langs}": "KEELED",
+      "{g.0}": "Eesti",
+      "{g.1}": "Inglise",
+      "{g.2}": "Prantsuse",
+      "{^h.hobbies}": "HOBID",
+      "{hob}": "Kunst, Reisimine, Fotograafia, Sport, Filmid",
+      "{^h.pubs}": "PUBLIKATSIOONID",
+      "{pub.t}": "Digitaalajastu brändi identiteedi ümbermõtestamine",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 mai 2021",
+      "{^h.work}": "TÖÖKOGEMUS",
+      "{e.0.c}": "Stuudio Virmaline",
+      "{e.0.l}#0": "Tartu",
+      "{e.0.d}": "märts 2022 - Praegu",
+      "{e.0.b.0}": "Brändi- ja turundusprojektide loominguline juhtimine.",
+      "{e.0.b.1}": [
+        "Nooremate meeskonnaliikmete ",
+        0,
+        " ja koolitamine."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Tartu",
+      "{e.1.d}": "juuni 2019 - veebr 2022",
+      "{e.1.t}": "UI/UX disainer",
+      "{e.1.b.0}": [
+        "Turunduskampaaniate väljatöötamine ja elluviimine ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koostöö disainerite ja arendajatega õigeaegseks valmimiseks.",
+      "{e.2.c}": "Kaseoja Meedia",
+      "{e.0.l}#2": "Tartu",
+      "{e.2.d}": "jaan 2016 - mai 2019",
+      "{e.2.t}": "Noorem graafiline disainer",
+      "{e.2.b.0}": "Vanemate kolleegide toetamine igapäevatöös ja kliendisuhtluses.",
+      "{e.2.b.1}": "Aruannete ja esitluste koostamine juhtkonnale.",
+      "{^h.edu}": "HARIDUS",
+      "{d.0.c}": "Eesti Kunstiakadeemia",
+      "{d.0.l}#0": "Tallinn",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Kunstide magister visuaalkommunikatsiooni erialal",
+      "{d.0.b.0}": "Spetsialiseerumine juhtimisele, turundusele ja kommunikatsioonile.",
+      "{d.0.b.1}": "Lõpetanud kiitusega; lõputöö valdkonna innovatsioonist.",
+      "{d.1.c}": "Tartu Ülikool",
+      "{d.0.l}#1": "Tartu",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Kunstide bakalaureus graafilise disaini erialal",
+      "{d.1.b.0}": "Ärijuhtimise ja majanduse alused.",
+      "{d.1.b.1}": "Üliõpilasühenduse aktiivne liige, seminaride korraldamine.",
+      "{^h.skills}": "OSKUSED",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikatsioon",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Stuudio Virmaline",
+        "title": "Kirjaviga",
+        "why": "Sõnas “juhedamine” on puudu n: õige on “juhendamine”.",
+        "before": "juhedamine",
+        "after": "juhendamine",
+        "context": [
+          "Nooremate meeskonnaliikmete ",
+          "juhendamine",
+          " ja koolitamine."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Oskus",
+        "title": "Korduv oskus",
+        "why": "“Adobe Photoshop” on oskuste all rohkem kui üks kord.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikatsioon",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Aadress",
+        "title": "Korduv aadress",
+        "why": "Sama koht on aadressis rohkem kui üks kord.",
+        "before": "Tallinn, Tallinn",
+        "after": "Tallinn",
+        "context": [
+          "",
+          "Tallinn",
+          ", 10132, Eesti"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Ainsus mitmuse asemel",
+        "why": "Kanaleid on mitu, seega peab sõna olema mitmuses.",
+        "before": "digikanalis",
+        "after": "digikanalites",
+        "context": [
+          "Turunduskampaaniate väljatöötamine ja elluviimine ",
+          "digikanalites",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

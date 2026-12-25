@@ -1,0 +1,443 @@
+{
+  "lang": "no",
+  "locale": "nb-NO",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "CV sjekk med AI: Stavefeil og Grammatikk",
+  "description": "Ta en CV sjekk med AI. Finn feil i staving, grammatikk og tegnsetting, se hver rettelse før og etter, og bruk den direkte i CV-en.",
+  "crumb": "CV sjekk",
+  "h1": [
+    "CV sjekk",
+    "med AI"
+  ],
+  "lead": "Sjekk CV-en del for del. Du ser hver skrive- og grammatikkfeil sammen med rettelsen, og bruker dem én om gangen eller alle på én gang.",
+  "ctaUpload": "Last opp CV-en min",
+  "ctaCreate": "Opprett ny CV",
+  "ctaHeader": "Kom i gang",
+  "answer": {
+    "h2": "Hva gjør CV-sjekken til Resumedone?",
+    "text": "CV-sjekken til Resumedone er et AI-verktøy som går gjennom hele CV-en for staving, grammatikk, tegnsetting og gjentatte opplysninger, og setter rettelsene inn i selve CV-en. For hver feil ser du hvilken del den står i, hva som er galt, og hvordan teksten er før og etter. Du bruker rettelsene én om gangen eller alle på én gang, og kan angre dem.",
+    "tabs": "Vis en feil i CV-en",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Fungerer med PDF-, Word-, ODT-, TXT-, RTF- og HTML-filer, eller et bilde av CV-en. Nedlasting som PDF eller Word krever abonnement."
+  },
+  "checks": {
+    "h2": "Dette finner CV-sjekken",
+    "intro": "Det er en stave- og grammatikkontroll for CV-er, der de fleste linjene er korte setningsdeler. Resultatene står i disse tre gruppene.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Skrivefeil du ikke lenger ser",
+        "text": "Etter tiende gjennomlesning fyller øyet selv inn riktig ord. Sjekken leser alle deler, også stillingstitler og overskrifter.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatikk som svikter i kulepunkter",
+        "text": "I korte linjer forsvinner flertallsendelsen lett. Ved hver rettelse står det hvorfor teksten endres.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Samme opplysning to ganger",
+        "text": "En ferdighet som står to ganger, eller en by som gjentas i adressen. Det skjer ofte når du importerer en gammel fil.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Slik sjekker du CV-en i 4 steg",
+    "items": [
+      [
+        "Legg til CV-en",
+        "Last opp filen du har, eller lag en ny CV i redigeringsverktøyet."
+      ],
+      [
+        "Start sjekken",
+        "Åpne siste steg i redigeringsverktøyet og velg korrekturlesing. Alle deler blir lest."
+      ],
+      [
+        "Gå gjennom rettelsene",
+        "Sammenlign før og etter. Bruk dem du er enig i, avvis resten, eller bruk alle."
+      ],
+      [
+        "Les den én gang til, og last ned",
+        "Sjekk navn, datoer og tall selv. Lagre deretter CV-en som PDF eller Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV-sjekk, stavekontroll eller AI-chat?",
+    "intro": "Alle tre finner skrivefeil. Forskjellen er hva de vet om CV-en din, og hvor mye arbeid du selv har igjen.",
+    "cols": [
+      "Resumedone-sjekken",
+      "Stavekontroll",
+      "AI-chat"
+    ],
+    "rows": [
+      [
+        "Hvor rettelsen havner",
+        "I CV-en, oppsettet beholdes",
+        "I teksten du skriver",
+        "I et svar du kopierer"
+      ],
+      [
+        "Gjentatte ferdigheter eller adresse",
+        "Sjekkes hver gang",
+        "Vanligvis ikke",
+        "Hvis du ber om det"
+      ],
+      [
+        "Viser delen med feilen",
+        "Ja",
+        "Understreker ordet",
+        "Hvis du ber om det"
+      ],
+      [
+        "Best til",
+        "En hel CV før du sender den",
+        "Skriving i alle apper",
+        "Å omformulere en setning"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Dette må du fortsatt sjekke selv",
+    "intro": "En sjekk ser teksten, ikke karrieren din. Den kan ikke vite om dette er feil:",
+    "items": [
+      [
+        "Fakta",
+        "Datoer, stillingstitler, tall og firmanavn.",
+        [
+          "mars 2022 - nå",
+          "UI/UX-designer"
+        ]
+      ],
+      [
+        "Kontaktopplysninger",
+        "Ring nummeret og send deg selv en e-post.",
+        [
+          "+47 123 40 000",
+          "ingrid.hansen@example.com"
+        ]
+      ],
+      [
+        "Navn som ligner skrivefeil",
+        "Avvis en rettelse som endrer et produkt, et program eller et etternavn.",
+        [
+          "Studio Nordlys",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Stillingsannonsen",
+        "Bruk ordene fra annonsen. En CV uten feil kan fortsatt være feil for jobben.",
+        [
+          "Art Director"
+        ],
+        [
+          "Se CV-eksempler",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hvordan leser jeg korrektur på CV-en min?",
+      "Gjør innholdet ferdig først, og kom tilbake etter en pause. Let etter én type feil om gangen: staving, så verb, så datoer. La en automatisk sjekk finne det du har oversett, og les navn, tall og kontaktopplysninger selv. Sjekk på nytt hver gang du tilpasser teksten til en ny jobb."
+    ],
+    [
+      "Kan AI lese korrektur på CV-en min?",
+      "Ja. AI er god på staving, entall og flertall, manglende ord og opplysninger som står to ganger. Den vet ikke om datoer, tall og stillingstitler stemmer, så les CV-en selv før du sender den."
+    ],
+    [
+      "Trenger jeg abonnement?",
+      "Ja, for å laste ned CV-en som PDF eller Word. Starter-planen koster $0.60 for de første 3 dagene og fortsetter deretter til $29.99 per måned."
+    ],
+    [
+      "Blir CV-en min skrevet om?",
+      "Nei. Sjekken retter feil og fjerner gjentakelser. Du ser teksten før og etter hver rettelse, og ingenting endres før du bruker den."
+    ],
+    [
+      "Kan jeg angre en rettelse?",
+      "Ja. Du kan angre én rettelse eller alle, og avvise et forslag du ikke er enig i."
+    ],
+    [
+      "Kan jeg bruke ChatGPT til CV-en?",
+      "Ja, men du må lime inn teksten, be om hver type sjekk og kopiere rettelsene tilbake. I Resumedone skjer det i selve CV-en, så oppsettet er det samme."
+    ],
+    [
+      "Hvilke filer kan jeg laste opp?",
+      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- og HTML-filer, eller et bilde av CV-en som JPG, PNG eller HEIC.",
+      [
+        "Har du ingen CV ennå? Start med en mal",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Har skrivefeil i en CV noe å si?",
+      "Ja. I en studie fra 2023 vurderte 445 rekrutterere i Belgia oppdiktede CV-er. Med fem stavefeil var sjansen for intervju 18,5 prosentpoeng lavere enn uten feil, og med to feil 7,3 prosentpoeng lavere.",
+      [
+        "Kilde: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Er dette det samme som en ATS-sjekk?",
+      "Nei. En ATS-sjekk gir poeng for hvor godt rekrutteringssystemer leser CV-en, eller hvor godt den passer til en stilling. Denne sjekken retter språket: staving, grammatikk, tegnsetting og gjentakelser. Du får ingen ATS-poengsum."
+    ]
+  ],
+  "band": {
+    "title": "Finn feilen før arbeidsgiveren gjør det.",
+    "text": "Start sjekken, bruk rettelsene og send den rettede versjonen."
+  },
+  "footer": {
+    "title": "Få fart på karrieren din med det beste profesjonelle CV-verktøyet",
+    "note": "Nedlasting av en CV i DOCX eller PDF krever et abonnement.",
+    "plans": [
+      [
+        "Startabonnement:",
+        "I løpet av de neste 3 dagene kan du lage så mange CV-er du vil med flere CV-maler i CV-byggeren vår som en del av et abonnement. De første 3 dagene tilbys som et introduksjonstilbud til $0.60, og deretter fortsetter abonnementet automatisk til $29.99 per måned."
+      ],
+      [
+        "Spareabonnement:",
+        "Med denne abonnementspakken kan du spare penger på lang sikt. Det er flere fordeler ved å skrive CV med dette abonnementet. Abonnementet starter med et introduksjonstilbud på $9.99 for den første måneden, etterfulgt av en automatisk årlig abonnementsavgift på $89.99."
+      ]
+    ],
+    "pay": "Vi godtar disse betalingsmåtene:",
+    "navs": [
+      "Bunntekst",
+      "Bunntekst 2"
+    ],
+    "links": [
+      [
+        "Logg inn",
+        "Kontakt oss",
+        "Avslutt abonnement"
+      ],
+      [
+        "Vilkår og betingelser",
+        "Salgsvilkår",
+        "Personvernerklæring",
+        "Retningslinjer for informasjonskapsler",
+        "Juridisk informasjon"
+      ]
+    ],
+    "address": "Adresse:"
+  },
+  "ui": {
+    "skip": "Hopp til innholdet",
+    "home": "Hjem",
+    "homeLabel": "{brand} forside",
+    "breadcrumb": "Brødsmulesti",
+    "account": "Konto",
+    "language": "Velg språk og region",
+    "close": "Lukk",
+    "login": "Logg inn",
+    "updated": "Oppdatert",
+    "faq": "Spørsmål om CV sjekk",
+    "imageAlt": "Panelet med feilene i en CV ved siden av CV-en",
+    "appName": "{brand} CV-sjekk",
+    "features": [
+      "Før og etter ved hver rettelse",
+      "Bruk, avvis eller angre en rettelse"
+    ],
+    "name": "CV-sjekk",
+    "types": {
+      "all": "Alle",
+      "spelling": "Rettskriving",
+      "grammar": "Grammatikk og tegnsetting",
+      "repeated": "Gjentatte detaljer"
+    },
+    "sections": {
+      "contact": "Kontaktopplysninger",
+      "summary": "Sammendrag",
+      "employment": "Arbeidserfaring",
+      "skills": "Ferdigheter"
+    },
+    "before": "Før",
+    "after": "Etter",
+    "removed": "Fjernet",
+    "fix": "Bruk rettelse",
+    "dismiss": "Avvis",
+    "undo": "Angre",
+    "undoAll": "Angre alle",
+    "filter": "Filtrer feil",
+    "list": "Feil per del",
+    "preview": "Eksempel på CV-en",
+    "done": "Alle feil rettet",
+    "doneText": "Ingen feil igjen. CV-en din er klar til å sendes.",
+    "count": "{n} av {total} løst",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Bruk {n} rettelse",
+      "other": "Bruk {n} rettelser"
+    },
+    "left": {
+      "zero": "Ingen feil",
+      "one": "{n} feil",
+      "other": "{n} feil"
+    },
+    "steps": {
+      "file": "Ingrid-Hansen.pdf",
+      "uploaded": "Lastet opp",
+      "tile": "Korrekturles CV",
+      "tileText": "Feil, grammatikk og mer",
+      "applied": {
+        "one": "{n} rettelse brukt",
+        "other": "{n} rettelser brukt"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignorer",
+      "ask": "Finn skrivefeil i denne linjen:",
+      "copy": "Kopier",
+      "copied": "Kopiert"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Ingrid",
+      "{last}": "Hansen",
+      "{title}": "Art Director",
+      "{address}": [
+        2,
+        ", 0152, Norge"
+      ],
+      "{phone}": "+47 123 40 000",
+      "{email}": "ingrid.hansen@example.com",
+      "{^h.summary}": "SAMMENDRAG",
+      "{sum}": "Kreativ og detaljorientert designprofesjonell med lidenskap for merkevarebygging, visuell historiefortelling og brukerorientert design. Opptatt av å forene estetikk med forretningsmål.",
+      "{^h.links}": "LENKER",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/ingrid-hansen",
+      "{w.1.n}:": "Nettsted:",
+      "{w.1.u}": "ingrid-hansen.example.com",
+      "{^h.langs}": "SPRÅK",
+      "{g.0}": "Norsk",
+      "{g.1}": "Engelsk",
+      "{g.2}": "Fransk",
+      "{^h.hobbies}": "FRITIDSINTERESSER",
+      "{hob}": "Kunst, Reising, Fotografering, Sport, Film",
+      "{^h.pubs}": "PUBLIKASJONER",
+      "{pub.t}": "Fremtidens visuelle kommunikasjon: Strategier for engasjerende design",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 mai 2021",
+      "{^h.work}": "ARBEIDSERFARING",
+      "{e.0.c}": "Studio Nordlys",
+      "{e.0.l}#0": "Bergen",
+      "{e.0.d}": "mars 2022 - nå",
+      "{e.0.b.0}": "Ledet kreativ retning for merkevare- og markedsføringsprosjekter.",
+      "{e.0.b.1}": [
+        0,
+        " og lærte opp juniormedlemmer av teamet."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Bergen",
+      "{e.1.d}": "juni 2019 - feb. 2022",
+      "{e.1.t}": "UI/UX-designer",
+      "{e.1.b.0}": [
+        "Utviklet og gjennomførte markedsføringskampanjer i ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinerte med designere og utviklere for levering til rett tid.",
+      "{e.2.c}": "Markhus Medier",
+      "{e.0.l}#2": "Bergen",
+      "{e.2.d}": "jan. 2016 - mai 2019",
+      "{e.2.t}": "Junior grafisk designer",
+      "{e.2.b.0}": "Støttet seniormedarbeidere i daglig drift og kundekommunikasjon.",
+      "{e.2.b.1}": "Utarbeidet rapporter og presentasjoner for ledelsen.",
+      "{^h.edu}": "UTDANNING",
+      "{d.0.c}": "Kunsthøgskolen i Oslo",
+      "{d.0.l}#0": "Oslo",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master i visuell kommunikasjon",
+      "{d.0.b.0}": "Spesialisering i ledelse, markedsføring og kommunikasjon.",
+      "{d.0.b.1}": "Uteksaminert med utmerkelse; oppgave om innovasjon i bransjen.",
+      "{d.1.c}": "Universitetet i Oslo",
+      "{d.0.l}#1": "Oslo",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Bachelor i grafisk design",
+      "{d.1.b.0}": "Grunnlag i bedriftsøkonomi og samfunnsøkonomi.",
+      "{d.1.b.1}": "Aktivt medlem av studentforeningen, organisering av seminarer.",
+      "{^h.skills}": "FERDIGHETER",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikasjon",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Nordlys",
+        "title": "Stavefeil",
+        "why": "“Veildet” mangler en e: det heter “veiledet”.",
+        "before": "Veildet",
+        "after": "Veiledet",
+        "context": [
+          "",
+          "Veiledet",
+          " og lærte opp juniormedlemmer av teamet."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Ferdighet",
+        "title": "Gjentatt ferdighet",
+        "why": "“Adobe Photoshop” står mer enn én gang under ferdigheter.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikasjon",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresse",
+        "title": "Gjentatt adresse",
+        "why": "Det samme stedet står mer enn én gang i adressen.",
+        "before": "Oslo, Oslo",
+        "after": "Oslo",
+        "context": [
+          "",
+          "Oslo",
+          ", 0152, Norge"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Flertall mangler",
+        "why": "Det er flere kanaler, så ordet skal stå i flertall.",
+        "before": "digitale kanal",
+        "after": "digitale kanaler",
+        "context": [
+          "Utviklet og gjennomførte markedsføringskampanjer i ",
+          "digitale kanaler",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

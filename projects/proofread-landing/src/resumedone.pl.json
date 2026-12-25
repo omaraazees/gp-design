@@ -1,0 +1,443 @@
+{
+  "lang": "pl",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Sprawdzenie CV z AI: Ortografia i Gramatyka",
+  "description": "Sprawdź CV z pomocą AI. Znajdź błędy w ortografii, gramatyce i interpunkcji, porównaj każdą poprawkę i zastosuj ją od razu w swoim CV.",
+  "crumb": "Sprawdzenie CV",
+  "h1": [
+    "Sprawdzenie CV",
+    "z pomocą AI"
+  ],
+  "lead": "Sprawdź CV sekcja po sekcji. Widzisz każdy błąd ortograficzny i gramatyczny wraz z poprawką i stosujesz je po kolei albo wszystkie naraz.",
+  "ctaUpload": "Prześlij moje CV",
+  "ctaCreate": "Utwórz nowe CV",
+  "ctaHeader": "Zacznij",
+  "answer": {
+    "h2": "Co robi sprawdzanie CV w Resumedone?",
+    "text": "Sprawdzanie CV w Resumedone to narzędzie AI, które przegląda całe CV: ortografię, gramatykę, interpunkcję i powtórzone dane, a poprawki wprowadza w samym CV. Przy każdym błędzie widzisz, w której sekcji się znajduje, co jest nie tak i jak wygląda tekst przed i po. Poprawki stosujesz po kolei albo wszystkie naraz i możesz je cofnąć.",
+    "tabs": "Pokaż błąd w CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Działa z plikami PDF, Word, ODT, TXT, RTF i HTML albo ze zdjęciem CV. Pobranie w PDF lub Wordzie wymaga subskrypcji."
+  },
+  "checks": {
+    "h2": "Co znajduje sprawdzanie CV",
+    "intro": "To kontrola ortografii i gramatyki do CV, w którym większość wierszy to krótkie frazy. Wyniki zobaczysz w tych trzech grupach.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Literówki, których już nie widzisz",
+        "text": "Po dziesiątym czytaniu oko samo wstawia właściwe słowo. Sprawdzane są wszystkie sekcje, także stanowiska i nagłówki.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatyka, która zawodzi w punktach",
+        "text": "W krótkich wierszach łatwo pomylić przypadek lub liczbę. Przy każdej poprawce jest napisane, dlaczego tekst się zmienia.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Te same dane dwa razy",
+        "text": "Umiejętność wpisana dwukrotnie albo miasto powtórzone w adresie. Często dzieje się tak po imporcie starego pliku.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Jak sprawdzić CV w 4 krokach",
+    "items": [
+      [
+        "Dodaj CV",
+        "Prześlij plik, który masz, albo utwórz nowe CV w edytorze."
+      ],
+      [
+        "Uruchom sprawdzanie",
+        "Otwórz ostatni krok edytora i wybierz korektę. Czytane są wszystkie sekcje."
+      ],
+      [
+        "Przejrzyj poprawki",
+        "Porównaj przed i po. Zastosuj te, z którymi się zgadzasz, resztę odrzuć albo zastosuj wszystkie."
+      ],
+      [
+        "Przeczytaj jeszcze raz i pobierz",
+        "Sprawdź samodzielnie nazwiska, daty i liczby. Potem zapisz CV jako PDF lub Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Sprawdzanie CV, korektor pisowni czy czat AI?",
+    "intro": "Wszystkie trzy znajdują literówki. Różnią się tym, co wiedzą o Twoim CV i ile pracy zostaje dla Ciebie.",
+    "cols": [
+      "Sprawdzanie Resumedone",
+      "Korektor pisowni",
+      "Czat AI"
+    ],
+    "rows": [
+      [
+        "Gdzie trafia poprawka",
+        "Do CV, układ się nie zmienia",
+        "Do tekstu, który piszesz",
+        "Do odpowiedzi, którą kopiujesz"
+      ],
+      [
+        "Powtórzone umiejętności lub adres",
+        "Sprawdzane zawsze",
+        "Zwykle nie",
+        "Jeśli o to poprosisz"
+      ],
+      [
+        "Pokazuje sekcję z błędem",
+        "Tak",
+        "Podkreśla słowo",
+        "Jeśli o to poprosisz"
+      ],
+      [
+        "Najlepsze do",
+        "Całego CV przed wysłaniem",
+        "Pisania w dowolnej aplikacji",
+        "Przeredagowania zdania"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Co nadal musisz sprawdzić samodzielnie",
+    "intro": "Narzędzie widzi tekst, a nie Twoją karierę. Nie wie, czy błędne są:",
+    "items": [
+      [
+        "Fakty",
+        "Daty, stanowiska, liczby i nazwy firm.",
+        [
+          "mar 2022 - Obecnie",
+          "Projektantka UI/UX"
+        ]
+      ],
+      [
+        "Dane kontaktowe",
+        "Zadzwoń pod numer i wyślij do siebie e-mail.",
+        [
+          "+48 123 450 000",
+          "anna.kowalska@example.com"
+        ]
+      ],
+      [
+        "Nazwy podobne do literówek",
+        "Odrzuć poprawkę, która zmienia produkt, program lub nazwisko.",
+        [
+          "Studio Północ",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Oferta pracy",
+        "Używaj słów z ogłoszenia. Nawet CV bez błędów może nie pasować do tej pracy.",
+        [
+          "Dyrektorka Artystyczna"
+        ],
+        [
+          "Zobacz przykłady CV",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Jak sprawdzić swoje CV?",
+      "Najpierw dokończ treść i wróć do niej po przerwie. Za każdym razem szukaj jednego rodzaju błędów: ortografii, potem czasowników, potem dat. Automatyczne sprawdzanie niech znajdzie to, co umknęło, a nazwiska, liczby i kontakty przeczytaj samodzielnie. Sprawdzaj ponownie za każdym razem, gdy dopasowujesz tekst do nowej oferty."
+    ],
+    [
+      "Czy AI może poprawić moje CV?",
+      "Tak. AI dobrze znajduje literówki, błędy w przypadkach i liczbie, brakujące słowa i dane wpisane dwa razy. Nie wie, czy daty, liczby i stanowiska są prawdziwe, więc przeczytaj CV przed wysłaniem."
+    ],
+    [
+      "Czy potrzebuję subskrypcji?",
+      "Tak, aby pobrać CV w PDF lub Wordzie. Plan Starter kosztuje $0.60 za pierwsze 3 dni, a potem $29.99 miesięcznie."
+    ],
+    [
+      "Czy narzędzie przepisze moje CV?",
+      "Nie. Poprawia błędy i usuwa powtórzenia. Widzisz tekst przed każdą poprawką i po niej, a nic się nie zmienia, dopóki jej nie zastosujesz."
+    ],
+    [
+      "Czy mogę cofnąć poprawkę?",
+      "Tak. Możesz cofnąć jedną poprawkę lub wszystkie oraz odrzucić sugestię, z którą się nie zgadzasz."
+    ],
+    [
+      "Czy mogę sprawdzić CV w ChatGPT?",
+      "Tak, ale trzeba wkleić tekst, poprosić o każdy rodzaj kontroli i skopiować poprawki z powrotem. W Resumedone trafiają do samego CV, więc układ pozostaje taki sam."
+    ],
+    [
+      "Jakie pliki mogę przesłać?",
+      "Pliki PDF, Word (DOC lub DOCX), ODT, TXT, RTF i HTML albo zdjęcie CV w formacie JPG, PNG lub HEIC.",
+      [
+        "Nie masz jeszcze CV? Zacznij od szablonu",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Czy błędy ortograficzne w CV mają znaczenie?",
+      "Tak. W badaniu z 2023 roku 445 rekruterów w Belgii oceniało fikcyjne CV. Przy pięciu błędach szansa na rozmowę była o 18,5 punktu procentowego niższa niż bez błędów, a przy dwóch o 7,3 punktu niższa.",
+      [
+        "Źródło: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Czy to to samo co test ATS?",
+      "Nie. Test ATS ocenia, jak dobrze program rekrutacyjny odczytuje CV lub jak pasuje ono do oferty. To narzędzie poprawia język: ortografię, gramatykę, interpunkcję i powtórzenia. Nie podaje wyniku ATS."
+    ]
+  ],
+  "band": {
+    "title": "Znajdź błąd przed rekruterem.",
+    "text": "Uruchom sprawdzanie, zastosuj poprawki i wyślij poprawioną wersję."
+  },
+  "footer": {
+    "title": "Rozwijaj karierę dzięki najlepszemu profesjonalnemu kreatorowi CV",
+    "note": "Pobieranie CV w formacie DOCX lub PDF wymaga subskrypcji.",
+    "plans": [
+      [
+        "Plan startowy:",
+        "Przez pierwsze 3 dni subskrypcji możesz tworzyć dowolną liczbę CV na podstawie różnych szablonów w naszym kreatorze. 3-dniowy okres próbny kosztuje $0.60, po czym subskrypcja odnawia się automatycznie w cenie $29.99 miesięcznie."
+      ],
+      [
+        "Rozszerzony plan oszczędnościowy:",
+        "Ten plan subskrypcji pozwala zaoszczędzić w dłuższej perspektywie i daje wiele korzyści podczas tworzenia CV. Rozpoczyna się od miesięcznego okresu próbnego w cenie $9.99, po którym naliczana jest automatyczna opłata roczna w wysokości $89.99."
+      ]
+    ],
+    "pay": "Akceptujemy te metody płatności:",
+    "navs": [
+      "Stopka",
+      "Stopka 2"
+    ],
+    "links": [
+      [
+        "Zaloguj się",
+        "Kontakt z nami",
+        "Anuluj subskrypcję"
+      ],
+      [
+        "Regulamin",
+        "Ogólne warunki sprzedaży",
+        "Polityka prywatności",
+        "Polityka plików cookie",
+        "Nota prawna"
+      ]
+    ],
+    "address": "Adres:"
+  },
+  "ui": {
+    "skip": "Przejdź do treści",
+    "home": "Strona główna",
+    "homeLabel": "Strona główna {brand}",
+    "breadcrumb": "Ścieżka nawigacji",
+    "account": "Konto",
+    "language": "Wybierz język i region",
+    "close": "Zamknij",
+    "login": "Zaloguj się",
+    "updated": "Zaktualizowano",
+    "faq": "Pytania o sprawdzenie CV",
+    "imageAlt": "Panel z błędami w CV obok samego CV",
+    "appName": "{brand} sprawdzanie CV",
+    "features": [
+      "Przed i po przy każdej poprawce",
+      "Zastosuj, odrzuć lub cofnij poprawkę"
+    ],
+    "name": "Sprawdzenie",
+    "types": {
+      "all": "Wszystkie",
+      "spelling": "Pisownia",
+      "grammar": "Gramatyka i interpunkcja",
+      "repeated": "Powtórzone informacje"
+    },
+    "sections": {
+      "contact": "Dane kontaktowe",
+      "summary": "Podsumowanie zawodowe",
+      "employment": "Doświadczenie zawodowe",
+      "skills": "Umiejętności"
+    },
+    "before": "Przed",
+    "after": "Po",
+    "removed": "Usunięto",
+    "fix": "Zastosuj",
+    "dismiss": "Odrzuć",
+    "undo": "Cofnij",
+    "undoAll": "Cofnij wszystko",
+    "filter": "Filtruj błędy",
+    "list": "Błędy według sekcji",
+    "preview": "Podgląd przykładowego CV",
+    "done": "Wszystkie błędy poprawione",
+    "doneText": "Nie ma więcej błędów. Twoje CV jest gotowe do wysłania.",
+    "count": "Rozwiązano: {n} z {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Zastosuj {n} poprawkę",
+      "other": "Zastosuj poprawki ({n})"
+    },
+    "left": {
+      "zero": "Brak błędów",
+      "one": "{n} błąd",
+      "other": "Błędy: {n}"
+    },
+    "steps": {
+      "file": "Anna-Kowalska.pdf",
+      "uploaded": "Przesłano",
+      "tile": "Sprawdź poprawność CV",
+      "tileText": "Literówki, gramatyka i więcej",
+      "applied": {
+        "one": "Zastosowano {n} poprawkę",
+        "other": "Zastosowane poprawki: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignoruj",
+      "ask": "Znajdź literówki w tym wierszu:",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Anna",
+      "{last}": "Kowalska",
+      "{title}": "Dyrektorka Artystyczna",
+      "{address}": [
+        2,
+        ", 00-001, Polska"
+      ],
+      "{phone}": "+48 123 450 000",
+      "{email}": "anna.kowalska@example.com",
+      "{^h.summary}": "PODSUMOWANIE ZAWODOWE",
+      "{sum}": "Kreatywna i zorientowana na detale profesjonalistka w dziedzinie projektowania, z pasją do brandingu, wizualnego storytellingu i projektowania zorientowanego na użytkownika. Zaangażowana w dostarczanie prac łączących estetykę z celami biznesowymi.",
+      "{^h.links}": "LINKI",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/anna-kowalska",
+      "{w.1.n}:": "Strona internetowa:",
+      "{w.1.u}": "anna-kowalska.example.com",
+      "{^h.langs}": "JĘZYKI",
+      "{g.0}": "Polski",
+      "{g.1}": "Angielski",
+      "{g.2}": "Francuski",
+      "{^h.hobbies}": "HOBBY",
+      "{hob}": "Sztuka, Podróże, Fotografia, Sport, Filmy",
+      "{^h.pubs}": "PUBLIKACJE",
+      "{pub.t}": "Strategie budowania spójnej identyfikacji wizualnej w erze cyfrowej",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 maj 2021",
+      "{^h.work}": "DOŚWIADCZENIE ZAWODOWE",
+      "{e.0.c}": "Studio Północ",
+      "{e.0.l}#0": "Kraków",
+      "{e.0.d}": "mar 2022 - Obecnie",
+      "{e.0.b.0}": "Kierowała kreatywnym rozwojem projektów brandingowych i marketingowych.",
+      "{e.0.b.1}": [
+        "Mentoring i ",
+        0,
+        " młodszych członków zespołu."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Kraków",
+      "{e.1.d}": "cze 2019 - lut 2022",
+      "{e.1.t}": "Projektantka UI/UX",
+      "{e.1.b.0}": [
+        "Opracowywała i realizowała kampanie marketingowe ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordynowała pracę z projektantami i deweloperami, aby zapewnić terminową realizację projektów.",
+      "{e.2.c}": "Agencja Lipowa",
+      "{e.0.l}#2": "Kraków",
+      "{e.2.d}": "sty 2016 - maj 2019",
+      "{e.2.t}": "Młodsza Projektantka Grafiki",
+      "{e.2.b.0}": "Wspierała starszych pracowników w codziennych operacjach i komunikacji z klientami.",
+      "{e.2.b.1}": "Przygotowywała raporty i prezentacje dla zarządu.",
+      "{^h.edu}": "WYKSZTAŁCENIE",
+      "{d.0.c}": "Akademia Sztuk Pięknych w Warszawie",
+      "{d.0.l}#0": "Warszawa",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Magister Sztuki w zakresie Projektowania Komunikacji Wizualnej",
+      "{d.0.b.0}": "Specjalizacja w zarządzaniu, marketingu i komunikacji.",
+      "{d.0.b.1}": "Ukończyła studia z wyróżnieniem; praca dyplomowa na temat innowacji w branży.",
+      "{d.1.c}": "Politechnika Warszawska",
+      "{d.0.l}#1": "Warszawa",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Licencjat Sztuki w dziedzinie Projektowania Graficznego",
+      "{d.1.b.0}": "Podstawy administracji biznesowej i ekonomii.",
+      "{d.1.b.1}": "Aktywny członek stowarzyszenia studenckiego, organizator seminariów.",
+      "{^h.skills}": "UMIEJĘTNOŚCI",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikacja",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Północ",
+        "title": "Literówka",
+        "why": "W słowie “szkolnie” brakuje litery e: powinno być “szkolenie”.",
+        "before": "szkolnie",
+        "after": "szkolenie",
+        "context": [
+          "Mentoring i ",
+          "szkolenie",
+          " młodszych członków zespołu."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Umiejętność",
+        "title": "Powtórzona umiejętność",
+        "why": "“Adobe Photoshop” pojawia się w umiejętnościach więcej niż raz.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikacja",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adres",
+        "title": "Powtórzony adres",
+        "why": "To samo miejsce pojawia się w adresie więcej niż raz.",
+        "before": "Warszawa, Warszawa",
+        "after": "Warszawa",
+        "context": [
+          "",
+          "Warszawa",
+          ", 00-001, Polska"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Zła liczba",
+        "why": "Kanałów jest kilka, więc potrzebna jest liczba mnoga.",
+        "before": "w kanałach cyfrowym",
+        "after": "w kanałach cyfrowych",
+        "context": [
+          "Opracowywała i realizowała kampanie marketingowe ",
+          "w kanałach cyfrowych",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

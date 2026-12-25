@@ -1,0 +1,443 @@
+{
+  "lang": "hr",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Ispravak Životopisa uz AI: Pravopis i Gramatika",
+  "description": "Ispravite životopis uz AI. Pronađite pravopisne, gramatičke i interpunkcijske pogreške, usporedite svaki ispravak i primijenite ga u životopisu.",
+  "crumb": "Ispravak životopisa",
+  "h1": [
+    "Ispravak životopisa",
+    "uz AI"
+  ],
+  "lead": "Provjerite životopis odjeljak po odjeljak. Vidite svaku pravopisnu i gramatičku pogrešku s ispravkom, a zatim ih primjenjujete jedan po jedan ili sve odjednom.",
+  "ctaUpload": "Učitaj moj životopis",
+  "ctaCreate": "Izradite novi životopis",
+  "ctaHeader": "Započnite",
+  "answer": {
+    "h2": "Što radi Resumedone provjera životopisa?",
+    "text": "Resumedone provjera životopisa je AI alat koji pregledava cijeli životopis: pravopis, gramatiku, interpunkciju i podatke koji se ponavljaju, a ispravke unosi izravno u životopis. Za svaku pogrešku vidite u kojem je odjeljku, što nije u redu i kako tekst izgleda prije i poslije. Ispravke primjenjujete jedan po jedan ili sve odjednom, a možete ih i poništiti.",
+    "tabs": "Pokaži pogrešku u životopisu",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Radi s datotekama PDF, Word, ODT, TXT, RTF i HTML ili s fotografijom životopisa. Za preuzimanje u PDF-u ili Wordu potrebna je pretplata."
+  },
+  "checks": {
+    "h2": "Što pronalazi provjera životopisa",
+    "intro": "To je provjera pravopisa i gramatike za životopise, u kojima su reci uglavnom kratke fraze. Rezultate vidite u ove tri skupine.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Pogreške koje više ne primjećujete",
+        "text": "Nakon desetog čitanja oko samo umetne točnu riječ. Provjera čita sve odjeljke, i nazive radnih mjesta i naslove.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatika koja zapinje u natuknicama",
+        "text": "U kratkim recima lako se pobrkaju padeži i brojevi. Uz svaki ispravak piše zašto se tekst mijenja.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Isti podatak dvaput",
+        "text": "Vještina navedena dvaput ili grad koji se ponavlja u adresi. To se često dogodi kad uvezete staru datoteku.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kako ispraviti životopis u 4 koraka",
+    "items": [
+      [
+        "Dodajte životopis",
+        "Prenesite datoteku koju imate ili izradite novi životopis u uređivaču."
+      ],
+      [
+        "Pokrenite provjeru",
+        "Otvorite zadnji korak uređivača i odaberite lekturu. Čitaju se svi odjeljci."
+      ],
+      [
+        "Pregledajte ispravke",
+        "Usporedite prije i poslije. Primijenite one s kojima se slažete, ostale odbacite ili primijenite sve."
+      ],
+      [
+        "Pročitajte još jednom i preuzmite",
+        "Sami provjerite imena, datume i brojeve. Zatim spremite životopis kao PDF ili Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Provjera životopisa, provjera pravopisa ili AI chat?",
+    "intro": "Sve troje pronalazi tipfelere. Razlika je u tome što znaju o vašem životopisu i koliko posla ostaje vama.",
+    "cols": [
+      "Resumedone provjera",
+      "Provjera pravopisa",
+      "AI chat"
+    ],
+    "rows": [
+      [
+        "Kamo ide ispravak",
+        "U životopis, izgled ostaje isti",
+        "U tekst koji pišete",
+        "U odgovor koji kopirate"
+      ],
+      [
+        "Ponovljene vještine ili adresa",
+        "Provjerava se uvijek",
+        "Obično ne",
+        "Ako to zatražite"
+      ],
+      [
+        "Pokazuje odjeljak s pogreškom",
+        "Da",
+        "Podcrtava riječ",
+        "Ako to zatražite"
+      ],
+      [
+        "Najbolje za",
+        "Cijeli životopis prije slanja",
+        "Pisanje u bilo kojoj aplikaciji",
+        "Preoblikovanje rečenice"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Što i dalje morate provjeriti sami",
+    "intro": "Provjera vidi tekst, a ne vašu karijeru. Ne može znati je li ovo netočno:",
+    "items": [
+      [
+        "Činjenice",
+        "Datumi, radna mjesta, brojke i nazivi tvrtki.",
+        [
+          "ožu. 2022 - danas",
+          "UI/UX dizajnerica"
+        ]
+      ],
+      [
+        "Podaci za kontakt",
+        "Nazovite broj i pošaljite si e-poruku.",
+        [
+          "+385 91 123 0000",
+          "ana.horvat@example.com"
+        ]
+      ],
+      [
+        "Imena koja sliče pogreškama",
+        "Odbacite ispravak koji mijenja proizvod, program ili prezime.",
+        [
+          "Studio Sjever",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Oglas za posao",
+        "Koristite riječi iz oglasa. I životopis bez pogrešaka može biti pogrešan za taj posao.",
+        [
+          "Art direktorica"
+        ],
+        [
+          "Pogledajte primjere životopisa",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kako provjeriti svoj životopis?",
+      "Najprije dovršite sadržaj i vratite se nakon stanke. Tražite jednu vrstu pogrešaka po čitanju: pravopis, zatim glagole, zatim datume. Neka automatska provjera nađe ono što vam je promaklo, a imena, brojke i kontakte pročitajte sami. Provjerite ponovno svaki put kad prilagođavate tekst za novi posao."
+    ],
+    [
+      "Može li AI ispraviti moj životopis?",
+      "Da. AI dobro pronalazi pravopisne pogreške, krive oblike riječi, riječi koje nedostaju i podatke navedene dvaput. Ne zna jesu li datumi, brojke i radna mjesta točni, pa životopis pročitajte sami prije slanja."
+    ],
+    [
+      "Trebam li pretplatu?",
+      "Da, za preuzimanje životopisa u PDF-u ili Wordu. Plan Starter stoji $0.60 za prva 3 dana, a zatim se nastavlja po cijeni od $29.99 mjesečno."
+    ],
+    [
+      "Hoće li provjera prepisati moj životopis?",
+      "Ne. Ispravlja pogreške i uklanja ponavljanja. Vidite tekst prije i poslije svakog ispravka i ništa se ne mijenja dok ga ne primijenite."
+    ],
+    [
+      "Mogu li poništiti ispravak?",
+      "Da. Možete poništiti jedan ispravak ili sve te odbaciti prijedlog s kojim se ne slažete."
+    ],
+    [
+      "Mogu li životopis provjeriti ChatGPT-om?",
+      "Da, ali morate zalijepiti tekst, zatražiti svaku provjeru i kopirati ispravke natrag. U Resumedoneu se unose u sam životopis, pa izgled ostaje isti."
+    ],
+    [
+      "Koje datoteke mogu prenijeti?",
+      "Datoteke PDF, Word (DOC ili DOCX), ODT, TXT, RTF i HTML ili fotografiju životopisa u formatu JPG, PNG ili HEIC.",
+      [
+        "Još nemate životopis? Počnite s predloškom",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Jesu li pravopisne pogreške u životopisu važne?",
+      "Da. U studiji iz 2023. 445 regrutera u Belgiji ocjenjivalo je izmišljene životopise. S pet pogrešaka vjerojatnost razgovora bila je 18,5 postotnih bodova manja nego bez njih, a s dvije pogreške 7,3 boda manja.",
+      [
+        "Izvor: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Je li to isto što i ATS provjera?",
+      "Ne. ATS provjera ocjenjuje koliko dobro softver za zapošljavanje čita životopis ili koliko on odgovara oglasu. Ova provjera ispravlja jezik: pravopis, gramatiku, interpunkciju i ponavljanja. Ne daje ATS ocjenu."
+    ]
+  ],
+  "band": {
+    "title": "Pronađite pogrešku prije poslodavca.",
+    "text": "Pokrenite provjeru, primijenite ispravke i pošaljite ispravljenu verziju."
+  },
+  "footer": {
+    "title": "Unaprijedite svoju karijeru uz najbolji alat za izradu profesionalnog životopisa",
+    "note": "Preuzimanje životopisa u DOCX ili PDF formatu zahtijeva pretplatu.",
+    "plans": [
+      [
+        "Početni plan:",
+        "Tijekom sljedeća 3 dana u sklopu pretplate moći ćete izraditi neograničen broj životopisa pomoću brojnih predložaka u našem alatu za izradu životopisa. Prva 3 dana nude se kao probno razdoblje po cijeni od $0.60, nakon čega se pretplata automatski nastavlja po cijeni od $29.99 mjesečno."
+      ],
+      [
+        "Napredni plan uštede:",
+        "Ovaj plan pretplate dugoročno vam štedi novac i donosi brojne prednosti pri izradi životopisa. Pretplata započinje mjesečnom ponudom od $9.99, nakon čega slijedi automatska godišnja pretplata od $89.99."
+      ]
+    ],
+    "pay": "Prihvaćamo sljedeće načine plaćanja:",
+    "navs": [
+      "Podnožje",
+      "Podnožje 2"
+    ],
+    "links": [
+      [
+        "Prijava",
+        "Kontaktirajte nas",
+        "Otkažite pretplatu"
+      ],
+      [
+        "Uvjeti korištenja",
+        "Opći uvjeti prodaje",
+        "Pravila o privatnosti",
+        "Pravila o kolačićima",
+        "Pravna obavijest"
+      ]
+    ],
+    "address": "Adresa:"
+  },
+  "ui": {
+    "skip": "Prijeđi na sadržaj",
+    "home": "Početna",
+    "homeLabel": "Početna {brand}",
+    "breadcrumb": "Putanja stranice",
+    "account": "Račun",
+    "language": "Odabir jezika i regije",
+    "close": "Zatvori",
+    "login": "Prijava",
+    "updated": "Ažurirano",
+    "faq": "Pitanja o ispravku životopisa",
+    "imageAlt": "Ploča s pogreškama u životopisu pokraj samog životopisa",
+    "appName": "{brand} provjera životopisa",
+    "features": [
+      "Prije i poslije uz svaki ispravak",
+      "Primijenite, odbacite ili poništite ispravak"
+    ],
+    "name": "Provjera",
+    "types": {
+      "all": "Sve",
+      "spelling": "Pravopis",
+      "grammar": "Gramatika i interpunkcija",
+      "repeated": "Ponovljeni podaci"
+    },
+    "sections": {
+      "contact": "Kontaktni podaci",
+      "summary": "Profesionalni sažetak",
+      "employment": "Radno iskustvo",
+      "skills": "Vještine"
+    },
+    "before": "Prije",
+    "after": "Poslije",
+    "removed": "Uklonjeno",
+    "fix": "Primijeni ispravak",
+    "dismiss": "Odbaci",
+    "undo": "Poništi",
+    "undoAll": "Poništi sve",
+    "filter": "Filtriraj pogreške",
+    "list": "Pogreške po odjeljcima",
+    "preview": "Pregled oglednog životopisa",
+    "done": "Sve pogreške ispravljene",
+    "doneText": "Nema više pogrešaka. Vaš životopis spreman je za slanje.",
+    "count": "Riješeno: {n} od {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Primijeni {n} ispravak",
+      "other": "Primijeni ispravke ({n})"
+    },
+    "left": {
+      "zero": "Nema pogrešaka",
+      "one": "{n} pogreška",
+      "other": "Pogreške: {n}"
+    },
+    "steps": {
+      "file": "Ana-Horvat.pdf",
+      "uploaded": "Učitano",
+      "tile": "Lektoriranje životopisa",
+      "tileText": "Tipfeleri, gramatika i više",
+      "applied": {
+        "one": "Primijenjen {n} ispravak",
+        "other": "Primijenjeni ispravci: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Zanemari",
+      "ask": "Pronađi tipfelere u ovom retku:",
+      "copy": "Kopiraj",
+      "copied": "Kopirano"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Ana",
+      "{last}": "Horvat",
+      "{title}": "Art direktorica",
+      "{address}": [
+        2,
+        ", 10000, Hrvatska"
+      ],
+      "{phone}": "+385 91 123 0000",
+      "{email}": "ana.horvat@example.com",
+      "{^h.summary}": "PROFESIONALNI SAŽETAK",
+      "{sum}": "Kreativna i precizna dizajnerska profesionalka sa strašću prema brendiranju, vizualnom pripovijedanju i dizajnu usmjerenom na korisnika. Posvećena spajanju estetike i poslovnih ciljeva.",
+      "{^h.links}": "POVEZNICE",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/ana-horvat",
+      "{w.1.n}:": "Web stranica:",
+      "{w.1.u}": "ana-horvat.example.com",
+      "{^h.langs}": "JEZICI",
+      "{g.0}": "Hrvatski",
+      "{g.1}": "Engleski",
+      "{g.2}": "Francuski",
+      "{^h.hobbies}": "HOBIJI",
+      "{hob}": "Umjetnost, Putovanja, Fotografija, Sport, Filmovi",
+      "{^h.pubs}": "PUBLIKACIJE",
+      "{pub.t}": "Preispitivanje identiteta branda u digitalnom dobu",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 svi. 2021",
+      "{^h.work}": "RADNO ISKUSTVO",
+      "{e.0.c}": "Studio Sjever",
+      "{e.0.l}#0": "Split",
+      "{e.0.d}": "ožu. 2022 - danas",
+      "{e.0.b.0}": "Kreativno vođenje branding i marketinških projekata.",
+      "{e.0.b.1}": [
+        "Mentorstvo i obuka mlađih ",
+        0,
+        " tima."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Split",
+      "{e.1.d}": "lip. 2019 - velj. 2022",
+      "{e.1.t}": "UI/UX dizajnerica",
+      "{e.1.b.0}": [
+        "Razvoj i provedba marketinških kampanja ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinacija s dizajnerima i developerima za pravovremenu isporuku.",
+      "{e.2.c}": "Agencija Lipa",
+      "{e.0.l}#2": "Split",
+      "{e.2.d}": "sij. 2016 - svi. 2019",
+      "{e.2.t}": "Junior grafička dizajnerica",
+      "{e.2.b.0}": "Podrška starijim kolegama u svakodnevnim operacijama i komunikaciji s klijentima.",
+      "{e.2.b.1}": "Priprema izvještaja i prezentacija za upravu.",
+      "{^h.edu}": "OBRAZOVANJE",
+      "{d.0.c}": "Sveučilište u Zagrebu",
+      "{d.0.l}#0": "Zagreb",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Magistar dizajna vizualnih komunikacija",
+      "{d.0.b.0}": "Specijalizacija u menadžmentu, marketingu i komunikacijama.",
+      "{d.0.b.1}": "Diplomirao s pohvalom; završni rad o inovacijama u industriji.",
+      "{d.1.c}": "Akademija likovnih umjetnosti Zagreb",
+      "{d.0.l}#1": "Zagreb",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Sveučilišni prvostupnik grafičkog dizajna",
+      "{d.1.b.0}": "Temelji poslovne administracije i ekonomije.",
+      "{d.1.b.1}": "Aktivan član studentske udruge, organizacija seminara.",
+      "{^h.skills}": "VJEŠTINE",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikacija",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Sjever",
+        "title": "Pravopisna pogreška",
+        "why": "U riječi “člnova” nedostaje slovo a: ispravno je “članova”.",
+        "before": "člnova",
+        "after": "članova",
+        "context": [
+          "Mentorstvo i obuka mlađih ",
+          "članova",
+          " tima."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Vještina",
+        "title": "Ponovljena vještina",
+        "why": "“Adobe Photoshop” se u vještinama navodi više od jednom.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikacija",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresa",
+        "title": "Ponovljena adresa",
+        "why": "Isto mjesto navedeno je u adresi više od jednom.",
+        "before": "Zagreb, Zagreb",
+        "after": "Zagreb",
+        "context": [
+          "",
+          "Zagreb",
+          ", 10000, Hrvatska"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Pogrešan broj",
+        "why": "Riječ je o više kanala, pa treba množina.",
+        "before": "na digitalnim kanalu",
+        "after": "na digitalnim kanalima",
+        "context": [
+          "Razvoj i provedba marketinških kampanja ",
+          "na digitalnim kanalima",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,442 @@
+{
+  "lang": "ro",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Verificare CV cu AI: Ortografie și Gramatică",
+  "description": "Verifică-ți CV-ul cu AI. Găsește greșeli de ortografie, gramatică și punctuație, compară fiecare corectură și aplic-o direct în CV.",
+  "crumb": "Verificare CV",
+  "h1": [
+    "Verificare CV",
+    "cu AI"
+  ],
+  "lead": "Verifică CV-ul secțiune cu secțiune. Vezi fiecare greșeală de ortografie și gramatică împreună cu corectura și le aplici una câte una sau pe toate odată.",
+  "ctaUpload": "Încarcă CV-ul meu",
+  "ctaCreate": "Creează un nou CV",
+  "ctaHeader": "Începeți",
+  "answer": {
+    "h2": "Ce face verificarea de CV Resumedone?",
+    "text": "Verificarea de CV Resumedone este un instrument AI care citește tot CV-ul: ortografie, gramatică, punctuație și date repetate. Corecturile se fac chiar în CV. Pentru fiecare greșeală vezi în ce secțiune este, ce nu e bine și cum arată textul înainte și după. Aplici corecturile una câte una sau pe toate odată și le poți anula.",
+    "tabs": "Arată o greșeală în CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Funcționează cu fișiere PDF, Word, ODT, TXT, RTF și HTML sau cu o fotografie a CV-ului. Pentru descărcare în PDF sau Word ai nevoie de abonament."
+  },
+  "checks": {
+    "h2": "Ce găsește verificarea de CV",
+    "intro": "Este o verificare de ortografie și gramatică pentru CV-uri, unde majoritatea rândurilor sunt expresii scurte. Rezultatele apar în aceste trei grupuri.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Greșeli pe care nu le mai vezi",
+        "text": "După a zecea citire, ochiul pune singur cuvântul corect. Verificarea citește toate secțiunile, inclusiv funcțiile și titlurile.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Acorduri care scapă în liste",
+        "text": "În rândurile scurte se încurcă ușor singularul și pluralul. La fiecare corectură scrie de ce se schimbă textul.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Aceeași informație de două ori",
+        "text": "O abilitate trecută de două ori sau un oraș repetat în adresă. Se întâmplă des când imporți un fișier vechi.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Cum corectezi CV-ul în 4 pași",
+    "items": [
+      [
+        "Adaugă CV-ul",
+        "Încarcă fișierul pe care îl ai sau creează un CV nou în editor."
+      ],
+      [
+        "Pornește verificarea",
+        "Deschide ultimul pas din editor și alege corectura. Sunt citite toate secțiunile."
+      ],
+      [
+        "Parcurge corecturile",
+        "Compară înainte și după. Aplică-le pe cele cu care ești de acord, respinge restul sau aplică-le pe toate."
+      ],
+      [
+        "Mai citește o dată și descarcă",
+        "Verifică personal numele, datele și cifrele. Apoi salvează CV-ul ca PDF sau Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Verificare de CV, corector ortografic sau chat AI?",
+    "intro": "Toate trei găsesc greșeli de tastare. Diferă ce știu despre CV-ul tău și câtă muncă îți rămâne.",
+    "cols": [
+      "Verificarea Resumedone",
+      "Corector ortografic",
+      "Chat AI"
+    ],
+    "rows": [
+      [
+        "Unde ajunge corectura",
+        "În CV, designul rămâne",
+        "În textul pe care îl scrii",
+        "Într-un răspuns de copiat"
+      ],
+      [
+        "Abilități sau adresă repetate",
+        "Verificate mereu",
+        "De obicei nu",
+        "Dacă ceri"
+      ],
+      [
+        "Arată secțiunea cu greșeala",
+        "Da",
+        "Subliniază cuvântul",
+        "Dacă ceri"
+      ],
+      [
+        "Potrivit pentru",
+        "Un CV întreg înainte de trimitere",
+        "Scris în orice aplicație",
+        "Reformularea unei fraze"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Ce trebuie să verifici tot tu",
+    "intro": "Verificarea vede textul, nu cariera ta. Nu poate ști dacă acestea sunt greșite:",
+    "items": [
+      [
+        "Faptele",
+        "Date, funcții, cifre și nume de companii.",
+        [
+          "Mart. 2022 - Prezent",
+          "Designer UI/UX"
+        ]
+      ],
+      [
+        "Datele de contact",
+        "Sună la număr și trimite-ți un e-mail.",
+        [
+          "+40 712 340 000",
+          "elena.popescu@example.com"
+        ]
+      ],
+      [
+        "Nume care par greșeli",
+        "Respinge o corectură care schimbă un produs, un program sau un nume de familie.",
+        [
+          "Studio Nordic",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Anunțul de angajare",
+        "Folosește cuvintele din anunț. Un CV fără greșeli poate fi totuși nepotrivit pentru post.",
+        [
+          "Director Artistic"
+        ],
+        [
+          "Vezi exemple de CV",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Cum îmi verific CV-ul?",
+      "Termină întâi conținutul și revino după o pauză. Caută un singur tip de greșeli la fiecare citire: ortografie, apoi verbe, apoi date. Lasă o verificare automată să găsească ce ți-a scăpat și citește personal numele, cifrele și datele de contact. Verifică din nou de câte ori adaptezi textul pentru alt post."
+    ],
+    [
+      "Poate AI să îmi corecteze CV-ul?",
+      "Da. AI găsește bine greșelile de tastare, acordurile greșite, cuvintele lipsă și datele trecute de două ori. Nu știe dacă datele, cifrele și funcțiile sunt adevărate, așa că citește CV-ul înainte să îl trimiți."
+    ],
+    [
+      "Am nevoie de abonament?",
+      "Da, pentru a descărca CV-ul în PDF sau Word. Planul Starter costă $0.60 pentru primele 3 zile, apoi continuă la $29.99 pe lună."
+    ],
+    [
+      "Îmi rescrie verificarea CV-ul?",
+      "Nu. Corectează greșelile și elimină repetările. Vezi textul înainte și după fiecare corectură și nimic nu se schimbă până nu o aplici."
+    ],
+    [
+      "Pot anula o corectură?",
+      "Da. Poți anula o corectură sau pe toate și poți respinge o sugestie cu care nu ești de acord."
+    ],
+    [
+      "Pot verifica CV-ul cu ChatGPT?",
+      "Da, dar trebuie să lipești textul, să ceri fiecare tip de verificare și să copiezi corecturile înapoi. În Resumedone se fac chiar în CV, deci designul rămâne la fel."
+    ],
+    [
+      "Ce fișiere pot încărca?",
+      "Fișiere PDF, Word (DOC sau DOCX), ODT, TXT, RTF și HTML sau o fotografie a CV-ului în format JPG, PNG sau HEIC.",
+      [
+        "Nu ai încă un CV? Începe cu un model",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Contează greșelile de ortografie într-un CV?",
+      "Da. Într-un studiu din 2023, 445 de recrutori din Belgia au evaluat CV-uri fictive. Cu cinci greșeli, șansa unui interviu era cu 18,5 puncte procentuale mai mică decât fără greșeli, iar cu două greșeli cu 7,3 puncte mai mică.",
+      [
+        "Sursă: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Este același lucru cu o verificare ATS?",
+      "Nu. O verificare ATS notează cât de bine citește un program de recrutare CV-ul sau cât se potrivește cu un anunț. Verificarea aceasta corectează limba: ortografie, gramatică, punctuație și repetări. Nu dă un scor ATS."
+    ]
+  ],
+  "band": {
+    "title": "Găsește greșeala înaintea recrutorului.",
+    "text": "Pornește verificarea, aplică modificările și trimite varianta corectată."
+  },
+  "footer": {
+    "title": "Duceți-vă cariera la nivelul următor cu cel mai bun instrument pentru CV-uri profesionale",
+    "note": "Descărcarea unui CV în DOCX sau PDF necesită un abonament.",
+    "plans": [
+      [
+        "Plan de pornire:",
+        "În următoarele 3 zile, veți putea crea oricâte CV-uri doriți din mai multe șabloane în generatorul nostru de CV-uri, în cadrul unui abonament. Primele 3 zile sunt disponibile ca ofertă de încercare la $0.60, după care abonamentul se reînnoiește automat la $29.99 pe lună."
+      ],
+      [
+        "Abonament avantajos:",
+        "Acest abonament vă poate ajuta să economisiți bani pe termen lung. Crearea unui CV cu acest abonament oferă numeroase avantaje. Abonamentul începe cu o ofertă de încercare pentru o lună la $9.99, urmată de un abonament anual cu reînnoire automată la $89.99."
+      ]
+    ],
+    "pay": "Acceptăm aceste metode de plată:",
+    "navs": [
+      "Subsol",
+      "Subsol 2"
+    ],
+    "links": [
+      [
+        "Autentificare",
+        "Contactați-ne",
+        "Anulați abonamentul"
+      ],
+      [
+        "Termeni și condiții",
+        "Termeni și condiții generale de vânzare",
+        "Politica de confidențialitate",
+        "Politica de cookie-uri",
+        "Notificare legală"
+      ]
+    ],
+    "address": "Adresă:"
+  },
+  "ui": {
+    "skip": "Sari la conținut",
+    "home": "Acasă",
+    "homeLabel": "Pagina principală {brand}",
+    "breadcrumb": "Calea paginii",
+    "account": "Cont",
+    "language": "Selectați o limbă și o regiune",
+    "close": "Închide",
+    "login": "Autentificare",
+    "updated": "Actualizat",
+    "faq": "Întrebări despre verificarea CV-ului",
+    "imageAlt": "Panoul cu greșelile unui CV, lângă CV",
+    "appName": "Verificare CV {brand}",
+    "features": [
+      "Înainte și după la fiecare corectură",
+      "Aplică, respinge sau anulează o corectură"
+    ],
+    "name": "Verificare",
+    "types": {
+      "all": "Toate",
+      "spelling": "Ortografie",
+      "grammar": "Gramatică și punctuație",
+      "repeated": "Detalii repetate"
+    },
+    "sections": {
+      "contact": "Date de contact",
+      "summary": "Rezumat profesional",
+      "employment": "Experiență profesională",
+      "skills": "Abilități"
+    },
+    "before": "Înainte",
+    "after": "După",
+    "removed": "Eliminat",
+    "fix": "Aplică",
+    "dismiss": "Respinge",
+    "undo": "Anulează",
+    "undoAll": "Anulează tot",
+    "filter": "Filtrează greșelile",
+    "list": "Greșeli pe secțiuni",
+    "preview": "Previzualizarea CV-ului exemplu",
+    "done": "Toate greșelile corectate",
+    "doneText": "Nu mai sunt greșeli. CV-ul tău este gata de trimis.",
+    "count": "Rezolvate: {n} din {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Aplică {n} corectură",
+      "other": "Aplică corecturile ({n})"
+    },
+    "left": {
+      "zero": "Nicio greșeală",
+      "one": "{n} greșeală",
+      "other": "{n} greșeli"
+    },
+    "steps": {
+      "file": "Elena-Popescu.pdf",
+      "uploaded": "Încărcat",
+      "tile": "Corectați CV-ul",
+      "tileText": "Greșeli de tastare, gramatică și altele",
+      "applied": {
+        "one": "{n} corectură aplicată",
+        "other": "Corecturi aplicate: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignoră",
+      "ask": "Caută greșeli de tastare în rândul acesta:",
+      "copy": "Copiază",
+      "copied": "Copiat"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Elena",
+      "{last}": "Popescu",
+      "{title}": "Director Artistic",
+      "{address}": [
+        2,
+        ", 010011, România"
+      ],
+      "{phone}": "+40 712 340 000",
+      "{email}": "elena.popescu@example.com",
+      "{^h.summary}": "DESPRE MINE",
+      "{sum}": "Profesionistă creativă și atentă la detalii, pasionată de branding, storytelling vizual și design centrat pe utilizator. Dedicată îmbinării esteticii cu obiectivele de business.",
+      "{^h.links}": "LINKURI",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/elena-popescu",
+      "{w.1.n}:": "Site web:",
+      "{w.1.u}": "elena-popescu.example.com",
+      "{^h.langs}": "LIMBI STRĂINE",
+      "{g.0}": "Română",
+      "{g.1}": "Engleză",
+      "{g.2}": "Franceză",
+      "{^h.hobbies}": "HOBBY-URI",
+      "{hob}": "Artă, Călătorii, Fotografie, Sport, Filme",
+      "{^h.pubs}": "PUBLICAȚII",
+      "{pub.t}": "Viitorul narațiunii vizuale în designul interactiv",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Mai 2021",
+      "{^h.work}": "EXPERIENȚA PROFESIONALĂ",
+      "{e.0.c}": "Studio Nordic",
+      "{e.0.l}#0": "Cluj-Napoca",
+      "{e.0.d}": "Mart. 2022 - Prezent",
+      "{e.0.b.0}": "Coordonarea creativă a proiectelor de branding și marketing.",
+      "{e.0.b.1}": [
+        "Mentorat și ",
+        0,
+        " pentru membrii juniori ai echipei."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Cluj-Napoca",
+      "{e.1.d}": "Iun. 2019 - Febr. 2022",
+      "{e.1.t}": "Designer UI/UX",
+      "{e.1.b.0}": [
+        "Dezvoltarea și implementarea campaniilor de marketing ",
+        3
+      ],
+      "{e.1.b.1}": "Coordonare cu designeri și dezvoltatori pentru livrarea la timp.",
+      "{e.2.c}": "Agenția Teiul",
+      "{e.0.l}#2": "Cluj-Napoca",
+      "{e.2.d}": "Ian. 2016 - Mai 2019",
+      "{e.2.t}": "Designer Grafic Junior",
+      "{e.2.b.0}": "Sprijinirea colegilor seniori în operațiunile zilnice și comunicarea cu clienții.",
+      "{e.2.b.1}": "Pregătirea rapoartelor și prezentărilor pentru conducere.",
+      "{^h.edu}": "EDUCAȚIE",
+      "{d.0.c}": "Universitatea Națională de Arte București",
+      "{d.0.l}#0": "București",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Master în Comunicare Vizuală",
+      "{d.0.b.0}": "Specializare în management, marketing și comunicare.",
+      "{d.0.b.1}": "Absolvent cu onoruri; teză despre inovația din industrie.",
+      "{d.1.c}": "Universitatea din București",
+      "{d.0.l}#1": "București",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Licențiat în Design Grafic",
+      "{d.1.b.0}": "Bazele administrării afacerilor și ale economiei.",
+      "{d.1.b.1}": "Membru activ al asociației studențești, organizare de seminarii.",
+      "{^h.skills}": "COMPETENȚE",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Comunicare",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Nordic",
+        "title": "Greșeală de ortografie",
+        "why": "În “instuire” lipsește litera r: corect este “instruire”.",
+        "before": "instuire",
+        "after": "instruire",
+        "context": [
+          "Mentorat și ",
+          "instruire",
+          " pentru membrii juniori ai echipei."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Abilitate",
+        "title": "Abilitate repetată",
+        "why": "“Adobe Photoshop” apare de mai multe ori la abilități.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Comunicare",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresă",
+        "title": "Adresă cu repetări",
+        "why": "Același loc apare de mai multe ori în adresă.",
+        "before": "București, București",
+        "after": "București",
+        "context": [
+          "",
+          "București",
+          ", 010011, România"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Acord greșit",
+        "why": "“Canale” este la plural, deci și adjectivul.",
+        "before": "pe canale digital.",
+        "after": "pe canale digitale.",
+        "context": [
+          "Dezvoltarea și implementarea campaniilor de marketing ",
+          "pe canale digitale.",
+          ""
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

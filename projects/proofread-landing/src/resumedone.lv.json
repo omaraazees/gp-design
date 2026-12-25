@@ -1,0 +1,443 @@
+{
+  "lang": "lv",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "CV Labošana ar MI: Pareizrakstība un Gramatika",
+  "description": "Izlabojiet CV ar mākslīgo intelektu. Atrodiet pareizrakstības, gramatikas un pieturzīmju kļūdas un ieviesiet labojumus tieši savā CV.",
+  "crumb": "CV labošana",
+  "h1": [
+    "CV labošana",
+    "ar MI"
+  ],
+  "lead": "Pārbaudiet CV pa sadaļām. Jūs redzat katru pareizrakstības un gramatikas kļūdu kopā ar labojumu un ieviešat tos pa vienam vai visus reizē.",
+  "ctaUpload": "Augšupielādēt manu CV",
+  "ctaCreate": "Izveidot jaunu CV",
+  "ctaHeader": "Sākt",
+  "answer": {
+    "h2": "Ko dara Resumedone CV pārbaude?",
+    "text": "Resumedone CV pārbaude ir mākslīgā intelekta rīks, kas pārbauda visu CV: pareizrakstību, gramatiku, pieturzīmes un atkārtotu informāciju. Labojumi tiek veikti pašā CV. Pie katras kļūdas redzat, kurā sadaļā tā ir, kas nav pareizi un kāds ir teksts pirms un pēc. Labojumus varat ieviest pa vienam vai visus reizē, kā arī atsaukt.",
+    "tabs": "Parādīt kļūdu CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Darbojas ar PDF, Word, ODT, TXT, RTF un HTML failiem vai CV fotoattēlu. Lai lejupielādētu PDF vai Word, nepieciešams abonements."
+  },
+  "checks": {
+    "h2": "Ko atrod CV pārbaude",
+    "intro": "Tā ir pareizrakstības un gramatikas pārbaude CV, kur lielākā daļa rindu ir īsas frāzes. Rezultāti ir redzami šajās trīs grupās.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Kļūdas, kuras jūs vairs nepamanāt",
+        "text": "Pēc desmitās lasīšanas acs pati ieliek pareizo vārdu. Pārbaude izlasa visas sadaļas, arī amatus un virsrakstus.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatika, kas pieviļ īsās rindās",
+        "text": "Īsās rindās viegli sajaukt vienskaitli un daudzskaitli. Pie katra labojuma ir norādīts, kāpēc teksts mainās.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Viena un tā pati informācija divreiz",
+        "text": "Prasme, kas minēta divreiz, vai pilsēta, kas adresē atkārtojas. Tā bieži notiek, importējot vecu failu.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kā izlabot CV 4 soļos",
+    "items": [
+      [
+        "Pievienojiet CV",
+        "Augšupielādējiet esošo failu vai izveidojiet jaunu CV redaktorā."
+      ],
+      [
+        "Sāciet pārbaudi",
+        "Atveriet redaktora pēdējo soli un izvēlieties korektūru. Tiek izlasītas visas sadaļas."
+      ],
+      [
+        "Pārskatiet labojumus",
+        "Salīdziniet pirms un pēc. Ieviesiet tos, kuriem piekrītat, pārējos noraidiet vai ieviesiet visus."
+      ],
+      [
+        "Izlasiet vēlreiz un lejupielādējiet",
+        "Paši pārbaudiet vārdus, datumus un skaitļus. Pēc tam saglabājiet CV kā PDF vai Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV pārbaude, pareizrakstības pārbaude vai MI čats?",
+    "intro": "Visi trīs atrod drukas kļūdas. Atšķiras tas, ko tie zina par jūsu CV un cik daudz darba paliek jums.",
+    "cols": [
+      "Resumedone pārbaude",
+      "Pareizrakstības pārbaude",
+      "MI čats"
+    ],
+    "rows": [
+      [
+        "Kur nonāk labojums",
+        "Jūsu CV, dizains nemainās",
+        "Tekstā, ko rakstāt",
+        "Atbildē, ko kopējat"
+      ],
+      [
+        "Atkārtotas prasmes vai adrese",
+        "Pārbauda vienmēr",
+        "Parasti nē",
+        "Ja to palūdzat"
+      ],
+      [
+        "Parāda sadaļu, kurā ir kļūda",
+        "Jā",
+        "Pasvītro vārdu",
+        "Ja to palūdzat"
+      ],
+      [
+        "Vislabāk der",
+        "Visam CV pirms nosūtīšanas",
+        "Rakstīšanai jebkurā lietotnē",
+        "Teikuma pārfrāzēšanai"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Kas jums joprojām jāpārbauda pašiem",
+    "intro": "Pārbaude redz tekstu, nevis jūsu karjeru. Tā nevar zināt, vai šis ir nepareizi:",
+    "items": [
+      [
+        "Fakti",
+        "Datumi, amati, skaitļi un uzņēmumu nosaukumi.",
+        [
+          "mar 2022 - Pašlaik",
+          "UI/UX dizainere"
+        ]
+      ],
+      [
+        "Kontaktinformācija",
+        "Piezvaniet uz numuru un nosūtiet sev e-pastu.",
+        [
+          "+371 22330000",
+          "liga.ozola@example.com"
+        ]
+      ],
+      [
+        "Vārdi, kas izskatās pēc kļūdām",
+        "Noraidiet labojumu, kas maina produkta, programmas nosaukumu vai uzvārdu.",
+        [
+          "Studija Ziemeļi",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Darba sludinājums",
+        "Izmantojiet sludinājuma vārdus. Arī CV bez kļūdām var nebūt piemērots šim darbam.",
+        [
+          "Mākslinieciskā direktore"
+        ],
+        [
+          "Skatīt CV paraugus",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kā pārbaudīt savu CV?",
+      "Vispirms pabeidziet saturu un atgriezieties pēc pauzes. Katrā reizē meklējiet viena veida kļūdas: pareizrakstību, tad darbības vārdus, tad datumus. Ļaujiet automātiskajai pārbaudei atrast to, ko palaidāt garām, bet vārdus, skaitļus un kontaktus izlasiet paši. Pārbaudiet vēlreiz ikreiz, kad pielāgojat tekstu jaunam darbam."
+    ],
+    [
+      "Vai MI var izlabot manu CV?",
+      "Jā. MI labi atrod pareizrakstības kļūdas, vienskaitļa un daudzskaitļa kļūdas, trūkstošus vārdus un informāciju, kas minēta divreiz. Tas nezina, vai datumi, skaitļi un amati ir pareizi, tāpēc pirms nosūtīšanas izlasiet CV paši."
+    ],
+    [
+      "Vai man vajag abonementu?",
+      "Jā, lai lejupielādētu CV kā PDF vai Word. Starter plāns maksā $0.60 par pirmajām 3 dienām un pēc tam turpinās par $29.99 mēnesī."
+    ],
+    [
+      "Vai pārbaude pārrakstīs manu CV?",
+      "Nē. Tā izlabo kļūdas un izņem atkārtojumus. Jūs redzat tekstu pirms un pēc katra labojuma, un nekas nemainās, kamēr to neieviešat."
+    ],
+    [
+      "Vai labojumu var atsaukt?",
+      "Jā. Varat atsaukt vienu labojumu vai visus un noraidīt ieteikumu, kuram nepiekrītat."
+    ],
+    [
+      "Vai CV var pārbaudīt ar ChatGPT?",
+      "Jā, bet teksts jāielīmē, katra pārbaude jāpalūdz atsevišķi un labojumi jāiekopē atpakaļ. Resumedone tos veic pašā CV, tāpēc dizains nemainās."
+    ],
+    [
+      "Kādus failus var augšupielādēt?",
+      "PDF, Word (DOC vai DOCX), ODT, TXT, RTF un HTML failus vai CV fotoattēlu JPG, PNG vai HEIC formātā.",
+      [
+        "Vēl nav CV? Sāciet ar veidni",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Vai pareizrakstības kļūdas CV ir svarīgas?",
+      "Jā. 2023. gada pētījumā 445 personāla atlases speciālisti Beļģijā vērtēja izdomātus CV. Ar piecām kļūdām iespēja tikt uz interviju bija par 18,5 procentpunktiem mazāka nekā bez kļūdām, ar divām kļūdām par 7,3 punktiem mazāka.",
+      [
+        "Avots: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Vai tas ir tas pats, kas ATS pārbaude?",
+      "Nē. ATS pārbaude vērtē, cik labi atlases programma nolasa CV vai cik labi tas atbilst sludinājumam. Šī pārbaude labo valodu: pareizrakstību, gramatiku, pieturzīmes un atkārtojumus. ATS vērtējumu tā nesniedz."
+    ]
+  ],
+  "band": {
+    "title": "Atrodiet kļūdu pirms darba devēja.",
+    "text": "Sāciet pārbaudi, ieviesiet labojumus un nosūtiet izlaboto versiju."
+  },
+  "footer": {
+    "title": "Veiciniet savu karjeru, izmantojot LABĀKO profesionālo CV rīku",
+    "note": "Lai lejupielādētu CV DOCX vai PDF formātā, ir nepieciešams abonements.",
+    "plans": [
+      [
+        "Sākuma plāns:",
+        "Nākamo 3 dienu laikā abonementa ietvaros Jūs varat izveidot tik daudz CV, cik vēlaties, izmantojot dažādas veidnes mūsu CV veidotājā. Pirmās 3 dienas ir iepazīšanās piedāvājums par $0.60, pēc tam abonements automātiski turpinās par $29.99 mēnesī."
+      ],
+      [
+        "Papildu uzkrājumu plāns:",
+        "Šis abonēšanas plāns ilgtermiņā var Jums ietaupīt naudu un sniedz vairākas priekšrocības CV izveidē. Tas sākas ar pirmā mēneša iepazīšanās piedāvājumu par $9.99, kam seko automātiska gada maksa $89.99."
+      ]
+    ],
+    "pay": "Mēs pieņemam šādus maksājumus:",
+    "navs": [
+      "Kājene",
+      "Kājene 2"
+    ],
+    "links": [
+      [
+        "Pierakstīties",
+        "Sazinieties ar mums",
+        "Atcelt abonementu"
+      ],
+      [
+        "Lietošanas noteikumi",
+        "Vispārējie pārdošanas noteikumi",
+        "Privātuma politika",
+        "Sīkdatņu politika",
+        "Juridisks paziņojums"
+      ]
+    ],
+    "address": "Adrese:"
+  },
+  "ui": {
+    "skip": "Pāriet uz saturu",
+    "home": "Sākums",
+    "homeLabel": "{brand} sākumlapa",
+    "breadcrumb": "Lapas ceļš",
+    "account": "Konts",
+    "language": "Izvēlieties valodu un reģionu",
+    "close": "Aizvērt",
+    "login": "Pierakstīties",
+    "updated": "Atjaunināts",
+    "faq": "Jautājumi par CV labošanu",
+    "imageAlt": "Pārbaudes panelis ar CV kļūdām blakus CV",
+    "appName": "{brand} CV pārbaude",
+    "features": [
+      "Pirms un pēc katram labojumam",
+      "Ieviest, noraidīt vai atsaukt labojumu"
+    ],
+    "name": "Pārbaude",
+    "types": {
+      "all": "Visi",
+      "spelling": "Pareizrakstība",
+      "grammar": "Gramatika un pieturzīmes",
+      "repeated": "Atkārtota informācija"
+    },
+    "sections": {
+      "contact": "Personīgā informācija",
+      "summary": "Profesionālais kopsavilkums",
+      "employment": "Darba pieredze",
+      "skills": "Prasmes"
+    },
+    "before": "Pirms",
+    "after": "Pēc",
+    "removed": "Noņemts",
+    "fix": "Ieviest",
+    "dismiss": "Noraidīt",
+    "undo": "Atsaukt",
+    "undoAll": "Atsaukt visu",
+    "filter": "Filtrēt kļūdas",
+    "list": "Kļūdas pa sadaļām",
+    "preview": "CV parauga priekšskatījums",
+    "done": "Visas kļūdas izlabotas",
+    "doneText": "Kļūdu vairs nav. Jūsu CV ir gatavs nosūtīšanai.",
+    "count": "Atrisināts: {n} no {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Ieviest {n} labojumu",
+      "other": "Ieviest labojumus ({n})"
+    },
+    "left": {
+      "zero": "Kļūdu nav",
+      "one": "{n} kļūda",
+      "other": "Kļūdas: {n}"
+    },
+    "steps": {
+      "file": "Līga-Ozola.pdf",
+      "uploaded": "Augšupielādēts",
+      "tile": "Koriģēt CV",
+      "tileText": "Kļūdas, gramatika un vairāk",
+      "applied": {
+        "one": "Ieviests {n} labojums",
+        "other": "Ieviestie labojumi: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignorēt",
+      "ask": "Atrodi drukas kļūdas šajā rindā:",
+      "copy": "Kopēt",
+      "copied": "Kopēts"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Līga",
+      "{last}": "Ozola",
+      "{title}": "Mākslinieciskā direktore",
+      "{address}": [
+        2,
+        ", LV-1010, Latvija"
+      ],
+      "{phone}": "+371 22330000",
+      "{email}": "liga.ozola@example.com",
+      "{^h.summary}": "PROFESIONĀLAIS KOPSAVILKUMS",
+      "{sum}": "Radoša un detaļās precīza dizaina profesionāle ar aizrautību par zīmolvedību, vizuālo stāstniecību un uz lietotāju vērstu dizainu. Apvieno estētiku ar biznesa mērķiem.",
+      "{^h.links}": "SAITES",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/liga-ozola",
+      "{w.1.n}:": "Vietne:",
+      "{w.1.u}": "liga-ozola.example.com",
+      "{^h.langs}": "VALODAS",
+      "{g.0}": "Latviešu",
+      "{g.1}": "Angļu",
+      "{g.2}": "Franču",
+      "{^h.hobbies}": "HOBIJI",
+      "{hob}": "Māksla, Ceļošana, Fotografēšana, Sports, Filmas",
+      "{^h.pubs}": "PUBLIKĀCIJAS",
+      "{pub.t}": "Vizuālā stāstniecība digitālajā laikmetā: jauni virzieni un izaicinājumi",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 mai 2021",
+      "{^h.work}": "DARBA PIEREDZE",
+      "{e.0.c}": "Studija Ziemeļi",
+      "{e.0.l}#0": "Daugavpils",
+      "{e.0.d}": "mar 2022 - Pašlaik",
+      "{e.0.b.0}": "Zīmola un mārketinga projektu radošā vadība.",
+      "{e.0.b.1}": [
+        "Jaunāko ",
+        0,
+        " biedru mentorings un apmācība."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Daugavpils",
+      "{e.1.d}": "jūn 2019 - feb 2022",
+      "{e.1.t}": "UI/UX dizainere",
+      "{e.1.b.0}": "Mārketinga kampaņu izstrāde un īstenošana digitālajos kanālos.",
+      "{e.1.b.1}": [
+        "Koordinācija ",
+        3,
+        " un izstrādātājiem savlaicīgai piegādei."
+      ],
+      "{e.2.c}": "Bērzkalna Mediji",
+      "{e.0.l}#2": "Daugavpils",
+      "{e.2.d}": "jan 2016 - mai 2019",
+      "{e.2.t}": "Jaunākā grafiskā dizainere",
+      "{e.2.b.0}": "Atbalsts vecākajiem kolēģiem ikdienas darbā un saziņā ar klientiem.",
+      "{e.2.b.1}": "Atskaišu un prezentāciju sagatavošana vadībai.",
+      "{^h.edu}": "IZGLĪTĪBA",
+      "{d.0.c}": "Latvijas Mākslas akadēmija",
+      "{d.0.l}#0": "Rīga",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Mākslas maģistra grāds vizuālajā komunikācijā",
+      "{d.0.b.0}": "Specializācija vadībā, mārketingā un komunikācijā.",
+      "{d.0.b.1}": "Absolvēts ar izcilību; diplomdarbs par nozares inovācijām.",
+      "{d.1.c}": "Latvijas Universitāte",
+      "{d.0.l}#1": "Rīga",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Mākslas bakalaura grāds grafiskajā dizainā",
+      "{d.1.b.0}": "Uzņēmējdarbības vadības un ekonomikas pamati.",
+      "{d.1.b.1}": "Aktīvs studentu biedrības biedrs, semināru organizēšana.",
+      "{^h.skills}": "PRASMES",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikācija",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studija Ziemeļi",
+        "title": "Pareizrakstības kļūda",
+        "why": "Vārdā “komadas” trūkst burta n: pareizi ir “komandas”.",
+        "before": "komadas",
+        "after": "komandas",
+        "context": [
+          "Jaunāko ",
+          "komandas",
+          " biedru mentorings un apmācība."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Prasme",
+        "title": "Atkārtota prasme",
+        "why": "“Adobe Photoshop” prasmēs minēta vairāk nekā vienu reizi.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikācija",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adrese",
+        "title": "Atkārtota adrese",
+        "why": "Viena un tā pati vieta adresē minēta vairāk nekā vienu reizi.",
+        "before": "Rīga, Rīga",
+        "after": "Rīga",
+        "context": [
+          "",
+          "Rīga",
+          ", LV-1010, Latvija"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Nepareizs locījums",
+        "why": "Aiz “ar” daudzskaitlī jālieto datīvs: “dizaineriem”.",
+        "before": "ar dizaineri",
+        "after": "ar dizaineriem",
+        "context": [
+          "Koordinācija ",
+          "ar dizaineriem",
+          " un izstrādātājiem savlaicīgai piegādei."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

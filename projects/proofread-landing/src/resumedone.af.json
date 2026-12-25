@@ -1,0 +1,442 @@
+{
+  "lang": "af",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "KI-CV-proeflees: Spelling en Grammatika",
+  "description": "Laat KI jou CV proeflees. Vind spel-, grammatika- en leestekenfoute, sien elke regstelling voor en na, en pas dit in die CV self toe.",
+  "crumb": "CV-proefleser",
+  "h1": [
+    "Proeflees jou CV",
+    "met KI"
+  ],
+  "lead": "Proeflees jou CV afdeling vir afdeling. Sien elke spel- en grammatikafout saam met die regstelling, en pas dit een vir een of alles gelyk toe.",
+  "ctaUpload": "Laai my CV op",
+  "ctaCreate": "Skep nuwe CV",
+  "ctaHeader": "Begin",
+  "answer": {
+    "h2": "Wat doen die Resumedone CV-proefleser?",
+    "text": "Die Resumedone CV-proefleser is 'n KI-hulpmiddel wat 'n hele CV nagaan vir spelling, grammatika, leestekens en herhaalde besonderhede, en die regstellings dan in die CV aanbring. By elke fout sien jy in watter afdeling dit is, wat verkeerd is en hoe die teks voor en na lyk. Jy pas regstellings een vir een of gelyk toe, en jy kan dit ontdoen.",
+    "tabs": "Wys 'n fout in die CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Werk met PDF-, Word-, ODT-, TXT-, RTF- en HTML-lêers, of 'n foto van jou CV. Laai af as PDF of Word met 'n intekening."
+  },
+  "checks": {
+    "h2": "Wat die CV-proefleser raaksien",
+    "intro": "Dit is 'n spel- en grammatikatoetser vir CV's, waar die meeste reëls net frases is. Jy sien die resultate in hierdie drie groepe.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Tikfoute wat jy nie meer sien nie",
+        "text": "Ná die tiende lees vul jou oog self die regte woord in. Die toets lees elke afdeling, ook postitels en opskrifte.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Grammatika wat in kort punte breek",
+        "text": "In kort reëls raak meervoude en klein woordjies maklik weg. By elke regstelling staan hoekom die teks verander.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Dieselfde besonderheid twee keer",
+        "text": "'n Vaardigheid wat twee keer gelys is, of 'n stad wat in jou adres herhaal word. Dit gebeur dikwels as jy 'n ou lêer invoer of afdelings skuif.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Proeflees jou CV in 4 stappe",
+    "items": [
+      [
+        "Voeg jou CV by",
+        "Laai jou bestaande lêer op, of bou 'n nuwe CV in die redigeerder."
+      ],
+      [
+        "Begin die toets",
+        "Maak die laaste stap van die redigeerder oop en kies om die CV te proeflees. Elke afdeling word gelees."
+      ],
+      [
+        "Gaan deur die regstellings",
+        "Vergelyk voor en na. Pas toe waarmee jy saamstem, ignoreer die res, of pas alles toe."
+      ],
+      [
+        "Lees dit nog een keer en laai af",
+        "Kyk self na name, datums en syfers. Stoor dan die CV as 'n PDF- of Word-lêer."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV-proefleser, speltoetser of KI-klets?",
+    "intro": "Al drie vind tikfoute. Hulle verskil in wat hulle van jou CV weet en hoeveel werk vir jou oorbly.",
+    "cols": [
+      "Resumedone-proefleser",
+      "Speltoetser",
+      "KI-klets"
+    ],
+    "rows": [
+      [
+        "Waar die regstelling kom",
+        "In jou CV, die uitleg bly",
+        "In die teks wat jy tik",
+        "In 'n antwoord wat jy kopieer"
+      ],
+      [
+        "Herhaalde vaardighede of adres",
+        "Elke keer nagegaan",
+        "Gewoonlik nie",
+        "As jy daarvoor vra"
+      ],
+      [
+        "Wys in watter afdeling die fout is",
+        "Ja",
+        "Onderstreep die woord",
+        "As jy daarvoor vra"
+      ],
+      [
+        "Beste vir",
+        "'n Hele CV voor jy dit stuur",
+        "Tik in enige toep",
+        "'n Sin herskryf"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Wat jy steeds self moet nagaan",
+    "intro": "'n Proefleser sien die teks, nie jou loopbaan nie. Dit kan nie weet of hierdie dinge verkeerd is nie:",
+    "items": [
+      [
+        "Feite",
+        "Datums, postitels, syfers en maatskappyname.",
+        [
+          "Mrt 2022 - Huidig",
+          "UI/UX-ontwerper"
+        ]
+      ],
+      [
+        "Kontakbesonderhede",
+        "Bel die nommer en stuur vir jouself 'n e-pos.",
+        [
+          "+27 12 344 0000",
+          "annelie.vandermerwe@example.com"
+        ]
+      ],
+      [
+        "Name wat soos tikfoute lyk",
+        "Ignoreer 'n regstelling wat 'n produk, program of van verander.",
+        [
+          "Studio Noordkus",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Die posadvertensie",
+        "Gebruik die woorde van die advertensie. 'n CV sonder foute kan steeds verkeerd wees vir die pos.",
+        [
+          "Kunsdirekteur"
+        ],
+        [
+          "Sien CV-voorbeelde",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Hoe proeflees ek my CV?",
+      "Maak eers die inhoud klaar en kom ná 'n blaaskans terug. Soek een soort fout op 'n slag: eers spelling, dan werkwoorde, dan datums. Laat 'n outomatiese toets soek wat jy gemis het, en lees self die name, syfers en kontakbesonderhede. Kyk weer elke keer as jy die teks vir 'n nuwe pos verander."
+    ],
+    [
+      "Kan KI my CV proeflees?",
+      "Ja. KI is goed met spelling, enkelvoud en meervoud, weggelate woorde en besonderhede wat twee keer voorkom. Dit weet nie of jou datums, syfers en postitels waar is nie, so lees die CV self voor jy dit stuur."
+    ],
+    [
+      "Het ek 'n intekening nodig?",
+      "Ja, om jou CV as 'n PDF- of Word-lêer af te laai. Die Starter-plan kos $0.60 vir die eerste 3 dae en gaan dan voort teen $29.99 per maand."
+    ],
+    [
+      "Gaan die proefleser my CV herskryf?",
+      "Nee. Dit stel foute reg en verwyder herhaalde besonderhede. Jy sien die teks voor en na elke regstelling, en niks verander voordat jy dit toepas nie."
+    ],
+    [
+      "Kan ek 'n regstelling ontdoen?",
+      "Ja. Jy kan een regstelling of almal ontdoen, en 'n voorstel ignoreer waarmee jy nie saamstem nie."
+    ],
+    [
+      "Kan ek ChatGPT gebruik om my CV te proeflees?",
+      "Ja, maar jy plak die teks in, vra vir elke soort toets en kopieer die regstellings terug na jou lêer. In Resumedone word dit in die CV self aangebring, so die uitleg bly soos dit is."
+    ],
+    [
+      "Watter lêers kan ek oplaai?",
+      "PDF-, Word- (DOC of DOCX), ODT-, TXT-, RTF- en HTML-lêers, of 'n foto van jou CV as JPG, PNG of HEIC.",
+      [
+        "Nog geen CV nie? Begin met 'n sjabloon",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Maak spelfoute in 'n CV saak?",
+      "Ja. In 'n studie van 2023 het 445 werwers in België fiktiewe CV's beoordeel. Met vyf spelfoute was die kans op 'n onderhoud 18,5 persentasiepunte laer as sonder foute, en met twee foute 7,3 punte laer.",
+      [
+        "Bron: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Is dit dieselfde as 'n ATS-toets?",
+      "Nee. 'n ATS-toets gee 'n punt vir hoe goed werwingsagteware 'n CV kan lees of hoe goed dit by 'n pos pas. 'n Proefleser maak die taal reg: spelling, grammatika, leestekens en herhalings. Die Resumedone-proefleser gee nie 'n ATS-punt nie."
+    ]
+  ],
+  "band": {
+    "title": "Vind die tikfout voor die werwer dit doen.",
+    "text": "Begin die toets, pas die regstellings toe en stuur die reggemaakte weergawe."
+  },
+  "footer": {
+    "title": "Bevorder jou loopbaan met die BESTE professionele CV-instrument",
+    "note": "Om 'n CV in DOCX of PDF af te laai, vereis 'n intekening.",
+    "plans": [
+      [
+        "Aanvangsplan:",
+        "Gedurende die volgende 3 dae sal jy die opsie hê om soveel CV's as wat jy wil te skep uit verskeie CV-sjablone in ons CV-bouer as deel van 'n intekening. Die eerste 3 dae word aangebied as 'n ontdekkingsaanbod teen $0.60 waarna die intekening outomaties voortgaan teen $29.99 per maand."
+      ],
+      [
+        "Gevorderde spaarplan:",
+        "Hierdie intekenplan kan jou op die lang termyn geld bespaar. Daar is verskeie voordele om 'n CV met hierdie intekening te skryf. Die intekening begin met 'n ontdekkingsmaandaanbod van $9.99, gevolg deur 'n outomatiese jaarlikse intekengeld van $89.99."
+      ]
+    ],
+    "pay": "Ons aanvaar hierdie betalings:",
+    "navs": [
+      "Voetskrif",
+      "Voetskrif 2"
+    ],
+    "links": [
+      [
+        "Meld aan",
+        "Kontak Ons",
+        "Kanselleer intekening"
+      ],
+      [
+        "Bepalings & Voorwaardes",
+        "Bepalings en voorwaardes van verkoop",
+        "Privaatheidsbeleid",
+        "Koekiebeleid",
+        "Regskennisgewing"
+      ]
+    ],
+    "address": "Adres:"
+  },
+  "ui": {
+    "skip": "Slaan oor na inhoud",
+    "home": "Tuis",
+    "homeLabel": "{brand}-tuisblad",
+    "breadcrumb": "Broodkrummels",
+    "account": "Rekening",
+    "language": "Kies 'n taal en streek",
+    "close": "Maak toe",
+    "login": "Meld aan",
+    "updated": "Opgedateer",
+    "faq": "Vrae oor CV-proeflees",
+    "imageAlt": "Die proefleespaneel met die foute in 'n CV, langs die CV",
+    "appName": "{brand} CV-proefleser",
+    "features": [
+      "Voor en na by elke regstelling",
+      "Pas 'n regstelling toe, ignoreer of ontdoen dit"
+    ],
+    "name": "Proeflees",
+    "types": {
+      "all": "Almal",
+      "spelling": "Spelling",
+      "grammar": "Grammatika en leestekens",
+      "repeated": "Herhaalde besonderhede"
+    },
+    "sections": {
+      "contact": "Persoonlike inligting",
+      "summary": "Professionele opsomming",
+      "employment": "Diensgeskiedenis",
+      "skills": "Vaardighede"
+    },
+    "before": "Voor",
+    "after": "Na",
+    "removed": "Verwyder",
+    "fix": "Pas toe",
+    "dismiss": "Ignoreer",
+    "undo": "Ontdoen",
+    "undoAll": "Ontdoen alles",
+    "filter": "Filtreer foute",
+    "list": "Foute per afdeling",
+    "preview": "Voorskou van die voorbeeld-CV",
+    "done": "Alle kwessies opgelos",
+    "doneText": "Geen foute oor nie. Jou CV is gereed om te stuur.",
+    "count": "{n} van {total} opgelos",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Pas {n} regstelling toe",
+      "other": "Pas {n} regstellings toe"
+    },
+    "left": {
+      "zero": "Geen probleme",
+      "one": "{n} fout",
+      "other": "{n} foute"
+    },
+    "steps": {
+      "file": "Annelie-van-der-Merwe.pdf",
+      "uploaded": "Opgelaai",
+      "tile": "Herlees CV",
+      "tileText": "Tikfoute, grammatika en meer",
+      "applied": {
+        "one": "{n} regstelling toegepas",
+        "other": "{n} regstellings toegepas"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignoreer",
+      "ask": "Soek tikfoute in hierdie reël:",
+      "copy": "Kopieer",
+      "copied": "Gekopieer"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Annelie",
+      "{last}": "van der Merwe",
+      "{title}": "Kunsdirekteur",
+      "{address}": [
+        2,
+        ", 0002, Suid-Afrika"
+      ],
+      "{phone}": "+27 12 344 0000",
+      "{email}": "annelie.vandermerwe@example.com",
+      "{^h.summary}": "OOR MY",
+      "{sum}": "'n Toegewyde professionele persoon met ruim ervaring in bestuur, bemarking en kliëntediens. Daartoe verbind om uitstekende resultate te lewer.",
+      "{^h.links}": "SKAKELS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/annelie-vandermerwe",
+      "{w.1.n}:": "Webwerf:",
+      "{w.1.u}": "annelie-vandermerwe.example.com",
+      "{^h.langs}": "TALE",
+      "{g.0}": "Afrikaans",
+      "{g.1}": "Engels",
+      "{g.2}": "Frans",
+      "{^h.hobbies}": "STOKPERDJIES",
+      "{hob}": "Kuns, Reis, Fotografie, Sport, Flieks",
+      "{^h.pubs}": "PUBLIKASIES",
+      "{pub.t}": "Herbesinning oor Handelsmerkidentiteit in die Digitale Era",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 Mei 2021",
+      "{^h.work}": "WERKERVARING",
+      "{e.0.c}": "Studio Noordkus",
+      "{e.0.l}#0": "Johannesburg",
+      "{e.0.d}": "Mrt 2022 - Huidig",
+      "{e.0.b.0}": "Het die kreatiewe rigting van handelsmerk- en bemarkingsprojekte gelei.",
+      "{e.0.b.1}": [
+        "Junior spanlede ",
+        0,
+        " en opgelei."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Johannesburg",
+      "{e.1.d}": "Jun 2019 - Feb 2022",
+      "{e.1.t}": "UI/UX-ontwerper",
+      "{e.1.b.0}": "Bemarkingsveldtogte oor digitale kanale ontwikkel en uitgevoer.",
+      "{e.1.b.1}": [
+        3,
+        " en ontwikkelaars gekoördineer om projekte betyds te lewer."
+      ],
+      "{e.2.c}": "Veldhuis Media",
+      "{e.0.l}#2": "Johannesburg",
+      "{e.2.d}": "Jan 2016 - Mei 2019",
+      "{e.2.t}": "Junior Grafiese Ontwerper",
+      "{e.2.b.0}": "Senior personeel in daaglikse bedrywighede en kliëntkommunikasie ondersteun.",
+      "{e.2.b.1}": "Verslae en aanbiedings vir bestuur voorberei.",
+      "{^h.edu}": "ONDERWYS",
+      "{d.0.c}": "Universiteit Stellenbosch",
+      "{d.0.l}#0": "Stellenbosch",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Meester van Beeldende Kunste in Visuele Kommunikasie",
+      "{d.0.b.0}": "Spesialisering in bestuur, bemarking en kommunikasie.",
+      "{d.0.b.1}": "Met lof gegradueer; tesis oor innovasie in die bedryf.",
+      "{d.1.c}": "Universiteit van Kaapstad",
+      "{d.0.l}#1": "Kaapstad",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Baccalaureus Artium in Grafiese Ontwerp",
+      "{d.1.b.0}": "Grondslag in besigheidsadministrasie en ekonomie.",
+      "{d.1.b.1}": "Aktiewe lid van die studentevereniging, organisering van seminare.",
+      "{^h.skills}": "VAARDIGHEDE",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Kommunikasie",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Noordkus",
+        "title": "Verkeerd gespelde woord",
+        "why": "“Gementr” is 'n spelfout. Die regte woord is “gementor”.",
+        "before": "gementr",
+        "after": "gementor",
+        "context": [
+          "Junior spanlede ",
+          "gementor",
+          " en opgelei."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Vaardigheid",
+        "title": "Herhaalde vaardigheid",
+        "why": "“Adobe Photoshop” kom meer as een keer in jou vaardighede voor.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Kommunikasie",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adres",
+        "title": "Herhaalde adresbesonderhede",
+        "why": "Dieselfde plek kom meer as een keer in jou adres voor.",
+        "before": "Pretoria, Pretoria",
+        "after": "Pretoria",
+        "context": [
+          "",
+          "Pretoria",
+          ", 0002, Suid-Afrika"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Meervoud ontbreek",
+        "why": "Daar is meer as een ontwerper, so die meervoud is nodig.",
+        "before": "Met ontwerper",
+        "after": "Met ontwerpers",
+        "context": [
+          "",
+          "Met ontwerpers",
+          " en ontwikkelaars gekoördineer om projekte betyds te lewer."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

@@ -12,22 +12,26 @@ const REST = "U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02D9,U+02DB
 const face = (name, file, range) => `@font-face{font-family:"${name}";src:url(${ASSETS}/${file}.woff2) format("woff2");font-display:swap;unicode-range:${range}}`;
 
 // A script that the resume fonts do not have (Arabic, Japanese) gets its own font after them. Its bold is a weight of the same file.
+// Bebas Neue has fewer letters than Lato. Where it has only a part of them, the font of the script goes first, so a heading is never in two fonts.
 // Right to left: the sidebar and the text start on the right, so the sides in the template CSS become start and end.
 const logical = (css) => css.replace(/direction: ?ltr/g, "direction:rtl").replace(/(padding|margin)-(left|right):/g, (all, x, side) => `${x}-inline-${side === "left" ? "start" : "end"}:`).replace(/(^|[{; ])(left|right):/g, (all, start, side) => `${start}inset-inline-${side === "left" ? "start" : "end"}:`);
-const withScript = (css, name) => css.replace(/font-family: ?("Lato Bold"|Lato|BebasNeue);/g, (all, font) => `font-family:${font}, "${name}", sans-serif;${font === "Lato" ? "" : "font-weight:700;"}`);
+const own = (name, file, range, weight) => `@font-face{font-family:"${name}";src:url(/proofread-landing/assets/fonts/${file}.woff2) format("woff2");font-weight:${weight};font-display:swap;unicode-range:${range}}`;
+const withScript = (css, { name, title }) => css.replace(/font-family: ?("Lato Bold"|Lato|BebasNeue);/g, (all, font) => (font === "BebasNeue" && title ? "font-family:Oswald, BebasNeue, sans-serif;font-weight:500;" : name ? `font-family:${font}, "${name}", sans-serif;${font === "Lato" ? "" : "font-weight:700;"}` : all));
 
 export const css = (script, rtl) => `
 ${face("Lato", "resume-latin", LATIN)}
 ${face("Lato", "Lato-a75407", REST)}
 ${face("Lato Bold", "resume-bold-latin", LATIN)}
 ${face("Lato Bold", "Lato-Bold-001a00", REST)}
-${script ? `@font-face{font-family:"${script.name}";src:url(/proofread-landing/assets/fonts/${script.file}.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:${script.range}}` : ""}
+${script?.name ? own(script.name, script.file, script.range, "400 700") : ""}
+${script?.title ? own("Oswald", script.title, script.range, "400 700") : ""}
+${script?.first ? `html[lang]{--font-page:"${script.name}",Gilroy,sans-serif}` : ""}
 @font-face{font-family:"BebasNeue";src:url(${ASSETS}/BebasNeue-66a0b6.woff2) format("woff2");font-display:swap}
 .bp{--light-values-white:white}
 ${[src.match(/<style>([\s\S]*?)<\/style>/)[1].split("\n")
   .filter((l) => /^\.(sheet\{|t\d)/.test(l))
   .map((l) => l.replace(/^[^{]+/, (sel) => sel.split(",").map((s) => (s.startsWith(".sheet") ? ".bp" : `.bp ${s.trim()}`)).join(",")))
-  .join("\n")].map((x) => (rtl ? logical(x) : x)).map((x) => (script ? withScript(x, script.name) : x))[0]}${script ? "\n.bp :is(div,span){letter-spacing:0!important}" : ""}
+  .join("\n")].map((x) => (rtl ? logical(x) : x)).map((x) => (script ? withScript(x, script) : x))[0]}${script && !script.first && !script.title ? "\n.bp :is(div,span){letter-spacing:0!important}" : ""}
 .bp *{font-variant-ligatures:none;box-sizing:border-box}`;
 
 const body = src.slice(src.indexOf('<section'), src.lastIndexOf("</section>") + 10)

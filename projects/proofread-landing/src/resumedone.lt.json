@@ -1,0 +1,443 @@
+{
+  "lang": "lt",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "CV Tikrinimas su DI: Rašyba ir Gramatika",
+  "description": "Patikrinkite CV su dirbtiniu intelektu. Raskite rašybos, gramatikos ir skyrybos klaidas ir pritaikykite taisymus tiesiai savo CV.",
+  "crumb": "CV tikrinimas",
+  "h1": [
+    "CV tikrinimas",
+    "su DI"
+  ],
+  "lead": "Patikrinkite CV skiltį po skilties. Matote kiekvieną rašybos ir gramatikos klaidą kartu su taisymu ir pritaikote juos po vieną arba visus iš karto.",
+  "ctaUpload": "Įkelti savo CV",
+  "ctaCreate": "Sukurti naują CV",
+  "ctaHeader": "Pradėti",
+  "answer": {
+    "h2": "Ką daro Resumedone CV tikrinimas?",
+    "text": "Resumedone CV tikrinimas yra dirbtinio intelekto įrankis, kuris patikrina visą CV: rašybą, gramatiką, skyrybą ir pasikartojančią informaciją. Taisymai atliekami pačiame CV. Prie kiekvienos klaidos matote, kurioje skiltyje ji yra, kas negerai ir kaip tekstas atrodo prieš ir po. Taisymus galite pritaikyti po vieną arba visus iš karto, taip pat atšaukti.",
+    "tabs": "Rodyti klaidą CV",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Veikia su PDF, Word, ODT, TXT, RTF ir HTML failais arba CV nuotrauka. Norint atsisiųsti PDF ar Word, reikia prenumeratos."
+  },
+  "checks": {
+    "h2": "Ką randa CV tikrinimas",
+    "intro": "Tai rašybos ir gramatikos tikrinimas, skirtas CV, kuriame dauguma eilučių yra trumpos frazės. Rezultatai pateikiami šiose trijose grupėse.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Klaidos, kurių jau nebematote",
+        "text": "Po dešimto skaitymo akis pati įrašo teisingą žodį. Perskaitomos visos skiltys, taip pat pareigos ir antraštės.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Gramatika, kuri klumpa trumpose eilutėse",
+        "text": "Trumpose eilutėse lengva supainioti vienaskaitą ir daugiskaitą. Prie kiekvieno taisymo nurodyta, kodėl tekstas keičiasi.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Ta pati informacija du kartus",
+        "text": "Du kartus įrašytas įgūdis arba adrese pasikartojantis miestas. Taip dažnai nutinka importuojant seną failą.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kaip patikrinti CV per 4 žingsnius",
+    "items": [
+      [
+        "Pridėkite savo CV",
+        "Įkelkite turimą failą arba sukurkite naują CV redaktoriuje."
+      ],
+      [
+        "Pradėkite tikrinimą",
+        "Atidarykite paskutinį redaktoriaus žingsnį ir pasirinkite korektūrą. Perskaitomos visos skiltys."
+      ],
+      [
+        "Peržiūrėkite taisymus",
+        "Palyginkite prieš ir po. Pritaikykite tuos, su kuriais sutinkate, kitus atmeskite arba pritaikykite visus."
+      ],
+      [
+        "Perskaitykite dar kartą ir atsisiųskite",
+        "Patys patikrinkite vardus, datas ir skaičius. Tada išsaugokite CV kaip PDF arba Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "CV tikrinimas, rašybos tikrintuvė ar DI pokalbis?",
+    "intro": "Visi trys randa rašybos klaidų. Skiriasi tai, ką jie žino apie jūsų CV ir kiek darbo lieka jums.",
+    "cols": [
+      "Resumedone tikrinimas",
+      "Rašybos tikrintuvė",
+      "DI pokalbis"
+    ],
+    "rows": [
+      [
+        "Kur atliekamas taisymas",
+        "Jūsų CV, dizainas nesikeičia",
+        "Tekste, kurį rašote",
+        "Atsakyme, kurį kopijuojate"
+      ],
+      [
+        "Pasikartojantys įgūdžiai ar adresas",
+        "Tikrinama visada",
+        "Paprastai ne",
+        "Jei paprašote"
+      ],
+      [
+        "Rodo skiltį, kurioje yra klaida",
+        "Taip",
+        "Pabraukia žodį",
+        "Jei paprašote"
+      ],
+      [
+        "Labiausiai tinka",
+        "Visam CV prieš siunčiant",
+        "Rašyti bet kurioje programėlėje",
+        "Sakiniui perfrazuoti"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Ką vis tiek turite patikrinti patys",
+    "intro": "Tikrinimas mato tekstą, o ne jūsų karjerą. Jis negali žinoti, ar tai klaidinga:",
+    "items": [
+      [
+        "Faktai",
+        "Datos, pareigos, skaičiai ir įmonių pavadinimai.",
+        [
+          "2022 kov - Dabar",
+          "UI/UX dizainerė"
+        ]
+      ],
+      [
+        "Kontaktai",
+        "Paskambinkite numeriu ir išsiųskite sau laišką.",
+        [
+          "+370 612 30000",
+          "greta.kazlauskaite@example.com"
+        ]
+      ],
+      [
+        "Vardai, panašūs į klaidas",
+        "Atmeskite taisymą, kuris keičia produkto, programos pavadinimą ar pavardę.",
+        [
+          "Studija Šiaurė",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Darbo skelbimas",
+        "Vartokite skelbimo žodžius. Net CV be klaidų gali netikti tam darbui.",
+        [
+          "Meno vadovė"
+        ],
+        [
+          "Žiūrėti CV pavyzdžius",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kaip patikrinti savo CV?",
+      "Pirmiausia užbaikite turinį ir grįžkite po pertraukos. Kaskart ieškokite vienos rūšies klaidų: rašybos, tada veiksmažodžių, tada datų. Leiskite automatiniam tikrinimui rasti tai, ką praleidote, o vardus, skaičius ir kontaktus perskaitykite patys. Tikrinkite iš naujo kaskart, kai pritaikote tekstą naujam darbui."
+    ],
+    [
+      "Ar DI gali patikrinti mano CV?",
+      "Taip. DI gerai randa rašybos klaidas, vienaskaitos ir daugiskaitos klaidas, praleistus žodžius ir du kartus pateiktą informaciją. Jis nežino, ar datos, skaičiai ir pareigos teisingi, todėl prieš siųsdami perskaitykite CV patys."
+    ],
+    [
+      "Ar man reikia prenumeratos?",
+      "Taip, norint atsisiųsti CV kaip PDF arba Word. Starter planas kainuoja $0.60 už pirmąsias 3 dienas, vėliau $29.99 per mėnesį."
+    ],
+    [
+      "Ar tikrinimas perrašys mano CV?",
+      "Ne. Jis ištaiso klaidas ir pašalina pasikartojimus. Matote tekstą prieš ir po kiekvieno taisymo, ir niekas nesikeičia, kol jo nepritaikote."
+    ],
+    [
+      "Ar galima atšaukti taisymą?",
+      "Taip. Galite atšaukti vieną taisymą arba visus ir atmesti pasiūlymą, su kuriuo nesutinkate."
+    ],
+    [
+      "Ar galiu patikrinti CV su ChatGPT?",
+      "Taip, bet reikia įklijuoti tekstą, paprašyti kiekvieno patikrinimo ir nukopijuoti taisymus atgal. Resumedone jie atliekami pačiame CV, todėl dizainas nesikeičia."
+    ],
+    [
+      "Kokius failus galiu įkelti?",
+      "PDF, Word (DOC arba DOCX), ODT, TXT, RTF ir HTML failus arba CV nuotrauką JPG, PNG ar HEIC formatu.",
+      [
+        "Dar neturite CV? Pradėkite nuo šablono",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Ar rašybos klaidos CV svarbios?",
+      "Taip. 2023 m. tyrime 445 personalo atrankos specialistai Belgijoje vertino išgalvotus CV. Su penkiomis klaidomis tikimybė gauti pokalbį buvo 18,5 procentinio punkto mažesnė nei be klaidų, o su dviem 7,3 punkto mažesnė.",
+      [
+        "Šaltinis: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Ar tai tas pats, kas ATS tikrinimas?",
+      "Ne. ATS tikrinimas vertina, kaip gerai atrankos programa nuskaito CV arba kiek jis atitinka skelbimą. Šis tikrinimas taiso kalbą: rašybą, gramatiką, skyrybą ir pasikartojimus. ATS balo jis neteikia."
+    ]
+  ],
+  "band": {
+    "title": "Raskite klaidą anksčiau nei darbdavys.",
+    "text": "Pradėkite tikrinimą, pritaikykite taisymus ir išsiųskite ištaisytą versiją."
+  },
+  "footer": {
+    "title": "Kilkite karjeros laiptais naudodamiesi geriausiu CV kūrimo įrankiu",
+    "note": "Norint atsisiųsti CV DOCX arba PDF formatu, reikia prenumeratos.",
+    "plans": [
+      [
+        "Pradinis planas:",
+        "Per ateinančias 3 d. su prenumerata galėsite sukurti tiek CV, kiek norite, naudodamiesi įvairiais mūsų CV kūrimo įrankio šablonais. Pirmąsias 3 d. taikomas bandomasis pasiūlymas už $0.60, o vėliau prenumerata automatiškai pratęsiama už $29.99 per mėnesį."
+      ],
+      [
+        "Planas, kuris padės sutaupyti:",
+        "Šis prenumeratos planas ilgainiui padės sutaupyti. Su šia prenumerata gausite daug privalumų kurdami savo CV. Prenumerata prasideda pirmojo mėnesio bandomuoju pasiūlymu už $9.99, o vėliau automatiškai taikomas $89.99 metinis prenumeratos mokestis."
+      ]
+    ],
+    "pay": "Galimi mokėjimo būdai:",
+    "navs": [
+      "Poraštė",
+      "Poraštė 2"
+    ],
+    "links": [
+      [
+        "Prisijungti",
+        "Susisiekite su mumis",
+        "Atšaukti prenumeratą"
+      ],
+      [
+        "Taisyklės ir sąlygos",
+        "Bendrosios pardavimo sąlygos",
+        "Privatumo politika",
+        "Slapukų politika",
+        "Teisinis pranešimas"
+      ]
+    ],
+    "address": "Adresas:"
+  },
+  "ui": {
+    "skip": "Pereiti prie turinio",
+    "home": "Pradžia",
+    "homeLabel": "{brand} pradžia",
+    "breadcrumb": "Puslapio kelias",
+    "account": "Paskyra",
+    "language": "Pasirinkite kalbą ir regioną",
+    "close": "Uždaryti",
+    "login": "Prisijungti",
+    "updated": "Atnaujinta",
+    "faq": "Klausimai apie CV tikrinimą",
+    "imageAlt": "Tikrinimo skydelis su CV klaidomis šalia CV",
+    "appName": "{brand} CV tikrinimas",
+    "features": [
+      "Prieš ir po prie kiekvieno taisymo",
+      "Pritaikyti, atmesti arba atšaukti taisymą"
+    ],
+    "name": "Tikrinimas",
+    "types": {
+      "all": "Visi",
+      "spelling": "Rašyba",
+      "grammar": "Gramatika ir skyryba",
+      "repeated": "Pasikartojanti informacija"
+    },
+    "sections": {
+      "contact": "Kontaktinė informacija",
+      "summary": "Profesinė santrauka",
+      "employment": "Darbo patirtis",
+      "skills": "Įgūdžiai"
+    },
+    "before": "Prieš",
+    "after": "Po",
+    "removed": "Pašalinta",
+    "fix": "Taikyti",
+    "dismiss": "Atmesti",
+    "undo": "Atšaukti",
+    "undoAll": "Atšaukti viską",
+    "filter": "Filtruoti klaidas",
+    "list": "Klaidos pagal skiltis",
+    "preview": "CV pavyzdžio peržiūra",
+    "done": "Visos klaidos ištaisytos",
+    "doneText": "Klaidų nebeliko. Jūsų CV paruoštas siųsti.",
+    "count": "Išspręsta: {n} iš {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Taikyti {n} taisymą",
+      "other": "Taikyti taisymus ({n})"
+    },
+    "left": {
+      "zero": "Klaidų nėra",
+      "one": "{n} klaida",
+      "other": "Klaidos: {n}"
+    },
+    "steps": {
+      "file": "Greta-Kazlauskaitė.pdf",
+      "uploaded": "Įkelta",
+      "tile": "Patikrinti CV",
+      "tileText": "Rašybos klaidos, gramatika ir kt.",
+      "applied": {
+        "one": "Pritaikytas {n} taisymas",
+        "other": "Pritaikyta taisymų: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Ignoruoti",
+      "ask": "Rask rašybos klaidas šioje eilutėje:",
+      "copy": "Kopijuoti",
+      "copied": "Nukopijuota"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Greta",
+      "{last}": "Kazlauskaitė",
+      "{title}": "Meno vadovė",
+      "{address}": [
+        2,
+        ", 01122, Lietuva"
+      ],
+      "{phone}": "+370 612 30000",
+      "{email}": "greta.kazlauskaite@example.com",
+      "{^h.summary}": "PROFESINĖ SANTRAUKA",
+      "{sum}": "Kūrybinga ir detalėms dėmesinga dizaino profesionalė, aistringai besidominti prekės ženklo kūrimu, vizualiniu pasakojimu ir į vartotoją orientuotu dizainu. Siekia derinti estetiką su verslo tikslais.",
+      "{^h.links}": "NUORODOS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/greta-kazlauskaite",
+      "{w.1.n}:": "Interneto svetainė:",
+      "{w.1.u}": "greta-kazlauskaite.example.com",
+      "{^h.langs}": "KALBOS",
+      "{g.0}": "Lietuvių",
+      "{g.1}": "Anglų",
+      "{g.2}": "Prancūzų",
+      "{^h.hobbies}": "POMĖGIAI",
+      "{hob}": "Menas, Kelionės, Fotografija, Sportas, Filmai",
+      "{^h.pubs}": "PUBLIKACIJOS",
+      "{pub.t}": "Prekės ženklo tapatybės permąstymas skaitmeniniame amžiuje",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "2021 geg 1",
+      "{^h.work}": "DARBO PATIRTIS",
+      "{e.0.c}": "Studija Šiaurė",
+      "{e.0.l}#0": "Kaunas",
+      "{e.0.d}": "2022 kov - Dabar",
+      "{e.0.b.0}": "Kūrybinis prekės ženklo ir rinkodaros projektų valdymas.",
+      "{e.0.b.1}": [
+        "Jaunesniųjų ",
+        0,
+        " narių mentorystė ir mokymas."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Kaunas",
+      "{e.1.d}": "2019 bir - 2022 vas",
+      "{e.1.t}": "UI/UX dizainerė",
+      "{e.1.b.0}": [
+        "Rinkodaros kampanijų kūrimas ir vykdymas ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Koordinavimas su dizaineriais ir programuotojais laiku pristatant projektus.",
+      "{e.2.c}": "Beržyno Medija",
+      "{e.0.l}#2": "Kaunas",
+      "{e.2.d}": "2016 sau - 2019 geg",
+      "{e.2.t}": "Jaunesnioji grafikos dizainerė",
+      "{e.2.b.0}": "Pagalba vyresniems kolegoms kasdienėje veikloje ir bendraujant su klientais.",
+      "{e.2.b.1}": "Ataskaitų ir pristatymų rengimas vadovybei.",
+      "{^h.edu}": "IŠSILAVINIMAS",
+      "{d.0.c}": "Vilniaus dailės akademija",
+      "{d.0.l}#0": "Vilnius",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Vizualinės komunikacijos magistras",
+      "{d.0.b.0}": "Specializacija: vadyba, rinkodara ir komunikacija.",
+      "{d.0.b.1}": "Baigta su pagyrimu; baigiamasis darbas apie pramonės inovacijas.",
+      "{d.1.c}": "Vilniaus universitetas",
+      "{d.0.l}#1": "Vilnius",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Dailės bakalauras interaktyviojo dizaino srityje",
+      "{d.1.b.0}": "Verslo administravimo ir ekonomikos pagrindai.",
+      "{d.1.b.1}": "Aktyvus studentų bendrijos narys, seminarų organizavimas.",
+      "{^h.skills}": "ĮGŪDŽIAI",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikacija",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studija Šiaurė",
+        "title": "Rašybos klaida",
+        "why": "Žodyje “komados” trūksta raidės n: teisingai “komandos”.",
+        "before": "komados",
+        "after": "komandos",
+        "context": [
+          "Jaunesniųjų ",
+          "komandos",
+          " narių mentorystė ir mokymas."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Įgūdis",
+        "title": "Pasikartojantis įgūdis",
+        "why": "“Adobe Photoshop” įgūdžiuose nurodytas daugiau nei vieną kartą.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikacija",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Adresas",
+        "title": "Pasikartojantis adresas",
+        "why": "Ta pati vieta adrese nurodyta daugiau nei vieną kartą.",
+        "before": "Vilnius, Vilnius",
+        "after": "Vilnius",
+        "context": [
+          "",
+          "Vilnius",
+          ", 01122, Lietuva"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Trūksta daugiskaitos",
+        "why": "Kanalų yra keli, todėl reikia daugiskaitos.",
+        "before": "skaitmeniniu kanalu",
+        "after": "skaitmeniniais kanalais",
+        "context": [
+          "Rinkodaros kampanijų kūrimas ir vykdymas ",
+          "skaitmeniniais kanalais",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}

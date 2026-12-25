@@ -1,0 +1,443 @@
+{
+  "lang": "sl",
+  "dir": "ltr",
+  "updated": "2026-12-25",
+  "title": "Popravljanje Življenjepisa z UI: Črkovanje in Slovnica",
+  "description": "Popravite življenjepis z umetno inteligenco. Poiščite napake v črkovanju, slovnici in ločilih ter popravke uveljavite kar v življenjepisu.",
+  "crumb": "Popravljanje življenjepisa",
+  "h1": [
+    "Popravite življenjepis",
+    "z UI"
+  ],
+  "lead": "Preverite življenjepis razdelek za razdelkom. Vidite vsako črkovno in slovnično napako s popravkom ter popravke uveljavite posamezno ali vse hkrati.",
+  "ctaUpload": "Naloži moj življenjepis",
+  "ctaCreate": "Ustvari nov življenjepis",
+  "ctaHeader": "Začnite",
+  "answer": {
+    "h2": "Kaj naredi preverjanje življenjepisa Resumedone?",
+    "text": "Preverjanje življenjepisa Resumedone je orodje z umetno inteligenco, ki pregleda ves življenjepis: črkovanje, slovnico, ločila in podvojene podatke, popravke pa vnese v sam življenjepis. Pri vsaki napaki vidite, v katerem razdelku je, kaj je narobe ter kakšno je besedilo prej in potem. Popravke uveljavite posamezno ali vse hkrati, lahko pa jih tudi razveljavite.",
+    "tabs": "Pokaži napako v življenjepisu",
+    "issues": [
+      2,
+      0,
+      3
+    ],
+    "note": "Deluje z datotekami PDF, Word, ODT, TXT, RTF in HTML ali s fotografijo življenjepisa. Za prenos v obliki PDF ali Word potrebujete naročnino."
+  },
+  "checks": {
+    "h2": "Kaj najde preverjanje življenjepisa",
+    "intro": "To je preverjanje črkovanja in slovnice za življenjepise, kjer so vrstice večinoma kratke besedne zveze. Rezultati so v teh treh skupinah.",
+    "items": [
+      {
+        "type": "spelling",
+        "title": "Napake, ki jih ne opazite več",
+        "text": "Po desetem branju oko samo vstavi pravo besedo. Preverjanje prebere vse razdelke, tudi nazive delovnih mest in naslove.",
+        "issue": 0
+      },
+      {
+        "type": "grammar",
+        "title": "Slovnica, ki se zatakne v alinejah",
+        "text": "V kratkih vrsticah se hitro zamenjajo skloni in števila. Pri vsakem popravku piše, zakaj se besedilo spremeni.",
+        "issue": 3
+      },
+      {
+        "type": "repeated",
+        "title": "Isti podatek dvakrat",
+        "text": "Veščina, navedena dvakrat, ali mesto, ki se ponovi v naslovu. To se pogosto zgodi pri uvozu stare datoteke.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Kako popraviti življenjepis v 4 korakih",
+    "items": [
+      [
+        "Dodajte življenjepis",
+        "Naložite obstoječo datoteko ali v urejevalniku ustvarite nov življenjepis."
+      ],
+      [
+        "Zaženite preverjanje",
+        "Odprite zadnji korak urejevalnika in izberite lektoriranje. Preberejo se vsi razdelki."
+      ],
+      [
+        "Preglejte popravke",
+        "Primerjajte prej in potem. Uveljavite tiste, s katerimi se strinjate, druge zavrnite ali uveljavite vse."
+      ],
+      [
+        "Preberite še enkrat in prenesite",
+        "Sami preverite imena, datume in številke. Nato življenjepis shranite kot PDF ali Word."
+      ]
+    ]
+  },
+  "compare": {
+    "h2": "Preverjanje življenjepisa, črkovalnik ali klepet z UI?",
+    "intro": "Vsi trije najdejo tipkarske napake. Razlikujejo se po tem, kaj vedo o vašem življenjepisu in koliko dela ostane vam.",
+    "cols": [
+      "Preverjanje Resumedone",
+      "Črkovalnik",
+      "Klepet z UI"
+    ],
+    "rows": [
+      [
+        "Kam gre popravek",
+        "V življenjepis, videz ostane",
+        "V besedilo, ki ga pišete",
+        "V odgovor, ki ga kopirate"
+      ],
+      [
+        "Podvojene veščine ali naslov",
+        "Preveri se vedno",
+        "Običajno ne",
+        "Če to zahtevate"
+      ],
+      [
+        "Pokaže razdelek z napako",
+        "Da",
+        "Podčrta besedo",
+        "Če to zahtevate"
+      ],
+      [
+        "Najbolj primerno za",
+        "Cel življenjepis pred pošiljanjem",
+        "Pisanje v kateri koli aplikaciji",
+        "Preoblikovanje stavka"
+      ]
+    ]
+  },
+  "yours": {
+    "h2": "Kaj morate še vedno preveriti sami",
+    "intro": "Preverjanje vidi besedilo, ne vaše kariere. Ne more vedeti, ali je to napačno:",
+    "items": [
+      [
+        "Dejstva",
+        "Datumi, delovna mesta, številke in imena podjetij.",
+        [
+          "mar. 2022 - Trenutno",
+          "UI/UX oblikovalka"
+        ]
+      ],
+      [
+        "Kontaktni podatki",
+        "Pokličite številko in si pošljite e-pošto.",
+        [
+          "+386 41 120 000",
+          "ana.novak@example.com"
+        ]
+      ],
+      [
+        "Imena, podobna napakam",
+        "Zavrnite popravek, ki spremeni izdelek, program ali priimek.",
+        [
+          "Studio Sever",
+          "Halden Rowe"
+        ]
+      ],
+      [
+        "Oglas za delo",
+        "Uporabite besede iz oglasa. Tudi življenjepis brez napak je lahko napačen za to delo.",
+        [
+          "Umetniška direktorica"
+        ],
+        [
+          "Oglejte si primere življenjepisov",
+          "/resume-samples"
+        ]
+      ]
+    ]
+  },
+  "faq": [
+    [
+      "Kako preverim svoj življenjepis?",
+      "Najprej dokončajte vsebino in se po premoru vrnite. Pri vsakem branju iščite eno vrsto napak: črkovanje, nato glagole, nato datume. Samodejno preverjanje naj najde, kar ste spregledali, imena, številke in kontakte pa preberite sami. Preverite znova vsakič, ko besedilo prilagodite za novo delo."
+    ],
+    [
+      "Ali lahko UI popravi moj življenjepis?",
+      "Da. UI dobro najde črkovne napake, napačne oblike besed, manjkajoče besede in podatke, navedene dvakrat. Ne ve, ali so datumi, številke in delovna mesta pravilni, zato življenjepis pred pošiljanjem preberite sami."
+    ],
+    [
+      "Ali potrebujem naročnino?",
+      "Da, za prenos življenjepisa v obliki PDF ali Word. Paket Starter stane $0.60 za prve 3 dni, nato pa se nadaljuje po ceni $29.99 na mesec."
+    ],
+    [
+      "Ali bo preverjanje prepisalo moj življenjepis?",
+      "Ne. Popravi napake in odstrani ponovitve. Vidite besedilo pred vsakim popravkom in po njem, nič pa se ne spremeni, dokler popravka ne uveljavite."
+    ],
+    [
+      "Ali lahko popravek razveljavim?",
+      "Da. Razveljavite lahko en popravek ali vse in zavrnete predlog, s katerim se ne strinjate."
+    ],
+    [
+      "Ali lahko življenjepis preverim s ChatGPT?",
+      "Da, vendar morate prilepiti besedilo, zahtevati vsako preverjanje in popravke kopirati nazaj. V Resumedonu se vnesejo v sam življenjepis, zato videz ostane enak."
+    ],
+    [
+      "Katere datoteke lahko naložim?",
+      "Datoteke PDF, Word (DOC ali DOCX), ODT, TXT, RTF in HTML ali fotografijo življenjepisa v obliki JPG, PNG ali HEIC.",
+      [
+        "Življenjepisa še nimate? Začnite s predlogo",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Ali so črkovne napake v življenjepisu pomembne?",
+      "Da. V raziskavi iz leta 2023 je 445 zaposlovalcev v Belgiji ocenjevalo izmišljene življenjepise. S petimi napakami je bila verjetnost razgovora 18,5 odstotne točke manjša kot brez njih, z dvema napakama pa 7,3 točke manjša.",
+      [
+        "Vir: Sterkens et al., PLOS ONE, 2023",
+        "https://doi.org/10.1371/journal.pone.0283280"
+      ]
+    ],
+    [
+      "Ali je to isto kot preverjanje ATS?",
+      "Ne. Preverjanje ATS oceni, kako dobro program za zaposlovanje prebere življenjepis ali kako se ta ujema z oglasom. To preverjanje popravi jezik: črkovanje, slovnico, ločila in ponovitve. Ocene ATS ne daje."
+    ]
+  ],
+  "band": {
+    "title": "Najdite napako pred delodajalcem.",
+    "text": "Zaženite preverjanje, uveljavite popravke in pošljite popravljeno različico."
+  },
+  "footer": {
+    "title": "Napredujte v karieri z najboljšim profesionalnim orodjem za življenjepise",
+    "note": "Za prenos življenjepisa v formatu DOCX ali PDF potrebujete naročnino.",
+    "plans": [
+      [
+        "Začetni paket:",
+        "V naslednjih 3 dneh lahko v okviru naročnine v našem urejevalniku iz različnih predlog ustvarite poljubno število življenjepisov. Prvi 3 dnevi so na voljo po promocijski ceni $0.60, nato pa se naročnina samodejno podaljšuje po ceni $29.99 na mesec."
+      ],
+      [
+        "Napredni paket s prihrankom:",
+        "Ta naročniški paket vam dolgoročno prihrani denar in prinaša številne prednosti pri pripravi življenjepisa. Naročnina se začne z enomesečnim preizkusnim obdobjem za $9.99, ki mu sledi samodejno podaljševanje letne naročnine v višini $89.99."
+      ]
+    ],
+    "pay": "Sprejemamo naslednje načine plačila:",
+    "navs": [
+      "Noga strani",
+      "Noga strani 2"
+    ],
+    "links": [
+      [
+        "Prijava",
+        "Kontaktirajte nas",
+        "Preklic naročnine"
+      ],
+      [
+        "Pogoji uporabe",
+        "Splošni pogoji prodaje",
+        "Pravilnik o zasebnosti",
+        "Pravilnik o piškotkih",
+        "Pravno obvestilo"
+      ]
+    ],
+    "address": "Naslov:"
+  },
+  "ui": {
+    "skip": "Skoči na vsebino",
+    "home": "Domov",
+    "homeLabel": "Domov {brand}",
+    "breadcrumb": "Pot do strani",
+    "account": "Račun",
+    "language": "Izberite jezik in regijo",
+    "close": "Zapri",
+    "login": "Prijava",
+    "updated": "Posodobljeno",
+    "faq": "Vprašanja o popravljanju življenjepisa",
+    "imageAlt": "Plošča z napakami v življenjepisu poleg samega življenjepisa",
+    "appName": "{brand} preverjanje življenjepisa",
+    "features": [
+      "Prej in potem pri vsakem popravku",
+      "Popravek uveljavite, zavrnite ali razveljavite"
+    ],
+    "name": "Preverjanje",
+    "types": {
+      "all": "Vse",
+      "spelling": "Črkovanje",
+      "grammar": "Slovnica in ločila",
+      "repeated": "Ponovljeni podatki"
+    },
+    "sections": {
+      "contact": "Kontaktni podatki",
+      "summary": "Poklicni povzetek",
+      "employment": "Delovne izkušnje",
+      "skills": "Veščine"
+    },
+    "before": "Prej",
+    "after": "Potem",
+    "removed": "Odstranjeno",
+    "fix": "Uveljavi",
+    "dismiss": "Zavrni",
+    "undo": "Razveljavi",
+    "undoAll": "Razveljavi vse",
+    "filter": "Filtriraj napake",
+    "list": "Napake po razdelkih",
+    "preview": "Predogled vzorčnega življenjepisa",
+    "done": "Vse napake odpravljene",
+    "doneText": "Ni več napak. Vaš življenjepis je pripravljen za pošiljanje.",
+    "count": "Rešeno: {n} od {total}",
+    "step": "{n} / {total}",
+    "fixAll": {
+      "one": "Uveljavi {n} popravek",
+      "other": "Uveljavi popravke ({n})"
+    },
+    "left": {
+      "zero": "Brez napak",
+      "one": "{n} napaka",
+      "other": "Napake: {n}"
+    },
+    "steps": {
+      "file": "Ana-Novak.pdf",
+      "uploaded": "Naloženo",
+      "tile": "Preglej življenjepis",
+      "tileText": "Tipkarske napake, slovnica in več",
+      "applied": {
+        "one": "Uveljavljen {n} popravek",
+        "other": "Uveljavljeni popravki: {n}"
+      },
+      "formats": [
+        "PDF",
+        "Word"
+      ]
+    },
+    "compare": {
+      "ignore": "Prezri",
+      "ask": "Poišči tipkarske napake v tej vrstici:",
+      "copy": "Kopiraj",
+      "copied": "Kopirano"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Ana",
+      "{last}": "Novak",
+      "{title}": "Umetniška direktorica",
+      "{address}": [
+        2,
+        ", 1000, Slovenija"
+      ],
+      "{phone}": "+386 41 120 000",
+      "{email}": "ana.novak@example.com",
+      "{^h.summary}": "POKLICNI POVZETEK",
+      "{sum}": "Ustvarjalna in natančna oblikovalska strokovnjakinja s strastjo do blagovnih znamk, vizualnega pripovedovanja in uporabniku prilagojenega oblikovanja. Zavezana povezovanju estetike s poslovnimi cilji.",
+      "{^h.links}": "POVEZAVE",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/ana-novak",
+      "{w.1.n}:": "Spletna stran:",
+      "{w.1.u}": "ana-novak.example.com",
+      "{^h.langs}": "JEZIKI",
+      "{g.0}": "Slovenščina",
+      "{g.1}": "Angleščina",
+      "{g.2}": "Francoščina",
+      "{^h.hobbies}": "HOBIJI",
+      "{hob}": "Umetnost, Potovanja, Fotografija, Šport, Filmi",
+      "{^h.pubs}": "PUBLIKACIJE",
+      "{pub.t}": "Oblikovanje uporabniške izkušnje: Od empatije do inovacije",
+      "{pub.c}": "Design Notes",
+      "{pub.d}": "01 maj. 2021",
+      "{^h.work}": "DELOVNE IZKUŠNJE",
+      "{e.0.c}": "Studio Sever",
+      "{e.0.l}#0": "Maribor",
+      "{e.0.d}": "mar. 2022 - Trenutno",
+      "{e.0.b.0}": "Kreativno vodenje projektov blagovne znamke in trženja.",
+      "{e.0.b.1}": [
+        "Mentorstvo in ",
+        0,
+        " mlajših članov ekipe."
+      ],
+      "{e.1.c}": "Halden Rowe",
+      "{e.0.l}#1": "Maribor",
+      "{e.1.d}": "jun. 2019 - feb. 2022",
+      "{e.1.t}": "UI/UX oblikovalka",
+      "{e.1.b.0}": [
+        "Razvoj in izvedba trženjskih kampanj ",
+        3,
+        "."
+      ],
+      "{e.1.b.1}": "Usklajevanje z oblikovalci in razvijalci za pravočasno izvedbo.",
+      "{e.2.c}": "Agencija Lipa",
+      "{e.0.l}#2": "Maribor",
+      "{e.2.d}": "jan. 2016 - maj. 2019",
+      "{e.2.t}": "Mlajša grafična oblikovalka",
+      "{e.2.b.0}": "Podpora starejšim sodelavcem pri vsakodnevnem delu in komunikaciji s strankami.",
+      "{e.2.b.1}": "Priprava poročil in predstavitev za vodstvo.",
+      "{^h.edu}": "IZOBRAZBA",
+      "{d.0.c}": "Univerza v Ljubljani",
+      "{d.0.l}#0": "Ljubljana",
+      "{d.0.y}": "2016",
+      "{d.0.t}": "Magister umetnosti s področja grafičnega oblikovanja",
+      "{d.0.b.0}": "Specializacija iz managementa, trženja in komuniciranja.",
+      "{d.0.b.1}": "Diploma s pohvalo; naloga o inovacijah v panogi.",
+      "{d.1.c}": "ALUO Ljubljana",
+      "{d.0.l}#1": "Ljubljana",
+      "{d.1.y}": "2014",
+      "{d.1.t}": "Diplomirani oblikovalec vizualnih komunikacij",
+      "{d.1.b.0}": "Osnove poslovne administracije in ekonomije.",
+      "{d.1.b.1}": "Aktiven član študentskega društva, organizacija seminarjev.",
+      "{^h.skills}": "VEŠČINE",
+      "{s.0}": "Adobe Photoshop",
+      "{s.1}": "Adobe Illustrator",
+      "{s.2}": "HTML/CSS",
+      "{s.3}": "WordPress",
+      "{s.4}": "Komunikacija",
+      "{s.5}": [
+        1
+      ]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Studio Sever",
+        "title": "Črkovna napaka",
+        "why": "V besedi “usposabjanje” manjka črka l: pravilno je “usposabljanje”.",
+        "before": "usposabjanje",
+        "after": "usposabljanje",
+        "context": [
+          "Mentorstvo in ",
+          "usposabljanje",
+          " mlajših članov ekipe."
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Veščina",
+        "title": "Podvojena veščina",
+        "why": "“Adobe Photoshop” je med veščinami navedeno več kot enkrat.",
+        "before": "Adobe Photoshop",
+        "after": "",
+        "context": [
+          "Adobe Photoshop, Adobe Illustrator, HTML/CSS, WordPress, Komunikacija",
+          "",
+          ""
+        ]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Naslov",
+        "title": "Podvojen naslov",
+        "why": "Isti kraj je v naslovu naveden več kot enkrat.",
+        "before": "Ljubljana, Ljubljana",
+        "after": "Ljubljana",
+        "context": [
+          "",
+          "Ljubljana",
+          ", 1000, Slovenija"
+        ]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Halden Rowe",
+        "title": "Napačno število",
+        "why": "Kanalov je več, zato potrebujete množino.",
+        "before": "na digitalnih kanalu",
+        "after": "na digitalnih kanalih",
+        "context": [
+          "Razvoj in izvedba trženjskih kampanj ",
+          "na digitalnih kanalih",
+          "."
+        ],
+        "demo": false
+      }
+    ]
+  }
+}
