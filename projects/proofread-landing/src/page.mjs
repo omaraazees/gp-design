@@ -76,6 +76,14 @@ const rivals = (c) => { const t = c.ui, x = c.sample.issues[0], [a, , z] = x.con
   `<div class="c-chat"><p>${esc(t.compare.ask)} ${a}${esc(x.before)}${z}</p><div><p>${a}<b>${esc(x.after)}</b>${z}</p><i class="c-btn"><span>${esc(t.compare.copy)}</span><b>${icon(I.check, 14)}${esc(t.compare.copied)}</b></i></div></div>`,
 ]; };
 
+// The answer, with a magnifier over the resume. Each button is an issue of the sample. lens.js moves the glass.
+const lens = (c) => { const t = c.answer, page = resume(c, (x, i) => (t.issues.includes(i) ? `<span class="mk" data-m="${i}">${words(x)}</span>` : plain(x))); return `<section class="pr-sec pr-answer" aria-labelledby="pr-what" data-lens>
+      <div class="l-text"><h2 id="pr-what">${esc(t.h2)}</h2><p class="pr-text">${esc(t.text)}</p></div>
+      <div class="l-view" aria-hidden="true"><div class="l-page">${page}</div><div class="l-glass"><div class="l-in">${page}</div></div></div>
+      <div class="l-side"><div class="l-tabs" role="group" aria-label="${esc(t.tabs)}">${t.issues.map((n, i) => { const x = c.sample.issues[n]; return `<button type="button" data-issue="${n}" aria-pressed="${!i}"><b>${esc(c.ui.types[x.type])}</b><span><del>${esc(x.before)}</del> <ins>${esc(x.after || c.ui.removed)}</ins></span></button>`; }).join("")}</div>
+        <p class="l-note">${esc(t.note)}</p></div>
+    </section>`; };
+
 // The resume with the parts that only its owner can check. Each number is the item in the list.
 const spots = (c) => c.yours.items.reduce((html, [, , parts], i) => parts.reduce((h, part) => {
   const at = h.indexOf(esc(part));
@@ -146,6 +154,7 @@ export function render(id, brand) {
 <script>if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") document.documentElement.classList.add("is-back");</script>
 <noscript><style>.ed-top .apply, .ed-chips, .ed-acts { display: none; }</style></noscript>
 <script src="${ASSETS}/demo.js" defer></script>
+<script src="${ASSETS}/lens.js" defer></script>
 <script src="${ASSETS}/motion.js" defer></script>
 <script type="application/ld+json">
 ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
@@ -177,10 +186,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
       <ol>${c.steps.items.map(([h, d], i) => `<li><div class="pr-shot" aria-hidden="true">${steps[i]}</div><h3>${esc(h)}</h3><p>${esc(d)}</p></li>`).join("")}</ol>
     </section>
 
-    <section class="pr-sec pr-answer" aria-labelledby="pr-what">
-      <div><h2 id="pr-what">${esc(c.answer.h2)}</h2><p class="pr-text">${esc(c.answer.text)}</p></div>
-      <dl>${c.answer.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
-    </section>
+    ${lens(c)}
 
     <section class="pr-sec pr-vs" aria-labelledby="pr-compare">
       <div class="pr-head"><h2 id="pr-compare">${esc(c.compare.h2)}</h2><p class="pr-text">${esc(c.compare.intro)}</p></div>

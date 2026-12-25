@@ -14,14 +14,9 @@
   "answer": {
     "h2": "What does the Resumedone resume proofreader do?",
     "text": "The Resumedone resume proofreader is an AI tool that checks a whole resume for spelling, grammar, punctuation and repeated details, then applies the corrections inside the resume. Every issue names the section it is in, says what is wrong and shows the text before and after. You apply fixes one by one or all at once, and you can undo them.",
-    "facts": [
-      ["Checks", "Spelling, grammar and punctuation, repeated details"],
-      ["Works on", "A resume you upload or one you build in Resumedone"],
-      ["Upload", "PDF, Word, ODT, TXT, RTF, HTML, or a photo (JPG, PNG, HEIC)"],
-      ["You get", "Corrections applied in the resume, not a separate report"],
-      ["Control", "Apply, dismiss or undo any fix"],
-      ["Download", "PDF or Word, with a subscription"]
-    ]
+    "tabs": "Show a mistake in the resume",
+    "issues": [2, 0, 3],
+    "note": "Works with PDF, Word, ODT, TXT, RTF and HTML files, or a photo of your resume. Download as PDF or Word with a subscription."
   },
   "checks": {
     "h2": "What it catches in a resume",

@@ -3,7 +3,7 @@
 // Coming back with the browser button does not play it again.
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches && !document.documentElement.classList.contains("is-back")) {
   // The part, its items, and the first gap between them in ms.
-  const PLAY = [[".pr-steps ol", "li", 140], [".pr-answer dl", ":scope > div", 110], [".c-shot", null], [".y-page", "mark", 90], [".pr-faq > div", "details", 70], [".pr-band", ".mk", 110]];
+  const PLAY = [[".pr-steps ol", "li", 140], [".c-shot", null], [".y-page", "mark", 90], [".pr-faq > div", "details", 70], [".pr-band", ".mk", 110]];
   const below = (el) => el.getBoundingClientRect().top >= innerHeight;
   const AGAIN = ".pr-steps ol, .c-shot";
   const delays = (el, items, gap) => items && el.querySelectorAll(items).forEach((x, i) => x.style.setProperty("--at", `${Math.round(gap * i ** 0.75)}ms`));
