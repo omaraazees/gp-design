@@ -51,7 +51,7 @@
    "recLabel": "Top choice for the UK",
    "galH": "Layouts for a UK CV",
    "galP": "The first four do not have a place for a photo. In the others, skip that step for a UK job.",
-   "stepsH": "From rough notes to a finished CV",
+   "stepsH": "From a list of duties to a UK CV",
    "stepsP": "You bring the results, the AI writer helps you keep them short.",
    "steps": [
     [
@@ -67,7 +67,7 @@
      "Download an A4 PDF, or pick one of 16 layouts for Word. Downloads need a subscription."
     ]
    ],
-   "kindsH": "What is your CV for?",
+   "kindsH": "Where are you sending your CV?",
    "glanceH": "What UK employers look for first",
    "glanceP": "Most UK employers want a CV of up to two A4 pages. The top holds your name, town, phone number and email, followed by a short profile. Your latest job comes next. A photo, your age and your nationality are not part of a UK CV.",
    "source": [
@@ -75,7 +75,7 @@
     "york"
    ],
    "choose": {
-    "h": "Four layouts to start with",
+    "h": "Four layouts for UK jobs",
     "answer": "Portals first? Take Tokyo. One column without a photo, to save as PDF or Word.",
     "rows": [
      [
@@ -97,8 +97,8 @@
     ]
    },
    "start": {
-    "h": "Rewrite the first three lines",
-    "p": "Take out what anyone could say. Put in what only you did.",
+    "h": "Give the first three lines a job to do",
+    "p": "Cut the words that fit any candidate. What stays should only fit you.",
     "weak": [
      "<b>Curriculum Vitae of Laura Pennington</b>",
      "Home address, age, nationality",
@@ -156,7 +156,7 @@
     ]
    },
    "moving": {
-    "h": "Moving for work",
+    "h": "Moving to the UK for work",
     "abroad": [
      [
       "Need a sponsor? Put it near the top, so nobody finds out in round three.",
@@ -189,7 +189,7 @@
     ]
    },
    "compare": {
-    "h": "Same career, four countries"
+    "h": "Your CV in four countries"
    },
    "faqH": "What people ask about UK CVs",
    "faq": [
@@ -214,8 +214,8 @@
      "Write the original name and the UK level behind it, separated by a comma."
     ],
     [
-     "Do I have to pay?",
-     "Yes, to download. PDF and Word files come with a subscription, and the price is shown before you pay."
+     "What will I pay to download?",
+     "Downloads are part of a subscription, for PDF as well as Word. You get to see the price before anything is charged."
     ],
     [
      "Do I have to start from zero?",
@@ -224,7 +224,7 @@
    ],
    "ctaH": "Give your UK CV a stronger first line",
    "ctaP": "Upload what you have, or create a new one and let the AI writer help with the wording.",
-   "linksH": "More from CV Elevator"
+   "linksH": "Other CV pages"
   },
   "ae": {
    "lang": "en-AE",
@@ -251,7 +251,7 @@
    "recLabel": "Top choice for the UAE",
    "galH": "Layouts for a UAE CV",
    "galP": "You will see samples with and without a photo. Pick by the job you want, not by the picture.",
-   "stepsH": "From rough notes to a finished CV",
+   "stepsH": "From loose facts to a UAE CV",
    "stepsP": "Write down your visa type and start date first. They go at the top.",
    "steps": [
     [
@@ -267,7 +267,7 @@
      "Take an A4 PDF, or a Word file from one of 16 layouts when the recruiter asks for it. Downloads need a subscription."
     ]
    ],
-   "kindsH": "What is your CV for?",
+   "kindsH": "Who will read your CV?",
    "glanceH": "What UAE recruiters look for first",
    "glanceP": "There is no official UAE rule for how a CV should look. Many recruiters in Dubai and Abu Dhabi first check your location, your visa and your start date, so answer those near your name. One to two pages is usual. Many people add a photo and a nationality, and you can skip both.",
    "source": [
@@ -275,7 +275,7 @@
     "gulftalent"
    ],
    "choose": {
-    "h": "Four layouts to start with",
+    "h": "With a photo or without? Four layouts",
     "answer": "For a job with guests, Gibraltar with a photo is a good start. For an online form at a large company, use Tokyo.",
     "rows": [
      [
@@ -360,7 +360,7 @@
     ]
    },
    "moving": {
-    "h": "Moving for work",
+    "h": "Moving to the UAE, or just landed",
     "abroad": [
      [
       "Give your current city and your earliest month.",
@@ -393,7 +393,7 @@
     ]
    },
    "compare": {
-    "h": "Same career, four countries"
+    "h": "What the UAE does differently"
    },
    "faqH": "What people ask about UAE CVs",
    "faq": [
@@ -418,8 +418,8 @@
      "Save it for ads that ask."
     ],
     [
-     "Do I have to pay?",
-     "Yes, to download. PDF and Word files come with a subscription, and the price is shown before you pay."
+     "Is there a charge for the download?",
+     "Yes. A subscription gives you the PDF and the Word file. The amount is shown first, and you decide after that."
     ],
     [
      "Can I write my CV in Arabic?",
@@ -428,7 +428,7 @@
    ],
    "ctaH": "Answer the first three questions at the top",
    "ctaP": "Upload what you have, or create a new CV and add your visa status and start date.",
-   "linksH": "More from CV Elevator"
+   "linksH": "Keep building with CV Elevator"
   },
   "us": {
    "lang": "en",
@@ -626,7 +626,7 @@
    "recLabel": "Top choice for Australia",
    "galH": "Layouts for an Australian resume",
    "galP": "The photo is optional, so skip it for an Australian job. Referees come at the end where the layout has room.",
-   "stepsH": "From rough notes to a finished resume",
+   "stepsH": "From rough notes to two good pages",
    "stepsP": "Two or three pages go faster when the AI writer helps with the wording.",
    "steps": [
     [
@@ -642,7 +642,7 @@
      "Take an A4 PDF, or Word from 16 layouts for sites that ask for it. Downloads need a subscription."
     ]
    ],
-   "kindsH": "What is your resume for?",
+   "kindsH": "What kind of job is it?",
    "glanceH": "What Australian employers look for first",
    "glanceP": "A career summary, recent jobs with results, and people who can confirm them. Most resumes in Australia run to two pages and some to three. Leave out your photo, date of birth and nationality. Add two or three referees at the end, or say you will share them on request.",
    "source": [
@@ -650,7 +650,7 @@
     "anu"
    ],
    "choose": {
-    "h": "Four layouts to start with",
+    "h": "Four layouts that hold a long resume",
     "answer": "Tokyo is the easy choice for job boards. One column, no photo, PDF and Word.",
     "rows": [
      [
@@ -672,8 +672,8 @@
     ]
    },
    "start": {
-    "h": "Rewrite the first three lines",
-    "p": "Take out what anyone could say. Put in what only you did.",
+    "h": "Open with a result, not a promise",
+    "p": "Drop the lines about your character. Say what you led, built or finished.",
     "weak": [
      "<b>Caitlin Moss's resume</b>",
      "Birth date, photo, full street address",
@@ -730,7 +730,7 @@
     ]
    },
    "moving": {
-    "h": "Moving for work",
+    "h": "Moving to Australia for work",
     "abroad": [
      [
       "Say which visa you are applying for and when you expect to move.",
@@ -763,7 +763,7 @@
     ]
    },
    "compare": {
-    "h": "Same career, four countries"
+    "h": "How far does your resume travel?"
    },
    "faqH": "What people ask about Australian resumes",
    "faq": [
@@ -784,8 +784,8 @@
      "Job ads use both. We say resume on this page because it is the word most people search for."
     ],
     [
-     "Do I have to pay?",
-     "Yes, to download. PDF and Word files come with a subscription, and the price is shown before you pay."
+     "Does the download cost anything?",
+     "It does. You need a subscription for PDF and Word, and you see the price before you agree to it."
     ],
     [
      "Which layout do I choose for government jobs?",
@@ -794,7 +794,7 @@
    ],
    "ctaH": "Turn your duties into results",
    "ctaP": "Upload what you have, or create a new resume and let the AI writer help with the wording.",
-   "linksH": "More from CV Elevator"
+   "linksH": "More resume and CV pages"
   }
  },
  "compareRows": [
@@ -884,7 +884,7 @@
    ],
    "uk": {
     "card": [
-     "Let the software read every line",
+     "Keep it readable for a portal",
      "Five layouts with plain headings and real text for UK job portals."
     ],
     "title": "UK ATS CV Templates with Keyword Help",
@@ -892,11 +892,11 @@
     "h1a": "ATS CV",
     "h1b": "templates for UK portals",
     "lead": "Large UK employers often search applications by keyword. These layouts keep your words as text, and the AI writer helps you use the ones from the ad.",
-    "hint": "Four have one column. Budapest has a sidebar, so check the text order before you upload it.",
-    "chooseH": "Which one for a portal?",
-    "answer": "Tokyo. It is the plainest of the five and downloads as PDF and Word.",
+    "hint": "Budapest is the only one with a sidebar, so test its text order first. The other four run in one column.",
+    "chooseH": "Which layout for a UK portal?",
+    "answer": "Go with Tokyo. It has the simplest page of the five, and it saves as PDF and Word.",
     "tip": "After the upload, many portals show a form with your details filled in. Compare it with your CV and correct the dates before you send.",
-    "guideH": "Three checks before you upload",
+    "guideH": "Three checks before you press send",
     "guide": [
      [
       "Job titles as in the ad",
@@ -931,12 +931,30 @@
       "Can I apply with a Word file?",
       "Yes, with Tokyo or Budapest. The other three are PDF only."
      ]
+    ],
+    "rows": [
+     [
+      "Tokyo",
+      "You send the same CV to many portals"
+     ],
+     [
+      "Oslo",
+      "You want your name on a dark block"
+     ],
+     [
+      "Gibraltar",
+      "You want a short CV with no extras"
+     ],
+     [
+      "Napoli",
+      "You write to a traditional employer"
+     ]
     ]
    },
    "ae": {
     "card": [
-     "Let the software read every line",
-     "Five layouts with real text. Your visa status stays searchable."
+     "Keep your visa status searchable",
+     "Five layouts with real text, so a search for your visa type or start date finds you."
     ],
     "title": "UAE ATS CV Templates with Keyword Help",
     "description": "Five CV layouts for job portals in Dubai and Abu Dhabi. Keep your visa status and languages as text, with or without a photo.",
@@ -944,10 +962,10 @@
     "h1b": "templates for UAE portals",
     "lead": "Recruiters in the UAE often filter by location, visa and language. These layouts keep all three as text, so they can be found.",
     "hint": "Tokyo leaves out the photo. In the other four you decide.",
-    "chooseH": "Which one for a portal?",
+    "chooseH": "Which layout for a UAE job portal?",
     "answer": "Tokyo without a photo, Gibraltar with one.",
     "tip": "Spell out your visa type in words. A flag, a stamp or an icon means nothing to the software.",
-    "guideH": "Three checks before you upload",
+    "guideH": "Three checks for UAE job portals",
     "guide": [
      [
       "Visa status in words",
@@ -982,6 +1000,24 @@
       "What if the form has no field for my visa?",
       "Keep it on your CV and mention it in your message."
      ]
+    ],
+    "rows": [
+     [
+      "Tokyo",
+      "You fill in forms at large companies"
+     ],
+     [
+      "Oslo",
+      "You want your photo on a dark header"
+     ],
+     [
+      "Gibraltar",
+      "You meet guests and want a small photo"
+     ],
+     [
+      "Napoli",
+      "You apply to a bank or a government office"
+     ]
     ]
    },
    "us": {
@@ -1001,7 +1037,7 @@
    },
    "au": {
     "card": [
-     "Let the software read every line",
+     "Start with the job board",
      "Five layouts with plain headings for job boards and government sites."
     ],
     "title": "Australian ATS Resume Templates: Keyword Help",
@@ -1009,11 +1045,11 @@
     "h1a": "ATS resume",
     "h1b": "templates for Australian job boards",
     "lead": "Job boards and government sites read your file before a person does. These layouts keep every line as text, from your summary to your referees.",
-    "hint": "Four have one column. Budapest has a sidebar, so check the text order before you upload it.",
+    "hint": "Tokyo, Oslo, Gibraltar and Napoli are single columns. For Budapest, test the order of the text before you apply.",
     "chooseH": "Which one for a job board?",
-    "answer": "Tokyo. It is the plainest of the five and downloads as PDF and Word.",
+    "answer": "Tokyo, for almost every job board. It has the least design of the five and saves as PDF or Word.",
     "tip": "If the ad has selection criteria, use the same words in your resume, so both documents tell one story.",
-    "guideH": "Three checks before you upload",
+    "guideH": "Three checks for job boards",
     "guide": [
      [
       "Tickets and licences by name",
@@ -1048,19 +1084,37 @@
       "Does the AI writer know the ad?",
       "It works from your role. Keep the ad open next to it and pick the words that match."
      ]
+    ],
+    "rows": [
+     [
+      "Tokyo",
+      "You use job boards every week"
+     ],
+     [
+      "Oslo",
+      "You want some contrast on page one"
+     ],
+     [
+      "Gibraltar",
+      "You have referees to add and little space"
+     ],
+     [
+      "Napoli",
+      "You apply to a university or a council"
+     ]
     ]
    }
   },
   "simple": {
    "uk": {
     "card": [
-     "Let the words do the work",
-     "Eight plain layouts for law, finance and the public sector."
+     "Leave the decoration out",
+     "Eight plain layouts for solicitors, banks and the civil service."
     ]
    },
    "ae": {
     "card": [
-     "Let the words do the work",
+     "Keep it formal for banks and offices",
      "Eight plain layouts for banks, law firms and government offices. A photo fits in five."
     ]
    },
@@ -1072,7 +1126,7 @@
    },
    "au": {
     "card": [
-     "Let the words do the work",
+     "Give two pages of text some calm",
      "Eight plain layouts for government, finance and other formal employers."
     ]
    }
@@ -1080,14 +1134,14 @@
   "modern": {
    "uk": {
     "card": [
-     "Stand out at first glance",
+     "Put your job title on colour",
      "Ten layouts that put your job title or skills on a block of colour."
     ]
    },
    "ae": {
     "card": [
-     "Stand out at first glance",
-     "Ten layouts where a header or a side column does the talking, all with a photo slot."
+     "Let a photo and a dark header work together",
+     "Ten layouts with a strong header or side column. Every one has a photo slot."
     ]
    },
    "us": {
@@ -1098,7 +1152,7 @@
    },
    "au": {
     "card": [
-     "Stand out at first glance",
+     "Add one strong block of colour",
      "Ten layouts that use a header or side column to catch the eye."
     ]
    }
@@ -1106,13 +1160,13 @@
   "creative": {
    "uk": {
     "card": [
-     "Show your eye for design",
+     "Send something a studio remembers",
      "Six layouts for studios that judge your CV as a piece of design."
     ]
    },
    "ae": {
     "card": [
-     "Show your eye for design",
+     "Dress the page for events and fashion",
      "Six layouts with an unusual shape, for events, fashion and media."
     ]
    },
@@ -1124,7 +1178,7 @@
    },
    "au": {
     "card": [
-     "Show your eye for design",
+     "Leave the grid to the others",
      "Six layouts away from the usual grid, for agency and studio roles."
     ]
    }
@@ -1132,13 +1186,13 @@
   "word": {
    "uk": {
     "card": [
-     "Keep editing in Word",
+     "Give the agency a file it can edit",
      "Sixteen layouts save as DOCX, so an agency can edit your CV."
     ]
    },
    "ae": {
     "card": [
-     "Keep editing in Word",
+     "Hand the recruiter a Word file",
      "Sixteen layouts save as DOCX, including Lima with a photo."
     ]
    },
@@ -1150,7 +1204,7 @@
    },
    "au": {
     "card": [
-     "Keep editing in Word",
+     "Change your resume for every job",
      "Sixteen layouts save as DOCX, handy when you tailor every application."
     ]
    }
@@ -1198,7 +1252,12 @@
    "Kiev": "Puts your degree on top, for a first job after university.",
    "Sydney": "A good fit when you have a few short, strong results.",
    "Lima": "Your profile on the side, your promotions on a line.",
-   "Cali": "Colour down the side, plain white behind your results."
+   "Cali": "Colour down the side, plain white behind your results.",
+   "Tokyo": "Made for portals. One column, headings a computer knows, no photo.",
+   "Prague": "No colour, no photo, no distraction. For law, finance and Whitehall.",
+   "Oslo": "Your name on a dark block, your jobs in one straight column.",
+   "Gibraltar": "Name, line, experience. A short CV looks finished on it.",
+   "Berlin": "Navy across the top and your skills in the right margin."
   },
   "ae": {
    "Budapest": "Photo, visa status and languages on dark, work history on white.",
@@ -1219,7 +1278,12 @@
    "Kiev": "A soft frame for your photo, contact details and three languages.",
    "Sydney": "No photo, and your visa status right under your education.",
    "Lima": "A photo and visa status on the side, for sales and guest relations.",
-   "Cali": "Colour on the side that carries your photo, visa status and licence."
+   "Cali": "Colour on the side that carries your photo, visa status and licence.",
+   "Tokyo": "For online forms at big companies. One column and no photo slot.",
+   "Prague": "Only words, for banks and ministries that care about the facts.",
+   "Oslo": "A dark bar with your photo, then one column with visa status first.",
+   "Gibraltar": "A small photo next to your name, and the rest is plain text.",
+   "Berlin": "A navy header with your photo, and your languages on the right."
   },
   "au": {
    "Budapest": "Your profile and a referee on dark, your results beside them.",
@@ -1240,7 +1304,12 @@
    "Kiev": "Your education comes first, which helps after a change of career.",
    "Sydney": "A good fit when you want a link to your work near the top.",
    "Lima": "A referee and your licence on the side, jobs on a line.",
-   "Cali": "Colour on the side, with a referee under your links."
+   "Cali": "Colour on the side, with a referee under your links.",
+   "Tokyo": "One plain column for job boards, also on page two and three.",
+   "Prague": "Space for every role you had, and nothing that asks for attention.",
+   "Oslo": "One dark block at the top. After that the page stays easy to read.",
+   "Gibraltar": "Just your name and a single column, right down to your referees.",
+   "Berlin": "A navy top and a right column for your tickets and skills."
   }
  }
 }

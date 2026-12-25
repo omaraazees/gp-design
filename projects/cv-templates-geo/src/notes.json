@@ -1,0 +1,70 @@
+{
+ "resumedone": {
+  "uk": {
+   "follow": "Does the job ad ask for something else? Then the ad decides.",
+   "visaNote": "Check the current rules on GOV.UK before you apply, because they change.",
+   "parse": "{src} names photos, columns, text boxes and headers as causes of parsing errors. Look at the plain text of your CV before you send it."
+  },
+  "ae": {
+   "follow": "Some ads ask for a photo or a nationality. Follow the ad you answer.",
+   "visaNote": "Visa rules change. Look at the official UAE site before you accept an offer.",
+   "parse": "A photo, a column, a text box or a header can lead to parsing errors, says {src}. Read your CV as plain text once."
+  },
+  "au": {
+   "follow": "Government jobs can have their own list. If there is one, use it.",
+   "visaNote": "Visa conditions change. See the Home Affairs site before you apply.",
+   "parse": "Text boxes, headers, columns and photos are where parsing errors start, according to {src}. Check how your resume reads as plain text."
+  }
+ },
+ "cv-lite": {
+  "uk": {
+   "follow": "An ad with its own wish list beats this one.",
+   "visaNote": "Immigration rules move. Have a quick look at GOV.UK first.",
+   "parse": "Photos, columns, text boxes and headers are the usual troublemakers for a parser, says {src}. Paste your CV into a note and see what survives."
+  },
+  "ae": {
+   "follow": "If the ad wants more, give it more.",
+   "visaNote": "Rules for visas change often. The government site has the latest.",
+   "parse": "A parser can stumble over photos, columns, text boxes and headers, says {src}. Check that your visa line comes out as text."
+  },
+  "au": {
+   "follow": "Read the ad again before you send. It may ask for extra pages.",
+   "visaNote": "Visa conditions differ and change. Home Affairs has the current ones.",
+   "parse": "{src} warns about headers, text boxes, columns and photos, because they can cause parsing errors. See how your resume looks without its layout."
+  }
+ },
+ "cv-elevator": {
+  "uk": {
+   "follow": "Does the ad list its own sections? Copy that order.",
+   "visaNote": "The rules for work visas change. GOV.UK has the version that counts.",
+   "parse": "Columns, text boxes, headers and photos can all lead to parsing errors, says {src}. Copy your CV into a plain note and compare."
+  },
+  "ae": {
+   "follow": "Give a recruiter what the ad asks for, even if it is not on this list.",
+   "visaNote": "Do not trust old advice about visas. Check the government page.",
+   "parse": "Photos, headers, columns and text boxes can break the reading of a file, says {src}. Search your own PDF for your visa status before you send it."
+  },
+  "au": {
+   "follow": "An ad with selection criteria comes first. Answer those.",
+   "visaNote": "Visa rules shift from year to year. Look them up at Home Affairs.",
+   "parse": "According to {src}, text boxes, columns, headers and photos can cause parsing errors. Open your resume as plain text and check every page."
+  }
+ },
+ "elegant-cv": {
+  "uk": {
+   "follow": "An advertisement with its own requests takes precedence.",
+   "visaNote": "The immigration rules are updated regularly. GOV.UK holds the current text.",
+   "parse": "{src} lists photographs, columns, text boxes and headers among the causes of parsing errors. Look at your CV once without its design."
+  },
+  "ae": {
+   "follow": "Should an employer ask for more, provide it.",
+   "visaNote": "Visa regulations change. Consult the government portal before you commit.",
+   "parse": "Parsing can suffer from a photograph, a column, a text box or a header, writes {src}. Make sure your name and visa status survive as text."
+  },
+  "au": {
+   "follow": "Public sector roles may set their own terms. Read them first.",
+   "visaNote": "Visa conditions are amended now and then. Home Affairs publishes the current ones.",
+   "parse": "Headers, text boxes, columns and photographs can confuse a parser, as {src} explains. Read the bare text of every page before you apply."
+  }
+ }
+}

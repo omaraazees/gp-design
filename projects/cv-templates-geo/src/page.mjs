@@ -6,6 +6,7 @@ const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf
 const { templates, templatesByCountry, countries, compareRows } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
 const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
+const notes = read("notes.json"); // small notes of LOOK in the words of one country
 const live = read("live.json"); // articles and answers of the live pages, kept word for word
 const colors = read("colors.json"); // accent colors of the hero templates of CV Lite, drawn by tools/samples.py
 const samples = read("samples.json"); // who is on which sample, and which templates each country starts with
@@ -174,7 +175,7 @@ ${each(rows, ([first, ...rest], i) => `            <tr${rowAttrs(i)}><th scope="
         </table></div>`;
 
 export function render(id, brand) {
-  const [geo, filter] = id.split("/"), look = LOOK[brand.slug], isUS = geo === "us";
+  const [geo, filter] = id.split("/"), look = { ...LOOK[brand.slug], ...notes[brand.slug][geo] }, isUS = geo === "us";
   const own = OWN_COPY[brand.slug], shared = countries[geo], ownMain = own?.countries[geo];
   const liveText = isUS ? live[brand.slug]?.[filter || "main"] : null;
   const main = { ...shared, ...ownMain, ...(isUS && { lang: "en" }) };
@@ -213,7 +214,7 @@ export function render(id, brand) {
   const mine = samples.people[brand.slug]?.[pics] || {}; // samples with a person of this brand
   const img = (n) => `${ASSETS}/templates/${pics}/${mine[n] ? `${brand.slug}/` : ""}${bySlug[n].slug}.webp`;
   const all = g.rec.concat(ALL.filter((n) => !g.rec.includes(n)));
-  const atsRows = own?.filters.ats.rows || filters.ats.rows, chooseRows = filter === "ats" ? atsRows : g.choose?.rows;
+  const atsRows = filterCopy("ats").rows || own?.filters.ats.rows || filters.ats.rows, chooseRows = filter === "ats" ? atsRows : g.choose?.rows;
   // The ATS page starts with the templates of its table.
   const order = filter === "ats" ? [...new Set([...atsRows.map(([n]) => n), ...ALL.filter((n) => bySlug[n].ats)])] : all.filter((n) => !filter || MATCH[filter](bySlug[n]));
 
@@ -545,6 +546,9 @@ ${sections}`;
       ${globe}`,
     "elegant-cv": `${globe}
       <a href="${SITE}/login" class="rd-login">Login</a>`,
+    "resumedone": `${globe}
+      <a href="${SITE}/login" class="rd-login" aria-label="Login">${icon("user")}<span>Login</span></a>
+      <a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_start">Get started</a>`,
   }[brand.slug] || `<a href="${SITE}/onboard/start" class="rd-btn rd-start" data-cta="header_create">Create new ${doc}</a>`;
 
   return `<!doctype html>

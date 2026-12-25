@@ -182,15 +182,57 @@ h2,
 .rd-start:hover {
   color: var(--landing-header-button-fg);
 }
-/* Resumedone: the button is the brand blue primary button of the design system. */
+/* Resumedone: the live header, language then Login then Get started. The button is the primary button of the design system. */
 [data-brand="resumedone"] .rd-start {
+  min-height: 40px;
+  border-radius: var(--radius-lg);
   background: var(--button-primary-bg);
   box-shadow: none;
-  color: var(--text-white);
+  color: var(--button-primary-fg);
+}
+[data-brand="resumedone"] .rd-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary_alt);
+}
+[data-brand="resumedone"] .rd-login {
+  padding: 11px 20px;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  color: var(--landing-header-button-fg);
+  text-decoration: none;
+}
+[data-brand="resumedone"] .rd-login svg {
+  display: none;
+}
+/* Like the live header: up to 980 Login is an icon and Get started leaves, the hero has both buttons. */
+@media (max-width: 980px) {
+  [data-brand="resumedone"] .rd-start,
+  [data-brand="resumedone"] .rd-login span {
+    display: none;
+  }
+  [data-brand="resumedone"] .rd-login {
+    width: 44px;
+    height: 44px;
+    margin-inline-end: -12px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+  }
+  [data-brand="resumedone"] .rd-login svg {
+    display: block;
+  }
 }
 @media (hover: hover) and (pointer: fine) {
   [data-brand="resumedone"] .rd-start:hover {
     background: var(--button-primary-bg_hover);
+  }
+  [data-brand="resumedone"] .rd-login:hover {
+    color: var(--link-hover);
   }
 }
 @media (max-width: 767.98px) {

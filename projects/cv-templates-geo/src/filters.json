@@ -10,7 +10,7 @@
   ],
   "uk": {
    "card": [
-    "Applying through a job portal?",
+    "Does the employer use a portal?",
     "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings. Tokyo has no photo slot, so there is nothing to skip."
    ],
    "title": "ATS CV Templates UK: 5 Layouts in PDF and Word",
@@ -22,7 +22,7 @@
    "guideH": "How to make a CV an ATS can read",
    "guide": [
     [
-     "Use the headings it expects",
+     "Name your sections the usual way",
      "Work experience, education and skills. An ATS sorts your CV by its headings, so a creative title can send a section to the wrong place.",
      "read"
     ],
@@ -32,7 +32,7 @@
      "chat"
     ],
     [
-     "Send the file they ask for",
+     "Check which file the portal takes",
      "If the portal names a format, use that one. Tokyo and Budapest download as Word and PDF. Oslo, Gibraltar and Napoli are PDF only.",
      "file"
     ]
@@ -44,11 +44,11 @@
     ],
     [
      "Which ATS template is best for UK jobs?",
-     "Tokyo. It has one column and no photo slot, and downloads as both PDF and Word."
+     "We would start with Tokyo. There is a single column, no photo slot to leave empty, and a choice of PDF or Word."
     ],
     [
      "Can a two-column CV pass an ATS?",
-     "It depends on the software. Budapest has two columns and standard headings. If you are unsure, pick one of the four layouts with a single column."
+     "That differs per system. Budapest has standard headings, but in two columns. The other four have one column, so they are the safer pick."
     ],
     [
      "Will an ATS template get me an interview?",
@@ -56,8 +56,26 @@
     ]
    ],
    "tip": "Large employers often ask you to fill in a form as well. Check that dates and job titles match your CV.",
-   "chooseH": "Which ATS template should you choose?",
-   "answer": "Start with Tokyo. It has one column and no photo, and it downloads as PDF and Word."
+   "chooseH": "Which ATS template for a UK portal?",
+   "answer": "Tokyo first. It is a single column without a photo slot, and you can save it as PDF or Word.",
+   "rows": [
+    [
+     "Tokyo",
+     "You apply through portals often, or need Word"
+    ],
+    [
+     "Gibraltar",
+     "You want a calm page with your name on top"
+    ],
+    [
+     "Napoli",
+     "You like a traditional, centred name"
+    ],
+    [
+     "Oslo",
+     "You want a dark header and still one column"
+    ]
+   ]
   },
   "ae": {
    "card": [
@@ -83,7 +101,7 @@
      "id"
     ],
     [
-     "Repeat the words in the job ad",
+     "Borrow the wording of the ad",
      "Use the job title and skills from the ad when they are true for you. Recruiters search the system with those words.",
      "chat"
     ]
@@ -107,8 +125,26 @@
     ]
    ],
    "tip": "Write your visa status as text in the body of the CV, not inside an image or icon.",
-   "chooseH": "Which ATS template should you choose?",
-   "answer": "Start with Tokyo if you apply online. Pick Gibraltar if you also want a photo."
+   "chooseH": "Which ATS template, with or without a photo?",
+   "answer": "Start with Tokyo if you apply online. Pick Gibraltar if you also want a photo.",
+   "rows": [
+    [
+     "Tokyo",
+     "You leave the photo out, or the recruiter wants Word"
+    ],
+    [
+     "Gibraltar",
+     "You want a photo beside your name, nothing more"
+    ],
+    [
+     "Napoli",
+     "You want your name in the centre, with a photo"
+    ],
+    [
+     "Oslo",
+     "You want your photo in a dark header"
+    ]
+   ]
   },
   "us": {
    "card": [
@@ -187,8 +223,8 @@
   ],
   "au": {
    "tip": "Government jobs often ask for a separate answer to the selection criteria. Use the same job titles and dates in both documents.",
-   "chooseH": "Which ATS template should you choose?",
-   "answer": "Start with Tokyo. It has one column and no photo, and it downloads as PDF and Word.",
+   "chooseH": "Which ATS template for a job board?",
+   "answer": "Tokyo is a safe start for job boards and government sites. One column, no photo, saved as PDF or Word.",
    "card": [
     "Applying through a job board?",
     "Tokyo, Budapest, Oslo, Gibraltar and Napoli use standard headings, for job boards and government sites."
@@ -199,7 +235,7 @@
    "h1b": "for Australia",
    "lead": "Many Australian employers collect applications in an applicant tracking system (ATS). These five layouts use standard headings and keep your details as text.",
    "hint": "Tokyo has one column and no photo slot. Budapest is the only one of the five with two columns.",
-   "guideH": "How to make a resume an ATS can read",
+   "guideH": "Three habits for an ATS resume in Australia",
    "guide": [
     [
      "Use plain headings",
@@ -233,6 +269,24 @@
     [
      "Can I use a two-column layout?",
      "It depends on the software. Budapest is the only two-column layout here. If you are unsure, use one of the four with a single column."
+    ]
+   ],
+   "rows": [
+    [
+     "Tokyo",
+     "You apply to job boards and may need Word"
+    ],
+    [
+     "Gibraltar",
+     "You have a lot of text and want it plain"
+    ],
+    [
+     "Napoli",
+     "You want a formal look for council or university jobs"
+    ],
+    [
+     "Oslo",
+     "You want one dark band and no side column"
     ]
    ]
   }
@@ -292,8 +346,8 @@
      "Usually not. Keep the CV easy to read and show your style in a portfolio link."
     ],
     [
-     "Which simple templates download as Word?",
-     "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
+     "Can I get a simple template in Word?",
+     "Four of the eight: Tokyo, Chicago, Prague and Monte Carlo. The other four, Boston, Cannes, Gibraltar and Napoli, save as PDF."
     ]
    ]
   },
@@ -336,8 +390,8 @@
      "Yes. A plain layout puts your experience, visa status and start date where a recruiter can find them."
     ],
     [
-     "Which simple templates download as Word?",
-     "Tokyo, Chicago, Prague and Monte Carlo. Boston, Cannes, Gibraltar and Napoli download as PDF only."
+     "Do the simple templates come in Word?",
+     "Tokyo, Chicago, Prague and Monte Carlo do. For Boston, Cannes, Gibraltar and Napoli you get a PDF."
     ],
     [
      "What should I leave off a simple UAE CV?",
@@ -416,7 +470,7 @@
   ],
   "uk": {
    "card": [
-    "Want some colour on the page?",
+    "Would a little colour help?",
     "Ten layouts with a bold header or side column, for marketing, sales and media."
    ],
    "title": "Modern CV Templates UK: 10 Designs with Colour",
@@ -438,7 +492,7 @@
      "print"
     ],
     [
-     "Take the photo out",
+     "Leave the photo slot empty",
      "UK employers avoid photos, because they can lead to discrimination claims. Skip the photo step and check the top of the page.",
      "nophoto",
      "bath"
@@ -465,7 +519,7 @@
   },
   "ae": {
    "card": [
-    "Want some colour on the page?",
+    "Want a dark header or a side column?",
     "Ten layouts with a bold header or side column, all with room for your photo."
    ],
    "title": "Modern CV Templates for UAE Jobs: 10 Designs",
@@ -503,11 +557,11 @@
     ],
     [
      "Which modern template works with a job portal?",
-     "Oslo has one column and standard headings, which makes it the safer choice. Budapest has two columns."
+     "For a portal, take Oslo: it is the one with a single column and standard headings. Budapest has the headings too, but in two columns."
     ],
     [
-     "Which modern templates download as Word?",
-     "Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. Vienna, Madrid, Oslo and Berlin download as PDF only."
+     "Can I save a modern template as Word?",
+     "Six of the ten: Budapest, Lima, Cali, Riga, San Francisco and Rotterdam. For Vienna, Madrid, Oslo and Berlin there is a PDF only."
     ]
    ]
   },
@@ -570,7 +624,7 @@
   ],
   "au": {
    "card": [
-    "Want some colour on the page?",
+    "Is a white page too quiet for you?",
     "Ten layouts with colour in the header or the side column, from Riga to Vienna."
    ]
   }
@@ -586,7 +640,7 @@
   ],
   "uk": {
    "card": [
-    "Is the work itself visual?",
+    "Do you work in design or fashion?",
     "Six unusual shapes, from Sydney to Vladivostok, for design, fashion and media jobs."
    ],
    "title": "Creative CV Templates UK: 6 Unusual Layouts",
@@ -637,7 +691,7 @@
   },
   "ae": {
    "card": [
-    "Is the work itself visual?",
+    "Do you design, style or plan events?",
     "Six unusual layouts for design and media jobs. Vladivostok gives your photo the most space."
    ],
    "title": "Creative CV Templates for UAE Jobs: 6 Layouts",
@@ -680,7 +734,7 @@
     ],
     [
      "Do I get a Word file as well?",
-     "Yes, all six download as an editable Word file and as a PDF."
+     "All six do. You get an editable Word file next to the PDF."
     ]
    ]
   },
@@ -743,7 +797,7 @@
   ],
   "au": {
    "card": [
-    "Is the work itself visual?",
+    "Applying to a studio or an agency?",
     "Six layouts with an unusual shape for studios and agencies, such as Kiev and Sydney."
    ]
   }
@@ -759,7 +813,7 @@
   ],
   "uk": {
    "card": [
-    "Asked for a Word file?",
+    "Does the agency want Word?",
     "16 templates save as Word too, for recruitment agencies that ask for an editable file."
    ],
    "title": "Word CV Templates UK: 16 Editable DOCX Designs",
@@ -771,8 +825,8 @@
    "guideH": "When to send a Word CV",
    "guide": [
     [
-     "Send Word when the ad asks for it",
-     "Recruitment agencies often do, so they can add their own cover page. If the ad says nothing, send the PDF.",
+     "Use Word for agencies, PDF for the rest",
+     "An agency may put its own cover page on your CV, and it needs an editable file for that. Employers who do not mention a format can have the PDF.",
      "file"
     ],
     [
@@ -781,7 +835,7 @@
      "read"
     ],
     [
-     "Name the file after yourself",
+     "Put your name in the file name",
      "Grace-Whitmore-CV.docx is easier to find in a full inbox than CV-final-2.docx.",
      "tag"
     ]
@@ -792,22 +846,22 @@
      "16 of our 24: Tokyo, Chicago, Sydney, Prague, Budapest, Riga, Lima, Cali, Kiev, Monte Carlo, Perth, San Francisco, Brunei, Vladivostok, Shanghai and Rotterdam."
     ],
     [
-     "What does the Word download cost?",
-     "Word and PDF downloads need a subscription. The price is shown before you pay."
+     "Do I have to pay for the Word version?",
+     "Yes, the Word file is part of a subscription, and so is the PDF. You see what it costs before you confirm."
     ],
     [
-     "Should I send a PDF or a Word file?",
-     "A PDF, unless the job ad asks for Word. A PDF looks the same on every screen."
+     "When is Word better than PDF?",
+     "When an agency or a job ad asks for it. In every other case send the PDF, because it looks the same on every device."
     ],
     [
      "Which Word template is best for an online portal?",
-     "Tokyo. It has one column and standard headings, which is the simplest layout for the software to read."
+     "Tokyo is the easiest for an ATS to read, with one column and the headings it expects."
     ]
    ]
   },
   "ae": {
    "card": [
-    "Asked for a Word file?",
+    "Did the recruiter ask for Word?",
     "16 templates also download as Word, including Lima, Riga and Budapest."
    ],
    "title": "Word CV Templates for UAE Jobs: 16 DOCX Designs",
@@ -819,8 +873,8 @@
    "guideH": "When to send a Word CV in the UAE",
    "guide": [
     [
-     "Send Word when the ad asks for it",
-     "Recruitment agencies often do, so they can add their own cover page. If the ad says nothing, send the PDF.",
+     "Send Word when a recruiter asks",
+     "Many recruiters in the UAE work for several clients and add their own page to a CV. Nobody asked for Word? The PDF is enough.",
      "file"
     ],
     [
@@ -840,16 +894,16 @@
      "All 16 except Tokyo, Sydney, Prague and Chicago."
     ],
     [
-     "What does the Word download cost?",
-     "Word and PDF downloads need a subscription. The price is shown before you pay."
+     "Is the Word file included in a subscription?",
+     "It is, together with the PDF. The price is on the page before you pay."
     ],
     [
-     "Should I send a PDF or a Word file?",
-     "A PDF, unless the job ad asks for Word. A PDF looks the same on every screen."
+     "The ad names no format. What do I send?",
+     "The PDF. Your photo, fonts and spacing stay in place on any screen. Keep the Word file for recruiters who ask."
     ],
     [
      "Which Word template is best for a job portal?",
-     "Tokyo. It has one column and standard headings, which is the simplest layout for the software to read."
+     "Tokyo, if you can do without a photo. It has a single column and plain headings, which keeps it simple for software."
     ]
    ]
   },
@@ -912,7 +966,7 @@
   ],
   "au": {
    "card": [
-    "Asked for a Word file?",
+    "Does the site want a Word file?",
     "16 templates also come as a Word file, for employers that do not take PDFs."
    ]
   }

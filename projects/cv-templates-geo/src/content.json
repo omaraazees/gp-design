@@ -424,12 +424,12 @@
      "Yes, for job applications. CV is the everyday word in the UK. An academic CV is the exception: it is longer and lists publications and research."
     ],
     [
-     "Should I send my CV as a PDF or a Word file?",
+     "PDF or Word: which one do UK employers want?",
      "Send a PDF unless the job ad asks for Word, because a PDF looks the same on every screen. 16 of our 24 templates also download as Word."
     ],
     [
-     "What does it cost to download my CV?",
-     "PDF and Word downloads need a subscription. You see the price before you pay."
+     "What do I pay to download my CV?",
+     "You need a subscription to download the PDF or the Word file. The price is on the screen before you confirm."
     ],
     [
      "Can I use the CV I already have?",
@@ -443,7 +443,7 @@
     "ncs"
    ],
    "choose": {
-    "h": "Which template should you choose?",
+    "h": "Which template fits a UK job?",
     "answer": "For most UK jobs, start with Tokyo: one column, no photo, PDF and Word.",
     "rows": [
      [
@@ -460,12 +460,12 @@
      ],
      [
       "Sydney",
-      "You want a minimal design"
+      "You want as little design as possible"
      ]
     ]
    },
    "start": {
-    "h": "The top of your CV",
+    "h": "The first three lines of your CV",
     "p": "A recruiter reads these three lines first, so leave out what they do not need.",
     "good": [
      "<b>Grace Whitmore</b>, Graphic Designer",
@@ -473,7 +473,7 @@
      "“Graphic designer with 10 years in print and retail. Led a rebrand for 30 stores. Looking for a senior in-house role.”"
     ],
     "weak": [
-     "Curriculum Vitae",
+     "Curriculum Vitae of Grace Whitmore",
      "Full address, date of birth, marital status",
      "“Hard-working team player looking for a new challenge.”"
     ]
@@ -524,7 +524,7 @@
     ]
    },
    "moving": {
-    "h": "Applying from abroad or just arrived?",
+    "h": "Applying from abroad or new in the UK?",
     "abroad": [
      [
       "Say if you need a sponsor. It saves time for both sides.",
@@ -638,11 +638,11 @@
      "Send a PDF unless the job ad asks for Word. 16 of our 24 templates also download as Word, including Lima and Tokyo. Gibraltar and Oslo are PDF only."
     ],
     [
-     "What does it cost to download my CV?",
-     "PDF and Word downloads need a subscription. You see the price before you pay."
+     "How much is a CV download?",
+     "Downloads in PDF and Word are part of a subscription. We show you the price first, then you decide."
     ],
     [
-     "Can I use the CV I already have?",
+     "I have a CV already. Can I bring it?",
      "Yes. Upload it as a PDF, Word file or photo (JPG, PNG or HEIC), then add your visa status and start date. You can also import your LinkedIn profile."
     ]
    ],
@@ -655,7 +655,7 @@
     "gulftalent"
    ],
    "choose": {
-    "h": "Which template should you choose?",
+    "h": "Which template should you take?",
     "answer": "Applying to a hotel, shop or airline? Start with Gibraltar. Applying online to a multinational? Start with Tokyo.",
     "rows": [
      [
@@ -740,7 +740,7 @@
     ]
    },
    "moving": {
-    "h": "Applying from abroad or just arrived?",
+    "h": "Still abroad or already in the UAE?",
     "abroad": [
      [
       "Say where you live and when you can move.",
@@ -978,8 +978,8 @@
    "recLabel": "Best for Australia",
    "galH": "Resume templates for Australian applications",
    "galP": "The first four have no photo slot. In the others the photo is optional. All samples include a referees section, because many employers still ask for one.",
-   "stepsH": "How to make your resume in 3 steps",
-   "stepsP": "Start from a template, the resume you already have, or your LinkedIn profile.",
+   "stepsH": "Your Australian resume in 3 steps",
+   "stepsP": "Begin with a template, upload last year's resume, or bring in your LinkedIn profile.",
    "glanceH": "What an Australian resume looks like",
    "glanceP": "An Australian resume is one to three A4 pages for most jobs. It has no photo, date of birth or nationality. It starts with your contact details and a short career summary, then your most recent job, and it ends with two or three referees or a line that says they are available on request.",
    "source": [
@@ -987,7 +987,7 @@
     "sydney"
    ],
    "choose": {
-    "h": "Which template should you choose?",
+    "h": "Which template suits an Australian resume?",
     "answer": "For most Australian jobs, start with Tokyo: one column, no photo, PDF and Word.",
     "rows": [
      [
@@ -1000,7 +1000,7 @@
      ],
      [
       "Sydney",
-      "You want a minimal design"
+      "You like a page with hardly any decoration"
      ],
      [
       "Chicago",
@@ -1009,7 +1009,7 @@
     ]
    },
    "start": {
-    "h": "The top of your resume",
+    "h": "How your resume should open",
     "p": "Your city, your field and your best result belong in the first three lines.",
     "good": [
      "<b>Matilda Greene</b>, Graphic Designer",
@@ -1034,7 +1034,7 @@
       "uq"
      ],
      [
-      "Leave out personal details",
+      "Skip the personal details",
       "Leave out",
       "A photo, date of birth and nationality are not needed. Your suburb or city and state are enough.",
       "Geelong VIC, 0491 570 158, tom@example.com",
@@ -1068,7 +1068,7 @@
     ]
    },
    "moving": {
-    "h": "Applying from abroad or just arrived?",
+    "h": "Applying from overseas or new in Australia?",
     "abroad": [
      [
       "Say where you are, which visa you have or need, and when you can arrive.",
@@ -1135,8 +1135,8 @@
      "Send the format in the ad. If it does not say, a PDF looks the same on every screen. Tokyo, Prague and 14 other templates also download as Word."
     ],
     [
-     "What does it cost to download my resume?",
-     "PDF and Word downloads need a subscription. You see the price before you pay."
+     "What will the download cost me?",
+     "PDF and Word files come with a subscription. You can read the price before you pay anything."
     ],
     [
      "Can I use the resume I already have?",
@@ -1249,7 +1249,10 @@
    "Gibraltar": "One column that goes from profile to jobs to education, then skills.",
    "Napoli": "A centred serif name and ruled headings, at home in law or academia.",
    "Berlin": "A navy header, then skills in their own column next to your work.",
-   "Boston": "A slim column for contact and profile leaves most of the page to your jobs."
+   "Boston": "A slim column for contact and profile leaves most of the page to your jobs.",
+   "Tokyo": "One column with a light band per section. A safe choice for UK job portals.",
+   "Prague": "Plain text in two columns, for law, finance and the civil service.",
+   "Chicago": "Your name in wide letters, with your initials where other templates put a photo."
   },
   "ae": {
    "Budapest": "Nationality, visa status and start date share the dark sidebar with your languages.",
@@ -1272,7 +1275,10 @@
    "Gibraltar": "A photo beside your name, with visa status and start date right under it.",
    "Napoli": "Visa status and languages come first, above a centred name and small photo.",
    "Berlin": "A navy header with your photo, and visa status in the right column.",
-   "Boston": "Name, photo and visa status in a slim left column, jobs on the right."
+   "Boston": "Name, photo and visa status in a slim left column, jobs on the right.",
+   "Tokyo": "No photo and one column, for online forms and international companies.",
+   "Prague": "All text, no photo. Fits banks, law firms and government offices.",
+   "Chicago": "Your initials on top instead of a photo, and two light columns below."
   },
   "au": {
    "Budapest": "A dark sidebar with room for your profile, links and a referee.",
@@ -1295,7 +1301,10 @@
    "Gibraltar": "One plain column that runs on to a second page without changes.",
    "Napoli": "A centred serif name over a traditional column, for formal employers.",
    "Berlin": "A navy header, and a right column that lists skills, languages and links.",
-   "Boston": "A slim left column for contact details, with space for short courses on the right."
+   "Boston": "A slim left column for contact details, with space for short courses on the right.",
+   "Tokyo": "One column that carries on neatly over two or three pages.",
+   "Prague": "Room for a long work history, with hardly any design around it.",
+   "Chicago": "Spaced letters and initials on top, and a slim column for your skills."
   }
  }
 }
