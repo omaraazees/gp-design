@@ -124,7 +124,8 @@ On purpose different from the system:
 | NumberedSteps | Four cards, each with a piece of the product, no coral words in the title | Coral on a light background is 2.7:1 |
 | Language in the header | A label, no list | There is one language. Connect the language list of the product with the first translation |
 | SiteFooter | The plan texts of the live footer stay above the payments | They hold the price conditions |
-| Small blue text and Apply buttons | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. The two main buttons keep the brand colors, the one exception the design system allows |
+| Small blue text | One step darker than the brand blue | `text-brand-primary` is 3.5:1 on white and fails for small text. |
+| Apply buttons | Brand blue `button-primary-bg` with white text, 3.5:1 | Chosen on 25 Dec 2026, so every blue button is the same blue. Below 4.5:1 for 15px text, like the live buttons |
 | Spacing inside the demo panel | 10, 12 and 14px in places | It copies the live Proofread panel |
 | Shadow of the demo | Softer than `shadow-lg` | Asked for in the review: subtle |
 | HeroUpload | Not used | It is the orange CV Elevator zone and would push the demo down |
