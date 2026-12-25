@@ -122,6 +122,14 @@
   // Cards that are off screen stay out of it, otherwise they would fly in from far away.
   const strip = $(".rd-filters ul"), here = $("[aria-current]", strip); // "With photo" has no chip
   if (here) strip.scrollLeft = here.offsetLeft - (strip.clientWidth - here.offsetWidth) / 2;
+  // Filter bar and tables: the edge fades while there is more to scroll to, and clears as the end comes closer.
+  const edges = ({ target: el }) => {
+    const left = el.scrollWidth - el.clientWidth - el.scrollLeft;
+    el.style.setProperty("--fade-start", `${Math.min(40, Math.max(0, el.scrollLeft))}px`);
+    el.style.setProperty("--fade-end", `${Math.min(40, Math.max(0, left))}px`);
+  };
+  const sized = new ResizeObserver((entries) => entries.forEach(edges)); // also runs when a closed table opens
+  $$(".rd-filters ul, .rd-table").forEach((el) => { el.addEventListener("scroll", edges, { passive: true }); sized.observe(el); });
   addEventListener("pageswap", (e) => {
     if (!e.viewTransition) return;
     $$("#rd-gal-list > li").forEach((li) => {

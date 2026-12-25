@@ -439,6 +439,8 @@ h1 span {
   overflow-x: auto;
   border-radius: inherit;
   scrollbar-width: none;
+  /* main.js sets both to the distance left to scroll, at most 40px, so nothing is faded at either end */
+  mask-image: linear-gradient(to right, transparent, #000 var(--fade-start, 0px), #000 calc(100% - var(--fade-end, 0px)), transparent);
 }
 .rd-filters ul::-webkit-scrollbar {
   display: none;
@@ -662,6 +664,15 @@ h1 span {
   }
   .rd-card-name {
     font-size: 18px;
+  }
+}
+/* The third filter and the second country have to be cut by the edge, or the bar and the table look complete */
+@media (max-width: 359.98px) {
+  .rd-chip:nth-child(n) {
+    padding: 0 9px;
+  }
+  .rd-table.rd-table-compare :is(th, td) {
+    min-width: 110px;
   }
 }
 
@@ -1172,6 +1183,25 @@ h1 span {
   .rd-edit li:first-child .rd-edit-new {
     font-size: 22px;
     line-height: 30px;
+  }
+}
+/* Too narrow for the photo beside "Contact details": it goes below the heading */
+@media (max-width: 359.98px) {
+  .rd-plan-page:first-child li:first-child {
+    margin-bottom: 12px;
+  }
+  .rd-plan-page .rd-plan-photo {
+    top: 34px;
+    gap: 2px;
+  }
+  .rd-plan-page .rd-plan-photo::before {
+    width: 22px;
+    height: 22px;
+  }
+  .rd-plan-page .rd-plan-photo.is-out::after {
+    top: 10px;
+    right: -5px;
+    width: 32px;
   }
 }
 
@@ -1809,12 +1839,24 @@ h1 span {
   .rd-order li > .rd-src {
     grid-column: 1 / -1;
   }
+  /* A border here, because the mask would cut off a ring drawn outside the box */
+  .rd-table:nth-child(n) {
+    border: 1px solid rgb(29 44 67 / 0.1);
+    box-shadow: none;
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--fade-end, 0px)), transparent);
+  }
   .rd-table :is(th, td) {
     min-width: 116px;
     padding: 12px 14px;
   }
   .rd-table-pick td:nth-child(2) {
     min-width: 190px;
+  }
+  /* Narrow enough that a third country shows at the edge on most phones */
+  .rd-table-compare :is(th, td) {
+    min-width: 92px;
+    padding: 12px 10px;
+    font-size: 15px;
   }
   .rd-answer .rd-cta {
     justify-self: stretch;
@@ -1897,6 +1939,9 @@ h1 span {
 @media (min-width: 768px) and (max-width: 1099.98px) {
   .rd-order .rd-three {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .rd-order .rd-three > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 @media (max-width: 767.98px) {
