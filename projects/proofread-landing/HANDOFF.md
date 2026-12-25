@@ -143,11 +143,10 @@ On purpose different from the system:
 - **Main query: ai resume proofreader** (with "resume proofreader" and "proofread my resume"). It names what the tool does, and only one of the results on page one is a page made for it (Resume Worded). It is in the title, the H1, the lead and the URL.
 - **Second: resume grammar checker.** In the title and the text, not in the H1. Enhancv, Resume Worded and Teal have a page for it, next to Grammarly and Scribbr. In Google Trends (worldwide, 5 years) it was the largest of the group until 2025 and fell in 2026, while "resume proofreading" went up. All of them are small, so the lines are noisy. Check the volumes in a keyword tool.
 - **Not a target: resume checker.** Far more searches, but the results are ATS score tools and this tool gives no score. One question explains the difference.
-- "Free" is in most of the suggestions for these queries, so it is in the title, the H1 and the lead. The check and the fixes are free (confirmed on 25 Dec 2026), PDF and Word downloads are not. Keep the download rule in the lead whenever "free" is there.
+- **Do not write "free" on the page** (decided on 25 Dec 2026). It is in most of the suggestions for these queries, but a PDF or Word download needs a subscription.
 - Section 4 opens with a sentence that defines the tool and names the brand, so it can be quoted on its own. The formats and the download rule are in the note under the magnifier, each tool in the comparison is a heading with its own `dl`, the steps are an `ol`.
 - Questions from Google US, 25 Dec 2026: "Can AI proofread my resume?" and "How do I proofread my resume?" (People also ask), "can chatgpt proofread my resume" (suggestion).
 - The numbers in "Do spelling mistakes on a resume matter?" come from Sterkens et al. (2023), a survey experiment with fictional resumes. Do not write that they are real hiring results. A question takes a source as its third value in the JSON.
-- The free TXT download and its countries come from `resumedone.co/llms.txt` (4 Dec 2026).
 - After launch, add the page to Key pages in `llms.txt`, for example: `[AI resume proofreader](https://resumedone.co/ai-resume-proofreader): checks a resume for spelling, grammar, punctuation and repeated details and applies the fixes in the resume.` The file does not mention proofreading today.
 - Everything is in the first HTML response. Keep it that way.
 - JSON-LD: Organization, WebSite, WebPage, WebApplication, BreadcrumbList, FAQPage. It is built from the visible text. FAQ markup no longer gives a rich result for most sites.
