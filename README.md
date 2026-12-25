@@ -4,7 +4,7 @@ Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript
 
 | Project | Brands | Handoff | Artifact |
 | --- | --- | --- | --- |
-| [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [Resume Geo UK US UAE](https://claude.ai/artifact/DoZY3QBxBKoMbHrrDn129D) |
+| [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [CV templates working preview](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf) |
 | [Resume proofreader](projects/proofread-landing/) | Resumedone | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Resume proofreader landing](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
 | [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | |
 
@@ -17,7 +17,7 @@ node serve.mjs   # http://localhost:4810, plus an address to open on a phone on 
 node build.mjs   # only checks and writes the static pages into dist/
 ```
 
-`node artifact.mjs <project>` writes `dist-artifact/`, the preview of that project for people without this repo. Each project has its own Artifact, a copy that changes only when it is published again. This repo is the reference.
+`node artifact.mjs <project>` writes `dist-artifact/`, the preview of that project for people without this repo. Each project has its own Artifact, a copy that changes only when it is published again. This repo is the reference. The Artifact of CV templates by country is not made with this command, see its HANDOFF.md.
 
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
 
