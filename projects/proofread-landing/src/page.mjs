@@ -111,7 +111,7 @@ function jsonLd(c, brand, url) {
     { "@type": "Organization", "@id": org, name: brand.name, url: `${site}/` },
     { "@type": "WebSite", "@id": `${site}/#website`, name: brand.name, url: `${site}/`, publisher: { "@id": org } },
     { "@type": "WebPage", "@id": `${url}#webpage`, url, name: c.title, description: c.description, inLanguage: c.lang, dateModified: c.updated, isPartOf: { "@id": `${site}/#website` }, about: { "@id": `${url}#app` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
-    { "@type": "WebApplication", "@id": `${url}#app`, name: fill(c.ui.appName, { brand: brand.name }), url, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: c.answer.text, featureList: [...c.checks.items.map((x) => c.ui.types[x.type]), ...c.ui.features], publisher: { "@id": org } },
+    { "@type": "WebApplication", "@id": `${url}#app`, name: fill(c.ui.appName, { brand: brand.name }), url, applicationCategory: "BusinessApplication", operatingSystem: "Web", isAccessibleForFree: true, description: c.answer.text, featureList: [...c.checks.items.map((x) => c.ui.types[x.type]), ...c.ui.features], publisher: { "@id": org } },
     { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: c.ui.home, item: `${site}/` }, { "@type": "ListItem", position: 2, name: c.crumb, item: url }] },
     { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
@@ -215,7 +215,7 @@ ${JSON.stringify(jsonLd(c, brand, url), null, 2).replace(/</g, "\\u003c")}
 
     <section class="pr-sec pr-faq" aria-labelledby="pr-faq">
       <h2 id="pr-faq">${esc(t.faq)}</h2>
-      <div>${c.faq.map(([q, a], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}</p></details>`).join("\n      ")}</div>
+      <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${source ? ` <a href="${source[1]}">${esc(source[0])}</a>` : ""}</p></details>`).join("\n      ")}</div>
       <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.lang, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
     </section>
 
