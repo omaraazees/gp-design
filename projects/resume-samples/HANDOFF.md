@@ -39,7 +39,7 @@ Requested: a way to start with AI in three places on every sample page. **This s
 | Place | Actions, in order | Look |
 | --- | --- | --- |
 | Sidebar, above the sample details | Create my resume with AI, Use this template | filled, outlined |
-| Resume image | Create my resume, opens the popup | filled on hover; outlined and always visible on touch |
+| Resume image | Create my resume, opens the popup | outlined at rest, filled when the resume is hovered |
 | Popup | Create my resume with AI, Use this content to create my resume | filled, outlined |
 | Banner under the resume | Use this template, Create my resume with AI | outlined, filled |
 | Bottom bar, up to 1100 px | Create my resume with AI (was Use this sample) | filled |
@@ -56,10 +56,10 @@ Requested: a way to start with AI in three places on every sample page. **This s
 - **Links.** Create my resume with AI goes to the builder, `/onboard/start`. Use this template and Use this content to create my resume need the builder prefilled with this sample; they are `#` in the prototype. Confirm that both do the same thing.
 - **One main action.** AI is the filled button everywhere, so the same action always looks the same. White on `#1688FE` is 3.5:1, the approved exception for CTAs that match the live site.
 - **Buttons.** 52 px high, radius 12 px, 18/700, no icons: the labels are long and must fit in 54 languages, so they wrap instead of being cut. Height is a minimum (`min-height`) in the sidebar and popup.
-- **Image button.** With a mouse it appears after 80 ms (fade and 6 px rise, 160 ms ease-out) while the pointer is on the resume, and sticks 32 px above the bottom of the screen because the resume is taller than most screens. Keyboard focus shows it too. On touch it sits at the bottom of the image. The popup opens on click, never on hover.
+- **Resume image.** The whole picture opens the popup on click; Create my resume is the labelled button for it (keyboard and screen readers use the button). The button is always visible, outlined, so people see there is an action before they hover. With a mouse it sits 32 px above the bottom of the screen, because the resume is taller than most screens. Hovering the resume changes three things together in 180 ms ease-out: a 3 px brand blue edge, a dark foot (`#1D2C43`, 80% to 0) behind the button, and the button fills blue at scale 1.06. The rest of the resume stays readable. Pressing scales the button to 0.97. On touch the button sits at the bottom of the image and nothing sticks.
 - **Popup.** Native `<dialog>`, max 480 px wide, radius 12 px, `--shadow-modal`, `--overlay`. Opens in 220 ms from scale 0.96, closes in 150 ms. CSS transitions, so it can be closed while it opens. Closes with the cross (44 px), Escape, a click on the backdrop, or a link; focus returns to the image button. The page behind does not scroll or shift.
 - **Bottom bar.** Slides away while the banner buttons are on screen, so the same button is not shown twice.
-- **Reduced motion.** The popup and image button only fade; the bar switches without sliding.
+- **Reduced motion.** The popup only fades, the image button changes colour without scaling; the bar switches without sliding.
 - **Banner layout.** Button row max 640 px; below 720 px the buttons stack, max 400 px.
 - **Tracking** (`data-track`): `sample_sidebar_create_ai`, `sample_sidebar_use_template`, `sample_preview_open`, `sample_popup_create_ai`, `sample_popup_use_content`, `sample_bar_create_ai`. The banner keeps `sample_cta_use_template` and `sample_cta_create_resume`.
 - The breadcrumb and See all IT samples now link to the hub.

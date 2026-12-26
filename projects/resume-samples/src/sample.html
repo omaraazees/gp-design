@@ -98,21 +98,27 @@ body{margin:0}
 .side-cta{display:flex;flex-direction:column;gap:11px}
 .side-cta a{min-height:52px;box-sizing:border-box;padding:6px 11px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;line-height:22px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center}
 .cv-sheet{position:relative}
-/* The sheet is taller than most screens, so the button sticks to the bottom of the screen while the resume is in view. */
-.cv-over{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:24px 16px;pointer-events:none}
-.cv-over button{pointer-events:auto;min-height:52px;padding:0 24px;border:0;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-family:inherit;font-size:18px;line-height:24px;font-weight:700;box-shadow:var(--shadow-lg);cursor:pointer}
+/* The whole resume opens the popup; the button names the action and is always visible.
+   With a mouse, the resume answers as one object: blue edge, dark foot, and the button fills. All together, no delays.
+   The sheet is taller than most screens, so its foot sticks to the bottom of the screen while the resume is in view. */
+.cv-sheet img{cursor:pointer}
+.cv-over{position:absolute;inset:0;display:flex;align-items:flex-end;pointer-events:none}
+.cv-foot{position:relative;width:100%;box-sizing:border-box;padding:0 16px 24px;display:flex;justify-content:center}
+.cv-over .btn-primary{position:relative;pointer-events:auto;min-height:52px;padding:0 24px;border:0;border-radius:12px;background:var(--bg-primary);color:var(--button-secondary-fg);font-family:inherit;font-size:18px;line-height:24px;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--button-secondary-border),var(--shadow-lg);cursor:pointer}
+.cv-sheet img:active+.cv-over .btn-primary{transform:scale(.97)}
 @media (hover:hover) and (pointer:fine){
-.cv-over button{position:sticky;bottom:32px;opacity:0;translate:0 6px;transition:opacity 160ms var(--ease-out),translate 160ms var(--ease-out),background-color 150ms var(--ease-out),transform 160ms var(--ease-out)}
-.pj-cv:hover .cv-over button,.cv-over button:focus-visible,.cv-over button[aria-expanded=true]{opacity:1;translate:0 0}
-.pj-cv:hover .cv-over button:not(:focus-visible){transition-delay:80ms,80ms,0s,0s}
+.cv-foot{position:sticky;bottom:0;padding:96px 16px 32px}
+.cv-foot::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgb(29 44 67/.8),rgb(29 44 67/.68) 25%,rgb(29 44 67/.4) 50%,rgb(29 44 67/.13) 75%,rgb(29 44 67/0));opacity:0;transition:opacity 180ms var(--ease-out)}
+.cv-over::after{content:"";position:absolute;inset:0;box-shadow:0 0 0 3px var(--bg-brand-solid);opacity:0;transition:opacity 180ms var(--ease-out)}
+.cv-over .btn-primary{transition:background-color 180ms var(--ease-out),color 180ms var(--ease-out),box-shadow 180ms var(--ease-out),scale 180ms var(--ease-out),transform 160ms var(--ease-out)}
+.cv-sheet:hover .cv-foot::before,.cv-sheet:hover .cv-over::after{opacity:1}
+.cv-sheet:hover .btn-primary{background:var(--bg-brand-solid);color:var(--text-white);box-shadow:inset 0 0 0 1.5px var(--bg-brand-solid),var(--shadow-lg);scale:1.06}
 }
-@media (hover:hover) and (pointer:fine) and (max-width:1100px){.cv-over button{bottom:104px}}
-/* Touch has no hover, so the button is always there. Outlined, because the filled AI button follows right below it. */
-@media not all and (hover:hover) and (pointer:fine){.cv-over button{background:var(--bg-primary);color:var(--button-secondary-fg);box-shadow:inset 0 0 0 1.5px var(--button-secondary-border),var(--shadow-lg)}}
+@media (hover:hover) and (pointer:fine) and (max-width:1100px){.cv-foot{bottom:80px}}
+@media (max-width:640px){.cv-over .btn-primary{min-height:48px;padding:0 20px;font-size:16px}}
 /* The bottom bar steps aside while the banner shows the same button. */
 .m-only{transition:transform 200ms var(--ease-out),visibility 200ms}
 .m-only[data-off]{transform:translateY(100%);visibility:hidden}
-@media (max-width:640px){.cv-over{padding:12px}.cv-over button{min-height:48px;padding:0 20px;font-size:16px}}
 .ai-pop{width:min(480px,100vw - 32px);max-width:none;max-height:calc(100dvh - 32px);box-sizing:border-box;margin:auto;padding:0;border:0;border-radius:12px;overflow:auto;overscroll-behavior:contain;background:var(--bg-primary);color:var(--wordmark);box-shadow:var(--shadow-modal);font-family:Gilroy,'Plus Jakarta Sans',system-ui,sans-serif;text-align:center;
 opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transform 150ms var(--ease-out),overlay 150ms allow-discrete,display 150ms allow-discrete}
 .ai-pop:not([open]),.ai-pop:not([open])::backdrop{pointer-events:none}
@@ -132,7 +138,7 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 @media (hover:hover) and (pointer:fine){.ai-pop-x:hover{background:rgb(29 44 67/.08)}}
 @media (max-width:480px){.ai-pop-body{padding:24px 20px 20px}.ai-pop-pic{height:144px}.ai-pop h2{font-size:24px;line-height:32px}.ai-pop-btns a{font-size:16px;line-height:20px}}
 @media (max-height:520px){.ai-pop-pic{display:none}}
-@media (prefers-reduced-motion:reduce){.m-only{transition:none}.ai-pop,.ai-pop[open]{transform:none}.cv-over button{translate:none!important}@starting-style{.ai-pop[open]{transform:none}}}
+@media (prefers-reduced-motion:reduce){.m-only{transition:none}.ai-pop,.ai-pop[open]{transform:none}.cv-sheet .btn-primary{scale:none!important;transform:none!important}@starting-style{.ai-pop[open]{transform:none}}}
 </style>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
@@ -178,7 +184,7 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 <article class="pj-cv" aria-label="Full Stack Developer sample resume" style="background: var(--dashboard-bg); border-radius: 12px; padding: 24px">
 <div class="cv-sheet">
 <img src="{{A}}/img/sample-cv-full-stack-developer.webp" alt="Full Stack Developer sample resume" width="794" height="1123" fetchpriority="high" style="display: block; width: 100%; height: auto; aspect-ratio: 794 / 1123; background: var(--bg-primary); box-shadow: 0 1px 2px rgba(0,0,0,.08)">
-<div class="cv-over"><button type="button" class="btn-primary" id="ai-open" lang="{{ctaLang}}" aria-haspopup="dialog" aria-controls="ai-pop" data-track="sample_preview_open">{{ctaCreate}}</button></div>
+<div class="cv-over"><div class="cv-foot"><button type="button" class="btn-primary" id="ai-open" lang="{{ctaLang}}" aria-haspopup="dialog" aria-controls="ai-pop" data-track="sample_preview_open">{{ctaCreate}}</button></div></div>
 </div>
 </article>
 <div class="cta-band" lang="{{ctaLang}}">
@@ -317,6 +323,8 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 <script>
 {
   const pop = document.getElementById("ai-pop"), open = document.getElementById("ai-open"), root = document.documentElement;
+  // The picture is a bigger target for the same button. Focus goes to the button first, so it returns there on close.
+  document.querySelector(".cv-sheet img").addEventListener("click", () => { open.focus({ preventScroll: true }); open.click(); });
   open.addEventListener("click", () => {
     // Lock the page behind the popup and keep its width when the scrollbar goes.
     root.style.paddingRight = `${innerWidth - root.clientWidth}px`;
