@@ -6,7 +6,7 @@
    "photo": true,
    "columns": 2,
    "word": true,
-   "ats": true,
+   "ats": false,
    "badge": "Most popular",
    "description": "Dark sidebar for contacts and skills, clean main column for experience.",
    "builder": [

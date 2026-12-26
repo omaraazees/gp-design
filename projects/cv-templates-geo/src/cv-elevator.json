@@ -353,7 +353,7 @@
      [
       "Languages",
       "Expected with clients",
-      "Give a level for each one. A driving licence goes here too if the job is on the road.",
+      "Give a level for each one. A driving licence goes here too if the job is on the road. If your job is licensed, name the authority and the end date.",
       "Arabic (fluent), French (native), English (good). UAE driving licence.",
       "chat"
      ]
@@ -863,6 +863,11 @@
   ]
  ],
  "filters": {
+  "with-photo": {
+   "ae": {
+    "hint": "Twenty layouts with a photo slot, for hotels, shops and airlines."
+   }
+  },
   "ats": {
    "rows": [
     [
@@ -885,16 +890,16 @@
    "uk": {
     "card": [
      "Keep it readable for a portal",
-     "Five layouts with plain headings and real text for UK job portals."
+     "Four layouts with plain headings and real text for UK job portals."
     ],
     "title": "UK ATS CV Templates with Keyword Help",
-    "description": "Five CV layouts for UK job portals, with plain headings and real text. The AI writer helps you use the words from the job ad where they are true.",
+    "description": "Four CV layouts for UK job portals, with plain headings and real text. The AI writer helps you use the words from the job ad where they are true.",
     "h1a": "ATS CV",
     "h1b": "templates for UK portals",
     "lead": "Large UK employers often search applications by keyword. These layouts keep your words as text, and the AI writer helps you use the ones from the ad.",
-    "hint": "Budapest is the only one with a sidebar, so test its text order first. The other four run in one column.",
+    "hint": "All four run in one column. Tokyo is the one without a photo slot.",
     "chooseH": "Which layout for a UK portal?",
-    "answer": "Go with Tokyo. It has the simplest page of the five, and it saves as PDF and Word.",
+    "answer": "Go with Tokyo. It has the simplest page of the four, and it saves as PDF and Word.",
     "tip": "After the upload, many portals show a form with your details filled in. Compare it with your CV and correct the dates before you send.",
     "guideH": "Three checks before you press send",
     "guide": [
@@ -929,7 +934,7 @@
      ],
      [
       "Can I apply with a Word file?",
-      "Yes, with Tokyo or Budapest. The other three are PDF only."
+      "Yes, with Tokyo. The other three are PDF only."
      ]
     ],
     "rows": [
@@ -954,14 +959,14 @@
    "ae": {
     "card": [
      "Keep your visa status searchable",
-     "Five layouts with real text, so a search for your visa type or start date finds you."
+     "Four layouts with real text, so a search for your visa type or start date finds you."
     ],
     "title": "UAE ATS CV Templates with Keyword Help",
-    "description": "Five CV layouts for job portals in Dubai and Abu Dhabi. Keep your visa status and languages as text, with or without a photo.",
+    "description": "Four CV layouts for job portals in Dubai and Abu Dhabi. Keep your visa status and languages as text, with or without a photo.",
     "h1a": "ATS CV",
     "h1b": "templates for UAE portals",
     "lead": "Recruiters in the UAE often filter by location, visa and language. These layouts keep all three as text, so they can be found.",
-    "hint": "Tokyo leaves out the photo. In the other four you decide.",
+    "hint": "Tokyo leaves out the photo. In the other three you decide.",
     "chooseH": "Which layout for a UAE job portal?",
     "answer": "Tokyo without a photo, Gibraltar with one.",
     "tip": "Spell out your visa type in words. A flag, a stamp or an icon means nothing to the software.",
@@ -994,7 +999,7 @@
      ],
      [
       "Do portals reject two columns?",
-      "Some software mixes them up. Of the five, only Budapest has two."
+      "Some software mixes them up. All four layouts on this page have one."
      ],
      [
       "What if the form has no field for my visa?",
@@ -1024,30 +1029,30 @@
     "tip": "If your title was the same as the one in the ad, write it exactly like that.",
     "card": [
      "Let the software read every line",
-     "Five layouts with plain headings and real text for online portals."
+     "Four layouts with plain headings and real text for online portals."
     ],
-    "title": "ATS CV Templates: 5 ATS-Friendly Layouts",
-    "description": "5 ATS CV templates from CV Elevator. One clear reading order, standard headings, and no text hidden in graphics. Download as PDF or Word.",
+    "title": "ATS CV Templates: 4 ATS-Friendly Layouts",
+    "description": "4 ATS CV templates from CV Elevator. One clear reading order, standard headings, and no text hidden in graphics. Download as PDF or Word.",
     "h1a": "ATS CV",
     "h1b": "templates",
     "lead": "ATS-friendly layouts plus an AI writer that helps you use the job post's keywords, so recruiters can find your CV.",
-    "hint": "Four have one column. Budapest has a sidebar, so check the text order before you upload it.",
+    "hint": "All four have one column. Check the text of your file before you upload it.",
     "chooseH": "Which one for a portal?",
-    "answer": "Tokyo. It is the plainest of the five and downloads as PDF and Word."
+    "answer": "Tokyo. It is the plainest of the four and downloads as PDF and Word."
    },
    "au": {
     "card": [
      "Start with the job board",
-     "Five layouts with plain headings for job boards and government sites."
+     "Four layouts with plain headings for job boards and government sites."
     ],
     "title": "Australian ATS Resume Templates: Keyword Help",
-    "description": "Five resume layouts for Australian job boards and government sites. Real text, plain headings and help with the words from the ad.",
+    "description": "Four resume layouts for Australian job boards and government sites. Real text, plain headings and help with the words from the ad.",
     "h1a": "ATS resume",
     "h1b": "templates for Australian job boards",
     "lead": "Job boards and government sites read your file before a person does. These layouts keep every line as text, from your summary to your referees.",
-    "hint": "Tokyo, Oslo, Gibraltar and Napoli are single columns. For Budapest, test the order of the text before you apply.",
+    "hint": "Tokyo, Oslo, Gibraltar and Napoli are all single columns.",
     "chooseH": "Which one for a job board?",
-    "answer": "Tokyo, for almost every job board. It has the least design of the five and saves as PDF or Word.",
+    "answer": "Tokyo, for almost every job board. It has the least design of the four and saves as PDF or Word.",
     "tip": "If the ad has selection criteria, use the same words in your resume, so both documents tell one story.",
     "guideH": "Three checks for job boards",
     "guide": [
@@ -1078,7 +1083,7 @@
      ],
      [
       "Which layouts download as Word?",
-      "Tokyo and Budapest."
+      "Tokyo. The other three are PDF only."
      ],
      [
       "Does the AI writer know the ad?",
@@ -1210,24 +1215,15 @@
    }
   }
  },
- "heroLines": [
-  [
-   "Worked on packaging approvals.",
-   "Cut packaging approval time [from five weeks to three]."
-  ],
-  [
-   "Responsible for online sales.",
-   "Grew online sales [by 28%] in two years."
-  ],
-  [
-   "Involved in photo shoots.",
-   "Direct photo shoots for [15 campaigns a year]."
-  ],
-  [
-   "Handled print files.",
-   "Prepared [200 print files a year] without a reprint."
-  ]
- ],
+ "heroLines": {
+  "Budapest": ["Worked on packaging approvals.", "Cut packaging approval time [from five weeks to three]."],
+  "Riga": ["Responsible for online sales.", "Grew online sales [by 28%] in two years."],
+  "Vienna": ["Involved in photo shoots.", "Direct photo shoots for [15 campaigns a year]."],
+  "Tokyo": ["Handled print files.", "Prepared [200 print files a year] without a reprint."],
+  "Prague": ["Kept a list of contacts.", "Keep a list of [300 press contacts] up to date."],
+  "Chicago": ["Worked on landing pages.", "Designed landing pages [for 12 brands]."],
+  "Sydney": ["Worked on the sign-up page.", "Redesigned sign-up and raised completion [by 22%]."]
+ },
  "draft": [
   "trained new people, 12 in 2 yrs",
   "Trained [12 new team members] in two years."

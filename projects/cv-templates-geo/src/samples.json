@@ -1,5 +1,11 @@
 {
-  "hero": ["Budapest", "Riga", "Vienna", "Tokyo"],
+  "hero": {
+    "uk": ["Tokyo", "Prague", "Chicago", "Sydney"],
+    "ae": ["Budapest", "Riga", "Vienna", "Tokyo"],
+    "us": ["Budapest", "Riga", "Vienna", "Tokyo"],
+    "au": ["Tokyo", "Prague", "Chicago", "Sydney"]
+  },
+  "og": ["Budapest", "Riga", "Vienna"],
   "choose": {
     "uk": ["Tokyo", "Prague", "Chicago", "Sydney"],
     "ae": ["Gibraltar", "Oslo", "Lima", "Tokyo"],

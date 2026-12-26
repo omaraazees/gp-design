@@ -349,7 +349,7 @@
      [
       "Languages, each with its level",
       "Expected with clients",
-      "Set them as a short list. Add a driving licence when the work calls for it.",
+      "Set them as a short list. Add a driving licence when the work calls for it. A professional licence belongs beside your title, with its authority.",
       "English (fluent), Russian (native). UAE driving licence.",
       "chat"
      ]
@@ -855,11 +855,16 @@
   ]
  ],
  "filters": {
+  "with-photo": {
+   "ae": {
+    "hint": "Twenty designs with a place for your portrait."
+   }
+  },
   "ats": {
    "rows": [
     [
      "Gibraltar",
-     "You want the most restrained page of the five"
+     "You want the most restrained page of the four"
     ],
     [
      "Napoli",
@@ -877,16 +882,16 @@
    "uk": {
     "card": [
      "Clear to a portal, pleasant to a person",
-     "Five designs that keep every word as text for UK application portals."
+     "Four designs that keep every word as text for UK application portals."
     ],
     "title": "Elegant ATS CV Templates for UK Applications",
-    "description": "Five refined CV designs for UK job portals. Style lives in type and spacing, and every word stays as text. Four have a single column.",
+    "description": "Four refined CV designs for UK job portals. Style lives in type and spacing, every word stays as text, and each has a single column.",
     "h1a": "ATS CV templates",
     "h1b": "for the UK, quietly styled",
-    "lead": "A British portal takes your words and leaves the design behind. These five are composed for both readers: orderly text for the software, a graceful page for the person after it.",
-    "hint": "Budapest alone has two columns. Read its plain text before you apply.",
+    "lead": "A British portal takes your words and leaves the design behind. These four are composed for both readers: orderly text for the software, a graceful page for the person after it.",
+    "hint": "Each has a single column. Read the plain text of your file before you apply.",
     "chooseH": "Which design for a UK portal?",
-    "answer": "Gibraltar if you want grace, Tokyo if you want simplicity. Only Tokyo and Budapest export to Word.",
+    "answer": "Gibraltar if you want grace, Tokyo if you want simplicity. Only Tokyo exports to Word.",
     "tip": "Where a form repeats your CV, let the two agree: the same titles, the same months.",
     "guideH": "Three kinds of British application",
     "guide": [
@@ -919,7 +924,7 @@
      ],
      [
       "Should I avoid columns?",
-      "For portals, one column is the more careful choice. Four of these five have one."
+      "For portals, one column is the more careful choice. All four of these designs have one."
      ],
      [
       "Can I keep a separate version for people?",
@@ -948,14 +953,14 @@
    "ae": {
     "card": [
      "A portrait that software can pass over",
-     "Five designs for portals in the UAE, four with a portrait slot."
+     "Four designs for portals in the UAE, three with a portrait slot."
     ],
     "title": "Elegant ATS CV Templates for the UAE",
-    "description": "Five refined CV designs for job portals in Dubai and Abu Dhabi. Visa status as text, a portrait only if you want one.",
+    "description": "Four refined CV designs for job portals in Dubai and Abu Dhabi. Visa status as text, a portrait only if you want one.",
     "h1a": "ATS CV templates",
     "h1b": "for the UAE, quietly styled",
-    "lead": "A portal passes over your portrait and reads your words. In these five designs your visa status, start date and languages are all plain text.",
-    "hint": "Tokyo is the only one of the five without a portrait slot.",
+    "lead": "A portal passes over your portrait and reads your words. In these four designs your visa status, start date and languages are all plain text.",
+    "hint": "Tokyo is the only one of the four without a portrait slot.",
     "chooseH": "Which design, with or without a portrait?",
     "answer": "Gibraltar if you want a portrait, Tokyo if you do not.",
     "tip": "Set your visa status as a line of text among your details. Software cannot read it from an emblem or an image.",
@@ -991,8 +996,8 @@
       "Yes. It is designed to be looked at as well."
      ],
      [
-      "Can I have one of the five in Word?",
-      "Yes, Tokyo or Budapest. Gibraltar, Napoli and Oslo export to PDF only."
+      "Can I have one of the four in Word?",
+      "Yes, Tokyo. Gibraltar, Napoli and Oslo export to PDF only."
      ]
     ],
     "rows": [
@@ -1018,28 +1023,28 @@
     "tip": "When your title and theirs are the same in substance, use theirs.",
     "card": [
      "Refined, and still readable by software",
-     "Five designs that keep every word as text for online applications."
+     "Four designs that keep every word as text for online applications."
     ],
-    "title": "Elegant ATS-Friendly CV Templates: 5 Layouts",
-    "description": "5 elegant ATS-friendly CV templates: refined design, standard headings, and real text for tracking systems.",
+    "title": "Elegant ATS-Friendly CV Templates: 4 Layouts",
+    "description": "4 elegant ATS-friendly CV templates: refined design, standard headings, and real text for tracking systems.",
     "h1a": "ATS CV templates",
     "h1b": "with an elegant design",
     "lead": "Elegant, ATS-friendly CV templates: refined design on the surface, standard headings and real text underneath, for software and recruiters.",
-    "hint": "Gibraltar, Napoli, Oslo and Tokyo have a single column. Budapest has two, so check its text order first.",
+    "hint": "Gibraltar, Napoli, Oslo and Tokyo all have a single column.",
     "chooseH": "Which design for a portal?",
-    "answer": "Gibraltar is the most refined, Tokyo the safest. Only Tokyo and Budapest export to Word."
+    "answer": "Gibraltar is the most refined, Tokyo the safest. Only Tokyo exports to Word."
    },
    "au": {
     "card": [
      "Made for job boards, kept handsome",
-     "Five designs for job boards and public sector sites."
+     "Four designs for job boards and public sector sites."
     ],
     "title": "Elegant ATS Resume Templates for Australia",
-    "description": "Five refined resume designs for Australian job boards. Plain headings, real text and an orderly place for your referees.",
+    "description": "Four refined resume designs for Australian job boards. Plain headings, real text and an orderly place for your referees.",
     "h1a": "ATS resume templates",
     "h1b": "for Australia, quietly styled",
-    "lead": "Two or three pages, read by software and then by a person. These five designs keep the order clear for both.",
-    "hint": "Budapest is the only design here with a second column, so read its text order once. The others run straight down.",
+    "lead": "Two or three pages, read by software and then by a person. These four designs keep the order clear for both.",
+    "hint": "All four run straight down in one column.",
     "chooseH": "Which design for a job board?",
     "answer": "Gibraltar for a quieter page, Tokyo if you need Word.",
     "tip": "Public sector advertisements often list selection criteria. Echo their terms in your resume where they are true of you.",
@@ -1075,8 +1080,8 @@
       "Tokyo, since its single column simply continues."
      ],
      [
-      "Which of the five export to Word?",
-      "Tokyo and Budapest. The others are PDF."
+      "Which of the four export to Word?",
+      "Tokyo. The others are PDF."
      ]
     ],
     "rows": [
@@ -1135,13 +1140,13 @@
    "ae": {
     "card": [
      "A dark header for your portrait",
-     "Ten designs that place one area of colour above or beside your text, all with a portrait slot."
+     "Ten designs that place one tinted area above or beside your text, all with a portrait slot."
     ]
    },
    "us": {
     "card": [
      "A measured touch of color",
-     "Ten designs that place one area of colour above or beside your text."
+     "Ten designs that place one tinted area above or beside your text."
     ]
    },
    "au": {

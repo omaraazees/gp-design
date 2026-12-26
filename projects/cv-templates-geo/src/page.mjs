@@ -1,11 +1,14 @@
 // CV templates landing: a page for all countries, one page each for the UK, the UAE and Australia, plus a page per filter. Four brands share this file.
 // Copy: content.json and filters.json (Resumedone), <brand>.json (the others), live.json (the articles that are already on the live pages). Styles: ../assets.
 import { sectionIcon } from "./section-icons.mjs";
+import { portrait, drawing as smallPage } from "./drawings.mjs";
 import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const { templates, templatesByCountry, countries, compareRows } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
 const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
+const blocks = read("blocks.json"); // the block that only one brand has: employers and licences (Resumedone), lines (CV Elevator), checks (CV Lite), portrait and layout (Elegant CV)
+const footers = read("footers.json"); // plans, links and company of each live footer (seen 26 Dec 2026). They are four different companies
 const notes = read("notes.json"); // small notes of LOOK in the words of one country
 const live = read("live.json"); // articles and answers of the live pages, kept word for word
 const colors = read("colors.json"); // accent colors of the hero templates of CV Lite, drawn by tools/samples.py
@@ -16,7 +19,7 @@ const icons = read("icons.json");
 const locales = read("locales.json"); // languages of the live /resume-templates pages, per brand and filter
 
 const ASSETS = "/cv-templates-geo/assets";
-const UPDATED = ["2026-12-24", "December 24, 2026"];
+const UPDATED = { iso: "2026-12-24", us: "December 24, 2026", other: "24 December 2026" };
 const bySlug = Object.fromEntries(templates.map((t) => [t.name, t]));
 const ALL = templates.map((t) => t.name);
 
@@ -29,11 +32,16 @@ const PAGES = {
 const LABELS = { uk: "United Kingdom", ae: "United Arab Emirates", us: "Global, with US section", au: "Australia" };
 const routeOf = (geo, brand) => PAGES[geo].route || brand.hub;
 
-// Every brand has the same layout: the same sections in this order, built the same way. The copy, the look and the pictures differ.
+// Every brand has the same sections, built the same way, in an order of its own, plus one block that only this brand has.
+// Header, hero and gallery come first, the closing band and the footer last.
 const ORDER = {
-  country: ["choose", "steps", "kinds", "guide", "moving", "compare", "band", "faq"],
-  hub: ["article", "steps", "kinds", "apply", "compare", "band", "faq"],
+  resumedone: ["choose", "steps", "kinds", "look", "start", "five", "licences", "employers", "moving", "compare", "faq", "band"],
+  "cv-elevator": ["lines", "look", "five", "start", "choose", "steps", "kinds", "moving", "compare", "faq", "band"],
+  "cv-lite": ["steps", "checks", "choose", "look", "five", "compare", "start", "kinds", "moving", "faq", "band"],
+  "elegant-cv": ["guide", "kinds", "look", "start", "five", "choose", "moving", "compare", "steps", "faq", "band"],
 };
+// The page for all countries starts with its article. The advice for one country sits together in "Applying in the US?", in the order of the brand, where "look" is above.
+const APPLY = ["look", "choose", "start", "five", "employers", "moving"];
 // The names a brand gives to the small parts.
 const LOOK = {
   resumedone: {
@@ -102,6 +110,12 @@ const SRC = {
 };
 const cite = (key) => { if (!SRC[key]) throw new Error(`No source "${key}"`); return `<a href="${SRC[key][1]}">${SRC[key][0]}</a>`; };
 
+// The plans in the live footers.
+const PLANS = {
+  starter: ["Starter plan:", "During the next 3 days, you will have the option of creating as many {doc}s as you want from multiple {doc} templates in our {doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."],
+  savings: ["Advanced savings plan:", "This subscription plan can save you money in the long run. There are multiple advantages to writing a {doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."],
+};
+const FOOTER_LINKS = { "Login": "/login", "Contact Us": "/contact-us", "Cancel Subscription": "/cancel-subscription", "Terms & Conditions": "/terms-and-conditions", "Terms of Use": "/terms-and-conditions", "Terms and Conditions of Sale": "/terms-and-conditions-of-sale", "Privacy Policy": "/privacy-policy", "Pricing": "/checkout", "Cookie Policy": "/cookie-policy", "Legal Notice": "/legal-notice", "LinkedIn to CV Converter": "/linkedin-to-cv", "LinkedIn to Resume Converter": "/linkedin-to-resume", "FAQ": "/help" };
 // Which templates a filter page shows. The label, icon and copy are in filters.json.
 const MATCH = {
   ats: (t) => t.ats,
@@ -134,7 +148,7 @@ function jsonLd(g, p, order, about, brand, title, description, crumbs) {
   return { "@context": "https://schema.org", "@graph": [
     { "@type": "Organization", ...org, name: brand.name, url: SITE + "/" },
     { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: brand.name, publisher: org },
-    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description, inLanguage: g.lang, dateModified: UPDATED[0],
+    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description, inLanguage: g.lang, dateModified: UPDATED.iso,
       isPartOf: { "@id": SITE + "/#website" }, publisher: org, primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/og/${p.og}`, width: 2400, height: 1260 },
       breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
     { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + item })) },
@@ -184,6 +198,7 @@ export function render(id, brand) {
   const filterCopy = (key) => ({ ...filters[key][geo], ...own?.filters[key]?.[geo] });
   const g = { ...main, ...(filter && { ...filterCopy(filter) }) };
   g.faq = (liveText?.faq || (filter ? filterCopy(filter).faq : main.faq)).concat((!filter && (own ? ownMain.moreFaq : main.moreFaq)) || []);
+  if (!filter && !own) g.faq = [...g.faq, blocks.employers[geo].faq];
   const article = isUS ? liveText || (!filter && g.article) : null;
   // What a layout means for a reader of this country. A template without a line for the country keeps the general one.
   const byCountry = (own || { templatesByCountry }).templatesByCountry?.[geo] || {};
@@ -199,6 +214,8 @@ export function render(id, brand) {
   const linked = (text) => esc(text).replace(/AI (?:CV|resume) translator/, `<a href="${SITE}${brand.translator}">$&</a>`).replace("import your LinkedIn profile", `<a href="${SITE}${brand.linkedin}">$&</a>`);
   // Every brand and country shows the same five filters. Where a filter has no page of its own, main.js sorts the templates on the main page.
   const kinds = Object.entries(filters).filter(([, f]) => f.chip !== false);
+  // The filter bar can hold more than the categories: the UAE also filters by photo slot.
+  const chips = Object.entries(filters).filter(([, f]) => f.chip !== false || f.chipIn?.includes(geo)).sort(([, a], [, b]) => (b.chipIn ? 1 : 0) - (a.chipIn ? 1 : 0));
   const hasPage = (key) => filters[key].geos.includes(geo) && (!filters[key].brands || filters[key].brands.includes(brand.slug));
   const kindLink = (key) => (hasPage(key) ? `href="${SITE}${hub}/${key}"` : filter ? `href="${SITE}${hub}#${key}"` : `href="#${key}" data-filter="${key}"`);
   const grid = (key) => filters[key].grid[GEOS.indexOf(geo)].replace(/\bCV\b|\bresume\b/, doc);
@@ -221,11 +238,11 @@ export function render(id, brand) {
 
   // Filters are links, so every filter has its own address, title and answers.
   const cols = kinds.length - (filter ? 1 : 0); // category cards, without the page itself
-  const bar = [["", { label: "All templates", icon: "filterAll" }, ALL.length], ...kinds.map(([k, f]) => [k, f, templates.filter(MATCH[k]).length])];
+  const bar = [["", { label: "All templates", icon: "filterAll" }, ALL.length], ...chips.map(([k, f]) => [k, f, templates.filter(MATCH[k]).length])];
 
   const crumbNav = `<nav class="rd-crumbs" aria-label="Breadcrumb"><ol>${crumbs.map(([name, to], i) => (i === crumbs.length - 1 ? `<li aria-current="page">${name}</li>` : `<li><a href="${SITE}${to}" class="rd-crumb rd-hit">${name}</a></li><li aria-hidden="true">/</li>`)).join("")}</ol></nav>`;
 
-  const hero = samples.hero, lite = brand.slug === "cv-lite", lifts = brand.slug === "cv-elevator";
+  const hero = samples.hero[geo], lite = brand.slug === "cv-lite", lifts = brand.slug === "cv-elevator";
   // CV Lite shows its templates in color. `first` is the color a template starts with, the first one in the list is the picture of the gallery.
   const first = (n) => (lite && colors.start[n]) || 0;
   const paint = (n, i) => (i ? `${ASSETS}/templates/${pics}/cv-lite/${bySlug[n].slug}-${colors.templates[n][i][0]}.webp` : img(n));
@@ -316,7 +333,7 @@ export function render(id, brand) {
   const card = (n, i) => {
     const t = bySlug[n], best = g.rec.includes(n) && !filter;
     const tags = [t.columns + (t.columns === 1 ? " column" : " columns"), t.word ? "PDF, Word" : "PDF", ...(t.photo ? ["Photo slot"] : []), ...(t.ats ? ["ATS"] : [])];
-    return `          <li id="t-${t.slug}" data-template="${t.slug}" data-kinds="${kinds.map(([k]) => k).filter((k) => MATCH[k](t)).join(" ")}"${i < PER_VIEW ? ` style="view-transition-name:rd-t-${t.slug}"` : " hidden"}>
+    return `          <li id="t-${t.slug}" data-template="${t.slug}" data-kinds="${chips.map(([k]) => k).filter((k) => MATCH[k](t)).join(" ")}"${i < PER_VIEW ? ` style="view-transition-name:rd-t-${t.slug}"` : " hidden"}>
             <a href="${useUrl(t)}" class="rd-card" data-cta="gallery_use_template" aria-label="${esc(`Use the ${n} template. ${about(n)} ${tags.join(", ")}`)}">
               <span class="rd-prev"><img src="${img(n)}" alt="${alt(n)}" ${SIZE} loading="lazy" decoding="async"><span class="rd-scrim" aria-hidden="true"></span><span class="rd-use" aria-hidden="true">Use template</span></span>
               <h3 class="rd-card-name">${n}</h3>
@@ -328,7 +345,7 @@ export function render(id, brand) {
 
   const gallery = `    <section id="templates" class="rd-section rd-gallery" aria-labelledby="rd-gal">
       <nav class="rd-filters" aria-label="Template filters"><ul>
-${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc(filterCopy(key).card[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
+${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc((filterCopy(key).card || [, filterCopy(key).hint])[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
       </ul></nav>
       <div class="rd-gal-head">
         <h2 id="rd-gal">${filter ? `${order.length} ${grid(filter)}` : g.galH}</h2>
@@ -361,21 +378,20 @@ ${order.length > PER_VIEW ? `      <p class="rd-more-row" data-gallery-more><spa
       </div>`;
   };
   const mark = (name) => icon(name === "good" ? "check" : "cross", 18);
-  const startBlock = (level) => {
-    const line = (text) => text.replace(/\[(.+?)\]/g, "<mark>$1</mark>"); // [brackets] are the words CV Elevator marks
-    return `<div class="rd-start-block">
-        <div class="rd-headline">${head(level, g.start.h)}<p>${esc(g.start.p)}</p></div>
-        <div class="rd-edit" data-enter>
-          <p class="rd-edit-head" aria-hidden="true"><span>${mark("weak")}${look.top[1]}</span><span>${mark("good")}${look.top[0]}</span></p>
+  // Weak line and better line, struck out and rewritten. [brackets] are the words CV Elevator marks.
+  const edit = ([weakHead, goodHead], pairs, cls = "") => `<div class="rd-edit${cls}" data-enter>
+          <p class="rd-edit-head" aria-hidden="true"><span>${mark("weak")}${weakHead}</span><span>${mark("good")}${goodHead}</span></p>
           <ul>
-${each(g.start.good, (good, i) => `            <li style="--i:${i}"><p class="rd-edit-old"><span class="rd-sr">${look.top[1]}: </span><s>${g.start.weak[i]}</s></p><p class="rd-edit-new"><span class="rd-sr">${look.top[0]}: </span>${line(good)}</p></li>`)}
+${each(pairs, ([weak, good], i) => `            <li style="--i:${i}"><p class="rd-edit-old"><span class="rd-sr">${weakHead}: </span><s>${weak}</s></p><p class="rd-edit-new"><span class="rd-sr">${goodHead}: </span>${good.replace(/\[(.+?)\]/g, "<mark>$1</mark>")}</p></li>`)}
           </ul>
-        </div>
+        </div>`;
+  const startBlock = (level) => `<div class="rd-start-block">
+        <div class="rd-headline">${head(level, g.start.h, level === 2 ? "rd-first" : "")}<p>${esc(g.start.p)}</p></div>
+        ${edit([look.top[1], look.top[0]], g.start.good.map((good, i) => [g.start.weak[i], good]))}
       </div>`;
-  };
   const LEVEL = (text) => (/^leave/i.test(text) ? "out" : text.split(" ")[0].toLowerCase());
   const five = (level) => `<div class="rd-order">
-        ${head(level, g.five.h)}
+        ${head(level, g.five.h, level === 2 ? "rd-tips" : "")}
         <ol class="rd-three rd-five">
 ${each(g.five.items, ([h, tier, text, example, pic, src]) => `          <li data-play>${sectionIcon(pic)}<div class="rd-five-head"><span class="rd-level rd-level-${LEVEL(tier)}">${esc(tier)}</span><h${level + 1}>${esc(h)}</h${level + 1}></div><p>${esc(text)}</p><p class="rd-eg"><span>Example</span>${esc(example)}</p>${src ? `<p class="rd-src">Source: ${cite(src)}</p>` : ""}</li>`)}
         </ol>
@@ -386,7 +402,7 @@ ${each(g.five.items, ([h, tier, text, example, pic, src]) => `          <li data
     const part = (x, page) => `<li><span>${x}</span>${bars(x === "Work experience" ? (page ? 5 : lines) : /^(Visa|Start)/.test(x) ? 1 : 2)}</li>`;
     return `<figure class="rd-plan" data-enter><figcaption>${PLAN_SIZE[brand.slug][geo]}</figcaption><div>${pages.map((parts, i) => `<ul class="rd-plan-page">${parts.map((x) => part(x, i)).join("")}${i ? "" : `<li class="rd-plan-photo${photo ? " is-out" : ""}"><span>${photo ? `No ${word}` : `${word[0].toUpperCase()}${word.slice(1)}: optional`}</span></li>`}</ul>`).join("")}</div></figure>`;
   };
-  const glance = (level, text, id) => `<div class="rd-glance"><div>${head(level, text, id)}<p class="rd-facts-lead">${esc(g.glanceP)}</p><p class="rd-updated">Updated <time datetime="${UPDATED[0]}">${UPDATED[1]}</time>. ${esc(g.source[0])} ${cite(g.source[1])}.</p></div>${drawing()}</div>`;
+  const glance = (level, text, id) => `<div class="rd-glance"><div>${head(level, text, id)}<p class="rd-facts-lead">${esc(g.glanceP)}</p><p class="rd-updated">Updated <time datetime="${UPDATED.iso}">${isUS ? UPDATED.us : UPDATED.other}</time>. ${esc(g.source[0])} ${cite(g.source[1])}.</p></div>${drawing()}</div>`;
   const moving = (level) => {
     const point = ([text, line, src]) => `<li><p>${esc(text)}${src ? ` <span class="rd-src">(${cite(src)})</span>` : ""}</p>${line ? `<div class="rd-line"><p><span>${look.line}</span>${esc(line)}</p><button type="button" class="rd-copy" data-copy="${esc(line)}" aria-label="Copy: ${esc(line)}">${icon("copy", 18, "rd-copy-a")}${icon("check", 18, "rd-copy-b")}</button></div>` : ""}</li>`;
     return `<div class="rd-moving">
@@ -422,8 +438,81 @@ ${each(from, ({ x, name, change, same }) => `          <div class="rd-swap-list"
   const block = ([kind, x]) => (kind === "table" ? (x.length > 12 ? longTable(x) : table(kind === "table" && filter === "ats" ? "The ATS templates compared" : filter === "word" ? "PDF and Word compared" : "Photo habits by country", x[0], x.slice(1).map((r) => r.map(esc)))) : kind === "ul" || kind === "ol" ? `<${kind}>${x.map((li) => `<li>${esc(li)}</li>`).join("")}</${kind}>` : `<${kind}>${esc(x)}</${kind}>`);
   const ownTable = () => `<h2>${esc(article.tableH)}</h2>${longTable([["Template", "Layout", "Headshot", "Files"], ...ALL.map((n) => { const t = bySlug[n]; return [n, t.columns === 1 ? "One column" : "Two columns", t.photo ? "Has a place" : "No place", t.word ? "PDF, Word" : "PDF"]; })])}`;
 
+  // Blocks of one brand. Tables turn into cards on phones, the headings are then written in each cell.
+  const cardTable = (caption, [h0, ...heads], rows) => `<div class="rd-table rd-table-cards"><table role="table">
+          <caption>${esc(caption)}</caption>
+          <thead role="rowgroup"><tr role="row">${[h0, ...heads].map((x) => `<th scope="col" role="columnheader">${esc(x)}</th>`).join("")}</tr></thead>
+          <tbody role="rowgroup">
+${each(rows, ([first, ...rest]) => `            <tr role="row"><th scope="row" role="rowheader">${first}</th>${rest.map((x, i) => `<td role="cell"><span class="rd-cell-label" aria-hidden="true">${esc(heads[i])}</span>${esc(x)}</td>`).join("")}</tr>`)}
+          </tbody>
+        </table></div>`;
+  const link = ([name, to]) => `<a href="${esc(to)}">${esc(name)}</a>`;
+  const employers = (level) => {
+    const x = blocks.employers[geo];
+    return `<div class="rd-block">
+        <div class="rd-headline">${head(level, x.h, level === 2 ? "rd-employers" : "")}<p>${esc(x.p)}</p></div>
+        ${cardTable(x.h, blocks.employers.heads, x.rows.map(([name, asks, todo, ...src]) => [`${esc(name)} <span class="rd-src">${link(src)}</span>`, asks, todo]))}
+        <p class="rd-note">${esc(isUS ? blocks.employers.note.replace("25 December 2026", "December 25, 2026") : blocks.employers.note)}</p>
+      </div>`;
+  };
+  const licences = () => {
+    const x = blocks.licences;
+    return `<div class="rd-block">
+        <div class="rd-headline">${head(2, x.h, "rd-licences")}<p>${esc(x.p)}</p></div>
+        ${cardTable(x.h, x.heads, x.rows.map(([field, ...rest]) => [esc(field), ...rest]))}
+        <div class="rd-tip" data-play>${sectionIcon("seal")}<p>${esc(x.tip)}</p></div>
+        <p class="rd-note">Sources: ${x.sources.map(link).join(", ")}.</p>
+      </div>`;
+  };
+  const lines = () => {
+    const x = blocks.lines[geo];
+    return `<div class="rd-block">
+        <div class="rd-headline">${head(2, x.h, "rd-lines")}</div>
+        ${edit(blocks.lines.heads, x.pairs, " ce-pairs")}
+        <p class="rd-note">${esc(blocks.lines.note)}</p>
+      </div>`;
+  };
+  // Plain checkboxes, so they work without an account and without JavaScript. Nothing is stored: autocomplete="off" also stops the browser from keeping the ticks.
+  const checks = () => {
+    const x = blocks.checks[geo];
+    return `<div class="rd-block">
+        <div class="rd-headline">${head(2, x.h, "rd-checks")}</div>
+        <ol class="lt-checks">
+${each(x.items, (item) => `          <li><label><input type="checkbox" autocomplete="off"><svg class="lt-tick" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5" pathLength="1"/></svg><span>${esc(item)}</span></label></li>`)}
+        </ol>
+      </div>`;
+  };
+  const guide = () => {
+    if (geo !== "ae") {
+      const x = blocks.layout[geo];
+      return `<div class="rd-block">
+        <div class="rd-headline">${head(2, x.h, "rd-layout")}</div>
+        <ul class="el-guide">
+${each(x.items, ([strong, text, pic]) => `          <li>${smallPage(pic)}<div><h3>${esc(strong)}</h3><p>${esc(text)}</p></div></li>`)}
+        </ul>
+      </div>`;
+    }
+    const x = blocks.portrait;
+    return `<div class="rd-block">
+        <div class="rd-headline">${head(2, x.h, "rd-layout")}<p>${esc(x.p)}</p></div>
+        <ul class="el-faces" data-enter>
+${each(x.cards, ([field, pic, ...values]) => `          <li>${portrait(pic)}<div><h3>${esc(field)}</h3><dl>${values.map((v, i) => `<div><dt>${x.heads[i]}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></div></li>`)}
+        </ul>
+        <div class="el-everyone"><p><b>${esc(x.all[0])}:</b> ${esc(x.all[1])}</p><p>${esc(x.out)}</p></div>
+        <p class="rd-note">Source: ${link(x.source)}.</p>
+      </div>`;
+  };
+  const LOOKS = { look: (level) => glance(level, g.applyH || g.glanceH, "rd-advice"), choose, start: startBlock, five, employers, moving };
+
   const SECTIONS = {
     choose: () => ["rd-choose", choose(2)],
+    look: () => ["rd-advice", glance(2, g.glanceH, "rd-advice")],
+    start: () => ["rd-first rd-advice", startBlock(2)],
+    five: () => ["rd-tips rd-advice", five(2)],
+    employers: () => (own ? null : ["rd-employers", employers(2)]),
+    licences: () => (own || geo !== "ae" ? null : ["rd-licences", licences()]),
+    lines: () => ["rd-lines", lines()],
+    checks: () => ["rd-checks", checks()],
     steps: () => ["rd-steps", `<div class="rd-steps-head">
         <h2 id="rd-steps">${g.stepsH}</h2>
         <p>${esc(g.stepsP)}</p>
@@ -442,14 +531,8 @@ ${each(kinds.filter(([k]) => k !== filter), ([k]) => { const [h, text] = filterC
     guide: () => (filter ? ["rd-guide", `<h2 id="rd-guide">${g.guideH}</h2>
       <ol class="rd-three">
 ${each(g.guide, ([h, text, pic, src]) => `        <li data-play>${sectionIcon(pic)}<h3>${esc(h)}</h3><p>${esc(text)}${src ? ` <span class="rd-src">(${cite(src)})</span>` : ""}</p></li>`)}
-      </ol>`] : ["rd-advice", `${glance(2, g.glanceH, "rd-advice")}
-      ${startBlock(2)}
-      ${five(2)}`]),
-    apply: () => ["rd-advice rd-apply", `${glance(2, g.applyH, "rd-advice")}
-      ${startBlock(3)}
-      ${five(3)}
-      ${choose(3)}
-      ${moving(3)}`],
+      </ol>`] : ["rd-layout", guide()]),
+    apply: () => ["rd-advice rd-apply", ["look", ...ORDER[brand.slug].filter((k) => k !== "look" && APPLY.includes(k))].map((k, i) => LOOKS[k](i ? 3 : 2)).join("\n      ")],
     moving: () => ["rd-moving", moving(2)],
     compare: () => ["rd-compare", `<div class="rd-headline"><h2 id="rd-compare">${esc(g.compare.h)}</h2></div>
       ${swap()}
@@ -479,17 +562,17 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
         ${links}
       </div>`],
   };
-  // White and tinted sections take turns. The categories continue the steps.
-  const plan = filter ? [article ? "article" : "guide", ...(filter === "ats" ? ["choose"] : []), "kinds", "band", "faq"] : ORDER[isUS ? "hub" : "country"];
-  let tinted = false, before = "";
+  // White and tinted sections take turns.
+  // On the page for all countries the first piece of advice gives its place to "Applying in the US?".
+  const opens = ORDER[brand.slug].find((k) => k !== "choose" && APPLY.includes(k)), hubOrder = ["article", ...ORDER[brand.slug].map((k) => (k === opens ? "apply" : k)).filter((k) => !APPLY.includes(k))];
+  const plan = filter ? [article ? "article" : "guide", ...(filter === "ats" ? ["choose"] : []), "kinds", "faq", "band"] : isUS ? hubOrder : ORDER[brand.slug];
+  let tinted = false;
   const sections = plan.map((key) => {
     const made = SECTIONS[key]();
     if (!made) return "";
-    const joined = key === "kinds" && before === "steps";
-    if (!joined) tinted = !tinted;
-    before = key;
+    tinted = !tinted;
     const id = made[0].split(" ")[0];
-    return `    <section class="rd-section ${made[0]}${tinted ? " rd-tint" : ""}${joined ? " is-joined" : ""}" aria-labelledby="${id}">
+    return `    <section class="rd-section ${made[0]}${tinted ? " rd-tint" : ""}" aria-labelledby="${id}">
       ${made[1]}
     </section>`;
   }).filter(Boolean).join("\n\n");
@@ -515,7 +598,7 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
     resumedone: () => ["", crops],
     "cv-lite": () => [`<div class="lt-rails" data-float>${hero.map(rail).join("")}</div>`],
     // A weak line of this sample gives way to the good one that is on it, see "rewrite" in cv-elevator.js.
-    "cv-elevator": () => [`<div class="ce-card rd-loop" data-scene="rewrite" data-float>${own.heroLines.map(([weak, good], i) => `<div class="ce-pair${i ? "" : " is-on"}">
+    "cv-elevator": () => [`<div class="ce-card rd-loop" data-scene="rewrite" data-float>${hero.map((n) => own.heroLines[n]).map(([weak, good], i) => `<div class="ce-pair${i ? "" : " is-on"}">
             <p class="ce-line ce-weak"><span class="ce-tag">${mark("weak")}${look.top[1]}</span><s>${esc(weak)}</s></p>
             <p class="ce-line ce-good"><span class="ce-tag">${mark("good")}${look.top[0]}</span><span>${marked(good)}</span></p>
           </div>`).join("")}</div>`, `<svg class="ce-rise" viewBox="0 0 162 171" aria-hidden="true"><path d="M6.0525 170.154C10.0947 169.467 14.1368 168.991 18.1265 168.093C50.0964 160.798 77.0267 145.363 97.3425 118.987C107.579 105.719 112.409 90.2842 114.456 73.8979C115.086 68.8234 115.296 63.749 115.559 58.6216C115.768 54.8686 114.036 53.1243 110.256 52.9657C107.999 52.86 105.689 53.0186 103.432 52.86C99.9673 52.7014 98.6024 50.0056 100.65 47.2041C109.574 35.0994 118.498 23.0475 127.528 10.9956C129.522 8.29981 131.99 8.35267 134.037 11.0485C143.119 22.8889 152.2 34.7822 161.125 46.7284C161.912 47.7855 162.28 49.847 161.755 51.0099C161.335 51.9614 159.445 52.5957 158.08 52.8071C156.4 53.1243 154.615 52.86 152.83 52.9129C148.001 53.0186 146.216 54.9744 146.268 59.7845C146.478 73.6865 144.064 87.1127 138.814 100.01C130.94 119.304 118.446 134.739 100.965 146.103C90.0456 153.187 78.969 159.9 66.6325 164.181C54.0861 168.516 41.1196 170.26 27.9432 170.736C21.5387 170.947 15.1868 170.947 8.78228 171C7.83736 171 6.94492 170.841 6 170.736C6.0525 170.577 6.0525 170.366 6.0525 170.154Z"/></svg>`],
@@ -541,6 +624,7 @@ ${gallery}
 ${sections}`;
 
   // Headers copy the live ones. English is a label here, the live site opens its language list from it.
+  const site = footers[brand.slug];
   const globe = `<span class="rd-lang">${icon("globe")}<span>English</span></span>`;
   const account = {
     "cv-elevator": `<a href="${SITE}/contact-us" class="rd-contact">Contact Us</a>
@@ -606,15 +690,14 @@ ${body}
   <footer class="rd-footer">
     <div class="rd-footer-main">
       <div class="rd-footer-intro"><p>Advance your career with the best professional ${doc} tool</p><p>Downloading a ${doc} in DOCX or PDF requires a subscription.</p></div>
-      <div class="rd-plans${brand.savings ? "" : " is-one"}">
-        <div><p>Starter plan:</p><p>During the next 3 days, you will have the option of creating as many ${doc}s as you want from multiple ${doc} templates in our ${doc} builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month.</p></div>
-        ${brand.savings ? `<div><p>Advanced savings plan:</p><p>This subscription plan can save you money in the long run. There are multiple advantages to writing a ${doc} with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99.</p></div>` : ""}
+      <div class="rd-plans${site.plans.length > 1 ? "" : " is-one"}">
+${each(site.plans, (key) => `        <div>${PLANS[key].map((x) => `<p>${esc(x.replaceAll("{doc}", doc))}</p>`).join("")}</div>`)}
       </div>
       <div class="rd-pay"><p>We accept these payments:</p><div>${[["cb", "CB"], ["mastercard", "Mastercard"], ["visa", "Visa"], ["amex", "American Express"]].map(([f, alt]) => `<img src="${ASSETS}/pay/${f}.png" alt="${alt}" width="52" height="28" loading="lazy">`).join("")}</div></div>
     </div>
     <div class="rd-legal">
-${brand.footer.map((row, i) => `      <nav aria-label="${["Footer", "Footer, continued"][i]}">${(i ? [...row, [home, brand.hub]] : row).map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>`).join("\n")}
-      <div><p>GREAT PONTON LIMITED</p><p>Address: 151 Thomas Street, The Liberties, Dublin 8, D08 PY5E, Ireland</p></div>
+${each(site.links, (row, i) => `      <nav aria-label="${["Footer", "Footer, continued"][i]}">${row.map((x) => [x, FOOTER_LINKS[x]]).concat(i ? [[home, brand.hub]] : []).map(([x, to]) => `<a href="${SITE}${to}" class="rd-flink">${esc(x)}</a>`).join("")}</nav>`)}
+      <div>${site.company.map((x) => `<p>${esc(x)}</p>`).join("")}</div>
     </div>
   </footer>
 

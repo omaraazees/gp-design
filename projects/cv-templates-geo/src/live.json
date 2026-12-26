@@ -232,7 +232,7 @@
     ],
     [
      "Are the templates ATS-friendly?",
-     "Tokyo is built for applicant tracking systems, and Budapest is also optimized for them. Every template keeps your details as real text, so most systems can read them."
+     "Tokyo is built for applicant tracking systems, and Oslo, Gibraltar, and Napoli are also optimized for them. Every template keeps your details as real text, so most systems can read them."
     ],
     [
      "Can I download my resume as a Word file?",
@@ -260,7 +260,7 @@
    "takeaways": [
     "Many applications are screened by software before a recruiter sees them.",
     "Use standard headings and keep all key details as text.",
-    "Tokyo is the safest choice for online portals. Oslo, Gibraltar, Napoli, and Budapest also work well with an ATS.",
+    "Tokyo is the safest choice for online portals. Oslo, Gibraltar, and Napoli also work well with an ATS.",
     "Follow the file format the job post asks for."
    ],
    "blocks": [
@@ -270,7 +270,7 @@
     ],
     [
      "p",
-     "Tokyo is our dedicated ATS template. Oslo, Gibraltar, and Napoli also use one column with standard headings, and Budapest, our most popular layout, is optimized for ATS too."
+     "Tokyo is our dedicated ATS template. Oslo, Gibraltar, and Napoli also use one column with standard headings."
     ],
     [
      "h2",
@@ -332,7 +332,7 @@
     ],
     [
      "p",
-     "All five keep your details as real text with standard headings. Tokyo is the only one without a photo slot, and Tokyo and Budapest are the two you can also download as Word."
+     "All four keep your details as real text with standard headings. Tokyo is the only one without a photo slot, and the only one you can also download as Word."
     ],
     [
      "table",
@@ -347,12 +347,6 @@
        "Tokyo",
        "No",
        "1",
-       "PDF, Word"
-      ],
-      [
-       "Budapest",
-       "Yes",
-       "2",
        "PDF, Word"
       ],
       [
@@ -381,7 +375,7 @@
     ],
     [
      "p",
-     "Most modern systems read both formats. Send what the job post asks for. When it does not say, a PDF keeps your layout exactly as you designed it. Tokyo and Budapest download as PDF and Word. Oslo, Gibraltar, and Napoli download as PDF."
+     "Most modern systems read both formats. Send what the job post asks for. When it does not say, a PDF keeps your layout exactly as you designed it. Tokyo downloads as PDF and Word. Oslo, Gibraltar, and Napoli download as PDF."
     ]
    ],
    "faq": [
@@ -391,7 +385,7 @@
     ],
     [
      "Which Resumedone templates are ATS-friendly?",
-     "Tokyo is our dedicated ATS template. Oslo, Gibraltar, Napoli, and Budapest are also optimized for ATS."
+     "Tokyo is our dedicated ATS template. Oslo, Gibraltar, and Napoli are also optimized for ATS."
     ],
     [
      "Can a two-column resume pass an ATS?",
@@ -407,7 +401,7 @@
     ],
     [
      "Can I change the colors of an ATS template?",
-     "Yes. Tokyo, Budapest, Oslo, and Gibraltar each come in six colors. Color does not affect how tracking systems read your resume."
+     "Yes. Tokyo, Oslo, and Gibraltar each come in six colors. Color does not affect how tracking systems read your resume."
     ],
     [
      "Can I upload the resume I already have?",
@@ -1046,7 +1040,7 @@
     ],
     [
      "Will my CV get past an ATS?",
-     "Every template keeps your details as real text. Tokyo is built for tracking systems and Budapest is optimized for them; the AI writer helps you use the job post’s keywords."
+     "Every template keeps your details as real text. Tokyo is built for tracking systems, and Oslo, Gibraltar, and Napoli are optimized for them; the AI writer helps you use the job post’s keywords."
     ],
     [
      "Can I download my CV as a Word file?",
@@ -1074,7 +1068,7 @@
    "takeaways": [
     "Software often screens your CV before any person does.",
     "Standard headings and text-only details get parsed correctly.",
-    "Tokyo is safest for portals; Oslo, Gibraltar, Napoli, and Budapest also parse well.",
+    "Tokyo is safest for portals; Oslo, Gibraltar, and Napoli also parse well.",
     "Use the keywords and file format the job post asks for."
    ],
    "blocks": [
@@ -1084,7 +1078,7 @@
     ],
     [
      "p",
-     "Tokyo is built for tracking systems. Oslo, Gibraltar, and Napoli use one column with standard headings, and Budapest, the most-used layout on CV Elevator, is optimized for ATS too."
+     "Tokyo is built for tracking systems. Oslo, Gibraltar, and Napoli use one column with standard headings."
     ],
     [
      "h2",
@@ -1146,7 +1140,7 @@
     ],
     [
      "p",
-     "All five store your details as text under standard headings. Only Tokyo has no photo slot, and only Tokyo and Budapest export to Word."
+     "All four store your details as text under standard headings. Only Tokyo has no photo slot, and only Tokyo exports to Word."
     ],
     [
      "table",
@@ -1156,12 +1150,6 @@
        "Photo",
        "Columns",
        "Download"
-      ],
-      [
-       "Budapest",
-       "Yes",
-       "2",
-       "PDF, Word"
       ],
       [
        "Tokyo",
@@ -1195,7 +1183,7 @@
     ],
     [
      "p",
-     "Modern systems handle both. Follow the job post; if it is silent, send PDF. Tokyo and Budapest offer PDF and Word, while Oslo, Gibraltar, and Napoli are PDF."
+     "Modern systems handle both. Follow the job post; if it is silent, send PDF. Tokyo offers PDF and Word, while Oslo, Gibraltar, and Napoli are PDF."
     ]
    ],
    "faq": [
@@ -1205,7 +1193,7 @@
     ],
     [
      "Which CV Elevator templates are ATS-friendly?",
-     "Tokyo is the dedicated ATS template, and Oslo, Gibraltar, Napoli, and Budapest are optimized for ATS too."
+     "Tokyo is the dedicated ATS template, and Oslo, Gibraltar, and Napoli are optimized for ATS too."
     ],
     [
      "Will a two-column CV get rejected by an ATS?",
@@ -1221,7 +1209,7 @@
     ],
     [
      "Do colors affect my ATS score?",
-     "No. Systems ignore color. Tokyo, Budapest, Oslo, and Gibraltar each offer six."
+     "No. Systems ignore color. Tokyo, Oslo, and Gibraltar each offer six."
     ],
     [
      "Can I upload the CV I already have?",
@@ -1463,7 +1451,7 @@
     ],
     [
      "Can an elegant CV template still be ATS-friendly?",
-     "Yes. Every design keeps your details as real text. Tokyo is built for tracking systems, and Budapest, Oslo, Gibraltar, and Napoli are optimized for them too."
+     "Yes. Every design keeps your details as real text. Tokyo is built for tracking systems, and Oslo, Gibraltar, and Napoli are optimized for them too."
     ],
     [
      "Can I download my CV as a Word file?",
@@ -1497,11 +1485,11 @@
    "blocks": [
     [
      "p",
-     "You do not have to choose between a CV that looks refined and one that tracking software can read. These five templates keep the design in color, type, and spacing, and every word as real text."
+     "You do not have to choose between a CV that looks refined and one that tracking software can read. These four templates keep the design in color, type, and spacing, and every word as real text."
     ],
     [
      "p",
-     "Gibraltar and Napoli are minimal one-column designs with refined typography. Tokyo is the plainest and safest, Oslo adds a subtle accent, and Budapest keeps a two-column look that still parses well."
+     "Gibraltar and Napoli are minimal one-column designs with refined typography. Tokyo is the plainest and safest, and Oslo adds a subtle accent."
     ],
     [
      "h2",
@@ -1563,7 +1551,7 @@
     ],
     [
      "p",
-     "Each keeps your details as real text under standard headings. Tokyo has no photo slot; Tokyo and Budapest also export to Word."
+     "Each keeps your details as real text under standard headings. Tokyo has no photo slot; it is also the one that exports to Word."
     ],
     [
      "table",
@@ -1573,12 +1561,6 @@
        "Photo",
        "Columns",
        "Download"
-      ],
-      [
-       "Budapest",
-       "Yes",
-       "2",
-       "PDF, Word"
       ],
       [
        "Tokyo",
@@ -1612,7 +1594,7 @@
     ],
     [
      "p",
-     "Modern systems read both. PDF preserves your design exactly, so send it unless Word is requested. Tokyo and Budapest offer both; Oslo, Gibraltar, and Napoli are PDF."
+     "Modern systems read both. PDF preserves your design exactly, so send it unless Word is requested. Tokyo offers both; Oslo, Gibraltar, and Napoli are PDF."
     ]
    ],
    "faq": [
@@ -1622,11 +1604,11 @@
     ],
     [
      "Which Elegant CV templates are ATS-friendly?",
-     "Gibraltar and Napoli for a minimal, elegant look; Tokyo for maximum safety; Oslo and Budapest for a touch of color."
+     "Gibraltar and Napoli for a minimal, elegant look; Tokyo for maximum safety; Oslo for a touch of color."
     ],
     [
      "Can a two-column elegant CV pass an ATS?",
-     "Usually yes, when every part is real text. Budapest is the elegant two-column option that is optimized for ATS."
+     "Usually yes, when every part is real text. For a portal, one column is the safer choice, and all four of our ATS designs have one."
     ],
     [
      "Which keywords should an ATS-friendly CV include?",
@@ -1638,7 +1620,7 @@
     ],
     [
      "Will accent colors affect ATS parsing?",
-     "No. Color is ignored by the software. Tokyo, Budapest, Oslo, and Gibraltar each come in six accents."
+     "No. Color is ignored by the software. Tokyo, Oslo, and Gibraltar each come in six accents."
     ],
     [
      "Can I upload the CV I already have?",

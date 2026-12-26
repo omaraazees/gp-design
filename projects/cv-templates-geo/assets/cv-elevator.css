@@ -758,3 +758,25 @@ details[open] .rd-pm::after {
     visibility: hidden;
   }
 }
+
+/* Notes on the left, the finished line on the right: four pairs of the same weight */
+.ce-pairs .rd-edit-new {
+  text-wrap: pretty;
+}
+.ce-pairs li:first-child .rd-edit-new {
+  font-size: 24px;
+  line-height: 34px;
+  letter-spacing: 0;
+}
+@media (max-width: 1099.98px) {
+  .ce-pairs li:first-child .rd-edit-new {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+@media (max-width: 767.98px) {
+  .ce-pairs li:first-child .rd-edit-new {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}

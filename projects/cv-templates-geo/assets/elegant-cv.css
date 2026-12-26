@@ -195,3 +195,262 @@ h1 em {
     transition: opacity 180ms ease-out;
   }
 }
+
+/* Portrait guide (UAE) and layout guide (UK, US, Australia). The drawings are in src/drawings.mjs. */
+.el-faces {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--card-gap);
+}
+.el-faces li {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--bg-primary);
+  box-shadow: 0 0 0 1px rgb(29 44 67 / 0.1);
+}
+.el-portrait {
+  width: 100%;
+  height: auto;
+  background: var(--wall);
+  border-bottom: 1px solid rgb(29 44 67 / 0.1);
+}
+.el-portrait-hotel {
+  --wall: color-mix(in oklab, var(--wordmark) 14%, var(--bg-primary));
+  --skin: 26%;
+  --coat: var(--wordmark);
+  --hair: var(--wordmark);
+}
+.el-portrait-retail {
+  --wall: color-mix(in oklab, var(--elegantcv-accent-ink) 7%, var(--bg-primary));
+  --skin: 18%;
+  --coat: color-mix(in oklab, var(--wordmark) 52%, var(--bg-primary));
+  --hair: color-mix(in oklab, var(--elegantcv-accent-ink) 45%, var(--wordmark));
+}
+.el-portrait-airline {
+  --wall: var(--bg-primary);
+  --skin: 42%;
+  --coat: color-mix(in oklab, var(--elegantcv-link) 50%, var(--wordmark));
+  --hair: var(--wordmark);
+}
+.p-skin {
+  fill: color-mix(in oklab, var(--elegantcv-accent-ink) var(--skin), var(--bg-primary));
+}
+.p-shade {
+  fill: color-mix(in oklab, var(--elegantcv-accent-ink) calc(var(--skin) + 14%), var(--bg-primary));
+}
+.p-coat {
+  fill: var(--coat);
+}
+.p-hair {
+  fill: var(--hair);
+}
+.p-white {
+  fill: var(--bg-primary);
+}
+.p-ink {
+  fill: var(--wordmark);
+}
+.p-face,
+.p-seam {
+  fill: none;
+  stroke: var(--wordmark);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.p-seam {
+  stroke: var(--bg-primary);
+  stroke-width: 2;
+  stroke-opacity: 0.3;
+}
+.el-faces li > div {
+  padding: 24px;
+}
+.el-faces h3,
+.el-guide h3 {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+.el-faces dl {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.el-faces dl > div {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgb(29 44 67 / 0.1);
+}
+.el-faces :is(dt, dd) {
+  font-size: 16px;
+  line-height: 24px;
+}
+.el-faces dt {
+  font-weight: 500;
+  color: var(--link-muted);
+}
+.el-faces dd {
+  font-weight: 600;
+  text-wrap: pretty;
+}
+.el-everyone {
+  display: grid;
+  gap: 8px;
+  max-width: 72ch;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 500;
+}
+.el-everyone b {
+  font-weight: 600;
+}
+.el-everyone p + p {
+  color: var(--link-muted);
+}
+.el-guide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 56px;
+}
+.el-guide li {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+.el-guide p {
+  margin-top: 8px;
+  max-width: 36ch;
+  font-size: 17px;
+  line-height: 26px;
+  font-weight: 500;
+  color: var(--link-muted);
+  text-wrap: pretty;
+}
+.el-draw {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  background: color-mix(in oklab, var(--elegantcv-link) 9%, var(--bg-primary));
+}
+.rd-tint .el-draw {
+  background: color-mix(in oklab, var(--elegantcv-link) 18%, var(--bg-primary));
+}
+.el-draw .pg {
+  fill: var(--bg-primary);
+  stroke: rgb(29 44 67 / 0.16);
+}
+.el-draw path {
+  fill: none;
+  stroke-linecap: round;
+}
+.el-draw .ln {
+  stroke: rgb(29 44 67 / 0.22);
+  stroke-width: 3;
+}
+.el-draw .hd {
+  stroke: var(--wordmark);
+  stroke-width: 5;
+}
+.el-draw .hd.on {
+  stroke: var(--elegantcv-link);
+}
+.el-draw .cut {
+  stroke: var(--elegantcv-accent-ink);
+  stroke-width: 3;
+  stroke-dasharray: 5 6;
+}
+.el-draw .gap {
+  fill: none;
+  stroke: var(--elegantcv-link);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+.el-draw :is(.rule, .dim) {
+  stroke: var(--elegantcv-link);
+  stroke-width: 1.5;
+}
+.el-draw .rule {
+  stroke-dasharray: 4 5;
+}
+.el-draw .aa {
+  fill: var(--wordmark);
+  font-size: 62px;
+  font-weight: 400;
+}
+.el-draw .aa-b {
+  font-weight: 700;
+}
+.el-draw .no {
+  fill: var(--elegantcv-link);
+  font-size: 14px;
+  font-weight: 700;
+}
+@media (max-width: 1099.98px) {
+  .el-guide {
+    gap: 32px;
+  }
+  .el-guide li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+  }
+  .el-draw {
+    max-width: 320px;
+  }
+  .el-faces dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+@media (max-width: 767.98px) {
+  .el-faces {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .el-faces li > div {
+    padding: 20px;
+  }
+  .el-faces dl > div {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .el-guide {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .el-guide li {
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 16px;
+  }
+  .el-guide h3 {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .el-guide p {
+    margin-top: 4px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+/* The three sitters step into the frame, one after the other. The frames and the text are there from the start. */
+.el-sitter {
+  transition: transform 600ms var(--ease-out), opacity 300ms ease-out;
+}
+.el-faces li:nth-child(2) .el-sitter {
+  transition-delay: 70ms;
+}
+.el-faces li:nth-child(3) .el-sitter {
+  transition-delay: 140ms;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .el-faces.rd-wait .el-sitter {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: none;
+  }
+}

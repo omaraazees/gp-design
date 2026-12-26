@@ -69,11 +69,11 @@
    "faq": [
     [
      "What happens to my text if I switch templates?",
-     "No. Your profile, jobs and education move along. Check afterwards that you are still within two pages."
+     "Your profile, jobs and education move along. Check afterwards that you are still within two pages."
     ],
     [
      "Are the colours fixed?",
-     "Yes, in most of them. Budapest and Vienna each come in six colours. Click the dots beside the template at the top of this page to see how that looks."
+     "Yes, in most of them. Tokyo and Vienna each come in six colours. Click the dots beside the template at the top of this page to see how that looks."
     ],
     [
      "Do I pay to download?",
@@ -261,7 +261,7 @@
    "faq": [
     [
      "Can I switch templates halfway?",
-     "No. Your words, visa line and start date move into the new template. Add the headshot again if the old design had no place for it."
+     "Yes. Your words, visa line and start date move into the new template. Add the headshot again if the old design had no place for it."
     ],
     [
      "Where does my visa status go?",
@@ -375,7 +375,7 @@
      [
       "Languages with an honest level",
       "Expected with customers",
-      "Put them high on the page if you will talk to customers. If you drive for work, add your licence.",
+      "Put them high on the page if you will talk to customers. If you drive for work, add your licence. Need a licence for your job, such as DHA for nurses? Give it its own line.",
       "Urdu (native), English (advanced). UAE licence, light vehicle.",
       "chat"
      ]
@@ -825,7 +825,7 @@
     ],
     [
      "Can I give a template another colour?",
-     "Yes, in most of them. Oslo, Budapest and Vienna each come in six colours. Click the dots beside the template at the top of this page."
+     "Yes, in most of them. Tokyo, Oslo and Vienna each come in six colours. Click the dots beside the template at the top of this page."
     ],
     [
      "Who can be my referee?",
@@ -850,18 +850,23 @@
   }
  },
  "filters": {
+  "with-photo": {
+   "ae": {
+    "hint": "All twenty have a place for your headshot."
+   }
+  },
   "ats": {
    "uk": {
     "card": [
      "Apply through a portal",
-     "Five templates with usual headings and real text, for the portals of larger UK employers."
+     "Four templates with usual headings and real text, for the portals of larger UK employers."
     ],
     "title": "ATS-Friendly CV Templates UK That Still Look Good",
-    "description": "Five ATS-friendly CV templates for UK applications, four of them with one column. Plus what to do on NHS Jobs, at the Home Office and on company portals.",
+    "description": "Four ATS-friendly CV templates for UK applications, all with one column. Plus what to do on NHS Jobs, at the Home Office and on company portals.",
     "h1a": "ATS-Friendly CV Templates",
     "h1b": "That Still Look Good",
-    "lead": "On a UK portal your CV often goes through software before a recruiter opens it. These five keep to plain headings and real text, and they still look good on a desk.",
-    "hint": "Only Budapest has a second column. Check how its text comes out before you use it on a portal.",
+    "lead": "On a UK portal your CV often goes through software before a recruiter opens it. These four keep to plain headings and real text, and they still look good on a desk.",
+    "hint": "All four have one column. Copy the text out of your file before you use it on a portal.",
     "guideH": "UK portals do not all want a file",
     "guide": [
      [
@@ -897,11 +902,11 @@
      ],
      [
       "Which of these save as Word?",
-      "Tokyo and Budapest do. The other three are PDF only."
+      "Tokyo does. The other three are PDF only."
      ]
     ],
     "chooseH": "Start with a single column",
-    "answer": "Tokyo is the plainest of the five, and the one we would send to a UK portal. It saves as Word too.",
+    "answer": "Tokyo is the plainest of the four, and the one we would send to a UK portal. It saves as Word too.",
     "tip": "Use the words of the ad. If it says stock control, do not write inventory management.",
     "rows": [
      [
@@ -925,14 +930,14 @@
    "ae": {
     "card": [
      "Apply on a job portal",
-     "Five templates with usual headings and real text. Four of them have a place for your headshot."
+     "Four templates with usual headings and real text. Three of them have a place for your headshot."
     ],
     "title": "ATS-Friendly CV Templates UAE, Photo Optional",
-    "description": "Five ATS-friendly CV templates for Dubai and Abu Dhabi. Write your visa status as text and check the file before you upload it.",
+    "description": "Four ATS-friendly CV templates for Dubai and Abu Dhabi. Write your visa status as text and check the file before you upload it.",
     "h1a": "ATS-Friendly CV Templates",
     "h1b": "With or Without a Headshot",
-    "lead": "A headshot does not have to break your application. In these five templates the picture stands apart, and everything the portal needs is plain text.",
-    "hint": "Oslo, Gibraltar, Napoli and Budapest have a place for a headshot. Tokyo does not.",
+    "lead": "A headshot does not have to break your application. In these four templates the picture stands apart, and everything the portal needs is plain text.",
+    "hint": "Oslo, Gibraltar and Napoli have a place for a headshot. Tokyo does not.",
     "guideH": "Test your CV with copy and paste",
     "guide": [
      [
@@ -957,7 +962,7 @@
       "No. The software passes over the picture and keeps the text. Do not put your phone number or name inside the image."
      ],
      [
-      "Which of the five should I use in Dubai?",
+      "Which of the four should I use in Dubai?",
       "Gibraltar, Oslo or Napoli if you want a headshot and one column. No headshot? Take Tokyo."
      ],
      [
@@ -994,14 +999,14 @@
    "us": {
     "card": [
      "Get past the portal",
-     "Five templates with usual headings and real text for application portals."
+     "Four templates with usual headings and real text for application portals."
     ],
     "title": "ATS-Friendly Resume Templates That Still Look Good",
-    "description": "Five ATS-friendly resume templates, four of them with one column. Includes a quick copy-and-paste check to run before you apply online.",
+    "description": "Four ATS-friendly resume templates, all with one column. Includes a quick copy-and-paste check to run before you apply online.",
     "h1a": "ATS-Friendly Resume Templates",
     "h1b": "That Still Look Good",
-    "lead": "Two readers open your resume: first the software, then a person. These five use usual headings and real text for the software, and give the person a page worth looking at.",
-    "hint": "Four have one column. Budapest has two, so run the paste test below before you upload it.",
+    "lead": "Two readers open your resume: first the software, then a person. These four use usual headings and real text for the software, and give the person a page worth looking at.",
+    "hint": "All four have one column. Run the paste test below before you upload your file.",
     "guideH": "The one-minute paste test",
     "guide": [
      [
@@ -1031,11 +1036,11 @@
      ],
      [
       "Can I use color in an ATS-friendly resume?",
-      "Yes. Color does not get in the way as long as the words are real text. Oslo has dark section bars and is one of the five."
+      "Yes. Color does not get in the way as long as the words are real text. Oslo has dark section bars and is one of the four."
      ],
      [
-      "Which of the five can I edit in Word?",
-      "Tokyo and Budapest. For Oslo, Gibraltar and Napoli there is only a PDF."
+      "Which of the four can I edit in Word?",
+      "Tokyo. For Oslo, Gibraltar and Napoli there is only a PDF."
      ]
     ],
     "chooseH": "Four with a single column",
@@ -1066,14 +1071,14 @@
     "tip": "Council and government jobs may want your answers to the selection criteria in a second file. Give both files the same dates.",
     "card": [
      "Suit the job boards",
-     "Five templates with usual headings and real text for job boards and council websites."
+     "Four templates with usual headings and real text for job boards and council websites."
     ],
     "title": "ATS-Friendly Resume Templates for Australia",
-    "description": "Five ATS-friendly resume templates for Australian job boards, four with one column. With a paste test you can run in one minute.",
+    "description": "Four ATS-friendly resume templates for Australian job boards, all with one column. With a paste test you can run in one minute.",
     "h1a": "ATS-Friendly Resume Templates",
     "h1b": "for Australian Job Boards",
-    "lead": "The job board stores your file, and a person opens it later. These five have usual headings and real text, and they still look like you made an effort.",
-    "hint": "Four have one column. Budapest has two, so try the paste test before you upload it.",
+    "lead": "The job board stores your file, and a person opens it later. These four have usual headings and real text, and they still look like you made an effort.",
+    "hint": "All four have one column. Try the paste test before you upload your file.",
     "guideH": "Read your resume like a machine",
     "guide": [
      [
@@ -1102,8 +1107,8 @@
       "No. The software reads words. Oslo has dark section bars and the text in them is still text."
      ],
      [
-      "Do any of the five come in Word?",
-      "Two do, Tokyo and Budapest. Oslo, Gibraltar and Napoli are PDF templates."
+      "Do any of the four come in Word?",
+      "One does, Tokyo. Oslo, Gibraltar and Napoli are PDF templates."
      ],
      [
       "The site only takes Word. What now?",

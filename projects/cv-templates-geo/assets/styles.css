@@ -894,9 +894,6 @@ h1 span {
 .rd-pick {
   padding-block: var(--sec-md);
 }
-.rd-pick.is-joined {
-  padding-top: 0;
-}
 .rd-advice,
 .rd-choose,
 .rd-moving,
@@ -2510,7 +2507,7 @@ h1 span {
   line-height: 16px;
   font-weight: 600;
 }
-.rd-legal p:last-child {
+.rd-legal p + p {
   color: var(--on-dark-muted);
 }
 @media (max-width: 767.98px) {
@@ -3296,4 +3293,102 @@ details[open] .rd-ans {
 .rd-plans.is-one {
   grid-template-columns: minmax(0, 720px);
   justify-content: center;
+}
+
+/* Blocks that one brand has: employers and licences, lines, checks, portrait and layout guide */
+.rd-block {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.rd-block > .rd-note {
+  max-width: 88ch;
+  margin-top: -12px;
+}
+/* Three columns to read, not to compare: text starts at the top and the column that says what to do has the most room. On phones every row is a card. */
+.rd-table-cards table {
+  table-layout: fixed;
+}
+.rd-table-cards thead th:first-child {
+  width: 24%;
+}
+.rd-table-cards :is(th, td) {
+  padding: 20px 24px;
+  vertical-align: top;
+  text-wrap: pretty;
+}
+.rd-table-cards thead th {
+  padding-block: 14px;
+}
+.rd-table-cards tbody th {
+  font-size: 18px;
+}
+.rd-table-cards tbody th .rd-src {
+  display: block;
+  margin-top: 4px;
+}
+.rd-table-cards tbody td {
+  color: var(--wordmark);
+}
+.rd-cell-label {
+  display: none;
+}
+@media (max-width: 767.98px) {
+  .rd-block {
+    gap: 24px;
+  }
+  .rd-block > .rd-note {
+    margin-top: -4px;
+  }
+  .rd-table.rd-table-cards:nth-child(n) {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    mask-image: none;
+  }
+  .rd-table-cards :is(table, tbody, tr, th, td) {
+    display: block;
+  }
+  .rd-table-cards thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .rd-table-cards tbody {
+    display: grid;
+    gap: 12px;
+  }
+  .rd-table-cards tbody tr {
+    display: grid;
+    gap: 16px;
+    padding: 20px;
+    border-radius: 16px;
+    background: var(--panel);
+    box-shadow: 0 0 0 1px rgb(29 44 67 / 0.08);
+  }
+  .rd-table-cards tbody :is(th, td):nth-child(n) {
+    position: static;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+  .rd-table-cards tbody .rd-src a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-block: -8px;
+  }
+  .rd-cell-label {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    color: var(--link-muted);
+  }
 }

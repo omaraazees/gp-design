@@ -1,0 +1,161 @@
+{
+ "employers": {
+  "heads": ["Employer", "What they ask", "What to do"],
+  "note": "Checked on 25 December 2026. Requirements change by role, so follow the job ad. We are not affiliated with these employers.",
+  "uk": {
+   "h": "What large UK employers ask for",
+   "p": "The same CV does not work everywhere. Some employers do not want a CV at all.",
+   "rows": [
+    ["NHS", "Often an online form instead of a CV. King's College Hospital, for example, does not accept CVs for most jobs.", "Keep your CV as a reference. In the supporting statement, answer each essential point of the person specification.", "King's College Hospital", "https://www.kch.nhs.uk/careers/recruitment-process/applying-for-a-job-at-kings/"],
+    ["Civil Service", "Sometimes an anonymous CV, without your name or age.", "Save a second version without your name, age or photo. Match it to the essential criteria in the advert.", "Civil Service Careers", "https://www.civil-service-careers.gov.uk/how-to-write-your-cv"],
+    ["Tesco", "An online profile with your CV uploaded. CVs sent by email are not accepted.", "Upload a simple file and check that every date was copied correctly.", "Tesco Careers Centre", "https://support.tribepad.com/tesco/faqs"]
+   ],
+   "faq": ["Do I need a CV to apply to the NHS?", "Often not. Many NHS employers use an online form and do not accept CVs for most jobs. Your CV still helps, because you can copy your dates and duties from it. Check the job advert first."]
+  },
+  "ae": {
+   "h": "What large UAE employers ask for",
+   "p": "Each employer has its own list. Read it before you upload your CV.",
+   "rows": [
+    ["Emirates, cabin crew", "A recent CV in English and a recent photo. More than one year in hospitality or customer service.", "Put your customer service job first and show the dates clearly. Pick a template with a photo slot, or upload the photo separately if the form asks for it.", "Emirates Group Careers", "https://external.emiratesgroupcareers.com/en_US/careersmarketplace/JobDetail/Cabin-Crew-Opportunities/267"],
+    ["Emaar", "Flexible team players who like a fast-growing global company.", "Show one example of teamwork and one of a fast project. Name the type of property or hotel you worked with.", "Emaar careers", "https://www.emaar.com/en/careers"],
+    ["Dubai government", "Applications through one official portal, open to Emiratis and expats.", "Create one complete profile and make sure it matches your CV.", "Gulf News", "https://gulfnews.com/living-in-uae/ask-us/explained-how-do-i-apply-for-government-jobs-in-dubai-1.1679571042938"]
+   ],
+   "faq": ["Do I need a photo to apply to Emirates?", "For cabin crew, yes. Emirates asks for a recent CV in English and a recent photo. For other jobs, check the ad, because the list can be different."]
+  },
+  "us": {
+   "h": "What large US employers ask for",
+   "p": "One employer may not need a resume. Another will read every number on it.",
+   "rows": [
+    ["Walmart, hourly jobs", "No resume needed. You enter your job history in the application.", "Keep a simple resume next to you, so your dates and duties are ready to copy.", "Walmart Careers", "https://careers.walmart.com/us/en/home/resources/hiring-process"],
+    ["Amazon, office and tech jobs", "Results with data, in a simple layout.", "Replace duties with results. Match the basic and preferred qualifications in the job posting.", "About Amazon", "https://aboutamazon.com/news/workplace/amazon-job-application-resume-writing-tips"],
+    ["Anthropic", "A first draft you wrote yourself. You can then use AI to improve it.", "Write your own version first. Use AI to make it clearer, never to invent experience.", "Anthropic", "https://www.anthropic.com/candidate-ai-guidance"]
+   ],
+   "faq": ["Do I need a resume to work at Walmart?", "Not for hourly jobs. You enter your job history in the online application. A short resume still helps you copy the right dates and duties."]
+  },
+  "au": {
+   "h": "What large Australian employers ask for",
+   "p": "Shops and mines do not hire in the same way. Check what each one needs.",
+   "rows": [
+    ["Woolworths Group", "No resume for frontline jobs. A resume for store leader and support roles.", "For a leader role, show the size of your team and your store results.", "Woolworths careers FAQ", "https://careers.woolworthsgroup.com.au/en_GB/apply/FAQWidget?pageFlow=A"],
+    ["Coles", "An online application. Supermarket team members also do a 10-minute online assessment.", "Give broad availability. Finish the assessment within 48 hours of the email.", "Coles Careers FAQ", "https://colescareers.com.au/au/en/faq"],
+    ["BHP", "A resume. A cover letter is not required.", "If you add a cover letter, put it in the same file as your resume.", "BHP recruitment process", "https://www.bhp.com/careers/recruitment-process"],
+    ["Rio Tinto", "Online applications only. You cannot edit one after you send it.", "Check your file, dates and licences before you press submit.", "Rio Tinto FAQ", "https://www.riotinto.com/en/careers/careers-faqs"]
+   ],
+   "faq": ["Do I need a resume to work at Woolworths?", "Not for frontline jobs. You need one for store leader and support roles. If you have a resume ready, you can move to a better role faster."]
+  }
+ },
+ "licences": {
+  "h": "Licences and certificates for a UAE CV",
+  "p": "Some jobs need a local licence. If you have one, put it near the top of your CV, with the authority and the end date.",
+  "heads": ["Field", "What to write", "Example"],
+  "rows": [
+   ["Healthcare", "Licence from DHA (Dubai), DoH (Abu Dhabi) or MOHAP", "DHA licence, Registered Nurse, valid until May 2028"],
+   ["Real estate in Dubai", "RERA broker registration", "RERA registered broker, Dubai"],
+   ["Accounting", "ACCA or CIMA membership", "ACCA member since 2021"],
+   ["Human resources", "CIPD or SHRM certificate", "CIPD Level 5"],
+   ["Jobs with travel", "UAE driving licence", "UAE driving licence, light vehicle"]
+  ],
+  "tip": "No local licence yet? Write the one you have and its country. Never write that a licence is approved while you are still applying.",
+  "sources": [["GulfTalent", "https://www.gulftalent.com/resources/dubai-jobs-guide/building-your-profile"], ["Dubai Health Authority", "https://dha.gov.ae/uploads/052025/Manual%20For%20Licensing%20Healthcare%20Professionals-Final202555984.pdf"], ["MOHAP", "https://mohap.gov.ae/en/w/evaluation-of-health-professional"]]
+ },
+ "lines": {
+  "heads": ["Your notes", "With the AI writer"],
+  "note": "Examples only. Check every line and keep only numbers that are true for you.",
+  "uk": {
+   "h": "Four CV lines, before and after",
+   "pairs": [
+    ["Worked on the till in a busy shop", "Served [around 150 customers a day] and balanced the till at the end of each shift"],
+    ["Helped train new people", "Trained [six new starters] on stock, returns and customer service"],
+    ["Did the accounts for the office", "Prepared monthly accounts for [three departments] and closed them on time all year"],
+    ["Looked after patients on the ward", "Cared for [up to eight patients per shift] and kept clear handover notes"]
+   ]
+  },
+  "ae": {
+   "h": "Four lines a recruiter in Dubai can use",
+   "pairs": [
+    ["Hotel reception, spoke Arabic and English", "Welcomed guests in Arabic and English at [a 300-room hotel] in Dubai"],
+    ["Sold apartments", "Sold [14 off-plan apartments in 2026] and handled each client from visit to contract"],
+    ["Site engineer on towers", "Supervised concrete works on two residential towers with [a team of 25]"],
+    ["Worked for a shop chain in Manila", "Managed a store for a Philippine fashion chain with [40 locations]"]
+   ]
+  },
+  "us": {
+   "h": "Four resume lines, before and after",
+   "pairs": [
+    ["Answered customer calls", "Resolved [about 60 customer calls a day] and met the monthly satisfaction goal"],
+    ["Was in charge of social media", "Grew the company Instagram account [from 4,000 to 11,000 followers] in one year"],
+    ["Moved boxes in a warehouse", "Picked and packed [120 orders per shift] with no safety incidents in two years"],
+    ["Fixed bugs in the app", "Cut app crashes [by 30%] by fixing the ten most reported bugs"]
+   ]
+  },
+  "au": {
+   "h": "Four resume lines, before and after",
+   "pairs": [
+    ["Stacked shelves at night", "Restocked [three aisles per night shift] and rotated fresh stock by date"],
+    ["Drove trucks on a mine site", "Operated haul trucks on [12-hour shifts] and completed every pre-start check"],
+    ["Made coffee", "Prepared [up to 300 coffees a day] and trained two junior baristas"],
+    ["Cared for older people", "Supported [12 aged care residents per shift] with meals, mobility and medication reminders"]
+   ]
+  }
+ },
+ "checks": {
+  "uk": {
+   "h": "Eight checks before you send a UK CV",
+   "items": ["It fits on two sides of A4.", "Your name is the title, not “Curriculum Vitae”.", "There is no photo, age or marital status.", "Your town is there, your street is not.", "Your profile names the job you want.", "Your newest job comes first.", "Your degree class is there if you graduated recently.", "The file name has your name in it."]
+  },
+  "ae": {
+   "h": "Eight checks before you send a UAE CV",
+   "items": ["It fits on one or two pages.", "Your visa status is near the top.", "Your start date is a real month, not “immediate”.", "Your phone number has its country code.", "Each language has a level.", "The photo, if you use one, is recent and plain.", "Unknown employers have a short description.", "There is no passport number and no copy of your ID."]
+  },
+  "us": {
+   "h": "Eight checks before you send a US resume",
+   "items": ["It fits on one page, or two with long experience.", "The page size is US Letter.", "There is no photo, age or marital status.", "Your city and state are there, your street is not.", "Most lines start with a verb.", "At least three lines have a number you can explain.", "It uses the same words as the job ad, where they are true.", "“References available upon request” is gone."]
+  },
+  "au": {
+   "h": "Eight checks before you send an Australian resume",
+   "items": ["It has one to three pages.", "There is no photo and no date of birth.", "Your suburb or city and your mobile number are there.", "Your right to work is clear if you are not a citizen.", "Tickets and licences have an end date.", "Your newest job comes first.", "Two referees are ready, and they know you may call on them.", "The page size is A4."]
+  }
+ },
+ "portrait": {
+  "h": "The right portrait for a UAE CV",
+  "p": "A portrait is optional in the UAE. It is common for hotels, luxury shops and airlines.",
+  "heads": ["Clothes", "Background", "Expression"],
+  "cards": [
+   ["Hotels", "hotel", "Dark jacket, plain shirt", "Light grey", "Warm, with a slight smile"],
+   ["Luxury retail", "retail", "Simple and well cut, little jewellery", "White or cream", "Calm"],
+   ["Airlines", "airline", "Business dress, hair away from the face", "Plain white", "Open smile"]
+  ],
+  "all": ["For everyone", "Use a photo from the last year. Show head and shoulders. No selfie, sunglasses or filter."],
+  "out": "Applying to a multinational or for a senior role? You can leave the portrait out.",
+  "source": ["GulfTalent", "https://www.gulftalent.com/resources/dubai-jobs-guide/building-your-profile"]
+ },
+ "layout": {
+  "uk": {
+   "h": "Small choices that make a UK CV look calm",
+   "items": [
+    ["One typeface.", "Use one family in two weights. Bold is for job titles only.", "type"],
+    ["Space before size.", "If the page feels full, cut a line before you make the text smaller.", "space"],
+    ["One colour.", "Dark blue, green or burgundy, on headings only.", "colour"],
+    ["A quiet second page.", "Repeat your name at the top and leave the end of the page empty if you need to.", "second"]
+   ]
+  },
+  "us": {
+   "h": "How to fit one page and keep it elegant",
+   "items": [
+    ["Text at 10 to 11 points.", "Smaller text looks crowded when it is printed.", "size"],
+    ["Margins of at least half an inch.", "They frame the page on US Letter.", "margins"],
+    ["Three to five lines for recent jobs.", "One line is enough for old ones.", "jobs"],
+    ["Color in one place.", "Your name or your headings, not both.", "name"]
+   ]
+  },
+  "au": {
+   "h": "A longer resume that stays easy to read",
+   "items": [
+    ["Clear first page.", "Put your summary, key skills and latest job there.", "first"],
+    ["Same heading style on every page.", "The reader should never look for where a section starts.", "headings"],
+    ["Page numbers.", "Useful as soon as you go past one page.", "numbers"],
+    ["Tickets in a short list.", "Name, number if needed, end date.", "tickets"]
+   ]
+  }
+ }
+}

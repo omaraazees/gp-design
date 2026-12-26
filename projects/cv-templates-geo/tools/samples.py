@@ -67,14 +67,14 @@ if __name__ == "__main__":
             for t, who in all_people[geo].items():
                 item = [t, who, SAMPLES["portraits"][brand].get(t, slug(t)), ""]
                 todo.append((item, f"{out}/{brand}/{slug(t)}.webp"))
-                if brand == "cv-lite" and t in SAMPLES["hero"]:
+                if brand == "cv-lite" and t in SAMPLES["hero"][geo]:
                     todo += [(item[:3] + [c], f"{out}/{brand}/{slug(t)}-{c}.webp") for c, _ in COLORS[t][1:]]
         for i in range(0, 0 if only_og else len(todo), 6): b = todo[i:i + 6]; jobs.append((geo, photos, [x[0] for x in b], 2, 720, [x[1] for x in b]))
         t, cs = OG[geo]; who = SAMPLES["people"]["cv-lite"][geo].get(t, ""); pic = SAMPLES["portraits"]["cv-lite"].get(t, slug(t))
         jobs.append((geo, photos, [[t, who, pic, "" if c == COLORS[t][0][0] else c] for c in cs], 4, 2160, [f"{PROJECT}/og/templates/lite-{geo}-{i}.webp" for i in range(3)]))
         jobs.append((geo, photos, [[OG_MAIN[geo], "", slug(OG_MAIN[geo]), ""]], 4, 2160, [f"{PROJECT}/og/templates/{geo}.webp"]))
         for brand in ("cv-elevator", "elegant-cv"):
-            three = SAMPLES["hero"][:3]
+            three = SAMPLES["og"]
             jobs.append((geo, photos, [[t, SAMPLES["people"][brand][geo].get(t, ""), SAMPLES["portraits"][brand].get(t, slug(t)), ""] for t in three], 3, 1440, [f"{PROJECT}/og/templates/{brand}-{geo}-{i}.webp" for i in range(3)]))
     file = f"{PROJECT}/src/tokyo.json"; tokyo = json.load(open(file)) if os.path.exists(file) else {}
     with ThreadPoolExecutor(4) as pool:

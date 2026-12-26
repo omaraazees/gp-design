@@ -28,18 +28,31 @@ Every filter is a page under its country, for example `cv-templates-uk/ats`:
 
 | Filter | Path | Templates | Brands and countries |
 | --- | --- | --- | --- |
-| ATS | `/ats` | 5 | all brands, all countries |
+| ATS | `/ats` | 4 | all brands, all countries |
 | Simple | `/simple` | 8, white page, little or no color | Resumedone, not Australia |
 | Modern | `/modern` | 10, bold header or side column | Resumedone and CV Lite, not Australia |
 | Creative | `/creative` | 6, unusual layout | Resumedone and CV Lite, not Australia |
 | Word | `/word` | 16 | Resumedone and CV Lite, not Australia |
-| With photo | `/with-photo` | 20 | Resumedone, global page only. It has no chip in the filter bar |
+| With photo | `/with-photo` | 20 | Resumedone, global page only. The UAE pages have a chip that sorts in place |
 
-The filter bar and the categories are the same on every brand and country: ATS, Simple, Modern, Creative, Word. Where a filter has a page (table above) they link to it. Where it has none, the main page sorts its templates in place: the link is `#simple`, `main.js` hides the other cards and the address keeps the hash, so it can be shared and the back button works. That adds no page for search engines. To give such a filter its own page later, add the brand to `brands` or the country to `geos` in `filters.json` and write its copy. The live `/cv-templates/word` and `/cv-templates/with-photo` pages of CV Elevator and Elegant CV stay as they are and are linked under the FAQ.
+The filter bar and the categories are the same on every brand and country: ATS, Simple, Modern, Creative, Word. The UAE has one chip more, "With photo" (`chipIn` in `filters.json`). Where a filter has a page (table above) they link to it. Where it has none, the main page sorts its templates in place: the link is `#simple`, `main.js` hides the other cards and the address keeps the hash, so it can be shared and the back button works. That adds no page for search engines. To give such a filter its own page later, add the brand to `brands` or the country to `geos` in `filters.json` and write its copy. The live `/cv-templates/word` and `/cv-templates/with-photo` pages of CV Elevator and Elegant CV stay as they are and are linked under the FAQ.
 
 Simple, Modern and Creative come from `style` in `content.json`. Each template has exactly one style.
 
-**Sections** of a main page: hero, filter bar, templates, which template to choose, three steps, categories, country advice (good and weak first lines, five cards), moving from abroad, countries compared, closing band, FAQ. Every brand has the same sections, in the same order and built the same way: `ORDER` in `page.mjs`. A brand changes the copy, the look and the pictures. ATS pages have the live guide or a short one, the table and one tip.
+**Sections** of a main page: hero, filter bar and templates come first, FAQ and closing band last. What is between them has its own order per brand, `ORDER` in `page.mjs`, so the four sites do not read alike. White and tinted sections always take turns. The global page keeps the live article right after the templates and puts all US advice under "Applying in the US?". ATS pages have the live guide or a short one, the table and one tip.
+
+**Sections of one brand** (copy in `src/blocks.json`, never on another brand):
+
+| Brand | Section | Countries |
+| --- | --- | --- |
+| Resumedone | What large employers ask for, a table with a source link per employer and a FAQ item | all |
+| Resumedone | Licences and certificates | UAE |
+| CV Elevator | Four lines before and after, `[brackets]` get the marker | all |
+| CV Lite | Checks before you send, plain checkboxes. Nothing is stored | all |
+| Elegant CV | Portrait guide with three drawings | UAE |
+| Elegant CV | Layout guide with small drawings | UK, US, Australia |
+
+The drawings are in `src/drawings.mjs`. No employer logo, uniform or company color anywhere. The tables turn into one card per row on phones. Employer rules were read on 25 December 2026: open every source again before launch and change the date in `blocks.json`. Two sources could not be opened from here: the Tesco FAQ (server error) and MOHAP (no answer).
 
 Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sits at the root, for example `resumedone.co/cv-templates-uk`. `/uk/` is the Ukrainian locale on resumedone.co, so the UK page needs a flat route.
 
@@ -110,7 +123,7 @@ Every brand has its own text on every page: title, description, intro, template 
 These points change what the page may promise:
 
 1. **Photo**: 20 templates have a photo slot. Does each layout close the gap when there is no photo? The samples assume it does.
-2. **ATS**: we read the text order of PDFs made from the design system HTML, not from the product. Tokyo, Oslo and Gibraltar came out in order, Napoli almost. **Budapest did not: its two columns were mixed.** It is in the ATS list because the live page has it. Test the product PDF, and take Budapest out if it fails there as well. The pages do not say "tested" anywhere.
+2. **ATS**: we read the text order of PDFs made from the design system HTML, not from the product. Tokyo, Oslo and Gibraltar came out in order, Napoli almost. **Budapest did not: its two columns were mixed**, so it is no longer an ATS template here and every count says four. The live page still lists it: change it there too. The pages do not say "tested" anywhere.
 3. **US Letter**: the pages say "Choose your page size in the builder". Check that the builder has this choice.
 4. **Photo prompt**: cards on the UAE and global pages open the builder with `uploadPhotoConfirmation=addPhotoNow`, like the live cards. UK and Australian cards use `skipForNow`, because the advice there is to leave the photo out.
 
@@ -120,7 +133,7 @@ Open points before CV Lite can go live:
 - **LinkedIn**: `cv-lite.com/linkedin-to-resume` redirects to `/linkedin-to-cv`, which is a 404 (24 Dec 2026). CV Lite does not mention the LinkedIn import.
 - **Header button**: 44px high on CV Lite and CV Elevator, because it stays on phones. On Resumedone it is 40px, as in `SiteHeader`, and leaves at 980px. Elegant CV has a text link only.
 - **Tip on the ATS pages** (`.rd-tip`): as wide as the block above it, so both edges line up. At 1200px every tip fits on one line; keep a tip under 135 characters.
-- **Header**: a simple version with the logo and one button. Use the live header of cv-lite.com if it has more. Footer links and prices follow the live site of each brand. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
+- **Header**: a simple version with the logo and one button. Use the live header of cv-lite.com if it has more. Footer links, plans and company follow the live site of each brand, read on 26 December 2026: `src/footers.json`. The four sites belong to four companies, and CV Elevator shows the starter plan only. The word for the document follows the country: CV in the UK and the UAE, resume in the US. Do the same in the product's own footer.
 
 ## Files
 
@@ -131,6 +144,9 @@ Open points before CV Lite can go live:
 - `src/filters.json`: filter pages: label, category card, title, intro, advice and FAQ per country
 - `src/locales.json`: languages of the live `/resume-templates` pages, for hreflang
 - `src/page.mjs`: the markup, metadata and structured data
+- `src/blocks.json`: the sections of one brand, see above
+- `src/drawings.mjs`: portraits and small pages of the Elegant CV guides
+- `src/footers.json`: footer links, plans and company per brand
 - `src/colors.json`: template colors of the CV Lite hero
 - `assets/cv-lite.css`: the CV Lite look, loaded after the other two stylesheets
 - `assets/cv-lite.js`: swatches, step scenes and category scenes of CV Lite, loaded before `main.js`
@@ -155,10 +171,10 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 ## Behavior
 
 - **CTAs**: "Upload my CV" (`/upload-resume`) and "Create new CV" (`/onboard/start`), in the hero and in the closing band. "From abroad" has the Upload button only. The header has "Create new CV" on CV Lite. Resumedone has `SiteHeader` of the design system, 80px high: language, Login and "Get started", as the blue primary button instead of the live white one, 40px high with 12px corners. Up to 980px Login is an icon and "Get started" leaves, as on the live site. The US page says resume. Template cards keep "Use template".
-- **Hero templates**: the popular ones, chosen by the client: Budapest, Riga, Vienna, Tokyo. Same order for every brand and country, `hero` in `src/samples.json`.
+- **Hero templates**: UK and Australia open with Tokyo, Prague, Chicago and Sydney, which have no photo. The UAE and the global page keep the popular ones: Budapest, Riga, Vienna, Tokyo. `hero` per country in `src/samples.json`. The share images still show the old four, `og` in the same file.
 - **Table links**: a template name goes to its card. If that card is still folded away, the list opens first. "See all templates" opens the whole list.
 - **Copy buttons** in "from abroad": the icon turns into a check for 1.5 seconds.
-- **Tables**: real `table` elements. On a phone the first column stays and the rest scrolls sideways.
+- **Tables**: real `table` elements. On a phone the first column stays and the rest scrolls sideways. The employer and licence tables become cards instead.
 - **Filter bar**: links, not buttons. The ones with `data-filter` sort the page in place. It stays 12px from the top while the templates scroll and leaves with the last one. On a phone it scrolls to the active filter.
 - **Filters in the preview**: `preview/index.html` follows links itself, but leaves filters and `#` links to the page. Opening the page again would undo the filter.
 - **Between filter pages**: a cross-document view transition (`@view-transition` in `motion.css`). The dark pill slides and templates on both pages move to their new place in 380ms. It needs a full page load on the same domain. If the product uses client-side routing, use `document.startViewTransition` with the same names. A browser without support just opens the page.
@@ -171,6 +187,8 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 - **Categories**: each card opens a filter page, or goes up to the templates and sorts them. In the pictures, the scan ticks each row as it passes, the page writes itself, the two files fan out once.
 - **Button icons**: on hover the upload arrow travels up through its file and the Create file (Phosphor `file-plus`, on every brand) tips 6 degrees while its plus grows, both on the same spring. Leaving early turns the movement around.
 - **Section by section**: each card icon plays once when it comes into view, 110ms apart in a row, and again when a mouse enters the card. The shapes are Phosphor duotone split into parts, in `src/section-icons.mjs`. The advice on filter pages uses the same icons and timing.
+- **Checks (CV Lite)**: the whole row is the label. The tick pops in on a spring, the row presses in a little. Works without JavaScript.
+- **Portraits (Elegant CV)**: the three sitters step into their frame once, 70ms apart.
 - **Steps**: three short scenes in `SCENES` (pick, type, download). They start when the mockup is on screen and go back to the finished state when it leaves.
 - **Closing pages**: rise once when the band comes into view.
 - **FAQ**: native `details` with a shared `name`, so one answer is open at a time.
