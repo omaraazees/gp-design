@@ -177,11 +177,15 @@ On purpose different from the system:
 - The favicon comes from the site itself, the page does not set one.
 - All links of the page were checked on 25 Dec 2026 and answer with 200.
 
+## Decided
+
+- **An upload opens the builder**, as on the rest of Resumedone (26 Dec 2026). The check is on the last step there, so step 2 of the page says "Open the Finish it step and choose Proofread resume". Change that step in all languages if the check moves.
+- **Proofread works before paying** (26 Dec 2026). A subscription is needed for the PDF or Word download only, as the page says.
+
 ## Confirm before launch
 
 | Point | Used on the page | Why |
 | --- | --- | --- |
-| Where an upload lands | "Open the Finish it step" in step 2 | Today the check is on the last step of the builder. A visitor from this page expects the results right after the upload. Best fix: open the proofread results directly |
 | Upload formats | PDF, Word, ODT, TXT, RTF, HTML, JPG, PNG, HEIC | Read from the upload field on 16 Dec 2026 |
 | Languages | Not mentioned | If the check supports more than English, add it. The top result for the main query accepts English resumes only |
 | Layout stays the same after a fix | Comparison and questions | Longer text can move a line to the next page |
