@@ -1,6 +1,6 @@
 # Handoff - Resume samples
 
-The Resumedone resume sample page and the samples hub, as built on feat, with the two changes requested on 24 Dec 2026: a CTA banner under the sample and a more visible Get started button.
+The Resumedone resume sample page and the samples hub, as built on feat, with the changes requested since: a CTA banner under the sample and a more visible Get started button (24 Dec 2026), and the Create my resume with AI actions (26 Dec 2026).
 
 ## Get this project
 
@@ -23,7 +23,7 @@ Local: http://localhost:4810/resume-samples/resumedone/resume-samples/full-stack
 
 ## What is in this folder
 
-- `src/sample.html` and `src/hub.html`: the two pages, rendered once from the prototype. `project.mjs` fills in the asset path, the site address and the banner text (EN or FR).
+- `src/sample.html` and `src/hub.html`: the two pages, rendered once from the prototype. `project.mjs` fills in the asset path, the site address and the text of the sidebar buttons, popup and banner (EN or FR).
 - `assets/hub.js`: the hub's category chips, search, See more and Show 12 more samples. Without JavaScript the hub still shows every chip and the first 12 samples.
 - `assets/img/`: thumbnails, logo and icons. `sample-cv-full-stack-developer.webp` is the sample resume as an image at 2x (794 x 1123), the way the live page shows its preview.
 - `assets/og/resumedone/`: share images for the sample page and the hub.
@@ -32,7 +32,42 @@ Local: http://localhost:4810/resume-samples/resumedone/resume-samples/full-stack
 
 Review without the repo: https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v has the three pages as they are. Move between them with the links in the design: the breadcrumb and the first hub card for the hub, the language link in the header for the FR banner (hidden on phones, as in the design). Resize the window to see the other widths.
 
+## Change on 26 Dec 2026: Create my resume with AI
+
+Requested: a way to start with AI in three places on every sample page. **This section replaces the 24 Dec section below wherever the two differ** (banner text, button fill, width, icons, the phone bar).
+
+| Place | Actions, in order | Look |
+| --- | --- | --- |
+| Sidebar, above the sample details | Create my resume with AI, Use this template | filled, outlined |
+| Resume image | Create my resume, opens the popup | filled on hover; outlined and always visible on touch |
+| Popup | Create my resume with AI, Use this content to create my resume | filled, outlined |
+| Banner under the resume | Use this template, Create my resume with AI | outlined, filled |
+| Bottom bar, up to 1100 px | Create my resume with AI (was Use this sample) | filled |
+
+| Text | EN | FR (draft, needs a native check) |
+| --- | --- | --- |
+| AI button | Create my resume with AI | Créer mon CV avec l’IA |
+| Image button | Create my resume | Créer mon CV |
+| Popup headline | Like this resume? | Ce CV vous plaît ? |
+| Popup text | Create your own professional resume in minutes with AI. | Créez votre CV professionnel en quelques minutes avec l’IA. |
+| Popup button 2 | Use this content to create my resume | Utiliser ce contenu pour créer mon CV |
+| Banner subline | Edit this one, or create your own with AI. | Modifiez celui-ci ou créez le vôtre avec l’IA. |
+
+- **Links.** Create my resume with AI goes to the builder, `/onboard/start`. Use this template and Use this content to create my resume need the builder prefilled with this sample; they are `#` in the prototype. Confirm that both do the same thing.
+- **One main action.** AI is the filled button everywhere, so the same action always looks the same. White on `#1688FE` is 3.5:1, the approved exception for CTAs that match the live site.
+- **Buttons.** 52 px high, radius 12 px, 18/700, no icons: the labels are long and must fit in 54 languages, so they wrap instead of being cut. Height is a minimum (`min-height`) in the sidebar and popup.
+- **Image button.** With a mouse it appears after 80 ms (fade and 6 px rise, 160 ms ease-out) while the pointer is on the resume, and sticks 32 px above the bottom of the screen because the resume is taller than most screens. Keyboard focus shows it too. On touch it sits at the bottom of the image. The popup opens on click, never on hover.
+- **Popup.** Native `<dialog>`, max 480 px wide, radius 12 px, `--shadow-modal`, `--overlay`. Opens in 220 ms from scale 0.96, closes in 150 ms. CSS transitions, so it can be closed while it opens. Closes with the cross (44 px), Escape, a click on the backdrop, or a link; focus returns to the image button. The page behind does not scroll or shift.
+- **Bottom bar.** Slides away while the banner buttons are on screen, so the same button is not shown twice.
+- **Reduced motion.** The popup and image button only fade; the bar switches without sliding.
+- **Banner layout.** Button row max 640 px; below 720 px the buttons stack, max 400 px.
+- **Tracking** (`data-track`): `sample_sidebar_create_ai`, `sample_sidebar_use_template`, `sample_preview_open`, `sample_popup_create_ai`, `sample_popup_use_content`, `sample_bar_create_ai`. The banner keeps `sample_cta_use_template` and `sample_cta_create_resume`.
+- The breadcrumb and See all IT samples now link to the hub.
+- Checked in Chromium at 1440, 768, 390 and 320 px, EN and FR. Still to check on a real iPhone: scroll lock behind the popup.
+
 ## Change on 24 Dec 2026: CTA banner under the sample
+
+The 26 Dec section above is newer and wins where the two differ.
 
 Requested: a CTA banner on all resume sample pages (EN and FR), directly under the resume preview image. The text is fixed and the same on every page.
 
