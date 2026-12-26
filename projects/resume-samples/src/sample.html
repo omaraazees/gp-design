@@ -98,24 +98,31 @@ body{margin:0}
 .side-cta{display:flex;flex-direction:column;gap:11px}
 .side-cta a{min-height:52px;box-sizing:border-box;padding:6px 11px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;line-height:22px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center}
 .cv-sheet{position:relative}
-/* The whole resume opens the popup; the button names the action and is always visible.
-   With a mouse, the resume answers as one object: blue edge, dark foot, and the button fills. All together, no delays.
-   The sheet is taller than most screens, so its foot sticks to the bottom of the screen while the resume is in view. */
+/* The whole resume opens the popup. On touch, a labelled button sits at its foot.
+   With a mouse there is no separate button: #ai-open covers the resume unseen, and the pointer itself becomes a blue
+   arrow that carries the button's label. The arrow is the mouse, so it never lags; only the label has motion. */
 .cv-sheet img{cursor:pointer}
 .cv-over{position:absolute;inset:0;display:flex;align-items:flex-end;pointer-events:none}
 .cv-foot{position:relative;width:100%;box-sizing:border-box;padding:0 16px 24px;display:flex;justify-content:center}
 .cv-over .btn-primary{position:relative;pointer-events:auto;min-height:52px;padding:0 24px;border:0;border-radius:12px;background:var(--bg-primary);color:var(--button-secondary-fg);font-family:inherit;font-size:18px;line-height:24px;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--button-secondary-border),var(--shadow-lg);cursor:pointer}
 .cv-sheet img:active+.cv-over .btn-primary{transform:scale(.97)}
-@media (hover:hover) and (pointer:fine){
-.cv-foot{position:sticky;bottom:0;padding:96px 16px 32px}
-.cv-foot::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgb(29 44 67/.8),rgb(29 44 67/.68) 25%,rgb(29 44 67/.4) 50%,rgb(29 44 67/.13) 75%,rgb(29 44 67/0));opacity:0;transition:opacity 180ms var(--ease-out)}
-.cv-over::after{content:"";position:absolute;inset:0;box-shadow:0 0 0 3px var(--bg-brand-solid);opacity:0;transition:opacity 180ms var(--ease-out)}
-.cv-over .btn-primary{transition:background-color 180ms var(--ease-out),color 180ms var(--ease-out),box-shadow 180ms var(--ease-out),scale 180ms var(--ease-out),transform 160ms var(--ease-out)}
-.cv-sheet:hover .cv-foot::before,.cv-sheet:hover .cv-over::after{opacity:1}
-.cv-sheet:hover .btn-primary{background:var(--bg-brand-solid);color:var(--text-white);box-shadow:inset 0 0 0 1.5px var(--bg-brand-solid),var(--shadow-lg);scale:1.06}
-}
-@media (hover:hover) and (pointer:fine) and (max-width:1100px){.cv-foot{bottom:80px}}
 @media (max-width:640px){.cv-over .btn-primary{min-height:48px;padding:0 20px;font-size:16px}}
+.cv-cur{display:none}
+@media (hover:hover) and (pointer:fine){
+.cv-foot{position:absolute;inset:0;padding:0}
+.cv-over .btn-primary#ai-open{position:absolute;inset:0;width:100%;padding:0;border-radius:0;background:none!important;color:transparent!important;box-shadow:none;transform:none!important}
+.cv-sheet[data-in] #ai-open{cursor:none}
+#ai-open:focus-visible{outline:3px solid var(--wordmark);outline-offset:3px}
+.cv-over::before{content:"";position:absolute;inset:0;box-shadow:0 0 0 3px var(--bg-brand-solid);opacity:0;transition:opacity 120ms var(--ease-out)}
+.cv-sheet:hover .cv-over::before{opacity:1}
+.cv-cur{display:block;position:fixed;left:0;top:0;z-index:30;pointer-events:none;visibility:hidden;opacity:0;transition:opacity 100ms var(--ease-out),visibility 100ms}
+.cv-cur[data-on]{visibility:visible;opacity:1;transition-duration:0s}
+.cv-cur svg{display:block;width:32px;height:32px;filter:drop-shadow(0 2px 4px rgb(29 44 67/.3))}
+.cv-cur span{position:absolute;left:24px;top:28px;padding:11px 18px;border-radius:4px 24px 24px;background:var(--bg-brand-solid);color:var(--text-white);font-size:20px;line-height:24px;font-weight:700;white-space:nowrap;box-shadow:var(--shadow-lg);transform-origin:0 0;scale:.9;transition:scale 160ms var(--ease-out)}
+.cv-cur[data-on] span{scale:1}
+.cv-cur[data-on][data-down] span{scale:.95}
+.cv-cur[data-left] span{left:auto;right:8px;border-radius:24px 4px 24px 24px;transform-origin:100% 0}
+}
 /* The bottom bar steps aside while the banner shows the same button. */
 .m-only{transition:transform 200ms var(--ease-out),visibility 200ms}
 .m-only[data-off]{transform:translateY(100%);visibility:hidden}
@@ -138,7 +145,7 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 @media (hover:hover) and (pointer:fine){.ai-pop-x:hover{background:rgb(29 44 67/.08)}}
 @media (max-width:480px){.ai-pop-body{padding:24px 20px 20px}.ai-pop-pic{height:144px}.ai-pop h2{font-size:24px;line-height:32px}.ai-pop-btns a{font-size:16px;line-height:20px}}
 @media (max-height:520px){.ai-pop-pic{display:none}}
-@media (prefers-reduced-motion:reduce){.m-only{transition:none}.ai-pop,.ai-pop[open]{transform:none}.cv-sheet .btn-primary{scale:none!important;transform:none!important}@starting-style{.ai-pop[open]{transform:none}}}
+@media (prefers-reduced-motion:reduce){.m-only{transition:none}.ai-pop,.ai-pop[open]{transform:none}.cv-sheet .btn-primary{transform:none!important}.cv-cur span{scale:none!important}@starting-style{.ai-pop[open]{transform:none}}}
 </style>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
@@ -185,6 +192,7 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 <div class="cv-sheet">
 <img src="{{A}}/img/sample-cv-full-stack-developer.webp" alt="Full Stack Developer sample resume" width="794" height="1123" fetchpriority="high" style="display: block; width: 100%; height: auto; aspect-ratio: 794 / 1123; background: var(--bg-primary); box-shadow: 0 1px 2px rgba(0,0,0,.08)">
 <div class="cv-over"><div class="cv-foot"><button type="button" class="btn-primary" id="ai-open" lang="{{ctaLang}}" aria-haspopup="dialog" aria-controls="ai-pop" data-track="sample_preview_open">{{ctaCreate}}</button></div></div>
+<div class="cv-cur" lang="{{ctaLang}}" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 3l9.5 25 4.2-10.8L27.5 13z" fill="var(--bg-brand-solid)" stroke="var(--bg-primary)" stroke-width="2" stroke-linejoin="round"></path></svg><span>{{ctaCreate}}</span></div>
 </div>
 </article>
 <div class="cta-band" lang="{{ctaLang}}">
@@ -324,7 +332,35 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 {
   const pop = document.getElementById("ai-pop"), open = document.getElementById("ai-open"), root = document.documentElement;
   // The picture is a bigger target for the same button. Focus goes to the button first, so it returns there on close.
-  document.querySelector(".cv-sheet img").addEventListener("click", () => { open.focus({ preventScroll: true }); open.click(); });
+  const sheet = document.querySelector(".cv-sheet");
+  sheet.querySelector("img").addEventListener("click", () => { open.focus({ preventScroll: true }); open.click(); });
+  // The pointer over the resume: an arrow with the label, which moves to the left side near the edge of the screen.
+  const cur = sheet.querySelector(".cv-cur"), tag = cur.querySelector("span");
+  const point = (x, y) => {
+    cur.style.transform = `translate(${x - 3}px,${y - 3}px)`;
+    cur.toggleAttribute("data-left", x + tag.offsetWidth + 40 > root.clientWidth);
+    cur.setAttribute("data-on", "");
+  };
+  const away = () => { cur.removeAttribute("data-on"); cur.removeAttribute("data-down"); sheet.removeAttribute("data-in"); };
+  sheet.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse") return;
+    point(e.clientX, e.clientY);
+    sheet.setAttribute("data-in", "");
+  });
+  sheet.addEventListener("pointerdown", () => cur.setAttribute("data-down", ""));
+  addEventListener("pointerup", () => cur.removeAttribute("data-down"));
+  sheet.addEventListener("pointerleave", away);
+  open.addEventListener("click", away);
+  open.addEventListener("blur", away);
+  // Tabbing to the resume shows the same arrow in the middle of its visible part, so the action has a name on screen.
+  let tab = false;
+  addEventListener("keydown", (e) => { tab = e.key === "Tab"; }, true);
+  addEventListener("pointerdown", () => { tab = false; }, true);
+  open.addEventListener("focus", () => requestAnimationFrame(() => {
+    if (!tab) return;
+    const r = sheet.getBoundingClientRect();
+    point(r.left + r.width / 2, (Math.max(r.top, 0) + Math.min(r.bottom, innerHeight)) / 2);
+  }));
   open.addEventListener("click", () => {
     // Lock the page behind the popup and keep its width when the scrollbar goes.
     root.style.paddingRight = `${innerWidth - root.clientWidth}px`;
