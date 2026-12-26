@@ -1,7 +1,7 @@
 {
   "lang": "da",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "CV tjek med AI: Stavning og Grammatik",
   "description": "Få tjekket dit CV med AI. Find fejl i stavning, grammatik og tegnsætning, se hver rettelse før og efter, og anvend den direkte i CV'et.",
   "crumb": "CV tjek",
@@ -155,8 +155,8 @@
       "Ja. AI er god til stavning, ental og flertal, manglende ord og oplysninger, der står to gange. Den ved ikke, om dine datoer, tal og jobtitler er rigtige, så læs selv CV'et, før du sender det."
     ],
     [
-      "Skal jeg have et abonnement?",
-      "Ja, for at downloade dit CV som PDF eller Word. Starter-planen koster $0.60 for de første 3 dage og fortsætter derefter til $29.99 om måneden."
+      "Hvad er typiske fejl i et CV?",
+      "Slåfejl, grammatiske fejl, datoer, der ikke passer sammen, oplysninger, der står to gange, og gamle kontaktoplysninger. En anden fejl er at sende det samme CV til alle job. Resumedones tjek finder fejl i stavning, grammatik og tegnsætning og gentagne oplysninger. Tjek selv datoer, kontaktoplysninger, og om CV'et passer til jobopslaget."
     ],
     [
       "Bliver mit CV skrevet om?",

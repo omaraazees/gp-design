@@ -1,7 +1,7 @@
 {
   "lang": "hu",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Önéletrajz Ellenőrzés MI-vel: Helyesírás és Nyelvtan",
   "description": "Ellenőriztesse önéletrajzát MI-vel. Találja meg a helyesírási, nyelvtani és központozási hibákat, és javítsa ki őket közvetlenül az önéletrajzban.",
   "crumb": "Önéletrajz ellenőrzés",
@@ -155,8 +155,8 @@
       "Igen. Az MI jól megtalálja az elírásokat, a hiányzó ragokat és szavakat, valamint a kétszer szereplő adatokat. Azt nem tudja, igazak-e a dátumok, számok és munkakörök, ezért küldés előtt olvassa el az önéletrajzát."
     ],
     [
-      "Szükségem van előfizetésre?",
-      "Igen, az önéletrajz PDF vagy Word formátumú letöltéséhez. A Starter csomag az első 3 napra $0.60, utána havi $29.99 áron folytatódik."
+      "Melyek a gyakori hibák az önéletrajzban?",
+      "Elírások, nyelvtani hibák, egymásnak ellentmondó dátumok, kétszer szereplő adatok és régi elérhetőségek. További hiba, ha minden állásra ugyanazt az önéletrajzot küldi el. A Resumedone ellenőrzése megtalálja a helyesírási, nyelvtani és központozási hibákat és az ismétlődő adatokat. A dátumokat, az elérhetőségeket és az álláshirdetéshez való illeszkedést ellenőrizze saját maga."
     ],
     [
       "Átírja az ellenőrző az önéletrajzomat?",

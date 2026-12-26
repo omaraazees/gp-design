@@ -1,7 +1,7 @@
 {
   "lang": "sv",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Granska CV med AI: Stavning och Grammatik",
   "description": "Granska ditt CV med AI. Hitta fel i stavning, grammatik och skiljetecken, se varje rättning före och efter och inför den direkt i ditt CV.",
   "crumb": "CV granskning",
@@ -155,8 +155,8 @@
       "Ja. AI är bra på stavning, singular och plural, saknade ord och uppgifter som står två gånger. Den vet inte om datum, siffror och jobbtitlar stämmer, så läs ditt CV själv innan du skickar det."
     ],
     [
-      "Behöver jag ett abonnemang?",
-      "Ja, för att ladda ner ditt CV som PDF eller Word. Starter-planen kostar $0.60 för de första 3 dagarna och fortsätter sedan för $29.99 per månad."
+      "Vilka är vanliga fel i ett CV?",
+      "Skrivfel, grammatikfel, datum som inte stämmer, uppgifter som står två gånger och gamla kontaktuppgifter. Ett annat fel är att skicka samma CV till alla jobb. Resumedones granskning hittar fel i stavning, grammatik och skiljetecken samt upprepade uppgifter. Kontrollera själv datum, kontaktuppgifter och om ditt CV passar jobbannonsen."
     ],
     [
       "Skrivs mitt CV om?",

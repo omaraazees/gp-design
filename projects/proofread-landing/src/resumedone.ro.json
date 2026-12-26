@@ -1,7 +1,7 @@
 {
   "lang": "ro",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Verificare CV cu AI: Ortografie și Gramatică",
   "description": "Verifică-ți CV-ul cu AI. Găsește greșeli de ortografie, gramatică și punctuație, compară fiecare corectură și aplic-o direct în CV.",
   "crumb": "Verificare CV",
@@ -155,8 +155,8 @@
       "Da. AI găsește bine greșelile de tastare, acordurile greșite, cuvintele lipsă și datele trecute de două ori. Nu știe dacă datele, cifrele și funcțiile sunt adevărate, așa că citește CV-ul înainte să îl trimiți."
     ],
     [
-      "Am nevoie de abonament?",
-      "Da, pentru a descărca CV-ul în PDF sau Word. Planul Starter costă $0.60 pentru primele 3 zile, apoi continuă la $29.99 pe lună."
+      "Care sunt greșelile frecvente într-un CV?",
+      "Greșeli de tastare, greșeli de gramatică, date calendaristice care nu se potrivesc, informații trecute de două ori și date de contact vechi. O altă greșeală este să trimiți același CV la toate joburile. Verificarea Resumedone găsește greșeli de ortografie, gramatică și punctuație și informații repetate. Verifică tu perioadele, datele de contact și potrivirea cu anunțul."
     ],
     [
       "Îmi rescrie verificarea CV-ul?",

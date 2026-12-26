@@ -2,7 +2,7 @@
   "lang": "no",
   "locale": "nb-NO",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "CV sjekk med AI: Stavefeil og Grammatikk",
   "description": "Ta en CV sjekk med AI. Finn feil i staving, grammatikk og tegnsetting, se hver rettelse før og etter, og bruk den direkte i CV-en.",
   "crumb": "CV sjekk",
@@ -156,8 +156,8 @@
       "Ja. AI er god på staving, entall og flertall, manglende ord og opplysninger som står to ganger. Den vet ikke om datoer, tall og stillingstitler stemmer, så les CV-en selv før du sender den."
     ],
     [
-      "Trenger jeg abonnement?",
-      "Ja, for å laste ned CV-en som PDF eller Word. Starter-planen koster $0.60 for de første 3 dagene og fortsetter deretter til $29.99 per måned."
+      "Hva er vanlige feil i en CV?",
+      "Skrivefeil, grammatiske feil, datoer som ikke stemmer, opplysninger som står to ganger og gammel kontaktinformasjon. En annen feil er å sende den samme CV-en til alle jobber. Sjekken til Resumedone finner feil i rettskriving, grammatikk og tegnsetting og gjentatte opplysninger. Sjekk selv datoer, kontaktinformasjon og om CV-en passer til stillingsannonsen."
     ],
     [
       "Blir CV-en min skrevet om?",

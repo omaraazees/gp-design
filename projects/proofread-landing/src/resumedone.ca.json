@@ -1,7 +1,7 @@
 {
   "lang": "ca",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Corrector de Currículum amb IA: Ortografia i Gramàtica",
   "description": "Corregeix el currículum amb IA. Troba errors d'ortografia, gramàtica i puntuació, compara cada correcció i aplica-la al mateix currículum.",
   "crumb": "Corrector de currículum",
@@ -155,8 +155,8 @@
       "Sí. La IA va bé per a l'ortografia, la concordança, les paraules que falten i les dades repetides. No sap si les dates, les xifres i els càrrecs són certs, així que llegeix el currículum abans d'enviar-lo."
     ],
     [
-      "Necessito una subscripció?",
-      "Sí, per baixar el currículum en PDF o Word. El pla Starter costa $0.60 els primers 3 dies i després continua a $29.99 al mes."
+      "Quins són els errors comuns en un currículum?",
+      "Faltes d'ortografia, errors gramaticals, dates que no quadren, dades repetides i dades de contacte antigues. Un altre és enviar el mateix currículum a totes les ofertes. El corrector de Resumedone troba errors d'ortografia, gramàtica i puntuació i dades repetides. Revisa tu les dates, el contacte i si el currículum encaixa amb l'oferta."
     ],
     [
       "El corrector reescriurà el meu currículum?",

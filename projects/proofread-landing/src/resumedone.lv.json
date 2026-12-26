@@ -1,7 +1,7 @@
 {
   "lang": "lv",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "CV Labošana ar MI: Pareizrakstība un Gramatika",
   "description": "Izlabojiet CV ar mākslīgo intelektu. Atrodiet pareizrakstības, gramatikas un pieturzīmju kļūdas un ieviesiet labojumus tieši savā CV.",
   "crumb": "CV labošana",
@@ -155,8 +155,8 @@
       "Jā. MI labi atrod pareizrakstības kļūdas, vienskaitļa un daudzskaitļa kļūdas, trūkstošus vārdus un informāciju, kas minēta divreiz. Tas nezina, vai datumi, skaitļi un amati ir pareizi, tāpēc pirms nosūtīšanas izlasiet CV paši."
     ],
     [
-      "Vai man vajag abonementu?",
-      "Jā, lai lejupielādētu CV kā PDF vai Word. Starter plāns maksā $0.60 par pirmajām 3 dienām un pēc tam turpinās par $29.99 mēnesī."
+      "Kādas ir biežas kļūdas CV?",
+      "Drukas kļūdas, gramatikas kļūdas, datumi, kas nesakrīt, divreiz ierakstīta informācija un veca kontaktinformācija. Vēl viena kļūda ir sūtīt vienu un to pašu CV uz visām vakancēm. Resumedone pārbaude atrod pareizrakstības, gramatikas un pieturzīmju kļūdas un atkārtotu informāciju. Datumus, kontaktinformāciju un atbilstību sludinājumam pārbaudiet paši."
     ],
     [
       "Vai pārbaude pārrakstīs manu CV?",

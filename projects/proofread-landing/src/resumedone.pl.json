@@ -1,7 +1,7 @@
 {
   "lang": "pl",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Sprawdzenie CV z AI: Ortografia i Gramatyka",
   "description": "Sprawdź CV z pomocą AI. Znajdź błędy w ortografii, gramatyce i interpunkcji, porównaj każdą poprawkę i zastosuj ją od razu w swoim CV.",
   "crumb": "Sprawdzenie CV",
@@ -155,8 +155,8 @@
       "Tak. AI dobrze znajduje literówki, błędy w przypadkach i liczbie, brakujące słowa i dane wpisane dwa razy. Nie wie, czy daty, liczby i stanowiska są prawdziwe, więc przeczytaj CV przed wysłaniem."
     ],
     [
-      "Czy potrzebuję subskrypcji?",
-      "Tak, aby pobrać CV w PDF lub Wordzie. Plan Starter kosztuje $0.60 za pierwsze 3 dni, a potem $29.99 miesięcznie."
+      "Jakie są częste błędy w CV?",
+      "Literówki, błędy gramatyczne, daty, które się nie zgadzają, dane podane dwa razy i stare dane kontaktowe. Kolejny błąd to wysyłanie tego samego CV na każde stanowisko. Narzędzie Resumedone znajduje błędy w pisowni, gramatyce i interpunkcji oraz powtórzone dane. Daty, dane kontaktowe i dopasowanie do ogłoszenia sprawdź samodzielnie."
     ],
     [
       "Czy narzędzie przepisze moje CV?",

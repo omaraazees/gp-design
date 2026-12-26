@@ -1,7 +1,7 @@
 {
   "lang": "is",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Yfirlestur Ferilskrár með Gervigreind: Stafsetning",
   "description": "Láttu gervigreind lesa ferilskrána yfir. Finndu villur í stafsetningu, málfræði og greinarmerkjum og settu leiðréttingar beint inn í ferilskrána.",
   "crumb": "Yfirlestur ferilskrár",
@@ -155,8 +155,8 @@
       "Já. Gervigreind er góð í stafsetningu, eintölu og fleirtölu, orðum sem vantar og upplýsingum sem koma tvisvar fyrir. Hún veit ekki hvort dagsetningar, tölur og starfsheiti eru rétt, svo lestu ferilskrána áður en þú sendir hana."
     ],
     [
-      "Þarf ég áskrift?",
-      "Já, til að sækja ferilskrána sem PDF eða Word. Starter-áskrift kostar $0.60 fyrstu 3 dagana og heldur svo áfram á $29.99 á mánuði."
+      "Hverjar eru algengar villur í ferilskrá?",
+      "Innsláttarvillur, málfræðivillur, dagsetningar sem stemma ekki, upplýsingar sem koma tvisvar fyrir og gamlar tengiliðaupplýsingar. Önnur mistök eru að senda sömu ferilskrána í öll störf. Yfirlestur Resumedone finnur villur í stafsetningu, málfræði og greinarmerkjum og endurteknar upplýsingar. Farðu yfir dagsetningar, tengiliðaupplýsingar og hvort ferilskráin passar við auglýsinguna."
     ],
     [
       "Er ferilskráin mín endurskrifuð?",

@@ -1,7 +1,7 @@
 {
   "lang": "tr",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Yapay Zeka ile CV Kontrol: Yazım ve Dil Bilgisi",
   "description": "CV'nizi yapay zeka ile kontrol edin. Yazım, dil bilgisi ve noktalama hatalarını bulun, her düzeltmeyi karşılaştırın ve doğrudan CV'nize uygulayın.",
   "crumb": "CV kontrol",
@@ -155,8 +155,8 @@
       "Evet. Yapay zeka yazım hatalarını, düşen ekleri, eksik kelimeleri ve iki kez yazılmış bilgileri iyi bulur. Tarihlerin, sayıların ve unvanların doğru olup olmadığını bilmez, bu yüzden göndermeden önce CV'nizi okuyun."
     ],
     [
-      "Aboneliğe ihtiyacım var mı?",
-      "Evet, CV'nizi PDF veya Word olarak indirmek için. Starter planı ilk 3 gün için $0.60, sonrasında ayda $29.99 tutar."
+      "Bir CV'de sık yapılan hatalar nelerdir?",
+      "Yazım hataları, dil bilgisi hataları, birbirini tutmayan tarihler, iki kez yazılan bilgiler ve eski iletişim bilgileri. Bir diğer hata, her işe aynı CV'yi göndermektir. Resumedone kontrolü yazım, dil bilgisi ve noktalama hatalarını ve tekrar eden bilgileri bulur. Tarihleri, iletişim bilgilerini ve CV'nin ilana uygunluğunu kendiniz kontrol edin."
     ],
     [
       "Kontrol CV'mi yeniden yazar mı?",

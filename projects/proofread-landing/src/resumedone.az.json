@@ -1,7 +1,7 @@
 {
   "lang": "az",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "AI ilə CV Yoxlama: Orfoqrafiya və Qrammatika",
   "description": "CV-nizi AI ilə yoxlayın. Orfoqrafiya, qrammatika və durğu işarəsi səhvlərini tapın, hər düzəlişi əvvəl və sonra görün, birbaşa CV-də tətbiq edin.",
   "crumb": "CV yoxlama",
@@ -155,8 +155,8 @@
       "Bəli. AI orfoqrafiyanı, düşmüş şəkilçiləri, tək və cəm formalarını və iki dəfə yazılmış məlumatları yaxşı tapır. Tarixlərin, rəqəmlərin və vəzifələrin doğru olduğunu bilmir, ona görə göndərməzdən əvvəl CV-ni özünüz oxuyun."
     ],
     [
-      "Abunəlik lazımdır?",
-      "Bəli, CV-ni PDF və ya Word kimi yükləmək üçün. Starter planı ilk 3 gün üçün $0.60, sonra ayda $29.99-dır."
+      "CV-də tez-tez rast gəlinən səhvlər hansılardır?",
+      "Yazı səhvləri, qrammatik səhvlər, uyğun gəlməyən tarixlər, iki dəfə yazılan məlumatlar və köhnə əlaqə məlumatları. Digər səhv hər işə eyni CV-ni göndərməkdir. Resumedone yoxlaması orfoqrafiya, qrammatika və durğu işarəsi səhvlərini və təkrarlanan məlumatları tapır. Tarixləri, əlaqə məlumatlarını və CV-nin elana uyğunluğunu özünüz yoxlayın."
     ],
     [
       "Yoxlama CV-mi yenidən yazacaq?",

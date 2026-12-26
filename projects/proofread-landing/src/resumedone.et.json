@@ -1,7 +1,7 @@
 {
   "lang": "et",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "CV Kontroll Tehisaruga: Õigekiri ja Grammatika",
   "description": "Kontrolli oma CV-d tehisaruga. Leia õigekirja-, grammatika- ja kirjavahemärgivead, võrdle iga parandust enne ja pärast ning lisa see otse CV-sse.",
   "crumb": "CV kontroll",
@@ -155,8 +155,8 @@
       "Jah. Tehisaru leiab hästi õigekirjavead, ainsuse ja mitmuse vead, puuduvad sõnad ja topelt andmed. See ei tea, kas kuupäevad, arvud ja ametinimetused on õiged, nii et loe CV enne saatmist ise läbi."
     ],
     [
-      "Kas mul on vaja tellimust?",
-      "Jah, CV allalaadimiseks PDF-i või Wordina. Starteri pakett maksab esimese 3 päeva eest $0.60 ja jätkub seejärel hinnaga $29.99 kuus."
+      "Mis on CV-de levinud vead?",
+      "Trükivead, grammatikavead, kuupäevad, mis ei klapi, kaks korda kirjas andmed ja vanad kontaktandmed. Veel üks viga on saata igale töökohale sama CV. Resumedone'i kontroll leiab õigekirja-, grammatika- ja kirjavahemärgivead ning korduvad andmed. Kuupäevad, kontaktandmed ja sobivuse töökuulutusega kontrolli ise üle."
     ],
     [
       "Kas kontroll kirjutab mu CV ümber?",

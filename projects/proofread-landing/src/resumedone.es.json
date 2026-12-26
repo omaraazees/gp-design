@@ -1,7 +1,7 @@
 {
   "lang": "es",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Corregir currículum con IA: ortografía y gramática | Resumedone",
   "description": "Corrige tu currículum con IA. Encuentra faltas de ortografía, gramática y puntuación, compara cada cambio y aplícalo en el propio CV.",
   "crumb": "Corrector de CV",
@@ -156,8 +156,8 @@
       "Sí. La IA detecta bien las faltas de ortografía, los errores de concordancia y los datos que aparecen dos veces. No puede saber si tus fechas, cifras y cargos son ciertos, así que léelo tú una vez antes de enviarlo."
     ],
     [
-      "¿Necesito una suscripción?",
-      "Sí, para descargar el currículum en PDF o Word. El plan Starter cuesta 0,60 $ los 3 primeros días y después continúa por 29,99 $ al mes."
+      "¿Cuáles son los errores comunes en un currículum?",
+      "Faltas de ortografía, errores gramaticales, fechas que no cuadran, datos repetidos y datos de contacto antiguos. Otro error es enviar el mismo currículum a todas las ofertas. El corrector de Resumedone encuentra errores de ortografía, gramática y puntuación y datos repetidos. Revisa tú las fechas, el contacto y si el currículum encaja con la oferta."
     ],
     [
       "¿El corrector reescribe mi currículum?",

@@ -1,7 +1,7 @@
 {
   "lang": "fi",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "CV Tarkistus Tekoälyllä: Oikeinkirjoitus ja Kielioppi",
   "description": "Tarkista CV tekoälyllä. Löydä kirjoitus-, kielioppi- ja välimerkkivirheet, vertaa jokaista korjausta ennen ja jälkeen ja lisää se suoraan CV:hen.",
   "crumb": "CV tarkistus",
@@ -155,8 +155,8 @@
       "Kyllä. Tekoäly löytää hyvin kirjoitusvirheet, yksikön ja monikon sekaannukset, puuttuvat sanat ja kahdesti olevat tiedot. Se ei tiedä, pitävätkö päivämäärät, luvut ja nimikkeet paikkansa, joten lue CV itse ennen lähettämistä."
     ],
     [
-      "Tarvitsenko tilauksen?",
-      "Kyllä, CV:n lataamiseen PDF- tai Word-muodossa. Starter-tilaus maksaa $0.60 ensimmäisiltä 3 päivältä ja jatkuu sen jälkeen hintaan $29.99 kuukaudessa."
+      "Mitkä ovat yleisiä virheitä CV:ssä?",
+      "Kirjoitusvirheet, kielioppivirheet, päivämäärät, jotka eivät täsmää, kahteen kertaan mainitut tiedot ja vanhat yhteystiedot. Yksi virhe on myös lähettää sama CV jokaiseen paikkaan. Resumedonen tarkistus löytää virheet oikeinkirjoituksessa, kieliopissa ja välimerkeissä sekä toistuvat tiedot. Tarkista itse päivämäärät, yhteystiedot ja se, että CV sopii ilmoitukseen."
     ],
     [
       "Kirjoittaako tarkistus CV:ni uusiksi?",

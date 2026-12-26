@@ -1,7 +1,7 @@
 {
   "lang": "sl",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Popravljanje Življenjepisa z UI: Črkovanje in Slovnica",
   "description": "Popravite življenjepis z umetno inteligenco. Poiščite napake v črkovanju, slovnici in ločilih ter popravke uveljavite kar v življenjepisu.",
   "crumb": "Popravljanje življenjepisa",
@@ -155,8 +155,8 @@
       "Da. UI dobro najde črkovne napake, napačne oblike besed, manjkajoče besede in podatke, navedene dvakrat. Ne ve, ali so datumi, številke in delovna mesta pravilni, zato življenjepis pred pošiljanjem preberite sami."
     ],
     [
-      "Ali potrebujem naročnino?",
-      "Da, za prenos življenjepisa v obliki PDF ali Word. Paket Starter stane $0.60 za prve 3 dni, nato pa se nadaljuje po ceni $29.99 na mesec."
+      "Katere so pogoste napake v življenjepisu?",
+      "Tipkarske napake, slovnične napake, datumi, ki se ne ujemajo, podatki, navedeni dvakrat, in stari kontaktni podatki. Še ena napaka je pošiljanje istega življenjepisa za vsako delovno mesto. Preverjanje Resumedone najde napake v črkovanju, slovnici in ločilih ter ponovljene podatke. Datume, kontaktne podatke in ujemanje z oglasom preverite sami."
     ],
     [
       "Ali bo preverjanje prepisalo moj življenjepis?",

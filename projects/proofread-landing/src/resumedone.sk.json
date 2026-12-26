@@ -1,7 +1,7 @@
 {
   "lang": "sk",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Kontrola Životopisu s AI: Pravopis a Gramatika",
   "description": "Nechajte si skontrolovať životopis pomocou AI. Nájdite chyby v pravopise, gramatike a interpunkcii a každú opravu použite priamo v životopise.",
   "crumb": "Kontrola životopisu",
@@ -155,8 +155,8 @@
       "Áno. AI dobre nájde preklepy, chyby v páde a čísle, chýbajúce slová aj údaje uvedené dvakrát. Nevie, či sú dátumy, čísla a pozície pravdivé, preto si životopis pred odoslaním prečítajte."
     ],
     [
-      "Potrebujem predplatné?",
-      "Áno, na stiahnutie životopisu v PDF alebo Worde. Balík Starter stojí $0.60 za prvé 3 dni a potom pokračuje za $29.99 mesačne."
+      "Aké sú časté chyby v životopise?",
+      "Preklepy, gramatické chyby, dátumy, ktoré nesedia, údaje uvedené dvakrát a staré kontaktné údaje. Ďalšou chybou je posielať rovnaký životopis na každú pozíciu. Kontrola Resumedone nájde chyby v pravopise, gramatike a interpunkcii aj opakované údaje. Dátumy, kontakty a súlad s inzerátom si skontrolujte sami."
     ],
     [
       "Prepíše kontrola môj životopis?",

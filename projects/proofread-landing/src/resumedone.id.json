@@ -1,7 +1,7 @@
 {
   "lang": "id",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Koreksi CV dengan AI: Cek Ejaan dan Tata Bahasa | Resumedone",
   "description": "Koreksi CV dengan AI. Temukan salah ketik, salah ejaan, dan tata bahasa yang keliru, bandingkan tiap perbaikan, lalu terapkan langsung di CV.",
   "crumb": "Koreksi CV",
@@ -156,8 +156,8 @@
       "Bisa. AI cukup andal menemukan salah ejaan, tata bahasa yang keliru, dan data yang tertulis dua kali. AI tidak tahu apakah tanggal, angka, dan jabatan Anda benar, jadi baca sekali lagi sebelum dikirim."
     ],
     [
-      "Apakah perlu berlangganan?",
-      "Ya, untuk mengunduh CV dalam format PDF atau Word. Paket Starter seharga $0.60 untuk 3 hari pertama, lalu berlanjut $29.99 per bulan."
+      "Apa saja kesalahan umum dalam CV?",
+      "Salah ketik, tata bahasa yang keliru, tanggal yang tidak cocok, data yang ditulis dua kali, dan kontak lama. Kesalahan lain adalah mengirim CV yang sama ke semua lowongan. Alat koreksi Resumedone menemukan kesalahan ejaan, tata bahasa, dan tanda baca, serta data yang berulang. Periksa sendiri tanggal, kontak, dan kecocokan CV dengan lowongannya."
     ],
     [
       "Apakah CV saya akan ditulis ulang?",

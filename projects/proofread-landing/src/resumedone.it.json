@@ -1,7 +1,7 @@
 {
   "lang": "it",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Correggere il Curriculum con l'IA: Ortografia e Grammatica",
   "description": "Correggi il curriculum con l'IA. Trova errori di ortografia, grammatica e punteggiatura, confronta ogni correzione e applicala direttamente nel CV.",
   "crumb": "Correttore di curriculum",
@@ -155,8 +155,8 @@
       "Sì. L'IA riconosce bene refusi, concordanze sbagliate, parole mancanti e dati inseriti due volte. Non sa se date, numeri e ruoli sono veri, quindi rileggi il CV prima di inviarlo."
     ],
     [
-      "Mi serve un abbonamento?",
-      "Sì, per scaricare il CV in PDF o Word. Il piano Starter costa $0.60 per i primi 3 giorni, poi continua a $29.99 al mese."
+      "Quali sono gli errori comuni nel curriculum?",
+      "Refusi, errori di grammatica, date che non coincidono, dati ripetuti e contatti vecchi. Un altro errore è inviare lo stesso curriculum per ogni posizione. Il correttore di Resumedone trova gli errori di ortografia, grammatica e punteggiatura e i dati ripetuti. Controlla tu le date, i contatti e se il curriculum è adatto all'annuncio."
     ],
     [
       "Il correttore riscrive il mio CV?",

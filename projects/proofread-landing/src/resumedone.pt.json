@@ -1,7 +1,7 @@
 {
   "lang": "pt",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Corrigir Currículo com IA: Ortografia e Gramática",
   "description": "Corrija o currículo com IA. Encontre erros de ortografia, gramática e pontuação, compare cada correção e aplique-a diretamente no seu CV.",
   "crumb": "Corretor de currículo",
@@ -155,8 +155,8 @@
       "Sim. A IA encontra bem gralhas, falhas de concordância, palavras em falta e dados repetidos. Não sabe se as datas, os números e os cargos são verdadeiros, por isso leia o CV antes de o enviar."
     ],
     [
-      "Preciso de uma subscrição?",
-      "Sim, para transferir o CV em PDF ou Word. O plano Starter custa $0.60 nos primeiros 3 dias e continua depois a $29.99 por mês."
+      "Quais são os erros comuns num currículo?",
+      "Gralhas, erros gramaticais, datas que não coincidem, dados repetidos e contactos antigos. Outro erro é enviar o mesmo currículo para todas as vagas. O corretor da Resumedone encontra erros de ortografia, gramática e pontuação e dados repetidos. Verifique as datas, os contactos e a adequação ao anúncio de emprego."
     ],
     [
       "O corretor reescreve o meu CV?",

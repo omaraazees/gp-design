@@ -1,7 +1,7 @@
 {
   "lang": "fr",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Correcteur de CV par IA : orthographe et grammaire | Resumedone",
   "description": "Corrigez votre CV avec l'IA. Repérez les fautes d'orthographe, de grammaire et de ponctuation, comparez chaque correction et appliquez-la dans le CV.",
   "crumb": "Correcteur de CV",
@@ -156,8 +156,8 @@
       "Oui. L'IA repère bien les fautes d'orthographe, les accords manquants et les informations en double. Elle ne peut pas savoir si vos dates, vos chiffres et vos intitulés de poste sont exacts. Relisez donc le CV vous-même avant de l'envoyer."
     ],
     [
-      "Faut-il un abonnement ?",
-      "Oui, pour télécharger votre CV en PDF ou Word. La formule Starter coûte 0,60 $ les 3 premiers jours, puis 29,99 $ par mois."
+      "Quelles sont les erreurs fréquentes dans un CV ?",
+      "Les fautes de frappe, les fautes de grammaire, les dates qui ne concordent pas, les informations répétées et les coordonnées anciennes. Autre erreur à éviter : envoyer le même CV pour chaque poste. Le correcteur de Resumedone repère les fautes d'orthographe, de grammaire et de ponctuation, ainsi que les répétitions. Vérifiez vous-même les dates, vos coordonnées et l'adéquation avec l'offre d'emploi."
     ],
     [
       "Le correcteur va-t-il réécrire mon CV ?",

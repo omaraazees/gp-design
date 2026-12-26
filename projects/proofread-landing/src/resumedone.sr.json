@@ -1,7 +1,7 @@
 {
   "lang": "sr-Latn",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Ispravka CV-a uz AI: Pravopis i Gramatika",
   "description": "Ispravite CV uz AI. Pronađite pravopisne, gramatičke i interpunkcijske greške, uporedite svaku ispravku pre i posle i primenite je u samom CV-ju.",
   "crumb": "Ispravka CV-a",
@@ -155,8 +155,8 @@
       "Da. AI dobro pronalazi pravopisne greške, pogrešne oblike reči, reči koje nedostaju i podatke navedene dva puta. Ne zna da li su datumi, brojke i pozicije tačni, zato CV pročitajte sami pre slanja."
     ],
     [
-      "Da li mi treba pretplata?",
-      "Da, za preuzimanje CV-a u PDF-u ili Wordu. Plan Starter košta $0.60 za prva 3 dana, a zatim se nastavlja po ceni od $29.99 mesečno."
+      "Koje su česte greške u CV-ju?",
+      "Slovne greške, gramatičke greške, datumi koji se ne slažu, podaci navedeni dva puta i stari kontakt podaci. Još jedna greška je slanje istog CV-ja za svaki posao. Provera Resumedone pronalazi greške u pravopisu, gramatici i interpunkciji, kao i ponovljene podatke. Datume, kontakt podatke i usklađenost sa oglasom proverite sami."
     ],
     [
       "Da li će provera prepisati moj CV?",

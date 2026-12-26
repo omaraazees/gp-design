@@ -1,7 +1,7 @@
 {
   "lang": "vi",
   "dir": "ltr",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "title": "Kiểm Tra CV bằng AI: Sửa Lỗi Chính Tả và Ngữ Pháp",
   "description": "Kiểm tra CV bằng AI. Tìm lỗi chính tả, ngữ pháp và dấu câu, xem từng chỗ sửa trước và sau, rồi áp dụng ngay trong CV của bạn.",
   "crumb": "Kiểm tra CV",
@@ -155,8 +155,8 @@
       "Có. AI tìm tốt lỗi chính tả, từ bị thiếu, từ dùng sai và thông tin bị ghi hai lần. AI không biết ngày tháng, con số và chức danh có đúng không, nên hãy đọc lại CV trước khi gửi."
     ],
     [
-      "Tôi có cần gói đăng ký không?",
-      "Có, để tải CV dạng PDF hoặc Word. Gói Starter có giá $0.60 cho 3 ngày đầu, sau đó là $29.99 mỗi tháng."
+      "Những lỗi thường gặp trong CV là gì?",
+      "Lỗi gõ, lỗi ngữ pháp, ngày tháng không khớp, thông tin ghi hai lần và thông tin liên hệ cũ. Một lỗi khác là gửi cùng một CV cho mọi công việc. Công cụ của Resumedone tìm lỗi chính tả, ngữ pháp, dấu câu và thông tin lặp lại. Bạn hãy tự kiểm tra ngày tháng, thông tin liên hệ và mức độ phù hợp với tin tuyển dụng."
     ],
     [
       "Công cụ có viết lại CV của tôi không?",
