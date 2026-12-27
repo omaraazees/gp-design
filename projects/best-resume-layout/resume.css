@@ -1,0 +1,74 @@
+/* Six resume templates, redrawn from the Template cards of the design system so they can reflow.
+   Colours are the templates' own accents, which belong to the resume and not to the app. */
+@font-face{font-family:"R Montserrat";src:url(../../design-system/fonts/templates/Montserrat-a80f20.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:"R Lato";src:url(../../design-system/fonts/templates/Lato-a75407.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"R Lato";src:url(../../design-system/fonts/templates/Lato-Bold-001a00.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"R Open";src:url(../../design-system/fonts/templates/OpenSans-ed3fa9.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"R Open";src:url(../../design-system/fonts/templates/OpenSans-SemiBold-6ccf6d.woff2) format("woff2");font-weight:700}
+@font-face{font-family:"R Plex";src:url(../../design-system/fonts/templates/IBMPlexSans-ec85a6.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"R Plex";src:url(../../design-system/fonts/templates/IBMPlexSans-Bold-7224d3.woff2) format("woff2");font-weight:700}
+
+.bench{position:absolute;left:-9999px;top:0;visibility:hidden;contain:layout style;pointer-events:none}
+.sheet{--ink:rgb(44 44 44);--soft:rgb(74 74 72);--gold:rgb(201 168 106);--rule:rgb(201 201 197);--title:"R Montserrat",sans-serif;position:relative;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;background:rgb(255 255 255);color:var(--soft);font:400 var(--f)/var(--lh) "R Lato",sans-serif;letter-spacing:0;text-align:left;white-space:pre-wrap;font-variant-ligatures:none}
+.sheet *{box-sizing:border-box}
+.sheet .cols{flex:1;display:flex;align-items:stretch}
+.sheet .col{flex:1;min-width:0;padding:var(--my) var(--mx)}
+.sheet .b{padding-top:var(--bg)}
+.sheet .h{padding-top:var(--sg)}
+.sheet .col>.b:first-child,.sheet .h+.b{padding-top:0}
+.sheet .head+.b.h{padding-top:var(--sg)}
+.sheet .ht{font:700 calc(var(--f) + 1px)/1.4 var(--title);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);padding-bottom:5px;margin-bottom:calc(var(--eg)*.7);border-bottom:1px solid var(--rule)}
+.sheet .e{padding-top:var(--eg)}
+.sheet .er{display:flex;justify-content:space-between;gap:16px}
+.sheet .role{font-weight:700;color:var(--ink)}
+.sheet .date{flex:none}
+.sheet .bu{padding-left:13px;position:relative}
+.sheet .bu::before{content:"•";position:absolute;left:0}
+.sheet .li{overflow-wrap:anywhere}
+.sheet .name{font:600 28px/1.15 var(--title);color:var(--ink)}
+.sheet .line{overflow-wrap:anywhere}
+
+.t-vienna .head{background:rgb(var(--accent));padding:calc(var(--my)*.75) 48px;text-align:center}
+.t-vienna .name{color:var(--gold);letter-spacing:5px;text-transform:uppercase}
+.t-vienna .job{margin-top:6px;font:400 11px/1.4 var(--title);letter-spacing:4px;text-transform:uppercase;color:rgb(255 255 255/.8)}
+.t-vienna .side{flex:0 0 34%;padding-right:28px;border-right:1px solid rgb(217 217 214)}
+.t-vienna .main{padding-left:32px}
+
+.t-madrid .main{flex:0 0 68%}
+.t-madrid .name{font-weight:500;font-size:26px;text-transform:uppercase;letter-spacing:1px}
+.t-madrid .job{color:rgb(150 115 45);font:500 12px/1.5 var(--title);letter-spacing:1px}
+.t-madrid .line{margin-top:6px}
+.t-madrid .side{background:rgb(var(--accent));color:rgb(255 255 255/.92);padding-left:26px;padding-right:26px}
+.t-madrid .side .ht{color:var(--gold);border-color:rgb(201 168 106/.6)}
+.t-madrid .main .ht{border-color:var(--ink)}
+.t-madrid .org{color:rgb(150 115 45)}
+
+.t-cannes .side{flex:0 0 33%;background:rgb(var(--accent));padding-left:32px;padding-right:26px}
+.t-cannes .main{padding-left:30px}
+.t-cannes .name{font-weight:400;font-size:32px}
+.t-cannes .job{margin-top:6px;font:400 11px/1.4 var(--title);letter-spacing:2px;text-transform:uppercase}
+.t-cannes .ht{font-weight:500;letter-spacing:.12em;border-color:rgb(120 120 118)}
+
+.t-geneva{--title:"R Lato",sans-serif;font-family:"R Open",sans-serif}
+.t-geneva .head{background:rgb(240 240 240);padding:calc(var(--my)*.8) var(--mx)}
+.t-geneva .name{font-weight:700;letter-spacing:4px;text-transform:uppercase;color:rgb(var(--accent));padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.t-geneva .job{margin-top:8px;letter-spacing:2px;text-transform:uppercase}
+.t-geneva .line{margin-top:4px}
+.t-geneva .ht{text-align:center;color:rgb(var(--accent));letter-spacing:.24em}
+
+.t-tokyo{--title:"R Lato",sans-serif;font-family:"R Montserrat",sans-serif}
+.t-tokyo .head{padding:var(--my) var(--mx) 0;text-align:center}
+.t-tokyo .name{font-weight:400;letter-spacing:4px;text-transform:uppercase}
+.t-tokyo .job{font-size:14px;letter-spacing:2px}
+.t-tokyo .line{margin-top:6px}
+.t-tokyo .main{padding-top:calc(var(--sg)*.7)}
+.t-tokyo.next .main{padding-top:var(--my)}
+.t-tokyo .ht{text-align:center;background:rgb(var(--accent));border:0;padding:3px 0;letter-spacing:.14em}
+
+.t-gibraltar{--title:"R Plex",sans-serif;font-family:"R Plex",sans-serif}
+.t-gibraltar .head{margin:0 var(--mx);padding:var(--my) 0 calc(var(--sg)*.6);border-bottom:2px solid rgb(var(--accent))}
+.t-gibraltar .name{font-weight:700;color:rgb(var(--accent))}
+.t-gibraltar .job{font-weight:700;color:var(--ink)}
+.t-gibraltar .main{padding-top:calc(var(--sg)*.8)}
+.t-gibraltar.next .main{padding-top:var(--my)}
+.t-gibraltar .ht{border:0;letter-spacing:.02em;padding-bottom:0;margin-bottom:calc(var(--eg)*.4);color:rgb(var(--accent))}
