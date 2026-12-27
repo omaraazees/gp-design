@@ -1,7 +1,7 @@
 {
   "lang": "sr-Latn",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Ispravka CV-a uz AI: Pravopis i Gramatika",
   "description": "Ispravite CV uz AI. Pronađite pravopisne, gramatičke i interpunkcijske greške, uporedite svaku ispravku pre i posle i primenite je u samom CV-ju.",
   "crumb": "Ispravka CV-a",
@@ -13,6 +13,11 @@
   "ctaUpload": "Otpremi moj CV",
   "ctaCreate": "Kreiraj novi CV",
   "ctaHeader": "Započnite",
+  "facts": [
+    "Oko 10 sekundi",
+    "PDF, Word ili fotografija",
+    "Ništa se ne menja dok ne odobrite"
+  ],
   "answer": {
     "h2": "Šta radi Resumedone provera CV-a?",
     "text": "Resumedone provera CV-a je AI alat koji pregleda ceo CV: pravopis, gramatiku, interpunkciju i podatke koji se ponavljaju, a ispravke unosi direktno u CV. Za svaku grešku vidite u kom je odeljku, šta nije u redu i kako tekst izgleda pre i posle. Ispravke primenjujete jednu po jednu ili sve odjednom, a možete i da ih opozovete.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Provera CV-a, provera pravopisa ili AI čet?",
-    "intro": "Sve tri pronalaze slovne greške. Razlika je u tome šta znaju o vašem CV-ju i koliko posla ostaje vama.",
+    "h2": "Provera CV-a, provera pravopisa, AI čet ili čovek?",
+    "intro": "Sve četiri opcije pronalaze slovne greške. Razlikuju se po brzini, po tome šta znaju o vama i koliko posla ostaje vama.",
     "cols": [
       "Resumedone provera",
       "Provera pravopisa",
-      "AI čet"
+      "AI čet",
+      "Lektor"
     ],
     "rows": [
       [
         "Gde ide ispravka",
         "U CV, izgled ostaje isti",
         "U tekst koji pišete",
-        "U odgovor koji kopirate"
+        "U odgovor koji kopirate",
+        "U komentare ili ispravljen fajl"
       ],
       [
         "Ponovljene veštine ili adresa",
         "Proverava se uvek",
         "Obično ne",
-        "Ako to zatražite"
+        "Ako to zatražite",
+        "Obično primeti"
       ],
       [
         "Pokazuje odeljak sa greškom",
         "Da",
         "Podvlači reč",
-        "Ako to zatražite"
+        "Ako to zatražite",
+        "Da"
+      ],
+      [
+        "Vreme",
+        "Oko 10 sekundi",
+        "Dok kucate",
+        "Nekoliko sekundi i kopiranje nazad",
+        "Obično sati ili dani"
       ],
       [
         "Najbolje za",
         "Ceo CV pre slanja",
         "Pisanje u bilo kojoj aplikaciji",
-        "Preformulisanje rečenice"
+        "Preformulisanje rečenice",
+        "Ton, značenje i saveti za karijeru"
+      ]
+    ],
+    "note": "Prijava vam je važna? Prvo pokrenite proveru, pa zamolite nekoga kome verujete da pročita CV."
+  },
+  "checklist": {
+    "h2": "Lista za proveru CV-a: 10 stavki",
+    "intro": "O prvih pet brinu provera i šablon. Drugih pet zavisi od vas.",
+    "groups": [
+      [
+        "Provera pregleda",
+        [
+          "Pravopis, i u naslovima i nazivima radnih mesta.",
+          "Gramatiku i interpunkciju.",
+          "Veštine ili podatke o adresi navedene dva puta."
+        ]
+      ],
+      [
+        "Šablon brine o ovome",
+        [
+          "Jedan font i jedna vrsta oznaka za nabrajanje na svakoj strani.",
+          "Jednaki razmaci između odeljaka."
+        ]
+      ],
+      [
+        "Vi proveravate",
+        [
+          "Svaki red govori šta ste postigli, a ne koje su bile vaše dužnosti.",
+          "Svi datumi su tačni i u jednom obliku: „mart 2022.” ili „03/2022”, ne oba.",
+          "Praznih reči više nema. Umesto „vredno” ili „uspešno” napišite rezultat.",
+          "Telefon i imejl rade. Isprobajte oba.",
+          "Imena, radna mesta i brojevi su istiniti."
+        ]
+      ]
+    ],
+    "link": [
+      "Trebaju vam ideje za rečenice?",
+      "Pogledajte primere CV-a",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Kako sami da proverite CV",
+    "intro": "Znate šta ste hteli da napišete, pa oko preskače greške. Ove četiri navike vam pomažu da ih vidite.",
+    "items": [
+      [
+        "Sačekajte pre čitanja",
+        "Ostavite CV nekoliko sati ili do sutradan. Tada ćete ga čitati više kao stranac."
+      ],
+      [
+        "Počnite od kraja",
+        "Prvo pročitajte poslednji red i idite nagore. Tako svaki red stoji sam za sebe."
+      ],
+      [
+        "Tražite jednu po jednu stvar",
+        "Čitajte samo datume. Zatim samo imena. Zatim samo prvu reč svakog reda."
+      ],
+      [
+        "Proverite konačan fajl",
+        "Otvorite PDF ili Word fajl koji šaljete i pročitajte ga još jednom. Uradite to posle svake izmene."
       ]
     ]
   },
-  "yours": {
-    "h2": "Šta i dalje morate sami da proverite",
-    "intro": "Provera vidi tekst, a ne vašu karijeru. Ne može da zna da li je ovo netačno:",
+  "ats": {
+    "h2": "Nema više grešaka? Sada prilagodite CV poslu",
+    "intro": "I CV bez grešaka može da bude pogrešan za posao. Uradite ova dva koraka za svaku prijavu.",
     "items": [
       [
-        "Činjenice",
-        "Datumi, pozicije, brojke i nazivi firmi.",
-        [
-          "Mar. 2022 - danas",
-          "UI/UX Dizajnerka"
-        ]
+        "Pogledajte ATS ocenu",
+        "Saznajte koliko CV odgovara poslu i šta nedostaje."
       ],
       [
-        "Kontakt podaci",
-        "Pozovite broj i pošaljite sebi imejl.",
-        [
-          "+381 63 1230000",
-          "anapetrovic@example.com"
-        ]
-      ],
-      [
-        "Imena koja liče na greške",
-        "Odbacite ispravku koja menja proizvod, program ili prezime.",
-        [
-          "Studio Sever",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Oglas za posao",
-        "Koristite reči iz oglasa. I CV bez grešaka može biti pogrešan za taj posao.",
-        [
-          "Umetnička direktorka"
-        ],
-        [
-          "Pogledajte primere CV-a",
-          "/resume-samples"
-        ]
+        "Prilagodite ga poslu",
+        "Za svako radno mesto napravite kopiju CV-a sa pravim ključnim rečima. Ostavite samo ono što je tačno. Original ostaje isti."
       ]
-    ]
+    ],
+    "note": "Kad prilagodite tekst, ponovo pokrenite proveru."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Da. AI dobro pronalazi pravopisne greške, pogrešne oblike reči, reči koje nedostaju i podatke navedene dva puta. Ne zna da li su datumi, brojke i pozicije tačni, zato CV pročitajte sami pre slanja."
     ],
     [
-      "Koje su česte greške u CV-ju?",
-      "Slovne greške, gramatičke greške, datumi koji se ne slažu, podaci navedeni dva puta i stari kontakt podaci. Još jedna greška je slanje istog CV-ja za svaki posao. Provera Resumedone pronalazi greške u pravopisu, gramatici i interpunkciji, kao i ponovljene podatke. Datume, kontakt podatke i usklađenost sa oglasom proverite sami."
+      "Koliko traje provera?",
+      "Oko 10 sekundi. Ništa se ne menja dok ne odobrite."
+    ],
+    [
+      "Da li je AI bolji od lektora?",
+      "Brži je i svaki odeljak proverava na isti način. Čovek bolje procenjuje ton, značenje i da li vaše iskustvo odgovara poslu. Za važnu prijavu koristite oba."
+    ],
+    [
+      "Mogu li CV da proverim ChatGPT-om?",
+      "Da, ali morate da nalepite tekst, zatražite svaku proveru i kopirate ispravke nazad. U Resumedoneu se unose u sam CV, pa izgled ostaje isti."
     ],
     [
       "Da li će provera prepisati moj CV?",
@@ -167,16 +225,8 @@
       "Da. Možete da opozovete jednu ispravku ili sve i da odbacite predlog sa kojim se ne slažete."
     ],
     [
-      "Mogu li CV da proverim ChatGPT-om?",
-      "Da, ali morate da nalepite tekst, zatražite svaku proveru i kopirate ispravke nazad. U Resumedoneu se unose u sam CV, pa izgled ostaje isti."
-    ],
-    [
-      "Koje datoteke mogu da otpremim?",
-      "PDF, Word (DOC ili DOCX), ODT, TXT, RTF i HTML datoteke ili fotografiju CV-a u formatu JPG, PNG ili HEIC.",
-      [
-        "Još nemate CV? Počnite od šablona",
-        "/resume-templates"
-      ]
+      "Koje su česte greške u CV-ju?",
+      "Slovne greške, gramatičke greške, datumi koji se ne slažu, podaci navedeni dva puta i stari kontakt podaci. Još jedna greška je slanje istog CV-ja za svaki posao. Provera Resumedone pronalazi greške u pravopisu, gramatici i interpunkciji, kao i ponovljene podatke. Datume, kontakt podatke i usklađenost sa oglasom proverite sami."
     ],
     [
       "Da li su pravopisne greške u CV-ju važne?",
@@ -188,7 +238,23 @@
     ],
     [
       "Da li je to isto što i ATS provera?",
-      "Ne. ATS provera ocenjuje koliko dobro softver za zapošljavanje čita CV ili koliko on odgovara oglasu. Ova provera ispravlja jezik: pravopis, gramatiku, interpunkciju i ponavljanja. Ne daje ATS ocenu."
+      "Ne. ATS provera ocenjuje koliko dobro softver za zapošljavanje čita CV ili koliko on odgovara oglasu. Ova provera ispravlja jezik: pravopis, gramatiku, interpunkciju i ponavljanja. Ne daje ATS ocenu. Za to Resumedone ima posebnu ATS ocenu."
+    ],
+    [
+      "Da li je CV isto što i biografija?",
+      "Kod prijave za posao, da. Provera je ista, odeljak po odeljak."
+    ],
+    [
+      "Koje datoteke mogu da otpremim?",
+      "PDF, Word (DOC ili DOCX), ODT, TXT, RTF i HTML datoteke ili fotografiju CV-a u formatu JPG, PNG ili HEIC.",
+      [
+        "Još nemate CV? Počnite od šablona",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Šta ako grešku nađem posle slanja?",
+      "Ako je mala, ispravite fajl za sledeću prijavu i idite dalje. Ako je u broju telefona, imejlu ili datumu, pošaljite ispravljenu verziju sa jednom kratkom rečenicom."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Pravno obaveštenje"
       ]
     ],
-    "address": "Adresa:"
+    "address": "Adresa:",
+    "prices": "Cene su primer. Podnožje sajta ih prikazuje po zemlji."
   },
   "ui": {
     "skip": "Pređi na sadržaj",
@@ -435,8 +502,7 @@
           "Razvijala i sprovodila ",
           "marketinške kampanje",
           " kroz digitalne kanale."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

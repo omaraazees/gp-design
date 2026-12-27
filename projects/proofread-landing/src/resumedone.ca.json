@@ -1,7 +1,7 @@
 {
   "lang": "ca",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Corrector de Currículum amb IA: Ortografia i Gramàtica",
   "description": "Corregeix el currículum amb IA. Troba errors d'ortografia, gramàtica i puntuació, compara cada correcció i aplica-la al mateix currículum.",
   "crumb": "Corrector de currículum",
@@ -13,6 +13,11 @@
   "ctaUpload": "Puja el meu currículum",
   "ctaCreate": "Crea un currículum nou",
   "ctaHeader": "Comença",
+  "facts": [
+    "Uns 10 segons",
+    "PDF, Word o una foto",
+    "Res no canvia fins que ho aproves"
+  ],
   "answer": {
     "h2": "Què fa el corrector de currículum de Resumedone?",
     "text": "El corrector de currículum de Resumedone és una eina d'IA que revisa tot el currículum per trobar errors d'ortografia, gramàtica, puntuació i dades repetides, i aplica les correccions dins del document. De cada error veus a quina secció és, què falla i com queda el text abans i després. Apliques les correccions d'una en una o totes alhora, i les pots desfer.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Corrector de currículum, corrector ortogràfic o xat d'IA?",
-    "intro": "Tots tres troben errors de tecleig. Es diferencien en què saben del teu currículum i en la feina que et deixen.",
+    "h2": "Corrector de currículum, corrector ortogràfic, xat d'IA o una persona?",
+    "intro": "Tots quatre troben errors. Es diferencien en la rapidesa, en què saben de tu i en la feina que et deixen.",
     "cols": [
       "Corrector de Resumedone",
       "Corrector ortogràfic",
-      "Xat d'IA"
+      "Xat d'IA",
+      "Corrector humà"
     ],
     "rows": [
       [
         "On va la correcció",
         "Al currículum, el disseny no canvia",
         "Al text que escrius",
-        "A una resposta que copies"
+        "A una resposta que copies",
+        "En comentaris o en un fitxer corregit"
       ],
       [
         "Habilitats o adreça repetides",
         "Sempre es revisa",
         "Normalment no",
-        "Si ho demanes"
+        "Si ho demanes",
+        "Normalment es veuen"
       ],
       [
         "Indica la secció de l'error",
         "Sí",
         "Subratlla la paraula",
-        "Si ho demanes"
+        "Si ho demanes",
+        "Sí"
+      ],
+      [
+        "Temps",
+        "Uns 10 segons",
+        "Mentre escrius",
+        "Segons, més copiar-ho de tornada",
+        "Normalment hores o dies"
       ],
       [
         "Ideal per a",
         "Un currículum sencer abans d'enviar-lo",
         "Escriure en qualsevol app",
-        "Reformular una frase"
+        "Reformular una frase",
+        "To, sentit i consells professionals"
+      ]
+    ],
+    "note": "És una candidatura important? Passa primer el corrector i després demana a algú de confiança que el llegeixi."
+  },
+  "checklist": {
+    "h2": "Llista per revisar el currículum: 10 punts",
+    "intro": "El corrector i la plantilla s'ocupen dels cinc primers. Els altres cinc depenen de tu.",
+    "groups": [
+      [
+        "El corrector revisa",
+        [
+          "L'ortografia, també en títols i càrrecs.",
+          "La gramàtica i la puntuació.",
+          "Habilitats o dades de l'adreça repetides."
+        ]
+      ],
+      [
+        "La plantilla s'encarrega de",
+        [
+          "Una sola lletra i un sol tipus de pic a cada pàgina.",
+          "Espais iguals entre seccions."
+        ]
+      ],
+      [
+        "Tu revises",
+        [
+          "Cada línia diu què vas fer, no quines eren les teves funcions.",
+          "Totes les dates són correctes i tenen un sol format: «març 2022» o «03/2022», no tots dos.",
+          "No queden paraules buides. Canvia «proactiu» o «amb èxit» per un resultat.",
+          "El telèfon i el correu funcionen. Prova'ls tots dos.",
+          "Els noms, els càrrecs i les xifres són certs."
+        ]
+      ]
+    ],
+    "link": [
+      "Vols idees per a les teves frases?",
+      "Mira exemples de currículum",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Com revisar el currículum a mà",
+    "intro": "Saps què volies escriure, i per això l'ull se salta els errors. Aquests quatre hàbits t'ajuden a veure'ls.",
+    "items": [
+      [
+        "Espera abans de llegir",
+        "Deixa el currículum unes hores o fins l'endemà. El llegiràs més com ho faria un desconegut."
+      ],
+      [
+        "Comença pel final",
+        "Llegeix primer l'última línia i ves pujant. Així cada línia s'entén per si sola."
+      ],
+      [
+        "Busca una cosa cada vegada",
+        "Llegeix només les dates. Després només els noms. Després només la primera paraula de cada línia."
+      ],
+      [
+        "Revisa el fitxer final",
+        "Obre el PDF o el Word que enviaràs i llegeix-lo un altre cop. Fes-ho després de cada canvi."
       ]
     ]
   },
-  "yours": {
-    "h2": "Què has de comprovar tu",
-    "intro": "El corrector veu el text, no la teva carrera. No pot saber si això és incorrecte:",
+  "ats": {
+    "h2": "Ja no hi ha errors? Ara adapta'l a l'oferta",
+    "intro": "Un currículum correcte pot no ser l'adequat per a la feina. Segueix aquests dos passos a cada candidatura.",
     "items": [
       [
-        "Fets",
-        "Dates, càrrecs, xifres i noms d'empreses.",
-        [
-          "Març 2022 - actualitat",
-          "Dissenyadora UI/UX"
-        ]
+        "Consulta la puntuació ATS",
+        "Mira fins a quin punt el currículum encaixa amb l'oferta i què hi falta."
       ],
       [
-        "Dades de contacte",
-        "Truca al número i envia't un correu.",
-        [
-          "+376 830 000",
-          "laia.puig@example.com"
-        ]
-      ],
-      [
-        "Noms que semblen errors",
-        "Descarta una correcció que canviï un producte, un programa o un cognom.",
-        [
-          "Estudi Nord",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "L'oferta de feina",
-        "Fes servir les paraules de l'oferta. Un currículum sense errors pot no ser l'adequat per a la feina.",
-        [
-          "Directora d'Art"
-        ],
-        [
-          "Mira exemples de currículum",
-          "/resume-samples"
-        ]
+        "Adapta'l a la feina",
+        "Fes una còpia del currículum per a cada càrrec, amb les paraules clau adequades. Deixa-hi només el que és cert. L'original no canvia."
       ]
-    ]
+    ],
+    "note": "Torna a passar el corrector després d'adaptar el text."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Sí. La IA va bé per a l'ortografia, la concordança, les paraules que falten i les dades repetides. No sap si les dates, les xifres i els càrrecs són certs, així que llegeix el currículum abans d'enviar-lo."
     ],
     [
-      "Quins són els errors comuns en un currículum?",
-      "Faltes d'ortografia, errors gramaticals, dates que no quadren, dades repetides i dades de contacte antigues. Un altre és enviar el mateix currículum a totes les ofertes. El corrector de Resumedone troba errors d'ortografia, gramàtica i puntuació i dades repetides. Revisa tu les dates, el contacte i si el currículum encaixa amb l'oferta."
+      "Quant triga la revisió?",
+      "Uns 10 segons. Res no canvia fins que ho aproves."
+    ],
+    [
+      "La IA és millor que un corrector humà?",
+      "És més ràpida i revisa totes les seccions igual. Una persona jutja millor el to, el sentit i si la teva experiència encaixa amb la feina. Per a una candidatura important, fes servir les dues coses."
+    ],
+    [
+      "Puc corregir el currículum amb ChatGPT?",
+      "Sí, però has d'enganxar-hi el text, demanar cada tipus de revisió i copiar les correccions al fitxer. A Resumedone s'apliquen al mateix currículum i el disseny queda igual."
     ],
     [
       "El corrector reescriurà el meu currículum?",
@@ -167,16 +225,8 @@
       "Sí. Pots desfer-ne una o totes, i descartar un suggeriment que no et convenci."
     ],
     [
-      "Puc corregir el currículum amb ChatGPT?",
-      "Sí, però has d'enganxar-hi el text, demanar cada tipus de revisió i copiar les correccions al fitxer. A Resumedone s'apliquen al mateix currículum i el disseny queda igual."
-    ],
-    [
-      "Quins fitxers puc pujar?",
-      "Fitxers PDF, Word (DOC o DOCX), ODT, TXT, RTF i HTML, o una foto del currículum en JPG, PNG o HEIC.",
-      [
-        "Encara no tens currículum? Comença amb una plantilla",
-        "/resume-templates"
-      ]
+      "Quins són els errors comuns en un currículum?",
+      "Faltes d'ortografia, errors gramaticals, dates que no quadren, dades repetides i dades de contacte antigues. Un altre és enviar el mateix currículum a totes les ofertes. El corrector de Resumedone troba errors d'ortografia, gramàtica i puntuació i dades repetides. Revisa tu les dates, el contacte i si el currículum encaixa amb l'oferta."
     ],
     [
       "Importen les faltes d'ortografia en un currículum?",
@@ -188,7 +238,23 @@
     ],
     [
       "És el mateix que un verificador ATS?",
-      "No. Un verificador ATS puntua si el programari de selecció llegeix bé el currículum o si encaixa amb una oferta. El corrector arregla la llengua: ortografia, gramàtica, puntuació i repeticions. El de Resumedone no dona cap puntuació ATS."
+      "No. Un verificador ATS puntua si el programari de selecció llegeix bé el currículum o si encaixa amb una oferta. El corrector arregla la llengua: ortografia, gramàtica, puntuació i repeticions. El de Resumedone no dona cap puntuació ATS. Per a això, Resumedone té una puntuació ATS a part."
+    ],
+    [
+      "CV i currículum són el mateix?",
+      "Sí. «CV» és l'abreviatura de «curriculum vitae». Es revisen igual, secció per secció."
+    ],
+    [
+      "Quins fitxers puc pujar?",
+      "Fitxers PDF, Word (DOC o DOCX), ODT, TXT, RTF i HTML, o una foto del currículum en JPG, PNG o HEIC.",
+      [
+        "Encara no tens currículum? Comença amb una plantilla",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Què faig si trobo un error després d'enviar-lo?",
+      "Si és petit, corregeix el fitxer per a la pròxima candidatura i tira endavant. Si és al telèfon, al correu o en una data, envia la versió corregida amb una frase breu."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Avís legal"
       ]
     ],
-    "address": "Adreça:"
+    "address": "Adreça:",
+    "prices": "Preus d'exemple. El peu de pàgina del lloc els mostra per país."
   },
   "ui": {
     "skip": "Ves al contingut",
@@ -435,8 +502,7 @@
           "Desenvolupament i execució de campanyes de màrqueting en ",
           "canals digitals",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

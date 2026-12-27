@@ -1,7 +1,7 @@
 {
   "lang": "az",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "AI ilə CV Yoxlama: Orfoqrafiya və Qrammatika",
   "description": "CV-nizi AI ilə yoxlayın. Orfoqrafiya, qrammatika və durğu işarəsi səhvlərini tapın, hər düzəlişi əvvəl və sonra görün, birbaşa CV-də tətbiq edin.",
   "crumb": "CV yoxlama",
@@ -13,6 +13,11 @@
   "ctaUpload": "CV-mi yüklə",
   "ctaCreate": "Yeni CV yarat",
   "ctaHeader": "Başlayın",
+  "facts": [
+    "Təxminən 10 saniyə",
+    "PDF, Word və ya foto",
+    "Siz təsdiqləməyincə heç nə dəyişmir"
+  ],
   "answer": {
     "h2": "Resumedone CV yoxlaması nə edir?",
     "text": "Resumedone CV yoxlaması bütün CV-ni orfoqrafiya, qrammatika, durğu işarələri və təkrarlanan məlumatlar üzrə yoxlayan və düzəlişləri birbaşa CV-də edən AI alətidir. Hər səhvin hansı bölmədə olduğunu, nəyin yanlış olduğunu, mətnin əvvəlki və sonrakı halını görürsünüz. Düzəlişləri bir-bir və ya hamısını birdən tətbiq edə, sonra geri qaytara bilərsiniz.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV yoxlaması, orfoqrafiya yoxlaması, yoxsa AI söhbəti?",
-    "intro": "Üçü də yazı səhvlərini tapır. Fərq CV-niz haqqında nə bildiklərində və sizə nə qədər iş qaldığındadır.",
+    "h2": "CV yoxlaması, orfoqrafiya yoxlaması, AI söhbəti, yoxsa insan?",
+    "intro": "Dördü də yazı səhvlərini tapır. Fərq sürətdə, sizin haqqınızda nə bildiklərində və sizə nə qədər iş qaldığındadır.",
     "cols": [
       "Resumedone yoxlaması",
       "Orfoqrafiya yoxlaması",
-      "AI söhbəti"
+      "AI söhbəti",
+      "Korrektor (insan)"
     ],
     "rows": [
       [
         "Düzəliş hara yazılır",
         "CV-nizə, dizayn dəyişmir",
         "Yazdığınız mətnə",
-        "Kopyaladığınız cavaba"
+        "Kopyaladığınız cavaba",
+        "Şərhlərə və ya düzəldilmiş fayla"
       ],
       [
         "Təkrarlanan bacarıq və ya ünvan",
         "Həmişə yoxlanır",
         "Adətən yoxlanmır",
-        "İstəsəniz"
+        "İstəsəniz",
+        "Adətən görünür"
       ],
       [
         "Səhvin bölməsini göstərir",
         "Bəli",
         "Sözün altını xətləyir",
-        "İstəsəniz"
+        "İstəsəniz",
+        "Bəli"
+      ],
+      [
+        "Vaxt",
+        "Təxminən 10 saniyə",
+        "Siz yazarkən",
+        "Saniyələr, üstəgəl geri köçürmək",
+        "Adətən saatlar və ya günlər"
       ],
       [
         "Ən uyğun olduğu iş",
         "Göndərməzdən əvvəl bütün CV",
         "İstənilən tətbiqdə yazı",
-        "Bir cümləni dəyişmək"
+        "Bir cümləni dəyişmək",
+        "Üslub, məna və karyera məsləhəti"
+      ]
+    ],
+    "note": "Vacib müraciətdir? Əvvəlcə yoxlamanı işə salın, sonra etibar etdiyiniz birindən oxumasını xahiş edin."
+  },
+  "checklist": {
+    "h2": "CV yoxlama siyahısı: 10 bənd",
+    "intro": "İlk beşi ilə yoxlama və şablon məşğul olur. Qalan beşi sizdən asılıdır.",
+    "groups": [
+      [
+        "Yoxlamanın baxdıqları",
+        [
+          "Orfoqrafiya, o cümlədən başlıqlar və vəzifə adları.",
+          "Qrammatika və durğu işarələri.",
+          "İki dəfə yazılmış bacarıqlar və ya ünvan məlumatı."
+        ]
+      ],
+      [
+        "Şablonun təmin etdikləri",
+        [
+          "Hər səhifədə bir şrift və bir siyahı işarəsi.",
+          "Bölmələr arasında bərabər məsafə."
+        ]
+      ],
+      [
+        "Sizin yoxladıqlarınız",
+        [
+          "Hər sətir vəzifənizi yox, nə etdiyinizi deyir.",
+          "Bütün tarixlər düzgündür və bir formatdadır: “Mart 2022” və ya “03/2022”, ikisi birdən yox.",
+          "Boş sözlər qalmayıb. “Məsuliyyətlə” və ya “uğurla” əvəzinə nəticə yazın.",
+          "Telefon və e-poçt işləyir. Hər ikisini sınayın.",
+          "Adlar, vəzifələr və rəqəmlər doğrudur."
+        ]
+      ]
+    ],
+    "link": [
+      "Sətirləriniz üçün ideya lazımdır?",
+      "CV nümunələrinə baxın",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "CV-ni özünüz necə yoxlaya bilərsiniz",
+    "intro": "Nə yazmaq istədiyinizi bilirsiniz, ona görə göz səhvlərin üstündən keçir. Bu dörd vərdiş onları görməyə kömək edir.",
+    "items": [
+      [
+        "Oxumazdan əvvəl gözləyin",
+        "CV-ni bir neçə saat və ya növbəti günə qədər kənara qoyun. Onda onu daha çox yad adam kimi oxuyarsınız."
+      ],
+      [
+        "Sondan başlayın",
+        "Əvvəlcə son sətri oxuyun və yuxarı qalxın. Beləcə hər sətir ayrıca oxunur."
+      ],
+      [
+        "Hər dəfə bir şey axtarın",
+        "Yalnız tarixləri oxuyun. Sonra yalnız adları. Sonra yalnız hər sətrin ilk sözünü."
+      ],
+      [
+        "Son faylı yoxlayın",
+        "Göndərəcəyiniz PDF və ya Word faylını açıb bir də oxuyun. Hər dəyişiklikdən sonra belə edin."
       ]
     ]
   },
-  "yours": {
-    "h2": "Yenə də özünüz yoxlamalı olduqlarınız",
-    "intro": "Yoxlama mətni görür, karyeranızı yox. Bunların yanlış olduğunu bilə bilməz:",
+  "ats": {
+    "h2": "Səhv qalmadı? İndi CV-ni işə uyğunlaşdırın",
+    "intro": "Səhvsiz CV də iş üçün uyğun olmaya bilər. Hər müraciətdə bu iki addımı atın.",
     "items": [
       [
-        "Faktlar",
-        "Tarixlər, vəzifələr, rəqəmlər və şirkət adları.",
-        [
-          "mar 2022 - Hazırda",
-          "UI/UX dizayneri"
-        ]
+        "ATS balınıza baxın",
+        "CV-nin işə nə qədər uyğun olduğunu və nəyin çatmadığını görün."
       ],
       [
-        "Əlaqə məlumatları",
-        "Nömrəyə zəng edin və özünüzə e-poçt göndərin.",
-        [
-          "+994 50 1230000",
-          "aysel.mammadova@example.com"
-        ]
-      ],
-      [
-        "Səhvə bənzəyən adlar",
-        "Məhsul, proqram və ya soyadı dəyişən düzəlişi rədd edin.",
-        [
-          "Studio Şimal",
-          "Halden Rou"
-        ]
-      ],
-      [
-        "Vakansiya elanı",
-        "Elandakı sözlərdən istifadə edin. Səhvsiz CV də həmin iş üçün uyğun olmaya bilər.",
-        [
-          "Bədii rəhbər"
-        ],
-        [
-          "CV nümunələrinə baxın",
-          "/resume-samples"
-        ]
+        "Onu işə uyğunlaşdırın",
+        "Hər vəzifə üçün düzgün açar sözlərlə CV-nin surətini yaradın. Yalnız doğru olanı saxlayın. Orijinal dəyişmir."
       ]
-    ]
+    ],
+    "note": "Mətni uyğunlaşdırdıqdan sonra yoxlamanı yenidən işə salın."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Bəli. AI orfoqrafiyanı, düşmüş şəkilçiləri, tək və cəm formalarını və iki dəfə yazılmış məlumatları yaxşı tapır. Tarixlərin, rəqəmlərin və vəzifələrin doğru olduğunu bilmir, ona görə göndərməzdən əvvəl CV-ni özünüz oxuyun."
     ],
     [
-      "CV-də tez-tez rast gəlinən səhvlər hansılardır?",
-      "Yazı səhvləri, qrammatik səhvlər, uyğun gəlməyən tarixlər, iki dəfə yazılan məlumatlar və köhnə əlaqə məlumatları. Digər səhv hər işə eyni CV-ni göndərməkdir. Resumedone yoxlaması orfoqrafiya, qrammatika və durğu işarəsi səhvlərini və təkrarlanan məlumatları tapır. Tarixləri, əlaqə məlumatlarını və CV-nin elana uyğunluğunu özünüz yoxlayın."
+      "Yoxlama nə qədər çəkir?",
+      "Təxminən 10 saniyə. Siz təsdiqləməyincə heç nə dəyişmir."
+    ],
+    [
+      "AI korrektordan yaxşıdır?",
+      "O daha sürətlidir və hər bölməni eyni cür yoxlayır. İnsan üslubu, mənanı və təcrübənizin işə uyğunluğunu daha yaxşı qiymətləndirir. Vacib müraciət üçün hər ikisindən istifadə edin."
+    ],
+    [
+      "CV-ni ChatGPT ilə yoxlaya bilərəm?",
+      "Bəli, amma mətni ora yapışdırmalı, hər yoxlamanı ayrıca istəməli və düzəlişləri fayla köçürməlisiniz. Resumedone-da düzəlişlər CV-nin özündə edilir, dizayn olduğu kimi qalır."
     ],
     [
       "Yoxlama CV-mi yenidən yazacaq?",
@@ -167,16 +225,8 @@
       "Bəli. Bir düzəlişi və ya hamısını geri qaytara, razı olmadığınız təklifi rədd edə bilərsiniz."
     ],
     [
-      "CV-ni ChatGPT ilə yoxlaya bilərəm?",
-      "Bəli, amma mətni ora yapışdırmalı, hər yoxlamanı ayrıca istəməli və düzəlişləri fayla köçürməlisiniz. Resumedone-da düzəlişlər CV-nin özündə edilir, dizayn olduğu kimi qalır."
-    ],
-    [
-      "Hansı faylları yükləyə bilərəm?",
-      "PDF, Word (DOC və ya DOCX), ODT, TXT, RTF və HTML faylları və ya CV-nin JPG, PNG və ya HEIC şəkli.",
-      [
-        "Hələ CV-niz yoxdur? Şablonla başlayın",
-        "/resume-templates"
-      ]
+      "CV-də tez-tez rast gəlinən səhvlər hansılardır?",
+      "Yazı səhvləri, qrammatik səhvlər, uyğun gəlməyən tarixlər, iki dəfə yazılan məlumatlar və köhnə əlaqə məlumatları. Digər səhv hər işə eyni CV-ni göndərməkdir. Resumedone yoxlaması orfoqrafiya, qrammatika və durğu işarəsi səhvlərini və təkrarlanan məlumatları tapır. Tarixləri, əlaqə məlumatlarını və CV-nin elana uyğunluğunu özünüz yoxlayın."
     ],
     [
       "CV-də orfoqrafiya səhvləri vacibdir?",
@@ -188,7 +238,23 @@
     ],
     [
       "Bu, ATS yoxlaması ilə eynidir?",
-      "Xeyr. ATS yoxlaması işə qəbul proqramının CV-ni nə dərəcədə oxuduğunu və ya CV-nin elana uyğunluğunu qiymətləndirir. Bu yoxlama isə dili düzəldir: orfoqrafiya, qrammatika, durğu işarələri və təkrarlar. Resumedone yoxlaması ATS balı vermir."
+      "Xeyr. ATS yoxlaması işə qəbul proqramının CV-ni nə dərəcədə oxuduğunu və ya CV-nin elana uyğunluğunu qiymətləndirir. Bu yoxlama isə dili düzəldir: orfoqrafiya, qrammatika, durğu işarələri və təkrarlar. Resumedone yoxlaması ATS balı vermir. Bunun üçün Resumedone-da ayrıca ATS balı var."
+    ],
+    [
+      "CV və rezüme eyni şeydir?",
+      "İş axtaranda adətən bəli. Hər ikisi eyni cür, bölmə-bölmə yoxlanılır."
+    ],
+    [
+      "Hansı faylları yükləyə bilərəm?",
+      "PDF, Word (DOC və ya DOCX), ODT, TXT, RTF və HTML faylları və ya CV-nin JPG, PNG və ya HEIC şəkli.",
+      [
+        "Hələ CV-niz yoxdur? Şablonla başlayın",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Göndərdikdən sonra səhv tapsam, nə edim?",
+      "Kiçikdirsə, faylı növbəti müraciət üçün düzəldin və davam edin. Telefonda, e-poçtda və ya tarixdədirsə, düzəldilmiş variantı bir qısa cümlə ilə göndərin."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Hüquqi bildiriş"
       ]
     ],
-    "address": "Ünvan:"
+    "address": "Ünvan:",
+    "prices": "Qiymətlər nümunədir. Saytın aşağı hissəsi onları ölkə üzrə göstərir."
   },
   "ui": {
     "skip": "Məzmuna keç",
@@ -435,8 +502,7 @@
           "Rəqəmsal kanallarda marketinq ",
           "kampaniyalarının hazırlanması",
           " və icrası."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "lang": "id",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Koreksi CV dengan AI: Cek Ejaan dan Tata Bahasa | Resumedone",
   "description": "Koreksi CV dengan AI. Temukan salah ketik, salah ejaan, dan tata bahasa yang keliru, bandingkan tiap perbaikan, lalu terapkan langsung di CV.",
   "crumb": "Koreksi CV",
@@ -13,6 +13,11 @@
   "ctaUpload": "Unggah CV saya",
   "ctaCreate": "Buat CV baru",
   "ctaHeader": "Memulai",
+  "facts": [
+    "Sekitar 10 detik",
+    "PDF, Word, atau foto",
+    "Tidak ada yang berubah sebelum Anda setujui"
+  ],
   "answer": {
     "h2": "Apa fungsi koreksi CV Resumedone?",
     "text": "Koreksi CV Resumedone adalah alat AI yang memeriksa seluruh CV untuk menemukan salah ejaan, tata bahasa, tanda baca, dan data yang berulang, lalu menerapkan perbaikannya langsung di dokumen. Setiap temuan menyebutkan bagian CV, menjelaskan masalahnya, dan menampilkan teks sebelum dan sesudah. Perbaikan bisa diterapkan satu per satu atau sekaligus, dan bisa dibatalkan.",
@@ -70,81 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Koreksi CV, pemeriksa ejaan, atau chat AI?",
-    "intro": "Ketiganya bisa menemukan salah ketik. Bedanya ada pada seberapa paham mereka tentang CV Anda dan seberapa banyak sisa pekerjaan Anda.",
+    "h2": "Koreksi CV, pemeriksa ejaan, chat AI, atau manusia?",
+    "intro": "Keempatnya bisa menemukan salah ketik. Bedanya ada pada kecepatan, apa yang mereka tahu tentang Anda, dan sisa pekerjaan Anda.",
     "cols": [
       "Koreksi Resumedone",
       "Pemeriksa ejaan",
-      "Chat AI"
+      "Chat AI",
+      "Korektor manusia"
     ],
     "rows": [
       [
         "Letak hasil perbaikan",
         "Di CV Anda, tata letak tetap",
         "Di teks yang Anda ketik",
-        "Di jawaban yang harus disalin"
+        "Di jawaban yang harus disalin",
+        "Di komentar atau berkas yang sudah dikoreksi"
       ],
       [
         "Keahlian atau alamat berulang",
         "Selalu diperiksa",
         "Biasanya tidak",
-        "Kalau Anda minta"
+        "Kalau Anda minta",
+        "Biasanya terlihat"
       ],
       [
         "Menunjukkan bagian yang salah",
         "Ya",
         "Menggarisbawahi kata",
-        "Kalau Anda minta"
+        "Kalau Anda minta",
+        "Ya"
+      ],
+      [
+        "Waktu",
+        "Sekitar 10 detik",
+        "Saat Anda mengetik",
+        "Beberapa detik, ditambah menyalin kembali",
+        "Biasanya beberapa jam atau hari"
       ],
       [
         "Paling cocok untuk",
         "CV lengkap sebelum dikirim",
         "Menulis di aplikasi apa pun",
-        "Mengubah susunan satu kalimat"
+        "Mengubah susunan satu kalimat",
+        "Nada, makna, dan saran karier"
+      ]
+    ],
+    "note": "Lamaran ini penting? Jalankan pemeriksaan dulu, lalu minta orang yang Anda percaya untuk membacanya."
+  },
+  "checklist": {
+    "h2": "Daftar periksa CV: 10 hal yang perlu dicek",
+    "intro": "Lima yang pertama ditangani koreksi dan template Anda. Lima lainnya perlu Anda sendiri.",
+    "groups": [
+      [
+        "Koreksi memeriksa",
+        [
+          "Ejaan, termasuk di judul dan nama jabatan.",
+          "Tata bahasa dan tanda baca.",
+          "Keahlian atau detail alamat yang tertulis dua kali."
+        ]
+      ],
+      [
+        "Template Anda mengatur",
+        [
+          "Satu font dan satu gaya bullet di setiap halaman.",
+          "Jarak yang sama antarbagian."
+        ]
+      ],
+      [
+        "Anda memeriksa",
+        [
+          "Setiap baris menyebut apa yang Anda lakukan, bukan apa tugas Anda.",
+          "Semua tanggal benar dan memakai satu format: “Maret 2022” atau “03/2022”, jangan keduanya.",
+          "Kata kosong sudah hilang. Ganti “tekun” atau “dengan sukses” dengan hasil.",
+          "Nomor telepon dan email Anda aktif. Coba keduanya.",
+          "Nama, jabatan, dan angka sesuai kenyataan."
+        ]
+      ]
+    ],
+    "link": [
+      "Butuh ide untuk kalimat Anda?",
+      "Lihat contoh CV",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Cara memeriksa CV sendiri",
+    "intro": "Anda tahu apa yang ingin ditulis, jadi mata melewati kesalahannya. Empat kebiasaan ini membantu Anda melihatnya.",
+    "items": [
+      [
+        "Tunggu sebelum membaca",
+        "Tinggalkan CV beberapa jam atau sampai besok. Anda akan membacanya lebih seperti orang asing."
+      ],
+      [
+        "Mulai dari akhir",
+        "Baca baris terakhir dulu, lalu naik ke atas. Dengan begitu setiap baris berdiri sendiri."
+      ],
+      [
+        "Cari satu hal setiap kali",
+        "Baca tanggalnya saja. Lalu namanya saja. Lalu kata pertama di setiap baris saja."
+      ],
+      [
+        "Periksa berkas akhirnya",
+        "Buka PDF atau Word yang akan Anda kirim dan baca sekali lagi. Lakukan ini setelah setiap perubahan."
       ]
     ]
   },
-  "yours": {
-    "h2": "Yang tetap harus Anda periksa",
-    "intro": "Pemeriksa hanya melihat teks, bukan perjalanan karier Anda. Alat ini tidak tahu apakah hal berikut keliru:",
+  "ats": {
+    "h2": "Sudah bebas salah ketik? Sekarang cocokkan dengan lowongan",
+    "intro": "CV yang benar tetap bisa kurang tepat untuk lowongannya. Lakukan dua langkah ini di setiap lamaran.",
     "items": [
       [
-        "Fakta",
-        "Tanggal, jabatan, angka, dan nama perusahaan.",
-        [
-          "Mar 2022 - Sekarang",
-          "14 klien",
-          "naik 20%"
-        ]
+        "Cek skor ATS Anda",
+        "Lihat seberapa cocok CV Anda dengan lowongan dan apa yang kurang."
       ],
       [
-        "Data kontak",
-        "Telepon nomornya dan kirim email ke diri sendiri.",
-        [
-          "+62 812 0000 0000",
-          "nadia.prameswari@example.com"
-        ]
-      ],
-      [
-        "Nama yang tampak seperti salah ketik",
-        "Abaikan perbaikan yang mengubah nama produk, aplikasi, atau nama orang.",
-        [
-          "Studio Nordika",
-          "Halden Roda"
-        ]
-      ],
-      [
-        "Lowongan kerja",
-        "Pakai kata-kata dari iklan lowongan. CV tanpa salah ketik pun bisa kurang cocok untuk posisinya.",
-        [
-          "Desainer Merek Senior"
-        ],
-        [
-          "Lihat contoh CV",
-          "/resume-samples"
-        ]
+        "Sesuaikan dengan lowongan",
+        "Buat salinan CV untuk setiap jabatan dengan kata kunci yang tepat. Simpan hanya yang benar. CV asli tidak berubah."
       ]
-    ]
+    ],
+    "note": "Jalankan koreksi lagi setelah teksnya disesuaikan."
   },
   "faq": [
     [
@@ -156,8 +205,16 @@
       "Bisa. AI cukup andal menemukan salah ejaan, tata bahasa yang keliru, dan data yang tertulis dua kali. AI tidak tahu apakah tanggal, angka, dan jabatan Anda benar, jadi baca sekali lagi sebelum dikirim."
     ],
     [
-      "Apa saja kesalahan umum dalam CV?",
-      "Salah ketik, tata bahasa yang keliru, tanggal yang tidak cocok, data yang ditulis dua kali, dan kontak lama. Kesalahan lain adalah mengirim CV yang sama ke semua lowongan. Alat koreksi Resumedone menemukan kesalahan ejaan, tata bahasa, dan tanda baca, serta data yang berulang. Periksa sendiri tanggal, kontak, dan kecocokan CV dengan lowongannya."
+      "Berapa lama pemeriksaannya?",
+      "Sekitar 10 detik. Tidak ada yang berubah sebelum Anda setujui."
+    ],
+    [
+      "Apakah AI lebih baik daripada korektor manusia?",
+      "AI lebih cepat dan memeriksa setiap bagian dengan cara yang sama. Manusia lebih baik menilai nada, makna, dan apakah pengalaman Anda cocok dengan lowongan. Untuk lamaran penting, pakai keduanya."
+    ],
+    [
+      "Bisakah mengoreksi CV dengan ChatGPT?",
+      "Bisa, tetapi Anda harus menempelkan teksnya, meminta tiap jenis pemeriksaan, lalu menyalin perbaikannya kembali ke file. Di Resumedone, perbaikan diterapkan langsung di CV dan tata letaknya tidak berubah."
     ],
     [
       "Apakah CV saya akan ditulis ulang?",
@@ -168,16 +225,8 @@
       "Bisa. Anda dapat membatalkan satu atau semua perbaikan, dan mengabaikan saran yang tidak cocok."
     ],
     [
-      "Bisakah mengoreksi CV dengan ChatGPT?",
-      "Bisa, tetapi Anda harus menempelkan teksnya, meminta tiap jenis pemeriksaan, lalu menyalin perbaikannya kembali ke file. Di Resumedone, perbaikan diterapkan langsung di CV dan tata letaknya tidak berubah."
-    ],
-    [
-      "File apa saja yang bisa diunggah?",
-      "File PDF, Word (DOC atau DOCX), ODT, TXT, RTF, dan HTML, atau foto CV dalam format JPG, PNG, atau HEIC.",
-      [
-        "Belum punya CV? Mulai dari template",
-        "/resume-templates"
-      ]
+      "Apa saja kesalahan umum dalam CV?",
+      "Salah ketik, tata bahasa yang keliru, tanggal yang tidak cocok, data yang ditulis dua kali, dan kontak lama. Kesalahan lain adalah mengirim CV yang sama ke semua lowongan. Alat koreksi Resumedone menemukan kesalahan ejaan, tata bahasa, dan tanda baca, serta data yang berulang. Periksa sendiri tanggal, kontak, dan kecocokan CV dengan lowongannya."
     ],
     [
       "Apakah salah ketik di CV berpengaruh?",
@@ -189,7 +238,23 @@
     ],
     [
       "Apakah koreksi CV sama dengan cek ATS?",
-      "Tidak. Cek ATS menilai seberapa mudah CV dibaca sistem rekrutmen atau seberapa cocok dengan sebuah lowongan. Koreksi CV mengurus bahasanya: ejaan, tata bahasa, tanda baca, dan data berulang. Koreksi Resumedone tidak memberi skor ATS."
+      "Tidak. Cek ATS menilai seberapa mudah CV dibaca sistem rekrutmen atau seberapa cocok dengan sebuah lowongan. Koreksi CV mengurus bahasanya: ejaan, tata bahasa, tanda baca, dan data berulang. Koreksi Resumedone tidak memberi skor ATS. Untuk itu, Resumedone punya skor ATS terpisah."
+    ],
+    [
+      "Apakah CV sama dengan resume?",
+      "Di Indonesia keduanya sering dipakai untuk hal yang sama. Resume biasanya lebih ringkas. Cara memeriksanya sama, bagian demi bagian."
+    ],
+    [
+      "File apa saja yang bisa diunggah?",
+      "File PDF, Word (DOC atau DOCX), ODT, TXT, RTF, dan HTML, atau foto CV dalam format JPG, PNG, atau HEIC.",
+      [
+        "Belum punya CV? Mulai dari template",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Bagaimana kalau saya menemukan salah ketik setelah CV terkirim?",
+      "Kalau kecil, perbaiki berkas untuk lamaran berikutnya dan lanjutkan. Kalau ada di nomor telepon, email, atau tanggal, kirim versi yang benar dengan satu kalimat singkat."
     ]
   ],
   "band": {
@@ -228,7 +293,8 @@
         "Pemberitahuan hukum"
       ]
     ],
-    "address": "Alamat:"
+    "address": "Alamat:",
+    "prices": "Harga contoh. Footer situs menampilkannya per negara."
   },
   "ui": {
     "skip": "Langsung ke isi",
@@ -434,8 +500,7 @@
           "Animasi onboarding yang ",
           "dirancang",
           " ulang, bounce rate turun 18%."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

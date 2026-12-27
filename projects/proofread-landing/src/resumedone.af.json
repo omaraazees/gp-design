@@ -1,7 +1,7 @@
 {
   "lang": "af",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "KI-CV-proeflees: Spelling en Grammatika",
   "description": "Laat KI jou CV proeflees. Vind spel-, grammatika- en leestekenfoute, sien elke regstelling voor en na, en pas dit in die CV self toe.",
   "crumb": "CV-proefleser",
@@ -13,6 +13,11 @@
   "ctaUpload": "Laai my CV op",
   "ctaCreate": "Skep nuwe CV",
   "ctaHeader": "Begin",
+  "facts": [
+    "Sowat 10 sekondes",
+    "PDF, Word of 'n foto",
+    "Niks verander voordat jy dit goedkeur nie"
+  ],
   "answer": {
     "h2": "Wat doen die Resumedone CV-proefleser?",
     "text": "Die Resumedone CV-proefleser is 'n KI-hulpmiddel wat 'n hele CV nagaan vir spelling, grammatika, leestekens en herhaalde besonderhede, en die regstellings dan in die CV aanbring. By elke fout sien jy in watter afdeling dit is, wat verkeerd is en hoe die teks voor en na lyk. Jy pas regstellings een vir een of gelyk toe, en jy kan dit ontdoen.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV-proefleser, speltoetser of KI-klets?",
-    "intro": "Al drie vind tikfoute. Hulle verskil in wat hulle van jou CV weet en hoeveel werk vir jou oorbly.",
+    "h2": "CV-proefleser, speltoetser, KI-klets of 'n mens?",
+    "intro": "Al vier vind tikfoute. Hulle verskil in spoed, in wat hulle van jou weet en hoeveel werk vir jou oorbly.",
     "cols": [
       "Resumedone-proefleser",
       "Speltoetser",
-      "KI-klets"
+      "KI-klets",
+      "Menslike proefleser"
     ],
     "rows": [
       [
         "Waar die regstelling kom",
         "In jou CV, die uitleg bly",
         "In die teks wat jy tik",
-        "In 'n antwoord wat jy kopieer"
+        "In 'n antwoord wat jy kopieer",
+        "In kommentaar of 'n reggemaakte lêer"
       ],
       [
         "Herhaalde vaardighede of adres",
         "Elke keer nagegaan",
         "Gewoonlik nie",
-        "As jy daarvoor vra"
+        "As jy daarvoor vra",
+        "Word gewoonlik raakgesien"
       ],
       [
         "Wys in watter afdeling die fout is",
         "Ja",
         "Onderstreep die woord",
-        "As jy daarvoor vra"
+        "As jy daarvoor vra",
+        "Ja"
+      ],
+      [
+        "Tyd",
+        "Sowat 10 sekondes",
+        "Terwyl jy tik",
+        "Sekondes, plus die terugkopiëring",
+        "Gewoonlik ure of dae"
       ],
       [
         "Beste vir",
         "'n Hele CV voor jy dit stuur",
         "Tik in enige toep",
-        "'n Sin herskryf"
+        "'n Sin herskryf",
+        "Toon, betekenis en loopbaanraad"
+      ]
+    ],
+    "note": "Is dit 'n belangrike aansoek? Doen eers die toets en vra dan iemand wat jy vertrou om dit te lees."
+  },
+  "checklist": {
+    "h2": "CV-kontrolelys: 10 dinge om na te gaan",
+    "intro": "Die proefleser en jou sjabloon sorg vir die eerste vyf. Die ander vyf het jou nodig.",
+    "groups": [
+      [
+        "Die proefleser kyk na",
+        [
+          "Spelling, ook in opskrifte en postitels.",
+          "Grammatika en leestekens.",
+          "Vaardighede of adresbesonderhede wat twee keer voorkom."
+        ]
+      ],
+      [
+        "Jou sjabloon sorg vir",
+        [
+          "Een lettertipe en een soort kolpunt op elke bladsy.",
+          "Gelyke spasies tussen afdelings."
+        ]
+      ],
+      [
+        "Jy gaan na",
+        [
+          "Elke reël sê wat jy gedoen het, nie wat jou pligte was nie.",
+          "Alle datums is reg en in een formaat: “Maart 2022” of “03/2022”, nie albei nie.",
+          "Leë woorde is weg. Vervang “hardwerkend” of “suksesvol” met 'n resultaat.",
+          "Jou foonnommer en e-pos werk. Toets albei.",
+          "Name, postitels en syfers is waar."
+        ]
+      ]
+    ],
+    "link": [
+      "Soek jy idees vir jou reëls?",
+      "Sien CV-voorbeelde",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Hoe om jou CV self te proeflees",
+    "intro": "Jy weet wat jy wou skryf, so jou oog spring oor die foute. Hierdie vier gewoontes help jou om hulle te sien.",
+    "items": [
+      [
+        "Wag voordat jy lees",
+        "Los die CV vir 'n paar uur of tot die volgende dag. Dan lees jy dit meer soos 'n vreemdeling."
+      ],
+      [
+        "Begin aan die einde",
+        "Lees die laaste reël eerste en werk op na bo. So staan elke reël op sy eie."
+      ],
+      [
+        "Soek een ding op 'n slag",
+        "Lees net die datums. Dan net die name. Dan net die eerste woord van elke reël."
+      ],
+      [
+        "Gaan die finale lêer na",
+        "Maak die PDF- of Word-lêer oop wat jy gaan stuur en lees dit nog een keer. Doen dit ná elke verandering."
       ]
     ]
   },
-  "yours": {
-    "h2": "Wat jy steeds self moet nagaan",
-    "intro": "'n Proefleser sien die teks, nie jou loopbaan nie. Dit kan nie weet of hierdie dinge verkeerd is nie:",
+  "ats": {
+    "h2": "Geen tikfoute meer nie? Pas dit nou by die werk aan",
+    "intro": "'n Foutlose CV kan steeds die verkeerde een vir die werk wees. Doen hierdie twee stappe vir elke aansoek.",
     "items": [
       [
-        "Feite",
-        "Datums, postitels, syfers en maatskappyname.",
-        [
-          "Mrt 2022 - Huidig",
-          "UI/UX-ontwerper"
-        ]
+        "Kyk na jou ATS-punt",
+        "Sien hoe goed jou CV by die werk pas en wat ontbreek."
       ],
       [
-        "Kontakbesonderhede",
-        "Bel die nommer en stuur vir jouself 'n e-pos.",
-        [
-          "+27 12 344 0000",
-          "annelie.vandermerwe@example.com"
-        ]
-      ],
-      [
-        "Name wat soos tikfoute lyk",
-        "Ignoreer 'n regstelling wat 'n produk, program of van verander.",
-        [
-          "Studio Noordkus",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Die posadvertensie",
-        "Gebruik die woorde van die advertensie. 'n CV sonder foute kan steeds verkeerd wees vir die pos.",
-        [
-          "Kunsdirekteur"
-        ],
-        [
-          "Sien CV-voorbeelde",
-          "/resume-samples"
-        ]
+        "Pas dit by die werk aan",
+        "Maak vir elke postitel 'n kopie van jou CV met die regte sleutelwoorde. Hou net wat waar is. Jou oorspronklike bly dieselfde."
       ]
-    ]
+    ],
+    "note": "Doen die toets weer nadat jy die teks aangepas het."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Ja. KI is goed met spelling, enkelvoud en meervoud, weggelate woorde en besonderhede wat twee keer voorkom. Dit weet nie of jou datums, syfers en postitels waar is nie, so lees die CV self voor jy dit stuur."
     ],
     [
-      "Wat is algemene foute in 'n CV?",
-      "Tikfoute, taalfoute, datums wat nie klop nie, besonderhede wat twee keer voorkom en ou kontakbesonderhede. Nog een is om dieselfde CV vir elke werk te stuur. Resumedone se proefleser vind foute in spelling, grammatika en leestekens, en herhaalde besonderhede. Kyk self na die datums, die kontakbesonderhede en of die CV by die advertensie pas."
+      "Hoe lank neem die toets?",
+      "Sowat 10 sekondes. Niks verander voordat jy dit goedkeur nie."
+    ],
+    [
+      "Is KI beter as 'n menslike proefleser?",
+      "Dit is vinniger en kyk op dieselfde manier na elke afdeling. 'n Mens oordeel beter oor toon, betekenis en of jou ervaring by die werk pas. Gebruik albei vir 'n belangrike aansoek."
+    ],
+    [
+      "Kan ek ChatGPT gebruik om my CV te proeflees?",
+      "Ja, maar jy plak die teks in, vra vir elke soort toets en kopieer die regstellings terug na jou lêer. In Resumedone word dit in die CV self aangebring, so die uitleg bly soos dit is."
     ],
     [
       "Gaan die proefleser my CV herskryf?",
@@ -167,16 +225,8 @@
       "Ja. Jy kan een regstelling of almal ontdoen, en 'n voorstel ignoreer waarmee jy nie saamstem nie."
     ],
     [
-      "Kan ek ChatGPT gebruik om my CV te proeflees?",
-      "Ja, maar jy plak die teks in, vra vir elke soort toets en kopieer die regstellings terug na jou lêer. In Resumedone word dit in die CV self aangebring, so die uitleg bly soos dit is."
-    ],
-    [
-      "Watter lêers kan ek oplaai?",
-      "PDF-, Word- (DOC of DOCX), ODT-, TXT-, RTF- en HTML-lêers, of 'n foto van jou CV as JPG, PNG of HEIC.",
-      [
-        "Nog geen CV nie? Begin met 'n sjabloon",
-        "/resume-templates"
-      ]
+      "Wat is algemene foute in 'n CV?",
+      "Tikfoute, taalfoute, datums wat nie klop nie, besonderhede wat twee keer voorkom en ou kontakbesonderhede. Nog een is om dieselfde CV vir elke werk te stuur. Resumedone se proefleser vind foute in spelling, grammatika en leestekens, en herhaalde besonderhede. Kyk self na die datums, die kontakbesonderhede en of die CV by die advertensie pas."
     ],
     [
       "Maak spelfoute in 'n CV saak?",
@@ -188,7 +238,23 @@
     ],
     [
       "Is dit dieselfde as 'n ATS-toets?",
-      "Nee. 'n ATS-toets gee 'n punt vir hoe goed werwingsagteware 'n CV kan lees of hoe goed dit by 'n pos pas. 'n Proefleser maak die taal reg: spelling, grammatika, leestekens en herhalings. Die Resumedone-proefleser gee nie 'n ATS-punt nie."
+      "Nee. 'n ATS-toets gee 'n punt vir hoe goed werwingsagteware 'n CV kan lees of hoe goed dit by 'n pos pas. 'n Proefleser maak die taal reg: spelling, grammatika, leestekens en herhalings. Die Resumedone-proefleser gee nie 'n ATS-punt nie. Daarvoor het Resumedone 'n aparte ATS-punt."
+    ],
+    [
+      "Is 'n CV dieselfde as 'n resumé?",
+      "In Suid-Afrika praat ons van 'n CV. In Amerika is 'n “resume” 'n kort CV. Albei word op dieselfde manier nagegaan, afdeling vir afdeling."
+    ],
+    [
+      "Watter lêers kan ek oplaai?",
+      "PDF-, Word- (DOC of DOCX), ODT-, TXT-, RTF- en HTML-lêers, of 'n foto van jou CV as JPG, PNG of HEIC.",
+      [
+        "Nog geen CV nie? Begin met 'n sjabloon",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Wat as ek 'n tikfout kry nadat ek my CV gestuur het?",
+      "As dit klein is, maak die lêer reg vir die volgende aansoek en gaan aan. As dit in jou foonnommer, e-pos of 'n datum is, stuur die reggemaakte weergawe met een kort sin."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Regskennisgewing"
       ]
     ],
-    "address": "Adres:"
+    "address": "Adres:",
+    "prices": "Voorbeeldpryse. Die voetskrif van die webwerf wys hulle per land."
   },
   "ui": {
     "skip": "Slaan oor na inhoud",
@@ -434,8 +501,7 @@
           "",
           "Met ontwerpers",
           " en ontwikkelaars gekoördineer om projekte betyds te lewer."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "lang": "sq",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Korrigjo CV me AI: Drejtshkrim dhe Gramatikë",
   "description": "Korrigjo CV-në me AI. Gjej gabime drejtshkrimi, gramatike dhe pikësimi, shiko çdo korrigjim para dhe pas, dhe zbatoje direkt në CV.",
   "crumb": "Korrigjimi i CV-së",
@@ -13,6 +13,11 @@
   "ctaUpload": "Ngarko CV-në time",
   "ctaCreate": "Krijo një CV të re",
   "ctaHeader": "Filloni",
+  "facts": [
+    "Rreth 10 sekonda",
+    "PDF, Word ose një foto",
+    "Asgjë nuk ndryshon pa miratimin tënd"
+  ],
   "answer": {
     "h2": "Çfarë bën korrigjuesi i CV-së i Resumedone?",
     "text": "Korrigjuesi i CV-së i Resumedone është një mjet AI që kontrollon të gjithë CV-në për drejtshkrim, gramatikë, pikësim dhe të dhëna të përsëritura, pastaj i vendos korrigjimet brenda CV-së. Për çdo gabim sheh në cilën pjesë ndodhet, çfarë nuk shkon dhe si është teksti para dhe pas. Korrigjimet i zbaton një nga një ose të gjitha njëherësh, dhe mund t'i zhbësh.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Korrigjues CV-je, kontroll drejtshkrimi apo chat AI?",
-    "intro": "Të tre gjejnë gabime shtypi. Ndryshojnë në atë që dinë për CV-në tënde dhe sa punë të mbetet ty.",
+    "h2": "Korrigjues CV-je, kontroll drejtshkrimi, chat AI apo një njeri?",
+    "intro": "Të katër gjejnë gabime shtypi. Ndryshojnë në shpejtësi, në atë që dinë për ty dhe sa punë të mbetet.",
     "cols": [
       "Korrigjuesi Resumedone",
       "Kontroll drejtshkrimi",
-      "Chat AI"
+      "Chat AI",
+      "Redaktor njerëzor"
     ],
     "rows": [
       [
         "Ku shkon korrigjimi",
         "Në CV, paraqitja nuk ndryshon",
         "Në tekstin që shkruan",
-        "Në një përgjigje që e kopjon"
+        "Në një përgjigje që e kopjon",
+        "Në komente ose në një skedar të korrigjuar"
       ],
       [
         "Aftësi ose adresë e përsëritur",
         "Kontrollohet gjithmonë",
         "Zakonisht jo",
-        "Nëse e kërkon"
+        "Nëse e kërkon",
+        "Zakonisht vihen re"
       ],
       [
         "Tregon pjesën ku është gabimi",
         "Po",
         "Nënvizon fjalën",
-        "Nëse e kërkon"
+        "Nëse e kërkon",
+        "Po"
+      ],
+      [
+        "Koha",
+        "Rreth 10 sekonda",
+        "Ndërsa shkruan",
+        "Sekonda, plus kopjimi mbrapsht",
+        "Zakonisht orë ose ditë"
       ],
       [
         "Më e mira për",
         "Një CV të plotë para dërgimit",
         "Shkrim në çdo aplikacion",
-        "Riformulimin e një fjalie"
+        "Riformulimin e një fjalie",
+        "Toni, kuptimi dhe këshillat për karrierën"
+      ]
+    ],
+    "note": "Aplikimi është i rëndësishëm? Bëj së pari kontrollin, pastaj kërkoji dikujt që i beson ta lexojë."
+  },
+  "checklist": {
+    "h2": "Lista e kontrollit të CV-së: 10 pika",
+    "intro": "Për pesë të parat kujdesen korrigjuesi dhe modeli. Pesë të tjerat kanë nevojë për ty.",
+    "groups": [
+      [
+        "Korrigjuesi kontrollon",
+        [
+          "Drejtshkrimin, edhe në tituj dhe pozicione pune.",
+          "Gramatikën dhe pikësimin.",
+          "Aftësi ose të dhëna adrese të shkruara dy herë."
+        ]
+      ],
+      [
+        "Modeli kujdeset për",
+        [
+          "Një lloj shkronjash dhe një lloj pikash në çdo faqe.",
+          "Hapësira të barabarta mes seksioneve."
+        ]
+      ],
+      [
+        "Ti kontrollon",
+        [
+          "Çdo rresht tregon çfarë ke arritur, jo cilat ishin detyrat e tua.",
+          "Të gjitha datat janë të sakta dhe në një format: “mars 2022” ose “03/2022”, jo të dyja.",
+          "Fjalët boshe janë hequr. Në vend të “me përkushtim” ose “me sukses” shkruaj një rezultat.",
+          "Telefoni dhe emaili funksionojnë. Provoji të dy.",
+          "Emrat, pozicionet dhe shifrat janë të vërteta."
+        ]
+      ]
+    ],
+    "link": [
+      "Të duhen ide për rreshtat e tu?",
+      "Shiko shembuj CV-je",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Si ta kontrollosh vetë CV-në",
+    "intro": "Ti e di çfarë doje të shkruaje, prandaj syri i kapërcen gabimet. Këto katër zakone të ndihmojnë t'i shohësh.",
+    "items": [
+      [
+        "Prit para se të lexosh",
+        "Lëre CV-në për disa orë ose deri të nesërmen. Do ta lexosh më shumë si një i panjohur."
+      ],
+      [
+        "Fillo nga fundi",
+        "Lexo së pari rreshtin e fundit dhe ngjitu lart. Kështu çdo rresht qëndron më vete."
+      ],
+      [
+        "Kërko një gjë në çdo lexim",
+        "Lexo vetëm datat. Pastaj vetëm emrat. Pastaj vetëm fjalën e parë të çdo rreshti."
+      ],
+      [
+        "Kontrollo skedarin përfundimtar",
+        "Hap PDF-në ose skedarin Word që do të dërgosh dhe lexoje edhe një herë. Bëje këtë pas çdo ndryshimi."
       ]
     ]
   },
-  "yours": {
-    "h2": "Çfarë duhet të kontrollosh ende vetë",
-    "intro": "Korrigjuesi sheh tekstin, jo karrierën tënde. Nuk mund ta dijë nëse këto janë gabim:",
+  "ats": {
+    "h2": "Nuk ka më gabime? Tani përshtate me punën",
+    "intro": "Edhe një CV pa gabime mund të mos jetë e duhura për punën. Bëji këto dy hapa për çdo aplikim.",
     "items": [
       [
-        "Faktet",
-        "Datat, pozicionet, shifrat dhe emrat e kompanive.",
-        [
-          "Mar 2022 - I pranishëm",
-          "Dizajnere UI/UX"
-        ]
+        "Shiko pikët ATS",
+        "Shih sa përputhet CV-ja me punën dhe çfarë mungon."
       ],
       [
-        "Të dhënat e kontaktit",
-        "Telefono numrin dhe dërgoji vetes një email.",
-        [
-          "+355 4 224 0000",
-          "elira.hoxha@example.com"
-        ]
-      ],
-      [
-        "Emra që duken si gabime",
-        "Shpërfill një korrigjim që ndryshon emrin e një produkti, programi ose mbiemri.",
-        [
-          "Studio Veriu",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Njoftimi i punës",
-        "Përdor fjalët e njoftimit. Edhe një CV pa gabime mund të mos jetë e duhura për atë punë.",
-        [
-          "Drejtore Artistike"
-        ],
-        [
-          "Shiko shembuj CV-je",
-          "/resume-samples"
-        ]
+        "Përshtate me punën",
+        "Bëj një kopje të CV-së për çdo pozicion, me fjalët kyçe të duhura. Mbaj vetëm atë që është e vërtetë. Origjinali mbetet njësoj."
       ]
-    ]
+    ],
+    "note": "Bëje kontrollin përsëri pasi ta përshtatësh tekstin."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Po. AI është e mirë me drejtshkrimin, njëjësin dhe shumësin, fjalët që mungojnë dhe të dhënat që dalin dy herë. Nuk e di nëse datat, shifrat dhe pozicionet janë të vërteta, prandaj lexoje CV-në vetë para se ta dërgosh."
     ],
     [
-      "Cilat janë gabimet e zakonshme në CV?",
-      "Gabimet e shtypit, gabimet gramatikore, datat që nuk përputhen, të dhënat e shkruara dy herë dhe kontaktet e vjetra. Një tjetër është dërgimi i së njëjtës CV për çdo punë. Korrigjuesi i Resumedone gjen gabimet e drejtshkrimit, gramatikës dhe pikësimit, si dhe të dhënat e përsëritura. Datat, kontaktet dhe përputhjen me shpalljen kontrolloji vetë."
+      "Sa zgjat kontrolli?",
+      "Rreth 10 sekonda. Asgjë nuk ndryshon pa miratimin tënd."
+    ],
+    [
+      "A është AI më e mirë se një redaktor njerëzor?",
+      "Është më e shpejtë dhe kontrollon çdo seksion njësoj. Një njeri gjykon më mirë tonin, kuptimin dhe nëse përvoja jote i përshtatet punës. Për një aplikim të rëndësishëm përdori të dyja."
+    ],
+    [
+      "A mund ta korrigjoj CV-në me ChatGPT?",
+      "Po, por duhet ta ngjitësh tekstin, të kërkosh çdo lloj kontrolli dhe t'i kopjosh korrigjimet në skedar. Në Resumedone ato vendosen direkt në CV, prandaj paraqitja mbetet siç është."
     ],
     [
       "A do ta rishkruajë korrigjuesi CV-në?",
@@ -167,16 +225,8 @@
       "Po. Mund të zhbësh një korrigjim ose të gjitha, dhe të shpërfillësh një sugjerim me të cilin nuk je dakord."
     ],
     [
-      "A mund ta korrigjoj CV-në me ChatGPT?",
-      "Po, por duhet ta ngjitësh tekstin, të kërkosh çdo lloj kontrolli dhe t'i kopjosh korrigjimet në skedar. Në Resumedone ato vendosen direkt në CV, prandaj paraqitja mbetet siç është."
-    ],
-    [
-      "Cilët skedarë mund të ngarkoj?",
-      "Skedarë PDF, Word (DOC ose DOCX), ODT, TXT, RTF dhe HTML, ose një foto të CV-së si JPG, PNG ose HEIC.",
-      [
-        "Nuk ke ende CV? Nis me një model",
-        "/resume-templates"
-      ]
+      "Cilat janë gabimet e zakonshme në CV?",
+      "Gabimet e shtypit, gabimet gramatikore, datat që nuk përputhen, të dhënat e shkruara dy herë dhe kontaktet e vjetra. Një tjetër është dërgimi i së njëjtës CV për çdo punë. Korrigjuesi i Resumedone gjen gabimet e drejtshkrimit, gramatikës dhe pikësimit, si dhe të dhënat e përsëritura. Datat, kontaktet dhe përputhjen me shpalljen kontrolloji vetë."
     ],
     [
       "A kanë rëndësi gabimet e drejtshkrimit në CV?",
@@ -188,7 +238,23 @@
     ],
     [
       "A është e njëjta gjë me kontrollin ATS?",
-      "Jo. Kontrolli ATS vlerëson sa mirë e lexon CV-në një program rekrutimi ose sa i përshtatet një njoftimi pune. Korrigjuesi ndreq gjuhën: drejtshkrimin, gramatikën, pikësimin dhe përsëritjet. Korrigjuesi i Resumedone nuk jep pikë ATS."
+      "Jo. Kontrolli ATS vlerëson sa mirë e lexon CV-në një program rekrutimi ose sa i përshtatet një njoftimi pune. Korrigjuesi ndreq gjuhën: drejtshkrimin, gramatikën, pikësimin dhe përsëritjet. Korrigjuesi i Resumedone nuk jep pikë ATS. Për këtë, Resumedone ka një pikëzim ATS më vete."
+    ],
+    [
+      "A është CV-ja njësoj si jetëshkrimi?",
+      "Kur aplikon për punë, po. Kontrolli është i njëjtë, seksion pas seksioni."
+    ],
+    [
+      "Cilët skedarë mund të ngarkoj?",
+      "Skedarë PDF, Word (DOC ose DOCX), ODT, TXT, RTF dhe HTML, ose një foto të CV-së si JPG, PNG ose HEIC.",
+      [
+        "Nuk ke ende CV? Nis me një model",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Çfarë bëj nëse gjej një gabim pasi e dërgoj?",
+      "Nëse është i vogël, korrigjoje skedarin për aplikimin tjetër dhe vazhdo përpara. Nëse është te telefoni, emaili ose një datë, dërgo versionin e korrigjuar me një fjali të shkurtër."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Njoftim ligjor"
       ]
     ],
-    "address": "Adresë:"
+    "address": "Adresë:",
+    "prices": "Çmime shembull. Fundi i faqes i tregon sipas vendit."
   },
   "ui": {
     "skip": "Kalo te përmbajtja",
@@ -435,8 +502,7 @@
           "Zhvillova dhe zbatova fushata marketingu ",
           "në kanalet dixhitale",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

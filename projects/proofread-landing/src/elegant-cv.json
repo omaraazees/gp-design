@@ -1,0 +1,320 @@
+{
+  "lang": "en",
+  "locale": "en-GB",
+  "dir": "ltr",
+  "updated": "2026-12-27",
+  "order": ["steps", "checks", "own", "answer", "checklist", "hand", "compare", "faq"],
+  "icons": ["printer", "quotes", "text-align-left", "users"],
+  "tone": "#1e3038",
+  "photo": "photo-is",
+  "title": "CV Proofreading Online, Down to the Comma | Elegant CV",
+  "description": "CV proofreading that covers punctuation, spelling and grammar. Elegant CV marks what is wrong, suggests the correction and keeps the look of your CV intact.",
+  "crumb": "CV proofreading",
+  "h1": ["CV ", "proofreading", ", down to the comma"],
+  "lead": "A beautiful CV deserves correct apostrophes. Have the wording proofread in the same place where you design it, and approve the corrections yourself.",
+  "ctaUpload": "Upload my CV",
+  "ctaCreate": "Create new CV",
+  "ctaHeader": "",
+  "facts": ["Proofread in about 10 seconds", "Send a document or a photo", "Your design stays intact"],
+  "answer": {
+    "h2": "What does CV proofreading at Elegant CV include?",
+    "text": "Proofreading is the last read before a CV goes out. Elegant CV does it with AI: spelling, grammar, punctuation and details that are there twice. It does not rewrite your career. You see the original words, the proposed words and the place in the CV, then choose what to keep. Because the text is corrected inside the template, the lines, columns and photo stay where they are.",
+    "tabs": "View a correction in the CV",
+    "issues": [0, 2, 3],
+    "note": "You can bring a CV in Word, PDF, ODT, RTF, TXT or HTML format, or as an image. Downloading the CV requires a subscription."
+  },
+  "checks": {
+    "h2": "What gets corrected",
+    "intro": "Small marks, large effect. This is one CV with three things to correct.",
+    "items": [
+      {
+        "type": "grammar",
+        "title": "Apostrophes and commas",
+        "text": "Client’s, clients’ or clients? One small mark changes who owns the needs. You see the reason, so you know it next time.",
+        "issue": 3
+      },
+      {
+        "type": "spelling",
+        "title": "Double letters",
+        "text": "Accommodation has two c’s and two m’s, and it is on nearly every CV in hospitality. Such words are quick to correct, if someone sees them.",
+        "issue": 0
+      },
+      {
+        "type": "repeated",
+        "title": "Details that echo",
+        "text": "A city next to the same city looks like a printing error. The second one goes, and the address reads normally again.",
+        "issue": 2
+      }
+    ]
+  },
+  "steps": {
+    "h2": "Proofreading in four calm steps",
+    "items": [
+      ["Hand over your CV", "Upload the version you were about to send. You can also design a new CV here."],
+      ["Ask for a proofread", "In the Finish it step, press Proofread resume and wait a moment."],
+      ["Approve the corrections", "They are grouped by section. Take them one at a time, or accept the full set."],
+      ["Look at it as a page", "Check that no single word stands alone on a line. Then download it for print or email."]
+    ]
+  },
+  "compare": {
+    "h2": "Software, chatbot or professional proofreader?",
+    "intro": "It depends on how much of the CV you want someone else to touch.",
+    "cols": ["Elegant CV", "Office software", "Chatbot", "Professional proofreader"],
+    "rows": [
+      ["How much it changes", "Only what you approve", "Only what you click", "Often the whole sentence", "What you agree beforehand"],
+      ["Punctuation", "Checked in every section", "Basic", "Good, in pasted text", "Excellent"],
+      ["Look of the CV", "Stays as designed", "Stays, if the file opens well", "Has to be rebuilt", "Stays, in most files"],
+      ["Turnaround", "About 10 seconds", "While you type", "Seconds, then copying", "Agreed by appointment"],
+      ["Suits you if", "The CV is ready to go", "You want a first pass", "You look for new words", "The post is senior"]
+    ],
+    "note": "For a senior post, do both: proofread here first, then pay a professional only for tone."
+  },
+  "own": {
+    "type": "pairs",
+    "h2": "Small punctuation rules for a tidy CV",
+    "intro": "Most of these are matters of choice. What a reader notices is when the choice changes halfway down the page.",
+    "labels": ["Uneven", "Tidy"],
+    "items": [
+      ["Full stops", "Use one after every bullet or after none.", "Booked venues. / Managed budgets", "Booked venues / Managed budgets"],
+      ["Capital letters", "Job titles in headings take capitals. In a sentence they do not need them.", "Worked with the Marketing Manager", "Worked with the marketing manager"],
+      ["Dates", "Write months in one way, short or in full.", "Jan 2020, February 2021", "Jan 2020, Feb 2021"],
+      ["Numbers", "Choose words or figures up to ten. From 11 on, use figures.", "Led three events and 4 dinners", "Led three events and four dinners"],
+      ["Abbreviations", "Plurals have no apostrophe.", "Wrote KPI’s for two teams", "Wrote KPIs for two teams"],
+      ["Ampersands", "Keep “&” for company names.", "Planning & hosting at Thistle and Vale", "Planning and hosting at Thistle & Vale"]
+    ]
+  },
+  "checklist": {
+    "h2": "The last read: ten details",
+    "intro": "Put the kettle on. This takes five minutes, and three of the ten are already covered.",
+    "groups": [
+      [
+        "Proofread by Elegant CV",
+        ["Apostrophes, commas and grammar.", "Spelling, also in captions and headings.", "Places and skills that are named twice."]
+      ],
+      [
+        "Part of the design",
+        ["Columns stay aligned when a text gets shorter.", "Titles, dates and body text each have one style."]
+      ],
+      [
+        "For you to read",
+        ["Quotation marks and apostrophes are curly everywhere, or straight everywhere.", "No heading stands alone at the bottom of a page.", "Every link opens the right page.", "Referees have agreed to be named.", "The most recent job comes first."]
+      ]
+    ],
+    "link": ["Looking for the right words?", "See CVs written for real roles", "/resume-samples"]
+  },
+  "hand": {
+    "h2": "How professional proofreaders read a CV",
+    "intro": "They do not read for the story. They make several slow rounds, each with one task.",
+    "items": [
+      ["Work on a printout", "Mark in colour and correct later. Reading and typing at once leads to new errors."],
+      ["Say it in a whisper", "Commas belong where the meaning needs them, and your ear hears a missing word."],
+      ["Do a layout round", "Look at the page from arm’s length. Gaps, loose lines and odd indents show up."],
+      ["Leave names for last", "Employers, universities and people: compare each with an official source."]
+    ]
+  },
+  "faq": [
+    ["What is the difference between proofreading and editing a CV?", "Proofreading corrects what is wrong: spelling, grammar and punctuation. Editing changes what you say and in which order. Edit first, because every rewritten line has to be proofread again."],
+    ["Who can proofread my CV?", "A careers service, a colleague who writes well, a paid proofreader or a tool such as Elegant CV. Choose somebody who will tell you the truth, and do not send it to five people at once."],
+    ["How long does proofreading a CV take?", "The check itself needs about 10 seconds. Set aside another five to ten minutes to look at the corrections and to compare names and dates."],
+    ["Do I put full stops at the end of bullet points on a CV?", "You may do either. Short phrases look cleaner without them, full sentences need them. Follow one rule in all sections."],
+    ["Should job titles have capital letters?", "In a heading, yes: “Events Manager”. In running text, lower case is normal in British English: “reported to the events manager”."],
+    ["Will proofreading change my style?", "No. Your phrases stay, also the unusual ones. Reject any correction that takes away something you meant."],
+    ["Can I have a CV proofread that is not in English?", "Elegant CV is available in many languages. This page and its examples are about English. Look at the suggestions in your own language with extra care."],
+    [
+      "Is a proofread CV also ready for an ATS?",
+      "Not automatically. Correct language helps every reader, but software also compares keywords with the advert. Elegant CV has a separate ATS score for that part.",
+      ["Choose a CV design", "/cv-templates"]
+    ]
+  ],
+  "band": {
+    "title": "Beautiful, and correct.",
+    "text": "Have your CV proofread before you attach it to the email."
+  },
+  "footer": {
+    "title": "Advance your career with the best professional CV tool",
+    "note": "Downloading a CV in DOCX or PDF requires a subscription.",
+    "plans": [
+      ["Starter plan:", "During the next 3 days, you will have the option of creating as many CVs as you want from multiple CV templates in our CV builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."],
+      ["Advanced savings plan:", "This subscription plan can save you money in the long run. There are multiple advantages to writing a CV with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."]
+    ],
+    "pay": "We accept these payments:",
+    "navs": ["Footer", "Footer, continued"],
+    "address": "Address:",
+    "prices": "Example prices. The live footer shows them by country."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "homeLabel": "{brand} home",
+    "breadcrumb": "Breadcrumb",
+    "account": "Account",
+    "language": "Choose a language and region",
+    "close": "Close",
+    "login": "Login",
+    "updated": "Updated",
+    "faq": "About CV proofreading",
+    "imageAlt": "Proofreading corrections next to a CV with a photo",
+    "appName": "{brand} CV proofreading",
+    "features": ["Before and after for every fix", "Apply, dismiss or undo a fix"],
+    "name": "Proofread",
+    "types": {
+      "all": "All",
+      "spelling": "Spelling",
+      "grammar": "Grammar & punctuation",
+      "repeated": "Repeated details"
+    },
+    "sections": {
+      "contact": "Contact details",
+      "summary": "Professional Summary",
+      "employment": "Employment History",
+      "skills": "Skills"
+    },
+    "before": "Before",
+    "after": "After",
+    "removed": "Removed",
+    "fix": "Apply fix",
+    "dismiss": "Dismiss",
+    "undo": "Undo",
+    "undoAll": "Undo all",
+    "filter": "Filter issues",
+    "list": "Issues by section",
+    "preview": "Preview of the sample CV",
+    "done": "All issues resolved",
+    "doneText": "No issues left. Your CV is ready to send.",
+    "count": "{n} of {total} resolved",
+    "step": "{n} of {total}",
+    "fixAll": {
+      "one": "Apply {n} fix",
+      "other": "Apply {n} fixes"
+    },
+    "left": {
+      "zero": "No issues",
+      "one": "{n} issue",
+      "other": "{n} issues"
+    },
+    "steps": {
+      "file": "Isla-Campbell.pdf",
+      "uploaded": "Uploaded",
+      "tile": "Proofread resume",
+      "tileText": "Typos, grammar & more",
+      "applied": {
+        "one": "{n} fix applied",
+        "other": "{n} fixes applied"
+      },
+      "formats": ["PDF", "Word"]
+    },
+    "compare": {
+      "ignore": "Ignore",
+      "ask": "Please proofread:",
+      "copy": "Copy",
+      "copied": "Copied"
+    }
+  },
+  "sample": {
+    "fields": {
+      "{first}": "Isla",
+      "{last}": "Campbell",
+      "{title}": "Events Manager",
+      "{address}": ["7 Dublin Street Lane, ", 2, ", EH3 6NN"],
+      "{phone}": "+44 131 496 0142",
+      "{email}": "isla.campbell@example.com",
+      "{^h.summary}": "SUMMARY",
+      "{sum}": "Events manager for conferences, dinners and launches. Plans to the minute and stays kind when plans change.",
+      "{^h.links}": "LINKS",
+      "{w.0.n}:": "LinkedIn:",
+      "{w.0.u}": "linkedin.com/in/isla-campbell",
+      "{w.1.n}:": "Website:",
+      "{w.1.u}": "isla-campbell.example.com",
+      "{^h.langs}": "LANGUAGES",
+      "{g.0}": "English",
+      "{g.1}": "French",
+      "{g.2}": "Italian",
+      "{^h.hobbies}": "HOBBIES",
+      "{hob}": "Sea swimming, Ceramics, Theatre, Hill walking",
+      "{^h.pubs}": "PUBLICATIONS",
+      "{pub.t}": "Seating Plans and Other Diplomacy",
+      "{pub.c}": "Venue Notes",
+      "{pub.d}": "3 October 2022",
+      "{^h.work}": "WORK EXPERIENCE",
+      "{e.0.c}": "Thistle & Vale Events",
+      "{e.0.l}#0": "Edinburgh",
+      "{e.0.d}": "Jan 2020 - Present",
+      "{e.0.b.0}": ["Plan 22 corporate events a year around each ", 3, "."],
+      "{e.0.b.1}": ["Book venues, catering and ", 0, " for up to 400 guests."],
+      "{e.1.c}": "Lowland Hotels",
+      "{e.0.l}#1": "Glasgow",
+      "{e.1.d}": "May 2017 - Dec 2019",
+      "{e.1.t}": "Conference Coordinator",
+      "{e.1.b.0}": "Looked after 90 conferences from enquiry to invoice.",
+      "{e.1.b.1}": "Wrote the handbook for evening staff.",
+      "{e.2.c}": "Tayside Arts Festival",
+      "{e.0.l}#2": "Dundee",
+      "{e.2.d}": "Jun 2014 - Apr 2017",
+      "{e.2.t}": "Festival Assistant",
+      "{e.2.b.0}": "Scheduled 60 volunteers over ten days.",
+      "{e.2.b.1}": "Welcomed artists and guided them to the stage.",
+      "{^h.edu}": "EDUCATION",
+      "{d.0.c}": "Edinburgh Napier University",
+      "{d.0.l}#0": "Edinburgh",
+      "{d.0.y}": "2014",
+      "{d.0.t}": "BA International Tourism Management",
+      "{d.0.b.0}": "Dissertation on small festivals.",
+      "{d.0.b.1}": "Exchange semester in Lyon.",
+      "{d.1.c}": "Perth College",
+      "{d.0.l}#1": "Perth",
+      "{d.1.y}": "2010",
+      "{d.1.t}": "HNC Events",
+      "{d.1.b.0}": "Work placement at the concert hall.",
+      "{d.1.b.1}": "Organised the end of year show.",
+      "{^h.skills}": "SKILLS",
+      "{s.0}": "Budget planning",
+      "{s.1}": "Supplier contracts",
+      "{s.2}": "Eventbrite",
+      "{s.3}": "Guest lists",
+      "{s.4}": "Hosting",
+      "{s.5}": [1]
+    },
+    "issues": [
+      {
+        "type": "spelling",
+        "section": "employment",
+        "place": "Thistle & Vale Events",
+        "title": "Misspelled word",
+        "why": "“Accomodation” is a misspelling of “accommodation”.",
+        "before": "accomodation",
+        "after": "accommodation",
+        "context": ["Book venues, catering and ", "accommodation", " for up to 400 guests."]
+      },
+      {
+        "type": "repeated",
+        "section": "skills",
+        "place": "Skill",
+        "title": "Repeated skill",
+        "why": "“Hosting” appears more than once in your skills.",
+        "before": "Hosting",
+        "after": "",
+        "context": ["Budget planning, Supplier contracts, Eventbrite, Guest lists, Hosting", "", ""]
+      },
+      {
+        "type": "repeated",
+        "section": "contact",
+        "place": "Address",
+        "title": "Repeated address details",
+        "why": "Edinburgh is mentioned twice in your address.",
+        "before": "Edinburgh, Edinburgh",
+        "after": "Edinburgh",
+        "context": ["7 Dublin Street Lane, ", "Edinburgh", ", EH3 6NN"]
+      },
+      {
+        "type": "grammar",
+        "section": "employment",
+        "place": "Thistle & Vale Events",
+        "title": "Missing apostrophe",
+        "why": "The needs belong to one client, so “client’s” takes an apostrophe before the s.",
+        "before": "clients needs",
+        "after": "client’s needs",
+        "context": ["Plan 22 corporate events a year around each ", "client’s needs", "."]
+      }
+    ]
+  }
+}

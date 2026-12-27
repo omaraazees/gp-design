@@ -1,7 +1,7 @@
 {
   "lang": "uz",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "AI bilan Rezyume Tekshirish: Imlo va Grammatika",
   "description": "Rezyumeni AI bilan tekshiring. Imlo, grammatika va tinish belgilaridagi xatolarni toping va tuzatishlarni bevosita rezyumeda qo'llang.",
   "crumb": "Rezyume tekshirish",
@@ -13,6 +13,11 @@
   "ctaUpload": "Rezyumemni yuklash",
   "ctaCreate": "Yangi rezyume yaratish",
   "ctaHeader": "Boshlash",
+  "facts": [
+    "Taxminan 10 soniya",
+    "PDF, Word yoki surat",
+    "Siz tasdiqlamaguningizcha hech narsa o'zgarmaydi"
+  ],
   "answer": {
     "h2": "Resumedone rezyume tekshiruvi nima qiladi?",
     "text": "Resumedone rezyume tekshiruvi butun rezyumeni imlo, grammatika, tinish belgilari va takroriy ma'lumotlar bo'yicha ko'rib chiqadigan AI vositasidir. Tuzatishlar rezyumening o'zida bajariladi. Har bir xato qaysi bo'limda ekanini, nima noto'g'riligini, matnning oldingi va keyingi holatini ko'rasiz. Tuzatishlarni bittalab yoki birdaniga qo'llash va bekor qilish mumkin.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Rezyume tekshiruvi, imlo tekshiruvi yoki AI suhbati?",
-    "intro": "Uchalasi ham xatolarni topadi. Farqi rezyumengiz haqida nimani bilishi va sizga qancha ish qolishida.",
+    "h2": "Rezyume tekshiruvi, imlo tekshiruvi, AI suhbati yoki inson?",
+    "intro": "To'rttasi ham xatolarni topadi. Farqi tezlikda, siz haqingizda nimani bilishida va sizga qancha ish qolishida.",
     "cols": [
       "Resumedone tekshiruvi",
       "Imlo tekshiruvi",
-      "AI suhbati"
+      "AI suhbati",
+      "Musahhih (inson)"
     ],
     "rows": [
       [
         "Tuzatish qayerga yoziladi",
         "Rezyumega, dizayn o'zgarmaydi",
         "Siz yozayotgan matnga",
-        "Siz nusxalaydigan javobga"
+        "Siz nusxalaydigan javobga",
+        "Izohlarga yoki tuzatilgan faylga"
       ],
       [
         "Takroriy ko'nikma yoki manzil",
         "Doim tekshiriladi",
         "Odatda yo'q",
-        "So'rasangiz"
+        "So'rasangiz",
+        "Odatda sezadi"
       ],
       [
         "Xato bo'limini ko'rsatadi",
         "Ha",
         "So'z tagiga chizadi",
-        "So'rasangiz"
+        "So'rasangiz",
+        "Ha"
+      ],
+      [
+        "Vaqt",
+        "Taxminan 10 soniya",
+        "Yozayotganingizda",
+        "Bir necha soniya va qayta nusxalash",
+        "Odatda soatlar yoki kunlar"
       ],
       [
         "Eng mos ish",
         "Yuborishdan oldin butun rezyume",
         "Istalgan ilovada yozish",
-        "Bitta gapni qayta yozish"
+        "Bitta gapni qayta yozish",
+        "Ohang, ma'no va martaba maslahati"
+      ]
+    ],
+    "note": "Ariza muhimmi? Avval tekshiruvni ishga tushiring, keyin ishongan odamingizdan o'qib chiqishni so'rang."
+  },
+  "checklist": {
+    "h2": "Rezyume tekshiruv ro'yxati: 10 band",
+    "intro": "Birinchi beshtasini tekshiruv va shablon bajaradi. Qolgan beshtasi sizga bog'liq.",
+    "groups": [
+      [
+        "Tekshiruv ko'radi",
+        [
+          "Imlo, sarlavhalar va lavozimlarda ham.",
+          "Grammatika va tinish belgilari.",
+          "Ikki marta yozilgan ko'nikma yoki manzil ma'lumoti."
+        ]
+      ],
+      [
+        "Shablon ta'minlaydi",
+        [
+          "Har bir sahifada bitta shrift va bitta ro'yxat belgisi.",
+          "Bo'limlar orasida teng masofa."
+        ]
+      ],
+      [
+        "Siz tekshirasiz",
+        [
+          "Har bir qator vazifangizni emas, nima qilganingizni aytadi.",
+          "Barcha sanalar to'g'ri va bir xil shaklda: “2022-yil mart” yoki “03.2022”, ikkalasi emas.",
+          "Quruq so'zlar qolmagan. “Mas'uliyat bilan” yoki “muvaffaqiyatli” o'rniga natijani yozing.",
+          "Telefon va e-pochta ishlaydi. Ikkalasini ham sinab ko'ring.",
+          "Ismlar, lavozimlar va raqamlar haqiqiy."
+        ]
+      ]
+    ],
+    "link": [
+      "Qatorlaringiz uchun g'oya kerakmi?",
+      "Rezyume namunalarini ko'ring",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Rezyumeni o'zingiz qanday tekshirasiz",
+    "intro": "Nima yozmoqchi bo'lganingizni bilasiz, shuning uchun ko'z xatolardan sakrab o'tadi. Bu to'rt odat ularni ko'rishga yordam beradi.",
+    "items": [
+      [
+        "O'qishdan oldin kuting",
+        "Rezyumeni bir necha soatga yoki ertasi kungacha qo'yib turing. Shunda uni ko'proq begona odamdek o'qiysiz."
+      ],
+      [
+        "Oxiridan boshlang",
+        "Avval oxirgi qatorni o'qing va yuqoriga chiqing. Shunda har bir qator alohida o'qiladi."
+      ],
+      [
+        "Har safar bitta narsani qidiring",
+        "Faqat sanalarni o'qing. Keyin faqat nomlarni. Keyin faqat har bir qatorning birinchi so'zini."
+      ],
+      [
+        "Yakuniy faylni tekshiring",
+        "Yuboradigan PDF yoki Word faylini oching va yana bir marta o'qing. Har bir o'zgarishdan keyin shunday qiling."
       ]
     ]
   },
-  "yours": {
-    "h2": "Baribir o'zingiz tekshirishingiz kerak bo'lganlar",
-    "intro": "Tekshiruv matnni ko'radi, faoliyatingizni emas. Bular noto'g'ri ekanini bila olmaydi:",
+  "ats": {
+    "h2": "Xato qolmadimi? Endi rezyumeni ishga moslang",
+    "intro": "Xatosiz rezyume ham ishga mos kelmasligi mumkin. Har bir ariza uchun shu ikki qadamni bajaring.",
     "items": [
       [
-        "Faktlar",
-        "Sanalar, lavozimlar, raqamlar va kompaniya nomlari.",
-        [
-          "mar 2022 - Hozir",
-          "UI/UX Dizayner"
-        ]
+        "ATS bahosini ko'ring",
+        "Rezyume ishga qanchalik mosligini va nima yetishmasligini ko'ring."
       ],
       [
-        "Aloqa ma'lumotlari",
-        "Raqamga qo'ng'iroq qiling va o'zingizga xat yuboring.",
-        [
-          "+998 71 2340000",
-          "dilnozakarimova@example.com"
-        ]
-      ],
-      [
-        "Xatoga o'xshash nomlar",
-        "Mahsulot, dastur yoki familiyani o'zgartiradigan tuzatishni rad eting.",
-        [
-          "Shimol studiyasi",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Ish e'loni",
-        "E'londagi so'zlardan foydalaning. Xatosiz rezyume ham o'sha ishga mos kelmasligi mumkin.",
-        [
-          "Badiiy direktor"
-        ],
-        [
-          "Rezyume namunalarini ko'ring",
-          "/resume-samples"
-        ]
+        "Uni ishga moslang",
+        "Har bir lavozim uchun kerakli kalit so'zlar bilan rezyume nusxasini yarating. Faqat haqiqatni qoldiring. Asl nusxa o'zgarmaydi."
       ]
-    ]
+    ],
+    "note": "Matnni moslagandan keyin tekshiruvni qayta ishga tushiring."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Ha. AI imlo xatolari, tushib qolgan qo'shimcha va so'zlar hamda ikki marta yozilgan ma'lumotlarni yaxshi topadi. Sana, raqam va lavozimlar rostligini bilmaydi, shuning uchun yuborishdan oldin rezyumeni o'qib chiqing."
     ],
     [
-      "Rezyumeda ko'p uchraydigan xatolar qaysilar?",
-      "Yozuv xatolari, grammatik xatolar, mos kelmaydigan sanalar, ikki marta yozilgan ma'lumotlar va eski aloqa ma'lumotlari. Yana bir xato: hamma ishga bir xil rezyume yuborish. Resumedone tekshiruvi imlo, grammatika va tinish belgilaridagi xatolarni hamda takrorlangan ma'lumotlarni topadi. Sanalar, aloqa ma'lumotlari va e'longa mosligini o'zingiz tekshiring."
+      "Tekshiruv qancha davom etadi?",
+      "Taxminan 10 soniya. Siz tasdiqlamaguningizcha hech narsa o'zgarmaydi."
+    ],
+    [
+      "AI musahhihdan yaxshiroqmi?",
+      "U tezroq va har bir bo'limni bir xil tekshiradi. Inson ohangni, ma'noni va tajribangiz ishga mosligini yaxshiroq baholaydi. Muhim ariza uchun ikkalasidan ham foydalaning."
+    ],
+    [
+      "Rezyumeni ChatGPT bilan tekshirsam bo'ladimi?",
+      "Ha, lekin matnni joylash, har bir tekshiruvni so'rash va tuzatishlarni faylga qaytarib ko'chirish kerak. Resumedone'da ular rezyumening o'zida bajariladi, dizayn o'zgarmaydi."
     ],
     [
       "Tekshiruv rezyumemni qayta yozadimi?",
@@ -167,16 +225,8 @@
       "Ha. Bitta tuzatishni yoki hammasini bekor qilish va ma'qul bo'lmagan taklifni rad etish mumkin."
     ],
     [
-      "Rezyumeni ChatGPT bilan tekshirsam bo'ladimi?",
-      "Ha, lekin matnni joylash, har bir tekshiruvni so'rash va tuzatishlarni faylga qaytarib ko'chirish kerak. Resumedone'da ular rezyumening o'zida bajariladi, dizayn o'zgarmaydi."
-    ],
-    [
-      "Qanday fayllarni yuklay olaman?",
-      "PDF, Word (DOC yoki DOCX), ODT, TXT, RTF va HTML fayllari yoki rezyumening JPG, PNG yoki HEIC surati.",
-      [
-        "Hali rezyume yo'qmi? Shablondan boshlang",
-        "/resume-templates"
-      ]
+      "Rezyumeda ko'p uchraydigan xatolar qaysilar?",
+      "Yozuv xatolari, grammatik xatolar, mos kelmaydigan sanalar, ikki marta yozilgan ma'lumotlar va eski aloqa ma'lumotlari. Yana bir xato: hamma ishga bir xil rezyume yuborish. Resumedone tekshiruvi imlo, grammatika va tinish belgilaridagi xatolarni hamda takrorlangan ma'lumotlarni topadi. Sanalar, aloqa ma'lumotlari va e'longa mosligini o'zingiz tekshiring."
     ],
     [
       "Rezyumedagi imlo xatolari muhimmi?",
@@ -188,7 +238,23 @@
     ],
     [
       "Bu ATS tekshiruvi bilan bir xilmi?",
-      "Yo'q. ATS tekshiruvi yollash dasturi rezyumeni qanchalik yaxshi o'qishini yoki uning e'longa mosligini baholaydi. Bu tekshiruv tilni tuzatadi: imlo, grammatika, tinish belgilari va takrorlar. ATS bahosini bermaydi."
+      "Yo'q. ATS tekshiruvi yollash dasturi rezyumeni qanchalik yaxshi o'qishini yoki uning e'longa mosligini baholaydi. Bu tekshiruv tilni tuzatadi: imlo, grammatika, tinish belgilari va takrorlar. ATS bahosini bermaydi. Buning uchun Resumedone'da alohida ATS bahosi bor."
+    ],
+    [
+      "CV va rezyume bir narsami?",
+      "Ish qidirishda odatda ha. Ikkalasi ham bir xil, bo'lim-bo'lim tekshiriladi."
+    ],
+    [
+      "Qanday fayllarni yuklay olaman?",
+      "PDF, Word (DOC yoki DOCX), ODT, TXT, RTF va HTML fayllari yoki rezyumening JPG, PNG yoki HEIC surati.",
+      [
+        "Hali rezyume yo'qmi? Shablondan boshlang",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Yuborganimdan keyin xato topsam, nima qilaman?",
+      "Kichik bo'lsa, faylni keyingi ariza uchun tuzating va davom eting. Telefon, e-pochta yoki sanada bo'lsa, tuzatilgan nusxani bitta qisqa gap bilan yuboring."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Huquqiy bildirishnoma"
       ]
     ],
-    "address": "Manzil:"
+    "address": "Manzil:",
+    "prices": "Narxlar namuna sifatida berilgan. Saytning pastki qismi ularni mamlakat bo'yicha ko'rsatadi."
   },
   "ui": {
     "skip": "Mazmunga o'tish",
@@ -434,8 +501,7 @@
           "",
           "Raqamli kanallar bo'ylab",
           " marketing kampaniyalarini ishlab chiqdi va amalga oshirdi."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

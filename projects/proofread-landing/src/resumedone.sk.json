@@ -1,7 +1,7 @@
 {
   "lang": "sk",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Kontrola Životopisu s AI: Pravopis a Gramatika",
   "description": "Nechajte si skontrolovať životopis pomocou AI. Nájdite chyby v pravopise, gramatike a interpunkcii a každú opravu použite priamo v životopise.",
   "crumb": "Kontrola životopisu",
@@ -13,6 +13,11 @@
   "ctaUpload": "Nahrať môj životopis",
   "ctaCreate": "Vytvoriť nový životopis",
   "ctaHeader": "Začať",
+  "facts": [
+    "Asi 10 sekúnd",
+    "PDF, Word alebo fotka",
+    "Bez vášho súhlasu sa nič nezmení"
+  ],
   "answer": {
     "h2": "Čo robí kontrola životopisu Resumedone?",
     "text": "Kontrola životopisu Resumedone je nástroj s AI, ktorý prejde celý životopis: pravopis, gramatiku, interpunkciu a opakované údaje. Opravy vloží priamo do životopisu. Pri každej chybe vidíte, v ktorej sekcii je, čo je zle a ako text vyzerá pred a po. Opravy použijete po jednej alebo všetky naraz a môžete ich vrátiť späť.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Kontrola životopisu, kontrola pravopisu alebo AI chat?",
-    "intro": "Všetky tri nájdu preklepy. Líšia sa tým, čo vedia o vašom životopise a koľko práce zostane na vás.",
+    "h2": "Kontrola životopisu, kontrola pravopisu, AI chat alebo človek?",
+    "intro": "Všetky štyri nájdu preklepy. Líšia sa rýchlosťou, tým, čo o vás vedia, a koľko práce zostane na vás.",
     "cols": [
       "Kontrola Resumedone",
       "Kontrola pravopisu",
-      "AI chat"
+      "AI chat",
+      "Ľudský korektor"
     ],
     "rows": [
       [
         "Kam sa oprava vloží",
         "Do životopisu, vzhľad zostane",
         "Do textu, ktorý píšete",
-        "Do odpovede, ktorú kopírujete"
+        "Do odpovede, ktorú kopírujete",
+        "Do komentárov alebo opraveného súboru"
       ],
       [
         "Opakované zručnosti alebo adresa",
         "Kontroluje sa vždy",
         "Zvyčajne nie",
-        "Keď o to požiadate"
+        "Keď o to požiadate",
+        "Zvyčajne si ich všimne"
       ],
       [
         "Ukáže sekciu s chybou",
         "Áno",
         "Podčiarkne slovo",
-        "Keď o to požiadate"
+        "Keď o to požiadate",
+        "Áno"
+      ],
+      [
+        "Čas",
+        "Asi 10 sekúnd",
+        "Pri písaní",
+        "Pár sekúnd a kopírovanie späť",
+        "Zvyčajne hodiny alebo dni"
       ],
       [
         "Najlepšie na",
         "Celý životopis pred odoslaním",
         "Písanie v akejkoľvek aplikácii",
-        "Preformulovanie vety"
+        "Preformulovanie vety",
+        "Tón, zmysel a kariérne rady"
+      ]
+    ],
+    "note": "Ide o dôležitú pozíciu? Najprv spustite kontrolu a potom poproste o prečítanie niekoho, komu dôverujete."
+  },
+  "checklist": {
+    "h2": "Kontrola životopisu: zoznam 10 bodov",
+    "intro": "O prvých päť sa postará kontrola a šablóna. Zvyšných päť je na vás.",
+    "groups": [
+      [
+        "Kontrola prejde",
+        [
+          "Pravopis, aj v nadpisoch a názvoch pozícií.",
+          "Gramatiku a interpunkciu.",
+          "Zručnosti alebo údaje v adrese uvedené dvakrát."
+        ]
+      ],
+      [
+        "Šablóna sa postará o",
+        [
+          "Jedno písmo a jeden typ odrážok na každej strane.",
+          "Rovnaké medzery medzi sekciami."
+        ]
+      ],
+      [
+        "Vy skontrolujete",
+        [
+          "Každý riadok hovorí, čo ste dosiahli, nie čo ste mali v náplni práce.",
+          "Všetky dátumy sú správne a v jednom formáte: „marec 2022“ alebo „03/2022“, nie oboje.",
+          "Prázdne slová sú preč. Namiesto „svedomito“ alebo „úspešne“ napíšte výsledok.",
+          "Telefón a e-mail fungujú. Vyskúšajte oboje.",
+          "Mená, pozície a čísla sú pravdivé."
+        ]
+      ]
+    ],
+    "link": [
+      "Hľadáte nápady na svoje vety?",
+      "Pozrite si vzory životopisov",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Ako si životopis skontrolovať ručne",
+    "intro": "Viete, čo ste chceli napísať, a tak oko chyby preskočí. Tieto štyri návyky vám pomôžu ich vidieť.",
+    "items": [
+      [
+        "Pred čítaním počkajte",
+        "Odložte životopis na pár hodín alebo do ďalšieho dňa. Potom ho budete čítať skôr ako niekto cudzí."
+      ],
+      [
+        "Začnite od konca",
+        "Prečítajte najprv posledný riadok a postupujte nahor. Každý riadok tak stojí sám za seba."
+      ],
+      [
+        "Hľadajte vždy jednu vec",
+        "Čítajte len dátumy. Potom len mená. Potom len prvé slovo každého riadka."
+      ],
+      [
+        "Skontrolujte hotový súbor",
+        "Otvorte PDF alebo Word, ktorý pošlete, a prečítajte si ho znova. Urobte to po každej zmene."
       ]
     ]
   },
-  "yours": {
-    "h2": "Čo musíte stále skontrolovať sami",
-    "intro": "Kontrola vidí text, nie vašu kariéru. Nemôže vedieť, či je zle toto:",
+  "ats": {
+    "h2": "Už žiadne preklepy? Teraz ho prispôsobte pozícii",
+    "intro": "Aj bezchybný životopis môže byť pre danú pozíciu nevhodný. Pri každej žiadosti urobte tieto dva kroky.",
     "items": [
       [
-        "Fakty",
-        "Dátumy, pracovné pozície, čísla a názvy firiem.",
-        [
-          "mar 2022 - súčasnosť",
-          "UI/UX dizajnérka"
-        ]
+        "Pozrite si skóre ATS",
+        "Zistíte, ako dobre životopis zodpovedá pozícii a čo chýba."
       ],
       [
-        "Kontaktné údaje",
-        "Zavolajte na číslo a pošlite si e-mail.",
-        [
-          "+421 900 120 000",
-          "zuzana.kovacova@example.com"
-        ]
-      ],
-      [
-        "Mená, ktoré vyzerajú ako preklepy",
-        "Zamietnite opravu, ktorá mení produkt, program alebo priezvisko.",
-        [
-          "Štúdio Severka",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Pracovný inzerát",
-        "Použite slová z inzerátu. Aj životopis bez chýb môže byť pre danú prácu nesprávny.",
-        [
-          "Art direktorka"
-        ],
-        [
-          "Pozrite si vzory životopisov",
-          "/resume-samples"
-        ]
+        "Prispôsobte ho pozícii",
+        "Pre každú pozíciu si urobte kópiu životopisu so správnymi kľúčovými slovami. Nechajte len to, čo je pravda. Originál sa nezmení."
       ]
-    ]
+    ],
+    "note": "Po úprave textu spustite kontrolu znova."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Áno. AI dobre nájde preklepy, chyby v páde a čísle, chýbajúce slová aj údaje uvedené dvakrát. Nevie, či sú dátumy, čísla a pozície pravdivé, preto si životopis pred odoslaním prečítajte."
     ],
     [
-      "Aké sú časté chyby v životopise?",
-      "Preklepy, gramatické chyby, dátumy, ktoré nesedia, údaje uvedené dvakrát a staré kontaktné údaje. Ďalšou chybou je posielať rovnaký životopis na každú pozíciu. Kontrola Resumedone nájde chyby v pravopise, gramatike a interpunkcii aj opakované údaje. Dátumy, kontakty a súlad s inzerátom si skontrolujte sami."
+      "Ako dlho kontrola trvá?",
+      "Asi 10 sekúnd. Bez vášho súhlasu sa nič nezmení."
+    ],
+    [
+      "Je AI lepšia ako ľudský korektor?",
+      "Je rýchlejšia a každú sekciu kontroluje rovnako. Človek lepšie posúdi tón, zmysel a to, či sa vaše skúsenosti hodia na pozíciu. Pri dôležitej žiadosti využite oboje."
+    ],
+    [
+      "Môžem životopis skontrolovať v ChatGPT?",
+      "Áno, ale musíte vložiť text, požiadať o každú kontrolu a opravy skopírovať späť. V Resumedone sa urobia priamo v životopise, takže vzhľad zostane rovnaký."
     ],
     [
       "Prepíše kontrola môj životopis?",
@@ -167,16 +225,8 @@
       "Áno. Späť môžete vrátiť jednu opravu alebo všetky a návrh, s ktorým nesúhlasíte, môžete zamietnuť."
     ],
     [
-      "Môžem životopis skontrolovať v ChatGPT?",
-      "Áno, ale musíte vložiť text, požiadať o každú kontrolu a opravy skopírovať späť. V Resumedone sa urobia priamo v životopise, takže vzhľad zostane rovnaký."
-    ],
-    [
-      "Aké súbory môžem nahrať?",
-      "Súbory PDF, Word (DOC alebo DOCX), ODT, TXT, RTF a HTML alebo fotku životopisu vo formáte JPG, PNG alebo HEIC.",
-      [
-        "Životopis ešte nemáte? Začnite so šablónou",
-        "/resume-templates"
-      ]
+      "Aké sú časté chyby v životopise?",
+      "Preklepy, gramatické chyby, dátumy, ktoré nesedia, údaje uvedené dvakrát a staré kontaktné údaje. Ďalšou chybou je posielať rovnaký životopis na každú pozíciu. Kontrola Resumedone nájde chyby v pravopise, gramatike a interpunkcii aj opakované údaje. Dátumy, kontakty a súlad s inzerátom si skontrolujte sami."
     ],
     [
       "Vadia pravopisné chyby v životopise?",
@@ -188,7 +238,23 @@
     ],
     [
       "Je to to isté ako kontrola ATS?",
-      "Nie. Kontrola ATS hodnotí, ako dobre životopis prečíta náborový softvér alebo ako zodpovedá inzerátu. Táto kontrola opravuje jazyk: pravopis, gramatiku, interpunkciu a opakovania. Skóre ATS neukazuje."
+      "Nie. Kontrola ATS hodnotí, ako dobre životopis prečíta náborový softvér alebo ako zodpovedá inzerátu. Táto kontrola opravuje jazyk: pravopis, gramatiku, interpunkciu a opakovania. Skóre ATS neukazuje. Na to má Resumedone samostatné skóre ATS."
+    ],
+    [
+      "Je CV to isté ako životopis?",
+      "Áno. Oboje sa kontroluje rovnako, sekcia po sekcii."
+    ],
+    [
+      "Aké súbory môžem nahrať?",
+      "Súbory PDF, Word (DOC alebo DOCX), ODT, TXT, RTF a HTML alebo fotku životopisu vo formáte JPG, PNG alebo HEIC.",
+      [
+        "Životopis ešte nemáte? Začnite so šablónou",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Čo ak nájdem preklep až po odoslaní?",
+      "Ak je drobný, opravte súbor pre budúcnosť a choďte ďalej. Ak je v telefóne, e-maile alebo dátume, pošlite opravenú verziu s jednou krátkou vetou."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Právne oznámenie"
       ]
     ],
-    "address": "Adresa:"
+    "address": "Adresa:",
+    "prices": "Ukážkové ceny. Päta webu ich zobrazuje podľa krajiny."
   },
   "ui": {
     "skip": "Prejsť na obsah",
@@ -435,8 +502,7 @@
           "Vyvíjala a realizovala ",
           "marketingové kampane",
           " naprieč digitálnymi kanálmi."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

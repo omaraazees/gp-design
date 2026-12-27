@@ -1,7 +1,7 @@
 {
   "lang": "is",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Yfirlestur Ferilskrár með Gervigreind: Stafsetning",
   "description": "Láttu gervigreind lesa ferilskrána yfir. Finndu villur í stafsetningu, málfræði og greinarmerkjum og settu leiðréttingar beint inn í ferilskrána.",
   "crumb": "Yfirlestur ferilskrár",
@@ -13,6 +13,11 @@
   "ctaUpload": "Hlaða upp ferilskránni minni",
   "ctaCreate": "Búa til nýja ferilskrá",
   "ctaHeader": "Byrja",
+  "facts": [
+    "Um 10 sekúndur",
+    "PDF, Word eða ljósmynd",
+    "Ekkert breytist fyrr en þú samþykkir"
+  ],
   "answer": {
     "h2": "Hvað gerir yfirlestur Resumedone?",
     "text": "Yfirlestur Resumedone er gervigreindartól sem fer yfir alla ferilskrána: stafsetningu, málfræði, greinarmerki og endurteknar upplýsingar. Leiðréttingarnar fara beint inn í ferilskrána. Við hverja villu sérðu í hvaða hluta hún er, hvað er að og hvernig textinn er fyrir og eftir. Þú getur notað leiðréttingar eina í einu eða allar í einu og afturkallað þær.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Yfirlestur, villuleit eða gervigreindarspjall?",
-    "intro": "Öll þrjú finna innsláttarvillur. Munurinn er hvað þau vita um ferilskrána þína og hve mikil vinna er eftir fyrir þig.",
+    "h2": "Yfirlestur, villuleit, gervigreindarspjall eða manneskja?",
+    "intro": "Öll fjögur finna innsláttarvillur. Munurinn er hraðinn, hvað þau vita um þig og hve mikil vinna er eftir fyrir þig.",
     "cols": [
       "Yfirlestur Resumedone",
       "Villuleit",
-      "Gervigreindarspjall"
+      "Gervigreindarspjall",
+      "Prófarkalesari"
     ],
     "rows": [
       [
         "Hvert leiðréttingin fer",
         "Í ferilskrána, útlitið helst",
         "Í textann sem þú skrifar",
-        "Í svar sem þú afritar"
+        "Í svar sem þú afritar",
+        "Í athugasemdir eða leiðrétt skjal"
       ],
       [
         "Endurtekin hæfni eða heimilisfang",
         "Alltaf athugað",
         "Yfirleitt ekki",
-        "Ef þú biður um það"
+        "Ef þú biður um það",
+        "Sjást oftast"
       ],
       [
         "Sýnir hlutann þar sem villan er",
         "Já",
         "Undirstrikar orðið",
-        "Ef þú biður um það"
+        "Ef þú biður um það",
+        "Já"
+      ],
+      [
+        "Tími",
+        "Um 10 sekúndur",
+        "Um leið og þú skrifar",
+        "Sekúndur, auk þess að afrita til baka",
+        "Oftast klukkustundir eða dagar"
       ],
       [
         "Hentar best fyrir",
         "Heila ferilskrá áður en þú sendir",
         "Skrif í hvaða forriti sem er",
-        "Að umorða setningu"
+        "Að umorða setningu",
+        "Tónn, merking og starfsráðgjöf"
+      ]
+    ],
+    "note": "Er þetta mikilvæg umsókn? Keyrðu yfirlesturinn fyrst og biddu svo einhvern sem þú treystir að lesa."
+  },
+  "checklist": {
+    "h2": "Gátlisti: 10 atriði til að skoða í ferilskránni",
+    "intro": "Yfirlesturinn og sniðmátið sjá um fyrstu fimm. Hin fimm eru í þínum höndum.",
+    "groups": [
+      [
+        "Yfirlesturinn skoðar",
+        [
+          "Stafsetningu, líka í fyrirsögnum og starfsheitum.",
+          "Málfræði og greinarmerki.",
+          "Færni eða heimilisfang sem kemur tvisvar fyrir."
+        ]
+      ],
+      [
+        "Sniðmátið sér um",
+        [
+          "Eitt letur og eina gerð áherslumerkja á hverri síðu.",
+          "Jafnt bil á milli hluta."
+        ]
+      ],
+      [
+        "Þú skoðar",
+        [
+          "Hver lína segir hvað þú gerðir, ekki hver verkefnin þín voru.",
+          "Allar dagsetningar eru réttar og á sama sniði: „mars 2022“ eða „03/2022“, ekki bæði.",
+          "Innantóm orð eru farin. Settu niðurstöðu í stað „metnaðarfull“ eða „með góðum árangri“.",
+          "Símanúmerið og netfangið virka. Prófaðu bæði.",
+          "Nöfn, starfsheiti og tölur eru sannar."
+        ]
+      ]
+    ],
+    "link": [
+      "Vantar þig hugmyndir að línum?",
+      "Skoða dæmi um ferilskrár",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Svona lestu ferilskrána yfir án hjálpar",
+    "intro": "Þú veist hvað þú ætlaðir að skrifa og því hleypur augað yfir villurnar. Þessar fjórar venjur hjálpa þér að sjá þær.",
+    "items": [
+      [
+        "Bíddu áður en þú lest",
+        "Leggðu ferilskrána frá þér í nokkrar klukkustundir eða til næsta dags. Þá lestu hana frekar eins og ókunnug manneskja."
+      ],
+      [
+        "Byrjaðu á endanum",
+        "Lestu síðustu línuna fyrst og færðu þig upp. Þá stendur hver lína ein og sér."
+      ],
+      [
+        "Leitaðu að einu í einu",
+        "Lestu bara dagsetningarnar. Svo bara nöfnin. Svo bara fyrsta orðið í hverri línu."
+      ],
+      [
+        "Skoðaðu lokaskjalið",
+        "Opnaðu PDF- eða Word-skjalið sem þú ætlar að senda og lestu það einu sinni enn. Gerðu þetta eftir hverja breytingu."
       ]
     ]
   },
-  "yours": {
-    "h2": "Það sem þú þarft sjálf eða sjálfur að athuga",
-    "intro": "Yfirlesturinn sér textann, ekki starfsferilinn. Hann getur ekki vitað hvort þetta er rangt:",
+  "ats": {
+    "h2": "Engar villur eftir? Lagaðu hana nú að starfinu",
+    "intro": "Villulaus ferilskrá getur samt verið sú ranga fyrir starfið. Taktu þessi tvö skref fyrir hverja umsókn.",
     "items": [
       [
-        "Staðreyndir",
-        "Dagsetningar, starfsheiti, tölur og fyrirtækjanöfn.",
-        [
-          "mar 2022 - Núverandi",
-          "UI/UX hönnuður"
-        ]
+        "Skoðaðu ATS-einkunnina",
+        "Sjáðu hversu vel ferilskráin passar við starfið og hvað vantar."
       ],
       [
-        "Samskiptaupplýsingar",
-        "Hringdu í númerið og sendu þér tölvupóst.",
-        [
-          "+354 820 0000",
-          "anna.jonsdottir@example.com"
-        ]
-      ],
-      [
-        "Nöfn sem líkjast villum",
-        "Hafnaðu leiðréttingu sem breytir vöru, forriti eða eftirnafni.",
-        [
-          "Stúdíó Norðurljós",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Starfsauglýsingin",
-        "Notaðu orðin úr auglýsingunni. Villulaus ferilskrá getur samt verið röng fyrir starfið.",
-        [
-          "Listrænn stjórnandi"
-        ],
-        [
-          "Skoða dæmi um ferilskrár",
-          "/resume-samples"
-        ]
+        "Lagaðu hana að starfinu",
+        "Gerðu afrit af ferilskránni fyrir hvert starfsheiti með réttum lykilorðum. Haltu aðeins því sem er satt. Frumritið breytist ekki."
       ]
-    ]
+    ],
+    "note": "Keyrðu yfirlesturinn aftur eftir að þú lagar textann."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Já. Gervigreind er góð í stafsetningu, eintölu og fleirtölu, orðum sem vantar og upplýsingum sem koma tvisvar fyrir. Hún veit ekki hvort dagsetningar, tölur og starfsheiti eru rétt, svo lestu ferilskrána áður en þú sendir hana."
     ],
     [
-      "Hverjar eru algengar villur í ferilskrá?",
-      "Innsláttarvillur, málfræðivillur, dagsetningar sem stemma ekki, upplýsingar sem koma tvisvar fyrir og gamlar tengiliðaupplýsingar. Önnur mistök eru að senda sömu ferilskrána í öll störf. Yfirlestur Resumedone finnur villur í stafsetningu, málfræði og greinarmerkjum og endurteknar upplýsingar. Farðu yfir dagsetningar, tengiliðaupplýsingar og hvort ferilskráin passar við auglýsinguna."
+      "Hvað tekur yfirlesturinn langan tíma?",
+      "Um 10 sekúndur. Ekkert breytist fyrr en þú samþykkir."
+    ],
+    [
+      "Er gervigreind betri en prófarkalesari?",
+      "Hún er fljótari og skoðar alla hluta á sama hátt. Manneskja metur betur tón, merkingu og hvort reynslan þín hentar starfinu. Notaðu bæði fyrir mikilvæga umsókn."
+    ],
+    [
+      "Get ég notað ChatGPT til að lesa yfir?",
+      "Já, en þá þarftu að líma textann inn, biðja um hverja athugun og afrita leiðréttingarnar til baka. Í Resumedone eru þær gerðar í ferilskránni sjálfri og útlitið helst óbreytt."
     ],
     [
       "Er ferilskráin mín endurskrifuð?",
@@ -167,16 +225,8 @@
       "Já. Þú getur afturkallað eina leiðréttingu eða allar og hafnað tillögu sem þú ert ósammála."
     ],
     [
-      "Get ég notað ChatGPT til að lesa yfir?",
-      "Já, en þá þarftu að líma textann inn, biðja um hverja athugun og afrita leiðréttingarnar til baka. Í Resumedone eru þær gerðar í ferilskránni sjálfri og útlitið helst óbreytt."
-    ],
-    [
-      "Hvaða skrám get ég hlaðið upp?",
-      "PDF, Word (DOC eða DOCX), ODT, TXT, RTF og HTML skrám eða mynd af ferilskránni sem JPG, PNG eða HEIC.",
-      [
-        "Áttu ekki ferilskrá? Byrjaðu á sniðmáti",
-        "/resume-templates"
-      ]
+      "Hverjar eru algengar villur í ferilskrá?",
+      "Innsláttarvillur, málfræðivillur, dagsetningar sem stemma ekki, upplýsingar sem koma tvisvar fyrir og gamlar tengiliðaupplýsingar. Önnur mistök eru að senda sömu ferilskrána í öll störf. Yfirlestur Resumedone finnur villur í stafsetningu, málfræði og greinarmerkjum og endurteknar upplýsingar. Farðu yfir dagsetningar, tengiliðaupplýsingar og hvort ferilskráin passar við auglýsinguna."
     ],
     [
       "Skipta stafsetningarvillur í ferilskrá máli?",
@@ -188,7 +238,23 @@
     ],
     [
       "Er þetta það sama og ATS-athugun?",
-      "Nei. ATS-athugun gefur einkunn fyrir hve vel ráðningarkerfi les ferilskrána eða hve vel hún passar við starf. Þessi yfirlestur lagar málið: stafsetningu, málfræði, greinarmerki og endurtekningar. Engin ATS-einkunn er gefin."
+      "Nei. ATS-athugun gefur einkunn fyrir hve vel ráðningarkerfi les ferilskrána eða hve vel hún passar við starf. Þessi yfirlestur lagar málið: stafsetningu, málfræði, greinarmerki og endurtekningar. Engin ATS-einkunn er gefin. Til þess er Resumedone með sérstaka ATS-einkunn."
+    ],
+    [
+      "Er CV það sama og ferilskrá?",
+      "Já. Hvort tveggja er lesið yfir á sama hátt, hluta fyrir hluta."
+    ],
+    [
+      "Hvaða skrám get ég hlaðið upp?",
+      "PDF, Word (DOC eða DOCX), ODT, TXT, RTF og HTML skrám eða mynd af ferilskránni sem JPG, PNG eða HEIC.",
+      [
+        "Áttu ekki ferilskrá? Byrjaðu á sniðmáti",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Hvað geri ég ef ég finn villu eftir að ég sendi ferilskrána?",
+      "Ef hún er lítil skaltu laga skjalið fyrir næstu umsókn og halda áfram. Ef hún er í símanúmeri, netfangi eða dagsetningu skaltu senda leiðrétta útgáfu með einni stuttri setningu."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Lagaleg tilkynning"
       ]
     ],
-    "address": "Heimilisfang:"
+    "address": "Heimilisfang:",
+    "prices": "Verð eru dæmi. Neðst á vefnum sjást þau fyrir hvert land."
   },
   "ui": {
     "skip": "Fara í efni",
@@ -435,8 +502,7 @@
           "Þróaði og framkvæmdi markaðsherferðir á ",
           "stafrænum miðlum",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

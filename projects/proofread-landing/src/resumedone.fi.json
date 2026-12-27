@@ -1,7 +1,7 @@
 {
   "lang": "fi",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "CV Tarkistus Tekoälyllä: Oikeinkirjoitus ja Kielioppi",
   "description": "Tarkista CV tekoälyllä. Löydä kirjoitus-, kielioppi- ja välimerkkivirheet, vertaa jokaista korjausta ennen ja jälkeen ja lisää se suoraan CV:hen.",
   "crumb": "CV tarkistus",
@@ -13,6 +13,11 @@
   "ctaUpload": "Lataa CV:ni",
   "ctaCreate": "Luo uusi CV",
   "ctaHeader": "Aloita",
+  "facts": [
+    "Noin 10 sekuntia",
+    "PDF, Word tai valokuva",
+    "Mikään ei muutu ennen hyväksyntääsi"
+  ],
   "answer": {
     "h2": "Mitä Resumedonen CV-tarkistus tekee?",
     "text": "Resumedonen CV-tarkistus on tekoälytyökalu, joka käy koko CV:n läpi: oikeinkirjoitus, kielioppi, välimerkit ja toistuvat tiedot. Korjaukset tehdään suoraan CV:hen. Jokaisesta virheestä näet, missä osiossa se on, mikä on vialla ja miltä teksti näyttää ennen ja jälkeen. Voit ottaa korjaukset käyttöön yksitellen tai kaikki kerralla, ja ne voi kumota.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV-tarkistus, oikeinkirjoituksen tarkistus vai tekoälychat?",
-    "intro": "Kaikki kolme löytävät kirjoitusvirheitä. Ero on siinä, mitä ne tietävät CV:stäsi ja kuinka paljon työtä sinulle jää.",
+    "h2": "CV-tarkistus, oikeinkirjoituksen tarkistus, tekoälychat vai ihminen?",
+    "intro": "Kaikki neljä löytävät kirjoitusvirheitä. Ero on nopeudessa, siinä, mitä ne tietävät sinusta, ja siinä, kuinka paljon työtä sinulle jää.",
     "cols": [
       "Resumedonen tarkistus",
       "Oikeinkirjoituksen tarkistus",
-      "Tekoälychat"
+      "Tekoälychat",
+      "Ihminen oikolukijana"
     ],
     "rows": [
       [
         "Mihin korjaus tehdään",
         "CV:hen, ulkoasu säilyy",
         "Tekstiin, jota kirjoitat",
-        "Vastaukseen, jonka kopioit"
+        "Vastaukseen, jonka kopioit",
+        "Kommentteihin tai korjattuun tiedostoon"
       ],
       [
         "Toistuvat taidot tai osoite",
         "Tarkistetaan aina",
         "Yleensä ei",
-        "Jos pyydät"
+        "Jos pyydät",
+        "Huomataan yleensä"
       ],
       [
         "Näyttää osion, jossa virhe on",
         "Kyllä",
         "Alleviivaa sanan",
-        "Jos pyydät"
+        "Jos pyydät",
+        "Kyllä"
+      ],
+      [
+        "Aika",
+        "Noin 10 sekuntia",
+        "Samalla kun kirjoitat",
+        "Sekunteja, lisäksi kopiointi takaisin",
+        "Yleensä tunteja tai päiviä"
       ],
       [
         "Sopii parhaiten",
         "Koko CV:lle ennen lähettämistä",
         "Kirjoittamiseen missä tahansa",
-        "Lauseen muotoiluun"
+        "Lauseen muotoiluun",
+        "Sävy, merkitys ja uraneuvot"
+      ]
+    ],
+    "note": "Onko hakemus tärkeä? Tee tarkistus ensin ja pyydä sitten jotakuta, johon luotat, lukemaan CV."
+  },
+  "checklist": {
+    "h2": "Tarkistuslista: 10 kohtaa ennen lähettämistä",
+    "intro": "Tarkistus ja mallipohja hoitavat viisi ensimmäistä. Loput viisi ovat sinun vastuullasi.",
+    "groups": [
+      [
+        "Tarkistus katsoo",
+        [
+          "Oikeinkirjoituksen, myös otsikoissa ja tehtävänimikkeissä.",
+          "Kieliopin ja välimerkit.",
+          "Taidot ja osoitetiedot, jotka on mainittu kahdesti."
+        ]
+      ],
+      [
+        "Mallipohja hoitaa",
+        [
+          "Saman fontin ja saman luettelomerkin joka sivulla.",
+          "Tasaiset välit osioiden välillä."
+        ]
+      ],
+      [
+        "Sinä tarkistat",
+        [
+          "Jokainen rivi kertoo, mitä teit, ei sitä, mitä tehtäviisi kuului.",
+          "Kaikki päivämäärät ovat oikein ja samassa muodossa: ”maalis 2022” tai ”03/2022”, ei molempia.",
+          "Tyhjät sanat ovat poissa. Vaihda ”aktiivinen” tai ”menestyksekkäästi” tulokseen.",
+          "Puhelinnumero ja sähköposti toimivat. Kokeile molempia.",
+          "Nimet, tehtävänimikkeet ja luvut ovat totta."
+        ]
+      ]
+    ],
+    "link": [
+      "Kaipaatko ideoita riveillesi?",
+      "Katso CV-esimerkkejä",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Näin oikoluet CV:n itse",
+    "intro": "Tiedät, mitä halusit kirjoittaa, joten silmä hyppää virheiden yli. Nämä neljä tapaa auttavat näkemään ne.",
+    "items": [
+      [
+        "Odota ennen lukemista",
+        "Jätä CV muutamaksi tunniksi tai seuraavaan päivään. Luet sitä silloin enemmän kuin vieras."
+      ],
+      [
+        "Aloita lopusta",
+        "Lue viimeinen rivi ensin ja etene ylöspäin. Näin jokainen rivi on omillaan."
+      ],
+      [
+        "Etsi yhtä asiaa kerrallaan",
+        "Lue vain päivämäärät. Sitten vain nimet. Sitten vain jokaisen rivin ensimmäinen sana."
+      ],
+      [
+        "Tarkista valmis tiedosto",
+        "Avaa PDF- tai Word-tiedosto, jonka aiot lähettää, ja lue se vielä kerran. Tee näin jokaisen muutoksen jälkeen."
       ]
     ]
   },
-  "yours": {
-    "h2": "Mitä sinun pitää yhä tarkistaa itse",
-    "intro": "Tarkistus näkee tekstin, ei uraasi. Se ei voi tietää, ovatko nämä väärin:",
+  "ats": {
+    "h2": "Ei enää virheitä? Sovita CV nyt työpaikkaan",
+    "intro": "Virheetönkin CV voi olla väärä juuri siihen työhön. Tee nämä kaksi vaihetta jokaista hakemusta varten.",
     "items": [
       [
-        "Faktat",
-        "Päivämäärät, tehtävänimikkeet, luvut ja yritysten nimet.",
-        [
-          "maalis 2022 - Nykyhetki",
-          "UI/UX-suunnittelija"
-        ]
+        "Katso ATS-pisteesi",
+        "Näet, kuinka hyvin CV vastaa työpaikkaa ja mitä puuttuu."
       ],
       [
-        "Yhteystiedot",
-        "Soita numeroon ja lähetä itsellesi sähköposti.",
-        [
-          "+358 50 1230000",
-          "aino.virtanen@example.com"
-        ]
-      ],
-      [
-        "Virheiltä näyttävät nimet",
-        "Hylkää korjaus, joka muuttaa tuotteen, ohjelman tai sukunimen.",
-        [
-          "Studio Revontuli",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Työpaikkailmoitus",
-        "Käytä ilmoituksen sanoja. Virheetönkin CV voi olla väärä kyseiseen työhön.",
-        [
-          "Art Director"
-        ],
-        [
-          "Katso CV-esimerkkejä",
-          "/resume-samples"
-        ]
+        "Muokkaa se työhön sopivaksi",
+        "Tee CV:stä kopio jokaista tehtävänimikettä varten ja lisää oikeat avainsanat. Säilytä vain se, mikä on totta. Alkuperäinen pysyy ennallaan."
       ]
-    ]
+    ],
+    "note": "Tee tarkistus uudelleen, kun olet muokannut tekstiä."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Kyllä. Tekoäly löytää hyvin kirjoitusvirheet, yksikön ja monikon sekaannukset, puuttuvat sanat ja kahdesti olevat tiedot. Se ei tiedä, pitävätkö päivämäärät, luvut ja nimikkeet paikkansa, joten lue CV itse ennen lähettämistä."
     ],
     [
-      "Mitkä ovat yleisiä virheitä CV:ssä?",
-      "Kirjoitusvirheet, kielioppivirheet, päivämäärät, jotka eivät täsmää, kahteen kertaan mainitut tiedot ja vanhat yhteystiedot. Yksi virhe on myös lähettää sama CV jokaiseen paikkaan. Resumedonen tarkistus löytää virheet oikeinkirjoituksessa, kieliopissa ja välimerkeissä sekä toistuvat tiedot. Tarkista itse päivämäärät, yhteystiedot ja se, että CV sopii ilmoitukseen."
+      "Kuinka kauan tarkistus kestää?",
+      "Noin 10 sekuntia. Mikään ei muutu ennen hyväksyntääsi."
+    ],
+    [
+      "Onko tekoäly parempi kuin ihminen oikolukijana?",
+      "Se on nopeampi ja tarkistaa jokaisen osion samalla tavalla. Ihminen arvioi paremmin sävyä, merkitystä ja sitä, sopiiko kokemuksesi työhön. Käytä tärkeässä hakemuksessa molempia."
+    ],
+    [
+      "Voinko tarkistaa CV:n ChatGPT:llä?",
+      "Kyllä, mutta sinun pitää liittää teksti, pyytää jokainen tarkistus erikseen ja kopioida korjaukset takaisin. Resumedonessa ne tehdään itse CV:hen, joten ulkoasu pysyy samana."
     ],
     [
       "Kirjoittaako tarkistus CV:ni uusiksi?",
@@ -167,16 +225,8 @@
       "Kyllä. Voit kumota yhden korjauksen tai kaikki ja hylätä ehdotuksen, josta olet eri mieltä."
     ],
     [
-      "Voinko tarkistaa CV:n ChatGPT:llä?",
-      "Kyllä, mutta sinun pitää liittää teksti, pyytää jokainen tarkistus erikseen ja kopioida korjaukset takaisin. Resumedonessa ne tehdään itse CV:hen, joten ulkoasu pysyy samana."
-    ],
-    [
-      "Mitä tiedostoja voin lisätä?",
-      "PDF-, Word- (DOC tai DOCX), ODT-, TXT-, RTF- ja HTML-tiedostoja tai CV:n valokuvan JPG-, PNG- tai HEIC-muodossa.",
-      [
-        "Eikö CV:tä vielä ole? Aloita mallipohjasta",
-        "/resume-templates"
-      ]
+      "Mitkä ovat yleisiä virheitä CV:ssä?",
+      "Kirjoitusvirheet, kielioppivirheet, päivämäärät, jotka eivät täsmää, kahteen kertaan mainitut tiedot ja vanhat yhteystiedot. Yksi virhe on myös lähettää sama CV jokaiseen paikkaan. Resumedonen tarkistus löytää virheet oikeinkirjoituksessa, kieliopissa ja välimerkeissä sekä toistuvat tiedot. Tarkista itse päivämäärät, yhteystiedot ja se, että CV sopii ilmoitukseen."
     ],
     [
       "Onko kirjoitusvirheillä CV:ssä väliä?",
@@ -188,7 +238,23 @@
     ],
     [
       "Onko tämä sama kuin ATS-tarkistus?",
-      "Ei. ATS-tarkistus pisteyttää, miten hyvin rekrytointiohjelma lukee CV:n tai miten se vastaa ilmoitusta. Tämä tarkistus korjaa kielen: oikeinkirjoituksen, kieliopin, välimerkit ja toistot. ATS-pisteitä ei anneta."
+      "Ei. ATS-tarkistus pisteyttää, miten hyvin rekrytointiohjelma lukee CV:n tai miten se vastaa ilmoitusta. Tämä tarkistus korjaa kielen: oikeinkirjoituksen, kieliopin, välimerkit ja toistot. ATS-pisteitä ei anneta. Sitä varten Resumedonessa on erilliset ATS-pisteet."
+    ],
+    [
+      "Onko CV sama asia kuin ansioluettelo?",
+      "On. Molemmat tarkistetaan samalla tavalla, osio kerrallaan."
+    ],
+    [
+      "Mitä tiedostoja voin lisätä?",
+      "PDF-, Word- (DOC tai DOCX), ODT-, TXT-, RTF- ja HTML-tiedostoja tai CV:n valokuvan JPG-, PNG- tai HEIC-muodossa.",
+      [
+        "Eikö CV:tä vielä ole? Aloita mallipohjasta",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Mitä teen, jos huomaan virheen lähettämisen jälkeen?",
+      "Jos virhe on pieni, korjaa tiedosto seuraavaa hakemusta varten ja jatka eteenpäin. Jos se on puhelinnumerossa, sähköpostissa tai päivämäärässä, lähetä korjattu versio ja yksi lyhyt lause."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Oikeudellinen huomautus"
       ]
     ],
-    "address": "Osoite:"
+    "address": "Osoite:",
+    "prices": "Esimerkkihintoja. Sivuston alatunniste näyttää hinnat maittain."
   },
   "ui": {
     "skip": "Siirry sisältöön",
@@ -434,8 +501,7 @@
           "",
           "Markkinointikampanjoiden kehittäminen",
           " ja toteutus digikanavissa."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

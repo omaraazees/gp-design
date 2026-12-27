@@ -1,7 +1,7 @@
 {
   "lang": "et",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "CV Kontroll Tehisaruga: Õigekiri ja Grammatika",
   "description": "Kontrolli oma CV-d tehisaruga. Leia õigekirja-, grammatika- ja kirjavahemärgivead, võrdle iga parandust enne ja pärast ning lisa see otse CV-sse.",
   "crumb": "CV kontroll",
@@ -13,6 +13,11 @@
   "ctaUpload": "Laadi minu CV üles",
   "ctaCreate": "Loo uus CV",
   "ctaHeader": "Alusta",
+  "facts": [
+    "Umbes 10 sekundit",
+    "PDF, Word või foto",
+    "Midagi ei muutu enne, kui nõustud"
+  ],
   "answer": {
     "h2": "Mida teeb Resumedone'i CV kontroll?",
     "text": "Resumedone'i CV kontroll on tehisarul põhinev tööriist, mis vaatab üle kogu CV õigekirja, grammatika, kirjavahemärgid ja korduvad andmed ning teeb parandused otse CV-s. Iga vea juures näed, millises osas see on, mis on valesti ning milline on tekst enne ja pärast. Parandusi saad rakendada ükshaaval või kõik korraga ja need ka tagasi võtta.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV kontroll, õigekirjakontroll või tehisaru vestlus?",
-    "intro": "Kõik kolm leiavad trükivigu. Erinevus on selles, mida nad su CV kohta teavad ja kui palju tööd sulle jääb.",
+    "h2": "CV kontroll, õigekirjakontroll, tehisaru vestlus või inimene?",
+    "intro": "Kõik neli leiavad trükivigu. Erinevus on kiiruses, selles, mida nad sinu kohta teavad, ja selles, kui palju tööd sulle jääb.",
     "cols": [
       "Resumedone'i kontroll",
       "Õigekirjakontroll",
-      "Tehisaru vestlus"
+      "Tehisaru vestlus",
+      "Inimesest korrektor"
     ],
     "rows": [
       [
         "Kuhu parandus läheb",
         "CV-sse, kujundus jääb samaks",
         "Teksti, mida kirjutad",
-        "Vastusesse, mille kopeerid"
+        "Vastusesse, mille kopeerid",
+        "Kommentaaridesse või parandatud faili"
       ],
       [
         "Korduvad oskused või aadress",
         "Kontrollitakse alati",
         "Tavaliselt mitte",
-        "Kui seda palud"
+        "Kui seda palud",
+        "Enamasti märgatakse"
       ],
       [
         "Näitab vea asukohta osa kaupa",
         "Jah",
         "Joonib sõna alla",
-        "Kui seda palud"
+        "Kui seda palud",
+        "Jah"
+      ],
+      [
+        "Aeg",
+        "Umbes 10 sekundit",
+        "Kirjutamise ajal",
+        "Sekundid, lisaks tagasi kopeerimine",
+        "Enamasti tunnid või päevad"
       ],
       [
         "Sobib kõige paremini",
         "Tervele CV-le enne saatmist",
         "Kirjutamiseks igas rakenduses",
-        "Lause ümbersõnastamiseks"
+        "Lause ümbersõnastamiseks",
+        "Toon, tähendus ja karjäärinõu"
+      ]
+    ],
+    "note": "Kas kandideerid tähtsale kohale? Tee esmalt kontroll ja palu siis kellelgi, keda usaldad, CV läbi lugeda."
+  },
+  "checklist": {
+    "h2": "CV kontroll-leht: 10 asja, mida üle vaadata",
+    "intro": "Esimese viiega tegelevad kontroll ja mall. Ülejäänud viis vajavad sind.",
+    "groups": [
+      [
+        "Kontroll vaatab",
+        [
+          "Õigekirja, ka pealkirjades ja ametinimetustes.",
+          "Grammatikat ja kirjavahemärke.",
+          "Oskusi või aadressi, mis on kirjas kaks korda."
+        ]
+      ],
+      [
+        "Mall hoolitseb selle eest",
+        [
+          "Üks kiri ja üks loendimärk igal lehel.",
+          "Ühtlased vahed osade vahel."
+        ]
+      ],
+      [
+        "Sina kontrollid",
+        [
+          "Iga rida ütleb, mida sa tegid, mitte mis olid su ülesanded.",
+          "Kõik kuupäevad on õiged ja ühes vormis: „märts 2022“ või „03/2022“, mitte mõlemad.",
+          "Tühjad sõnad on kadunud. Asenda „kohusetundlik“ või „edukalt“ tulemusega.",
+          "Telefoninumber ja e-post töötavad. Proovi mõlemat.",
+          "Nimed, ametinimetused ja arvud on tõesed."
+        ]
+      ]
+    ],
+    "link": [
+      "Vajad ridade jaoks ideid?",
+      "Vaata CV näidiseid",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Kuidas CV ise üle lugeda",
+    "intro": "Sa tead, mida tahtsid kirjutada, seepärast hüppab silm vigadest üle. Need neli harjumust aitavad neid näha.",
+    "items": [
+      [
+        "Oota enne lugemist",
+        "Jäta CV mõneks tunniks või järgmise päevani seisma. Siis loed seda rohkem nagu võõras."
+      ],
+      [
+        "Alusta lõpust",
+        "Loe esmalt viimast rida ja liigu ülespoole. Nii seisab iga rida omaette."
+      ],
+      [
+        "Otsi üht asja korraga",
+        "Loe ainult kuupäevi. Siis ainult nimesid. Siis ainult iga rea esimest sõna."
+      ],
+      [
+        "Kontrolli lõplikku faili",
+        "Ava PDF- või Wordi fail, mille saadad, ja loe see veel kord läbi. Tee seda pärast iga muudatust."
       ]
     ]
   },
-  "yours": {
-    "h2": "Mida pead ikka ise kontrollima",
-    "intro": "Kontroll näeb teksti, mitte sinu karjääri. See ei saa teada, kas need on valed:",
+  "ats": {
+    "h2": "Trükivigu enam pole? Nüüd kohanda CV töökohaga",
+    "intro": "Ka vigadeta CV võib olla selle töö jaoks vale. Tee need kaks sammu iga kandideerimise puhul.",
     "items": [
       [
-        "Faktid",
-        "Kuupäevad, ametinimetused, arvud ja ettevõtete nimed.",
-        [
-          "märts 2022 - Praegu",
-          "UI/UX disainer"
-        ]
+        "Vaata oma ATS-i punkte",
+        "Näed, kui hästi CV töökohaga sobib ja mis on puudu."
       ],
       [
-        "Kontaktandmed",
-        "Helista numbrile ja saada endale e-kiri.",
-        [
-          "+372 5120000",
-          "liis.tamm@example.com"
-        ]
-      ],
-      [
-        "Nimed, mis näivad vigadena",
-        "Lükka tagasi parandus, mis muudab toote, programmi või perekonnanime.",
-        [
-          "Stuudio Virmaline",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Töökuulutus",
-        "Kasuta kuulutuse sõnu. Ka vigadeta CV võib selle töö jaoks vale olla.",
-        [
-          "Kunstiline juht"
-        ],
-        [
-          "Vaata CV näidiseid",
-          "/resume-samples"
-        ]
+        "Kohanda see tööga",
+        "Tee CV-st iga ametinimetuse jaoks koopia õigete märksõnadega. Jäta alles ainult see, mis on tõsi. Originaal jääb samaks."
       ]
-    ]
+    ],
+    "note": "Tee kontroll uuesti, kui oled teksti kohandanud."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Jah. Tehisaru leiab hästi õigekirjavead, ainsuse ja mitmuse vead, puuduvad sõnad ja topelt andmed. See ei tea, kas kuupäevad, arvud ja ametinimetused on õiged, nii et loe CV enne saatmist ise läbi."
     ],
     [
-      "Mis on CV-de levinud vead?",
-      "Trükivead, grammatikavead, kuupäevad, mis ei klapi, kaks korda kirjas andmed ja vanad kontaktandmed. Veel üks viga on saata igale töökohale sama CV. Resumedone'i kontroll leiab õigekirja-, grammatika- ja kirjavahemärgivead ning korduvad andmed. Kuupäevad, kontaktandmed ja sobivuse töökuulutusega kontrolli ise üle."
+      "Kui kaua kontroll kestab?",
+      "Umbes 10 sekundit. Midagi ei muutu enne, kui nõustud."
+    ],
+    [
+      "Kas tehisaru on parem kui inimesest korrektor?",
+      "See on kiirem ja kontrollib iga osa ühtemoodi. Inimene hindab paremini tooni, tähendust ja seda, kas su kogemus tööga sobib. Tähtsa kandideerimise puhul kasuta mõlemat."
+    ],
+    [
+      "Kas CV-d saab kontrollida ChatGPT-ga?",
+      "Jah, aga pead teksti sinna kleepima, iga kontrolli eraldi küsima ja parandused tagasi kopeerima. Resumedone'is tehakse need CV-s endas, nii et kujundus jääb samaks."
     ],
     [
       "Kas kontroll kirjutab mu CV ümber?",
@@ -167,16 +225,8 @@
       "Jah. Saad tagasi võtta ühe paranduse või kõik ning lükata tagasi soovituse, millega sa ei nõustu."
     ],
     [
-      "Kas CV-d saab kontrollida ChatGPT-ga?",
-      "Jah, aga pead teksti sinna kleepima, iga kontrolli eraldi küsima ja parandused tagasi kopeerima. Resumedone'is tehakse need CV-s endas, nii et kujundus jääb samaks."
-    ],
-    [
-      "Milliseid faile saan üles laadida?",
-      "PDF-, Wordi (DOC või DOCX), ODT-, TXT-, RTF- ja HTML-faile või CV fotot JPG-, PNG- või HEIC-vormingus.",
-      [
-        "CV-d veel pole? Alusta mallist",
-        "/resume-templates"
-      ]
+      "Mis on CV-de levinud vead?",
+      "Trükivead, grammatikavead, kuupäevad, mis ei klapi, kaks korda kirjas andmed ja vanad kontaktandmed. Veel üks viga on saata igale töökohale sama CV. Resumedone'i kontroll leiab õigekirja-, grammatika- ja kirjavahemärgivead ning korduvad andmed. Kuupäevad, kontaktandmed ja sobivuse töökuulutusega kontrolli ise üle."
     ],
     [
       "Kas kirjavead CV-s on olulised?",
@@ -188,7 +238,23 @@
     ],
     [
       "Kas see on sama mis ATS-i kontroll?",
-      "Ei. ATS-i kontroll hindab, kui hästi värbamistarkvara CV-d loeb või kui hästi see kuulutusega sobib. See kontroll parandab keelt: õigekirja, grammatikat, kirjavahemärke ja kordusi. ATS-i punkte ei anta."
+      "Ei. ATS-i kontroll hindab, kui hästi värbamistarkvara CV-d loeb või kui hästi see kuulutusega sobib. See kontroll parandab keelt: õigekirja, grammatikat, kirjavahemärke ja kordusi. ATS-i punkte ei anta. Selleks on Resumedone'il eraldi ATS-i punktid."
+    ],
+    [
+      "Kas CV ja elulookirjeldus on sama asi?",
+      "Jah. Mõlemat kontrollitakse ühtemoodi, osa osa haaval."
+    ],
+    [
+      "Milliseid faile saan üles laadida?",
+      "PDF-, Wordi (DOC või DOCX), ODT-, TXT-, RTF- ja HTML-faile või CV fotot JPG-, PNG- või HEIC-vormingus.",
+      [
+        "CV-d veel pole? Alusta mallist",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Mida teha, kui leian vea pärast CV saatmist?",
+      "Kui see on väike, paranda fail järgmise korra jaoks ja mine edasi. Kui see on telefoninumbris, e-postis või kuupäevas, saada parandatud versioon ühe lühikese lausega."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Õiguslik teade"
       ]
     ],
-    "address": "Aadress:"
+    "address": "Aadress:",
+    "prices": "Näidishinnad. Saidi jalus näitab hindu riikide kaupa."
   },
   "ui": {
     "skip": "Liigu sisu juurde",
@@ -435,8 +502,7 @@
           "Turunduskampaaniate väljatöötamine ja elluviimine ",
           "digikanalites",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

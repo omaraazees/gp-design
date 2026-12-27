@@ -1,7 +1,7 @@
 {
   "lang": "it",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Correggere il Curriculum con l'IA: Ortografia e Grammatica",
   "description": "Correggi il curriculum con l'IA. Trova errori di ortografia, grammatica e punteggiatura, confronta ogni correzione e applicala direttamente nel CV.",
   "crumb": "Correttore di curriculum",
@@ -13,6 +13,11 @@
   "ctaUpload": "Carica il mio CV",
   "ctaCreate": "Crea nuovo curriculum",
   "ctaHeader": "Inizia",
+  "facts": [
+    "Circa 10 secondi",
+    "PDF, Word o una foto",
+    "Niente cambia finché non approvi"
+  ],
   "answer": {
     "h2": "Cosa fa il correttore di curriculum di Resumedone?",
     "text": "Il correttore di curriculum di Resumedone è uno strumento di IA che controlla tutto il CV: ortografia, grammatica, punteggiatura e dati ripetuti. Le correzioni vengono fatte direttamente nel curriculum. Per ogni errore vedi in quale sezione si trova, cosa non va e com'è il testo prima e dopo. Applichi le correzioni una alla volta o tutte insieme, e puoi annullarle.",
@@ -70,80 +75,167 @@
     ]
   },
   "compare": {
-    "h2": "Correttore di curriculum, controllo ortografico o chat IA?",
-    "intro": "Tutti e tre trovano i refusi. Cambia quello che sanno del tuo CV e quanto lavoro resta a te.",
+    "h2": "Correttore di CV, controllo ortografico, chat IA o una persona?",
+    "intro": "Tutti e quattro trovano i refusi. Cambia la velocità, quello che sanno di te e quanto lavoro ti resta.",
     "cols": [
       "Correttore Resumedone",
       "Controllo ortografico",
-      "Chat IA"
+      "Chat IA",
+      "Revisore umano"
     ],
     "rows": [
       [
         "Dove va la correzione",
         "Nel CV, il layout resta uguale",
         "Nel testo che scrivi",
-        "In una risposta da copiare"
+        "In una risposta da copiare",
+        "Nei commenti o in un file corretto"
       ],
       [
         "Competenze o indirizzo ripetuti",
         "Sempre controllati",
         "Di solito no",
-        "Se lo chiedi"
+        "Se lo chiedi",
+        "Di solito notati"
       ],
       [
         "Indica la sezione dell'errore",
         "Sì",
         "Sottolinea la parola",
-        "Se lo chiedi"
+        "Se lo chiedi",
+        "Sì"
+      ],
+      [
+        "Tempo",
+        "Circa 10 secondi",
+        "Mentre scrivi",
+        "Pochi secondi, più il copia e incolla",
+        "Di solito ore o giorni"
       ],
       [
         "Ideale per",
         "Un CV intero prima dell'invio",
         "Scrivere in qualsiasi app",
-        "Riformulare una frase"
+        "Riformulare una frase",
+        "Tono, significato e consigli di carriera"
       ]
+    ],
+    "note": "È una candidatura importante? Fai prima il controllo, poi chiedi a una persona di fiducia di leggerlo."
+  },
+  "checklist": {
+    "h2": "Rileggere il curriculum: 10 cose da controllare",
+    "intro": "Alle prime cinque pensano il correttore e il modello. Le altre cinque toccano a te.",
+    "groups": [
+      [
+        "Il correttore controlla",
+        [
+          "L'ortografia, anche nei titoli e nelle posizioni.",
+          "La grammatica e la punteggiatura.",
+          "Competenze o dati dell'indirizzo ripetuti."
+        ]
+      ],
+      [
+        "Il modello pensa a",
+        [
+          "Un solo carattere e un solo tipo di punto elenco in ogni pagina.",
+          "Spazi uguali tra le sezioni."
+        ]
+      ],
+      [
+        "Tu controlli",
+        [
+          "Ogni riga dice che cosa hai fatto, non quali erano le tue mansioni.",
+          "Tutte le date sono giuste e hanno un solo formato: \"mar 2022\" o \"03/2022\", non entrambi.",
+          "Le parole vuote sono sparite. Sostituisci \"dinamico\" o \"con successo\" con un risultato.",
+          "Telefono ed e-mail funzionano. Provali entrambi.",
+          "Nomi, posizioni e cifre sono veri."
+        ]
+      ]
+    ],
+    "link": [
+      "Ti servono idee per le tue frasi?",
+      "Guarda gli esempi di curriculum",
+      "/resume-samples"
     ]
   },
-  "yours": {
-    "h2": "Cosa devi comunque controllare tu",
-    "intro": "Il correttore vede il testo, non la tua carriera. Non può sapere se questi dati sono sbagliati:",
+  "hand": {
+    "h2": "Come rileggere il curriculum da solo",
+    "intro": "Sai che cosa volevi scrivere, quindi l'occhio salta gli errori. Queste quattro abitudini ti aiutano a vederli.",
     "items": [
       [
-        "Fatti",
-        "Date, ruoli, numeri e nomi delle aziende.",
-        [
-          "mar 2022 - In corso",
-          "UI/UX Designer"
-        ]
+        "Aspetta prima di rileggere",
+        "Lascia il curriculum da parte per qualche ora o fino al giorno dopo. Lo leggerai più come farebbe un estraneo."
       ],
       [
-        "Contatti",
-        "Chiama il numero e inviati un'email.",
-        [
-          "+39 06 1230000",
-          "giulia.rossi@example.com"
-        ]
+        "Comincia dalla fine",
+        "Leggi prima l'ultima riga e poi risali. Così ogni riga sta in piedi da sola."
       ],
       [
-        "Nomi che sembrano refusi",
-        "Ignora una correzione che cambia un prodotto, un programma o un cognome.",
-        [
-          "Studio Tramontana",
-          "Halden Rowe"
-        ]
+        "Cerca una cosa alla volta",
+        "Leggi solo le date. Poi solo i nomi. Poi solo la prima parola di ogni riga."
       ],
       [
-        "L'annuncio di lavoro",
-        "Usa le parole dell'annuncio. Un CV senza errori può comunque non essere quello giusto.",
+        "Controlla il file finale",
+        "Apri il PDF o il file Word che invierai e rileggilo. Fallo dopo ogni modifica."
+      ]
+    ],
+    "words": {
+      "h3": "Refusi che sono parole vere",
+      "text": "Un controllo ortografico semplice può accettarli, perché ognuno è una parola corretta in un'altra frase.",
+      "cols": [
+        "Hai scritto",
+        "Volevi dire"
+      ],
+      "rows": [
         [
-          "Direttrice Artistica"
+          [
+            "Responsabile dei ",
+            "canti",
+            " aziendali"
+          ],
+          "Responsabile dei conti aziendali"
         ],
         [
-          "Guarda gli esempi di curriculum",
-          "/resume-samples"
+          [
+            "Assistenza ai ",
+            "clinici",
+            ""
+          ],
+          "Assistenza ai clienti"
+        ],
+        [
+          [
+            "Gestione delle ",
+            "vedette",
+            ""
+          ],
+          "Gestione delle vendite"
+        ],
+        [
+          [
+            "Un ",
+            "hanno",
+            " di esperienza"
+          ],
+          "Un anno di esperienza"
         ]
       ]
-    ]
+    }
+  },
+  "ats": {
+    "h2": "Niente più refusi? Ora adattalo all'offerta",
+    "intro": "Un curriculum corretto può comunque non essere quello giusto per il posto. Fai questi due passi per ogni candidatura.",
+    "items": [
+      [
+        "Guarda il punteggio ATS",
+        "Scopri quanto il curriculum è in linea con l'offerta e che cosa manca."
+      ],
+      [
+        "Adattalo al lavoro",
+        "Crea una copia del curriculum per ogni posizione, con le parole chiave giuste. Tieni solo ciò che è vero. L'originale resta uguale."
+      ]
+    ],
+    "note": "Ripeti il controllo dopo aver adattato il testo."
   },
   "faq": [
     [
@@ -155,8 +247,16 @@
       "Sì. L'IA riconosce bene refusi, concordanze sbagliate, parole mancanti e dati inseriti due volte. Non sa se date, numeri e ruoli sono veri, quindi rileggi il CV prima di inviarlo."
     ],
     [
-      "Quali sono gli errori comuni nel curriculum?",
-      "Refusi, errori di grammatica, date che non coincidono, dati ripetuti e contatti vecchi. Un altro errore è inviare lo stesso curriculum per ogni posizione. Il correttore di Resumedone trova gli errori di ortografia, grammatica e punteggiatura e i dati ripetuti. Controlla tu le date, i contatti e se il curriculum è adatto all'annuncio."
+      "Quanto dura il controllo?",
+      "Circa 10 secondi. Niente cambia finché non approvi."
+    ],
+    [
+      "L'IA è meglio di un revisore umano?",
+      "È più veloce e controlla ogni sezione allo stesso modo. Una persona giudica meglio il tono, il significato e se la tua esperienza è adatta al posto. Per una candidatura importante usa entrambi."
+    ],
+    [
+      "Posso correggere il CV con ChatGPT?",
+      "Sì, ma devi incollare il testo, chiedere ogni tipo di controllo e ricopiare le correzioni nel file. In Resumedone vengono fatte nel CV stesso, quindi il layout non cambia."
     ],
     [
       "Il correttore riscrive il mio CV?",
@@ -167,16 +267,8 @@
       "Sì. Puoi annullarne una o tutte, e ignorare un suggerimento che non ti convince."
     ],
     [
-      "Posso correggere il CV con ChatGPT?",
-      "Sì, ma devi incollare il testo, chiedere ogni tipo di controllo e ricopiare le correzioni nel file. In Resumedone vengono fatte nel CV stesso, quindi il layout non cambia."
-    ],
-    [
-      "Quali file posso caricare?",
-      "File PDF, Word (DOC o DOCX), ODT, TXT, RTF e HTML, o una foto del CV in JPG, PNG o HEIC.",
-      [
-        "Non hai ancora un CV? Parti da un modello",
-        "/resume-templates"
-      ]
+      "Quali sono gli errori comuni nel curriculum?",
+      "Refusi, errori di grammatica, date che non coincidono, dati ripetuti e contatti vecchi. Un altro errore è inviare lo stesso curriculum per ogni posizione. Il correttore di Resumedone trova gli errori di ortografia, grammatica e punteggiatura e i dati ripetuti. Controlla tu le date, i contatti e se il curriculum è adatto all'annuncio."
     ],
     [
       "Gli errori di ortografia nel CV contano?",
@@ -188,7 +280,23 @@
     ],
     [
       "È come un controllo ATS?",
-      "No. Un controllo ATS valuta quanto bene i software di selezione leggono il CV o quanto è adatto a un annuncio. Questo correttore sistema la lingua: ortografia, grammatica, punteggiatura e ripetizioni. Non assegna un punteggio ATS."
+      "No. Un controllo ATS valuta quanto bene i software di selezione leggono il CV o quanto è adatto a un annuncio. Questo correttore sistema la lingua: ortografia, grammatica, punteggiatura e ripetizioni. Non assegna un punteggio ATS. Per questo Resumedone ha un punteggio ATS separato."
+    ],
+    [
+      "CV e curriculum sono la stessa cosa?",
+      "Sì. \"CV\" sta per \"curriculum vitae\". Il controllo è lo stesso, sezione per sezione."
+    ],
+    [
+      "Quali file posso caricare?",
+      "File PDF, Word (DOC o DOCX), ODT, TXT, RTF e HTML, o una foto del CV in JPG, PNG o HEIC.",
+      [
+        "Non hai ancora un CV? Parti da un modello",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Che cosa faccio se trovo un refuso dopo l'invio?",
+      "Se è piccolo, correggi il file per la prossima candidatura e vai avanti. Se è nel telefono, nell'e-mail o in una data, manda la versione corretta con una frase breve."
     ]
   ],
   "band": {
@@ -227,7 +335,8 @@
         "Avviso legale"
       ]
     ],
-    "address": "Indirizzo:"
+    "address": "Indirizzo:",
+    "prices": "Prezzi di esempio. Il piè di pagina del sito li mostra per paese."
   },
   "ui": {
     "skip": "Vai al contenuto",
@@ -435,8 +544,7 @@
           "Sviluppo ed esecuzione di campagne di marketing ",
           "sui canali digitali",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

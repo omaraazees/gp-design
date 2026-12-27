@@ -2,7 +2,7 @@
   "lang": "no",
   "locale": "nb-NO",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "CV sjekk med AI: Stavefeil og Grammatikk",
   "description": "Ta en CV sjekk med AI. Finn feil i staving, grammatikk og tegnsetting, se hver rettelse før og etter, og bruk den direkte i CV-en.",
   "crumb": "CV sjekk",
@@ -14,6 +14,11 @@
   "ctaUpload": "Last opp CV-en min",
   "ctaCreate": "Opprett ny CV",
   "ctaHeader": "Kom i gang",
+  "facts": [
+    "Omtrent 10 sekunder",
+    "PDF, Word eller et bilde",
+    "Ingenting endres før du godkjenner det"
+  ],
   "answer": {
     "h2": "Hva gjør CV-sjekken til Resumedone?",
     "text": "CV-sjekken til Resumedone er et AI-verktøy som går gjennom hele CV-en for staving, grammatikk, tegnsetting og gjentatte opplysninger, og setter rettelsene inn i selve CV-en. For hver feil ser du hvilken del den står i, hva som er galt, og hvordan teksten er før og etter. Du bruker rettelsene én om gangen eller alle på én gang, og kan angre dem.",
@@ -71,80 +76,125 @@
     ]
   },
   "compare": {
-    "h2": "CV-sjekk, stavekontroll eller AI-chat?",
-    "intro": "Alle tre finner skrivefeil. Forskjellen er hva de vet om CV-en din, og hvor mye arbeid du selv har igjen.",
+    "h2": "CV-sjekk, stavekontroll, AI-chat eller et menneske?",
+    "intro": "Alle fire finner skrivefeil. Forskjellen er farten, hva de vet om deg, og hvor mye arbeid du selv har igjen.",
     "cols": [
       "Resumedone-sjekken",
       "Stavekontroll",
-      "AI-chat"
+      "AI-chat",
+      "Menneskelig korrekturleser"
     ],
     "rows": [
       [
         "Hvor rettelsen havner",
         "I CV-en, oppsettet beholdes",
         "I teksten du skriver",
-        "I et svar du kopierer"
+        "I et svar du kopierer",
+        "I kommentarer eller en rettet fil"
       ],
       [
         "Gjentatte ferdigheter eller adresse",
         "Sjekkes hver gang",
         "Vanligvis ikke",
-        "Hvis du ber om det"
+        "Hvis du ber om det",
+        "Blir som regel oppdaget"
       ],
       [
         "Viser delen med feilen",
         "Ja",
         "Understreker ordet",
-        "Hvis du ber om det"
+        "Hvis du ber om det",
+        "Ja"
+      ],
+      [
+        "Tid",
+        "Omtrent 10 sekunder",
+        "Mens du skriver",
+        "Sekunder, pluss å kopiere tilbake",
+        "Som regel timer eller dager"
       ],
       [
         "Best til",
         "En hel CV før du sender den",
         "Skriving i alle apper",
-        "Å omformulere en setning"
+        "Å omformulere en setning",
+        "Tone, mening og karriereråd"
+      ]
+    ],
+    "note": "Er det en viktig søknad? Kjør sjekken først, og be så noen du stoler på, om å lese gjennom."
+  },
+  "checklist": {
+    "h2": "Sjekkliste: 10 ting å se etter i CV-en",
+    "intro": "Sjekken og malen tar seg av de fem første. De fem andre trenger deg.",
+    "groups": [
+      [
+        "Sjekken ser på",
+        [
+          "Rettskriving, også i overskrifter og stillingstitler.",
+          "Grammatikk og tegnsetting.",
+          "Ferdigheter eller adresseopplysninger som står to ganger."
+        ]
+      ],
+      [
+        "Malen tar seg av",
+        [
+          "Én skrifttype og én type kulepunkt på hver side.",
+          "Jevn avstand mellom delene."
+        ]
+      ],
+      [
+        "Du sjekker",
+        [
+          "Hver linje sier hva du gjorde, ikke hvilke oppgaver du hadde.",
+          "Alle datoer stemmer og har samme format: «mars 2022» eller «03/2022», ikke begge deler.",
+          "Tomme ord er borte. Bytt ut «engasjert» eller «med suksess» med et resultat.",
+          "Telefonnummeret og e-posten virker. Prøv begge.",
+          "Navn, stillingstitler og tall er sanne."
+        ]
+      ]
+    ],
+    "link": [
+      "Trenger du ideer til linjene dine?",
+      "Se CV-eksempler",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Slik leser du korrektur på CV-en selv",
+    "intro": "Du vet hva du ville skrive, så øyet hopper over feilene. Disse fire vanene hjelper deg å se dem.",
+    "items": [
+      [
+        "Vent før du leser",
+        "Legg bort CV-en i noen timer eller til neste dag. Da leser du den mer som en fremmed."
+      ],
+      [
+        "Begynn bakfra",
+        "Les den siste linjen først og jobb deg oppover. Da står hver linje for seg selv."
+      ],
+      [
+        "Se etter én ting om gangen",
+        "Les bare datoene. Så bare navnene. Så bare det første ordet i hver linje."
+      ],
+      [
+        "Sjekk den ferdige filen",
+        "Åpne PDF- eller Word-filen du skal sende, og les den en gang til. Gjør dette etter hver endring."
       ]
     ]
   },
-  "yours": {
-    "h2": "Dette må du fortsatt sjekke selv",
-    "intro": "En sjekk ser teksten, ikke karrieren din. Den kan ikke vite om dette er feil:",
+  "ats": {
+    "h2": "Ingen skrivefeil igjen? Tilpass CV-en til jobben",
+    "intro": "En feilfri CV kan likevel være feil for jobben. Ta disse to stegene for hver søknad.",
     "items": [
       [
-        "Fakta",
-        "Datoer, stillingstitler, tall og firmanavn.",
-        [
-          "mars 2022 - nå",
-          "UI/UX-designer"
-        ]
+        "Se ATS-poengsummen din",
+        "Se hvor godt CV-en passer til jobben, og hva som mangler."
       ],
       [
-        "Kontaktopplysninger",
-        "Ring nummeret og send deg selv en e-post.",
-        [
-          "+47 123 40 000",
-          "ingrid.hansen@example.com"
-        ]
-      ],
-      [
-        "Navn som ligner skrivefeil",
-        "Avvis en rettelse som endrer et produkt, et program eller et etternavn.",
-        [
-          "Studio Nordlys",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Stillingsannonsen",
-        "Bruk ordene fra annonsen. En CV uten feil kan fortsatt være feil for jobben.",
-        [
-          "Art Director"
-        ],
-        [
-          "Se CV-eksempler",
-          "/resume-samples"
-        ]
+        "Tilpass den til jobben",
+        "Lag en kopi av CV-en for hver stillingstittel med de riktige nøkkelordene. Behold bare det som er sant. Originalen forblir som den er."
       ]
-    ]
+    ],
+    "note": "Kjør sjekken på nytt når du har tilpasset teksten."
   },
   "faq": [
     [
@@ -156,8 +206,16 @@
       "Ja. AI er god på staving, entall og flertall, manglende ord og opplysninger som står to ganger. Den vet ikke om datoer, tall og stillingstitler stemmer, så les CV-en selv før du sender den."
     ],
     [
-      "Hva er vanlige feil i en CV?",
-      "Skrivefeil, grammatiske feil, datoer som ikke stemmer, opplysninger som står to ganger og gammel kontaktinformasjon. En annen feil er å sende den samme CV-en til alle jobber. Sjekken til Resumedone finner feil i rettskriving, grammatikk og tegnsetting og gjentatte opplysninger. Sjekk selv datoer, kontaktinformasjon og om CV-en passer til stillingsannonsen."
+      "Hvor lang tid tar sjekken?",
+      "Omtrent 10 sekunder. Ingenting endres før du godkjenner det."
+    ],
+    [
+      "Er AI bedre enn en menneskelig korrekturleser?",
+      "AI er raskere og sjekker alle deler på samme måte. Et menneske er bedre til å vurdere tone, mening og om erfaringen din passer til jobben. Bruk begge til en viktig søknad."
+    ],
+    [
+      "Kan jeg bruke ChatGPT til CV-en?",
+      "Ja, men du må lime inn teksten, be om hver type sjekk og kopiere rettelsene tilbake. I Resumedone skjer det i selve CV-en, så oppsettet er det samme."
     ],
     [
       "Blir CV-en min skrevet om?",
@@ -168,16 +226,8 @@
       "Ja. Du kan angre én rettelse eller alle, og avvise et forslag du ikke er enig i."
     ],
     [
-      "Kan jeg bruke ChatGPT til CV-en?",
-      "Ja, men du må lime inn teksten, be om hver type sjekk og kopiere rettelsene tilbake. I Resumedone skjer det i selve CV-en, så oppsettet er det samme."
-    ],
-    [
-      "Hvilke filer kan jeg laste opp?",
-      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- og HTML-filer, eller et bilde av CV-en som JPG, PNG eller HEIC.",
-      [
-        "Har du ingen CV ennå? Start med en mal",
-        "/resume-templates"
-      ]
+      "Hva er vanlige feil i en CV?",
+      "Skrivefeil, grammatiske feil, datoer som ikke stemmer, opplysninger som står to ganger og gammel kontaktinformasjon. En annen feil er å sende den samme CV-en til alle jobber. Sjekken til Resumedone finner feil i rettskriving, grammatikk og tegnsetting og gjentatte opplysninger. Sjekk selv datoer, kontaktinformasjon og om CV-en passer til stillingsannonsen."
     ],
     [
       "Har skrivefeil i en CV noe å si?",
@@ -189,7 +239,23 @@
     ],
     [
       "Er dette det samme som en ATS-sjekk?",
-      "Nei. En ATS-sjekk gir poeng for hvor godt rekrutteringssystemer leser CV-en, eller hvor godt den passer til en stilling. Denne sjekken retter språket: staving, grammatikk, tegnsetting og gjentakelser. Du får ingen ATS-poengsum."
+      "Nei. En ATS-sjekk gir poeng for hvor godt rekrutteringssystemer leser CV-en, eller hvor godt den passer til en stilling. Denne sjekken retter språket: staving, grammatikk, tegnsetting og gjentakelser. Du får ingen ATS-poengsum. Til det har Resumedone en egen ATS-poengsum."
+    ],
+    [
+      "Er en CV det samme som en resume?",
+      "I Norge sier vi CV. I USA er en resume en kort CV. Begge sjekkes på samme måte, del for del."
+    ],
+    [
+      "Hvilke filer kan jeg laste opp?",
+      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- og HTML-filer, eller et bilde av CV-en som JPG, PNG eller HEIC.",
+      [
+        "Har du ingen CV ennå? Start med en mal",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Hva gjør jeg hvis jeg finner en skrivefeil etter at CV-en er sendt?",
+      "Er den liten, retter du filen til neste søknad og går videre. Står den i telefonnummeret, e-posten eller en dato, sender du den rettede versjonen med én kort setning."
     ]
   ],
   "band": {
@@ -228,7 +294,8 @@
         "Juridisk informasjon"
       ]
     ],
-    "address": "Adresse:"
+    "address": "Adresse:",
+    "prices": "Eksempelpriser. Bunnteksten på nettstedet viser dem for hvert land."
   },
   "ui": {
     "skip": "Hopp til innholdet",
@@ -435,8 +502,7 @@
           "Utviklet og gjennomførte markedsføringskampanjer i ",
           "digitale kanaler",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

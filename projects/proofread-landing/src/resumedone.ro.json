@@ -1,7 +1,7 @@
 {
   "lang": "ro",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Verificare CV cu AI: Ortografie și Gramatică",
   "description": "Verifică-ți CV-ul cu AI. Găsește greșeli de ortografie, gramatică și punctuație, compară fiecare corectură și aplic-o direct în CV.",
   "crumb": "Verificare CV",
@@ -13,6 +13,11 @@
   "ctaUpload": "Încarcă CV-ul meu",
   "ctaCreate": "Creează un nou CV",
   "ctaHeader": "Începeți",
+  "facts": [
+    "Aproximativ 10 secunde",
+    "PDF, Word sau o fotografie",
+    "Nimic nu se schimbă fără acordul tău"
+  ],
   "answer": {
     "h2": "Ce face verificarea de CV Resumedone?",
     "text": "Verificarea de CV Resumedone este un instrument AI care citește tot CV-ul: ortografie, gramatică, punctuație și date repetate. Corecturile se fac chiar în CV. Pentru fiecare greșeală vezi în ce secțiune este, ce nu e bine și cum arată textul înainte și după. Aplici corecturile una câte una sau pe toate odată și le poți anula.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Verificare de CV, corector ortografic sau chat AI?",
-    "intro": "Toate trei găsesc greșeli de tastare. Diferă ce știu despre CV-ul tău și câtă muncă îți rămâne.",
+    "h2": "Verificare de CV, corector ortografic, chat AI sau un om?",
+    "intro": "Toate patru găsesc greșeli. Diferă viteza, ce știu despre tine și câtă muncă îți rămâne.",
     "cols": [
       "Verificarea Resumedone",
       "Corector ortografic",
-      "Chat AI"
+      "Chat AI",
+      "Corector uman"
     ],
     "rows": [
       [
         "Unde ajunge corectura",
         "În CV, designul rămâne",
         "În textul pe care îl scrii",
-        "Într-un răspuns de copiat"
+        "Într-un răspuns de copiat",
+        "În comentarii sau într-un fișier corectat"
       ],
       [
         "Abilități sau adresă repetate",
         "Verificate mereu",
         "De obicei nu",
-        "Dacă ceri"
+        "Dacă ceri",
+        "De obicei observate"
       ],
       [
         "Arată secțiunea cu greșeala",
         "Da",
         "Subliniază cuvântul",
-        "Dacă ceri"
+        "Dacă ceri",
+        "Da"
+      ],
+      [
+        "Timp",
+        "Aproximativ 10 secunde",
+        "În timp ce scrii",
+        "Câteva secunde, plus copierea înapoi",
+        "De obicei ore sau zile"
       ],
       [
         "Potrivit pentru",
         "Un CV întreg înainte de trimitere",
         "Scris în orice aplicație",
-        "Reformularea unei fraze"
+        "Reformularea unei fraze",
+        "Ton, sens și sfaturi de carieră"
+      ]
+    ],
+    "note": "Este o candidatură importantă? Fă întâi verificarea, apoi roagă pe cineva de încredere să citească."
+  },
+  "checklist": {
+    "h2": "Lista de verificare a CV-ului: 10 puncte",
+    "intro": "De primele cinci se ocupă verificarea și șablonul. Celelalte cinci depind de tine.",
+    "groups": [
+      [
+        "Verificarea se uită la",
+        [
+          "Ortografie, inclusiv în titluri și funcții.",
+          "Gramatică și punctuație.",
+          "Competențe sau date din adresă trecute de două ori."
+        ]
+      ],
+      [
+        "Șablonul se ocupă de",
+        [
+          "Un singur font și un singur tip de marcator pe fiecare pagină.",
+          "Spații egale între secțiuni."
+        ]
+      ],
+      [
+        "Tu verifici",
+        [
+          "Fiecare rând spune ce ai făcut, nu ce atribuții aveai.",
+          "Toate datele sunt corecte și au un singur format: „mar. 2022” sau „03/2022”, nu ambele.",
+          "Cuvintele goale au dispărut. Înlocuiește „dinamic” sau „cu succes” cu un rezultat.",
+          "Telefonul și e-mailul funcționează. Încearcă-le pe amândouă.",
+          "Numele, funcțiile și cifrele sunt adevărate."
+        ]
+      ]
+    ],
+    "link": [
+      "Ai nevoie de idei pentru rândurile tale?",
+      "Vezi exemple de CV",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Cum îți verifici singur CV-ul",
+    "intro": "Știi ce ai vrut să scrii, așa că ochiul sare peste greșeli. Aceste patru obiceiuri te ajută să le vezi.",
+    "items": [
+      [
+        "Așteaptă înainte să citești",
+        "Lasă CV-ul deoparte câteva ore sau până a doua zi. Îl vei citi mai mult ca un străin."
+      ],
+      [
+        "Începe de la sfârșit",
+        "Citește întâi ultimul rând și urcă. Astfel, fiecare rând se susține singur."
+      ],
+      [
+        "Caută un singur lucru o dată",
+        "Citește doar datele. Apoi doar numele. Apoi doar primul cuvânt din fiecare rând."
+      ],
+      [
+        "Verifică fișierul final",
+        "Deschide PDF-ul sau fișierul Word pe care îl trimiți și mai citește-l o dată. Fă asta după fiecare modificare."
       ]
     ]
   },
-  "yours": {
-    "h2": "Ce trebuie să verifici tot tu",
-    "intro": "Verificarea vede textul, nu cariera ta. Nu poate ști dacă acestea sunt greșite:",
+  "ats": {
+    "h2": "Fără greșeli? Acum potrivește-l cu postul",
+    "intro": "Un CV corect poate să nu fie cel potrivit pentru post. Fă acești doi pași la fiecare candidatură.",
     "items": [
       [
-        "Faptele",
-        "Date, funcții, cifre și nume de companii.",
-        [
-          "Mart. 2022 - Prezent",
-          "Designer UI/UX"
-        ]
+        "Vezi scorul ATS",
+        "Află cât de bine se potrivește CV-ul cu postul și ce lipsește."
       ],
       [
-        "Datele de contact",
-        "Sună la număr și trimite-ți un e-mail.",
-        [
-          "+40 712 340 000",
-          "elena.popescu@example.com"
-        ]
-      ],
-      [
-        "Nume care par greșeli",
-        "Respinge o corectură care schimbă un produs, un program sau un nume de familie.",
-        [
-          "Studio Nordic",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Anunțul de angajare",
-        "Folosește cuvintele din anunț. Un CV fără greșeli poate fi totuși nepotrivit pentru post.",
-        [
-          "Director Artistic"
-        ],
-        [
-          "Vezi exemple de CV",
-          "/resume-samples"
-        ]
+        "Adaptează-l la post",
+        "Fă o copie a CV-ului pentru fiecare funcție, cu cuvintele-cheie potrivite. Păstrează doar ce este adevărat. Originalul rămâne la fel."
       ]
-    ]
+    ],
+    "note": "Rulează din nou verificarea după ce adaptezi textul."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Da. AI găsește bine greșelile de tastare, acordurile greșite, cuvintele lipsă și datele trecute de două ori. Nu știe dacă datele, cifrele și funcțiile sunt adevărate, așa că citește CV-ul înainte să îl trimiți."
     ],
     [
-      "Care sunt greșelile frecvente într-un CV?",
-      "Greșeli de tastare, greșeli de gramatică, date calendaristice care nu se potrivesc, informații trecute de două ori și date de contact vechi. O altă greșeală este să trimiți același CV la toate joburile. Verificarea Resumedone găsește greșeli de ortografie, gramatică și punctuație și informații repetate. Verifică tu perioadele, datele de contact și potrivirea cu anunțul."
+      "Cât durează verificarea?",
+      "Aproximativ 10 secunde. Nimic nu se schimbă fără acordul tău."
+    ],
+    [
+      "Este AI mai bun decât un corector uman?",
+      "Este mai rapid și verifică fiecare secțiune la fel. Un om judecă mai bine tonul, sensul și dacă experiența ta se potrivește cu postul. Pentru o candidatură importantă, folosește-le pe amândouă."
+    ],
+    [
+      "Pot verifica CV-ul cu ChatGPT?",
+      "Da, dar trebuie să lipești textul, să ceri fiecare tip de verificare și să copiezi corecturile înapoi. În Resumedone se fac chiar în CV, deci designul rămâne la fel."
     ],
     [
       "Îmi rescrie verificarea CV-ul?",
@@ -167,16 +225,8 @@
       "Da. Poți anula o corectură sau pe toate și poți respinge o sugestie cu care nu ești de acord."
     ],
     [
-      "Pot verifica CV-ul cu ChatGPT?",
-      "Da, dar trebuie să lipești textul, să ceri fiecare tip de verificare și să copiezi corecturile înapoi. În Resumedone se fac chiar în CV, deci designul rămâne la fel."
-    ],
-    [
-      "Ce fișiere pot încărca?",
-      "Fișiere PDF, Word (DOC sau DOCX), ODT, TXT, RTF și HTML sau o fotografie a CV-ului în format JPG, PNG sau HEIC.",
-      [
-        "Nu ai încă un CV? Începe cu un model",
-        "/resume-templates"
-      ]
+      "Care sunt greșelile frecvente într-un CV?",
+      "Greșeli de tastare, greșeli de gramatică, date calendaristice care nu se potrivesc, informații trecute de două ori și date de contact vechi. O altă greșeală este să trimiți același CV la toate joburile. Verificarea Resumedone găsește greșeli de ortografie, gramatică și punctuație și informații repetate. Verifică tu perioadele, datele de contact și potrivirea cu anunțul."
     ],
     [
       "Contează greșelile de ortografie într-un CV?",
@@ -188,7 +238,23 @@
     ],
     [
       "Este același lucru cu o verificare ATS?",
-      "Nu. O verificare ATS notează cât de bine citește un program de recrutare CV-ul sau cât se potrivește cu un anunț. Verificarea aceasta corectează limba: ortografie, gramatică, punctuație și repetări. Nu dă un scor ATS."
+      "Nu. O verificare ATS notează cât de bine citește un program de recrutare CV-ul sau cât se potrivește cu un anunț. Verificarea aceasta corectează limba: ortografie, gramatică, punctuație și repetări. Nu dă un scor ATS. Pentru asta, Resumedone are un scor ATS separat."
+    ],
+    [
+      "Este un CV același lucru cu un resume?",
+      "În România, da. În SUA, un resume este un CV scurt. Ambele se verifică la fel, secțiune cu secțiune."
+    ],
+    [
+      "Ce fișiere pot încărca?",
+      "Fișiere PDF, Word (DOC sau DOCX), ODT, TXT, RTF și HTML sau o fotografie a CV-ului în format JPG, PNG sau HEIC.",
+      [
+        "Nu ai încă un CV? Începe cu un model",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Ce fac dacă găsesc o greșeală după ce am trimis CV-ul?",
+      "Dacă este mică, corectează fișierul pentru următoarea candidatură și mergi mai departe. Dacă este în telefon, e-mail sau într-o dată, trimite versiunea corectată cu o propoziție scurtă."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Notificare legală"
       ]
     ],
-    "address": "Adresă:"
+    "address": "Adresă:",
+    "prices": "Prețuri orientative. Subsolul site-ului le arată pentru fiecare țară."
   },
   "ui": {
     "skip": "Sari la conținut",
@@ -434,8 +501,7 @@
           "Dezvoltarea și implementarea campaniilor de marketing ",
           "pe canale digitale.",
           ""
-        ],
-        "demo": false
+        ]
       }
     ]
   }
