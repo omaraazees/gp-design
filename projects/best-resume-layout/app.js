@@ -1,9 +1,9 @@
-import { CV, DEFAULTS, MIN_TEXT, PAPER, TEMPLATES, fit, generate, kept, layout } from "./resume.js";
+import { CV, DEFAULTS, MIN_TEXT, PAPER, LAYOUTS, TEMPLATE, fit, generate, kept, layout } from "./resume.js";
 
 const $ = (id) => document.getElementById(id), pane = $("pane"), out = $("pane-in");
 const icon = (n) => `<svg aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const s = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-const start = () => ({ view: "idle", open: false, free: false, cv: "standard", now: layout("standard", "vienna", "a4", DEFAULTS), list: null, sel: 0, page: 0, asked: null, back: null, target: null, keepOver: false, peek: false });
+const start = () => ({ view: "idle", open: false, free: false, cv: "standard", now: layout("standard", "classic", "a4", DEFAULTS), list: null, sel: 0, page: 0, asked: null, back: null, target: null, keepOver: false, peek: false });
 let S, timer, pressed;
 
 // ---- choices ----
@@ -39,7 +39,7 @@ function nowPages(W, cls = "") {
   S.now.pages.forEach((p, i) => box.append(label(sheet(p, w, S.now.paper), `Your resume, page ${i + 1} of ${S.now.count}`)));
 }
 function idle(W) {
-  if (S.peek) html(`<div class="pane-head now-close"><span></span>${closeBtn("Close preview")}</div><div class="applied">${icon("tick")}<p>${TEMPLATES[S.now.id].name} applied: ${s(S.now.count, "page")}, ${PAPER[S.now.paper].name}</p><span><button type="button" class="link" data-act="undo">Undo</button></span></div>`);
+  if (S.peek) html(`<div class="pane-head now-close"><span></span>${closeBtn("Close preview")}</div><div class="applied">${icon("tick")}<p>${LAYOUTS[S.now.id].name} applied: ${s(S.now.count, "page")}, ${PAPER[S.now.paper].name}</p><span><button type="button" class="link" data-act="undo">Undo</button></span></div>`);
   if (S.target && S.now.count > S.target && !S.keepOver) html(`<div class="over" role="alert">${icon("warn")}<p>Your CV now runs to ${s(S.now.count, "page")}. Nothing was cut.</p><span><button type="button" class="link" data-act="refit">Fit to ${s(S.target, "page")} again</button><button type="button" class="link" data-act="keep">Keep ${s(S.now.count, "page")}</button></span></div>`);
   nowPages(W);
   if (S.peek) html(`<div class="done"><button type="button" class="btn wide" data-act="leave">Continue editing</button></div>`);
@@ -56,14 +56,14 @@ function results(W) {
   const t = html(`<div class="thumbs" role="radiogroup" aria-label="Layout options"></div>`);
   S.list.forEach((x, i) => {
     const n = document.createElement("label"); n.className = "thumb";
-    n.innerHTML = `<input type="radio" name="layout" value="${i}"${i === S.sel ? " checked" : ""}><span class="stack${x.count > 1 ? " two" : ""}" aria-hidden="true"></span><span class="tx"><b>${TEMPLATES[x.id].name}</b>${TEMPLATES[x.id].feel}<span class="tags"><span class="tag">${s(x.count, "page")}</span><span class="tag">${s(TEMPLATES[x.id].columns, "column")}</span></span></span>`;
+    n.innerHTML = `<input type="radio" name="layout" value="${i}"${i === S.sel ? " checked" : ""}><span class="stack${x.count > 1 ? " two" : ""}" aria-hidden="true"></span><span class="tx"><b>${LAYOUTS[x.id].name}</b>${LAYOUTS[x.id].feel}<span class="tags"><span class="tag">${s(x.count, "page")}</span><span class="tag">${s(LAYOUTS[x.id].columns, "column")}</span></span></span>`;
     n.children[1].append(sheet(x.pages[0], 88, x.paper)); t.append(n);
   });
   const c = html(`<div class="compare"><div class="big" id="big"></div><div class="side-card"><div class="pager" id="pager"></div><h3 id="why-t">Why this layout</h3><ul class="why" id="why"></ul><div class="acts"><button type="button" class="btn" data-act="use">Use this layout</button><button type="button" class="btn line" data-act="continue">Continue editing</button></div></div></div>`);
   c.dataset.w = W; big();
 }
 function big(fade) {
-  const r = S.list[S.sel], k = kept(r), T = TEMPLATES[r.id], a = S.asked, W = +out.querySelector(".compare").dataset.w;
+  const r = S.list[S.sel], k = kept(r), T = LAYOUTS[r.id], a = S.asked, W = +out.querySelector(".compare").dataset.w;
   const w = Math.round(W + 48 > 600 ? Math.min(W - 16 - 212, 620) : Math.min(W, 480));
   const box = label(sheet(r.pages[S.page], w, r.paper), `${T.name} layout, page ${S.page + 1} of ${r.count}`);
   $("big").replaceChildren(box);
@@ -72,6 +72,7 @@ function big(fade) {
   const why = [
     a.pages === "any" ? `Fits on ${s(r.count, "page")}` : `Matches your ${a.pages}-page preference`,
     a.columns === "any" ? `Uses ${s(T.columns, "column")}` : `Uses ${s(T.columns, "column")} as requested`,
+    `Keeps your ${TEMPLATE.name} template, photo and color`,
     `Body text is ${r.set.f}px. The minimum is ${MIN_TEXT}px`,
     ...(k.ok ? [`Keeps all your content: ${k.sections} sections, ${k.bullets} bullet points`] : []),
   ];
@@ -91,7 +92,7 @@ function error(W) {
 
 // ---- left side ----
 function form() {
-  const T = TEMPLATES[S.now.id], done = S.back && S.target;
+  const T = LAYOUTS[S.now.id], done = S.back && S.target;
   $("card").setAttribute("aria-expanded", S.open);
   $("fold").classList.toggle("open", S.open); $("fold").inert = !S.open;
   $("card-text").className = done ? "ok" : "";
@@ -108,9 +109,9 @@ function form() {
   $("applied-text").textContent = done ? `${T.name} applied: ${s(S.now.count, "page")}, ${s(T.columns, "column")}, ${PAPER[S.now.paper].name}` : "Your 3 layouts are ready";
   $("undo").hidden = !done;
   $("see").hidden = !seen; $("see").textContent = done ? "See other layouts" : "See layouts";
-  $("f-template").innerHTML = Object.entries(TEMPLATES).map(([id, x]) => `<option value="${id}"${id === S.now.id ? " selected" : ""}>${x.name}</option>`).join("");
-  $("f-title").firstElementChild.textContent = `${T.fonts[0]} (default)`; $("f-body").firstElementChild.textContent = `${T.fonts[1]} (default)`;
-  $("accents").innerHTML = T.accents.map((c, i) => `<button type="button" data-accent="${i}" aria-label="Accent color ${i + 1}" aria-pressed="${i === S.now.accent}" class="${c.split(" ")[0] > 200 ? "pale" : ""}" style="background:rgb(${c})"><svg viewBox="0 0 14.9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.9 5.8l3.8 3.8 7.8-8.1"/></svg></button>`).join("");
+  $("f-template").innerHTML = `<option>${TEMPLATE.name}</option>`;
+  $("f-title").firstElementChild.textContent = `${TEMPLATE.fonts[0]} (default)`; $("f-body").firstElementChild.textContent = `${TEMPLATE.fonts[1]} (default)`;
+  $("accents").innerHTML = TEMPLATE.accents.map((c, i) => `<button type="button" data-accent="${i}" aria-label="Accent color ${i + 1}" aria-pressed="${i === S.now.accent}" style="background:rgb(${c})"><svg viewBox="0 0 14.9 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.9 5.8l3.8 3.8 7.8-8.1"/></svg></button>`).join("");
   for (const k of ["f", "sg", "eg"]) { $(`s-${k}`).value = S.now.set[k]; $(`o-${k}`).textContent = `${S.now.set[k]}px`; }
   $("entries").innerHTML = CV[S.cv].experience.map((e) => `<li><span><b>${e.role}</b><small>${e.org}, ${e.dates}</small></span><em>${s(e.bullets.length, "bullet point")}</em></li>`).join("");
 }
@@ -119,7 +120,7 @@ const say = (t) => { $("live").textContent = t; };
 
 // ---- actions ----
 function open(on) {
-  if (on && !S.open && !S.list && !S.target) choose({ pages: S.now.count > 1 && fit(S.cv, "vienna", val("paper"), 1) ? 1 : "any" });
+  if (on && !S.open && !S.list && !S.target) choose({ pages: S.now.count > 1 && fit(S.cv, "classic", val("paper"), 1) ? 1 : "any" });
   S.open = on; form();
 }
 function run({ hold = false, fail = false } = {}) {
@@ -130,7 +131,7 @@ function run({ hold = false, fail = false } = {}) {
 function finish(fail) {
   clearTimeout(timer);
   if (fail) { S.view = "error"; render(); return; }
-  const g = generate(S.cv, S.asked);
+  const g = generate(S.cv, S.asked, S.now.accent);
   S.list = g.list; S.tight = g.tight; S.sel = 0; S.page = 0; S.view = g.list ? "results" : "nofit";
   render(true); pane.scrollTop = 0;
   if (g.list) say(`3 layouts ready. ${line(S.asked)}`);
@@ -145,7 +146,7 @@ function change(set, extra = {}) { // a manual edit, after or without a generate
 function use() {
   const r = S.list[S.sel], from = out.querySelector(".big .fit").getBoundingClientRect();
   S.back = S.back || { now: S.now }; S.now = r; S.target = r.count; S.keepOver = false; S.view = "idle"; S.peek = matchMedia("(max-width:979px)").matches; S.open = true;
-  render(); pane.scrollTop = 0; say(`${TEMPLATES[r.id].name} layout applied`);
+  render(); pane.scrollTop = 0; say(`${LAYOUTS[r.id].name} layout applied`);
   // The chosen page grows into the normal preview, so it is clear that this is now the CV.
   const to = out.querySelector(".now .fit");
   if (!matchMedia("(prefers-reduced-motion:reduce)").matches) {
@@ -166,7 +167,7 @@ const acts = {
 };
 out.addEventListener("click", (e) => { const b = e.target.closest("[data-act]"); if (b) { mark(null); acts[b.dataset.act](); } });
 out.addEventListener("pointerdown", () => { pressed = true; }); out.addEventListener("keydown", () => { pressed = false; });
-out.addEventListener("change", (e) => { if (e.target.name === "layout") { S.sel = +e.target.value; S.page = 0; big(pressed); say(`${TEMPLATES[S.list[S.sel].id].name}, ${s(S.list[S.sel].count, "page")}`); } });
+out.addEventListener("change", (e) => { if (e.target.name === "layout") { S.sel = +e.target.value; S.page = 0; big(pressed); say(`${LAYOUTS[S.list[S.sel].id].name}, ${s(S.list[S.sel].count, "page")}`); } });
 $("card").onclick = () => { mark(null); open(!S.open); };
 $("collapse").onclick = () => { open(false); $("card").focus(); };
 $("panel").addEventListener("submit", (e) => {
@@ -178,7 +179,6 @@ $("panel").addEventListener("change", () => { if (S.view === "results") draw(); 
 const undo = () => { S.peek = false; S.now = S.back.now; S.back = null; S.target = null; render(); say("Layout undone"); $("card").focus({ preventScroll: true }); };
 $("undo").onclick = undo;
 $("see").onclick = () => { S.view = "results"; render(); pane.scrollTop = 0; $("res-title").focus(); };
-$("f-template").onchange = (e) => change({}, { id: e.target.value, accent: 0 });
 $("accents").onclick = (e) => { const b = e.target.closest("[data-accent]"); if (b) { const i = +b.dataset.accent; change({}, { accent: i }); $("accents").children[i].focus(); } };
 $("sizes-toggle").onclick = () => sizes($("sizes").hidden);
 const sizes = (on) => { $("sizes").hidden = !on; $("sizes-toggle").setAttribute("aria-expanded", on); $("sizes-toggle").textContent = `${on ? "Hide" : "Show"} font and size settings`; };
@@ -187,7 +187,7 @@ $("sizes").onclick = (e) => { const b = e.target.closest("[data-step]"); if (!b)
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && S.view === "results") leave(); });
 
 // ---- review bar: every state, reached the way a user reaches it ----
-const set = (o = {}) => { clearTimeout(timer); S = { ...start(), ...o }; if (S.cv !== "standard") S.now = layout(S.cv, "vienna", "a4", DEFAULTS); sizes(false); choose({ pages: 1, columns: 2, paper: "a4" }); $("form").scrollTop = 0; };
+const set = (o = {}) => { clearTimeout(timer); S = { ...start(), ...o }; if (S.cv !== "standard") S.now = layout(S.cv, "classic", "a4", DEFAULTS); sizes(false); choose({ pages: 1, columns: 2, paper: "a4" }); $("form").scrollTop = 0; };
 const toCard = () => { if (matchMedia("(max-width:979px)").matches && S.view === "idle" && !S.peek) $("panel").scrollIntoView({ block: "center" }); };
 const go = (o) => { choose(o); S.open = true; S.asked = choice(); finish(); };
 const STATES = {
@@ -209,7 +209,7 @@ $("states").onclick = (e) => { const k = e.target.dataset.state; if (k) { try { 
 addEventListener("hashchange", () => { const k = location.hash.slice(1); if (STATES[k]) show(k); });
 
 // Page counts depend on the resume fonts, so wait for them.
-await Promise.all(["R Montserrat", "R Lato", "R Open", "R Plex"].flatMap((f) => [400, 700].map((w) => document.fonts.load(`${w} 12px "${f}"`)))).catch(() => {});
+await Promise.all(["R Bebas", "R Lato"].flatMap((f) => [400, 700].map((w) => document.fonts.load(`${w} 12px "${f}"`)))).catch(() => {});
 show(STATES[location.hash.slice(1)] ? location.hash.slice(1) : "closed");
 let width = innerWidth;
 addEventListener("resize", () => { if (innerWidth !== width) { width = innerWidth; draw(); } });

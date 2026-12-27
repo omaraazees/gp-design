@@ -4,7 +4,7 @@ here = pathlib.Path(__file__).resolve().parent.parent
 out = pathlib.Path(sys.argv[1]); (out / "fonts").mkdir(parents=True, exist_ok=True)
 for name in ["index.html", "app.css", "app.js", "resume.css", "resume.js"]:
     text = (here / name).read_text()
-    for ref in set(re.findall(r"\.\./\.\./design-system/[\w./-]+\.(?:otf|woff2|css)", text)):
+    for ref in set(re.findall(r"\.\./\.\./design-system/[\w./-]+\.(?:otf|woff2|webp|css)", text)):
         file = (here / ref).resolve()
         rel = "tokens.css" if file.suffix == ".css" else f"fonts/{file.name}"
         shutil.copy(file, out / rel); text = text.replace(ref, rel)
