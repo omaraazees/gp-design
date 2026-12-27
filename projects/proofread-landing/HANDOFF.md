@@ -40,6 +40,22 @@ Three sections were compared as variants on 25 Dec 2026:
 - **Own checks: Marked.** Replaced on 27 Dec 2026 by the checklist with 10 points. Rejected before that: four text columns, a checklist to tick (work that leads nowhere on a landing page) and a split panel.
 - **What does it do: Lens.** A magnifier over the sample resume. The panel is `dashboard-bg` like the other pictures: on brand blue it pulled the eye away from the text. Rejected: Canvas (its connecting lines disappear on tablet and phone), Mosaic (the bento grid every product page has), Flow, Statement and a plain resume (not strong enough as a picture).
 
+## The four other brands
+
+Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. The types of section are the same, and each brand has its own hero, pictures, layout, order and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
+
+| Brand | Idea | Hero | Sections of its own kind |
+| --- | --- | --- | --- |
+| Dream Resume | An evening at the kitchen table | Portrait: Maya next to her resume | Overlapping pieces of the resume, five buttons that light up one part of it, steps as cooking times, a job ad with marked words |
+| CV Lite | On the phone | In hand: the corrections on a phone | A pile of correction cards to tap, a switch between current and past job, close-ups in three panels, steps as phone screens, a checklist that counts |
+| CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, advert next to CV |
+| Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, every answer open |
+
+- Rejected on 27 Dec 2026: Spot it, Letter by letter, Tense switch, Sentence map, The lift, UK or US, In the margin and One mark as heroes (drawn, without people or the real template), and Fan, Close-up, Layers and Portrait (Elegant CV).
+- The people, hands and rooms are AI-generated pictures of people who do not exist. Names and addresses are fictional.
+- The phone in the CV Lite hero and steps is an illustration of the panel, not a screenshot.
+- `cv-lite`, `dream-resume` and the others share no section markup, so a change in one brand cannot break another.
+
 ## Files
 
 - `src/resumedone.json`: every word of the English page, the demo, the sample resume, the footer and the screen reader labels included. `src/resumedone.<lang>.json`: the same for each language
@@ -48,13 +64,16 @@ Three sections were compared as variants on 25 Dec 2026:
 - `src/page.mjs`: markup, metadata and JSON-LD, built from that text
 - `src/budapest.mjs`: fills the Budapest template of the design system with the sample resume
 - `assets/styles.css`: layout and components, tokens only
-- `assets/brands.css`: what the other brands change, on top of `styles.css`
+- `src/brands/<brand>.mjs`: the sections of that brand. `src/brands/parts.mjs`: the pieces they share, such as the cropped resume, the photos and the questions
+- `assets/brands.css`: the colors of the other brands. `assets/brand.css`: their hero and shared pieces. `assets/<brand>.css`: the sections of that brand
+- `assets/brand.js`: their motion, the cards, the switches, the steps and the checklist
+- `assets/photo/`: the pictures, as WebP
 - `assets/copies.js`: the pictures that repeat the sample resume. The HTML holds the resume once, so a crawler does not read it four times
 - `assets/demo.js`: the demo. It has no text of its own
 - `assets/lens.js`: the magnifier. It measures the words on the page, so it has no places per language
 - `assets/lang.js`: opens and closes the language list
 - `assets/motion.js`: starts the motion of a section when it comes into view, and shows the bar with the upload button on phones
-- `og/render.mjs`: draws the share image of each brand and language from the demo
+- `og/render.mjs`: draws the share image of each language from the demo, and of the other brands from their hero
 - `tools/fonts.py`: cuts the Noto and Oswald files down, one file per script, loaded only by the languages that need it. The Japanese, Chinese and Korean files hold only the characters of the page: run it again after a change in those texts (`python3 tools/fonts.py <folder with the source fonts> noto-japanese`), or new characters fall back to a system font
 - Header, footer, prices and payment logos are placeholders for the product's own components.
 
@@ -72,10 +91,9 @@ All 54 languages of the live site, with the same codes in the URL (`zh-cn`, `tj`
 
 ## New brand or language
 
-For a language: copy `resumedone.json` to `resumedone.<lang>.json`, translate the values, keep the keys, and add the language to `src/languages.mjs`. The build makes the route, the `hreflang` links and the entry in the language list, and stops on a missing key or an empty text. For a brand: write a new JSON with its own text, order and `own` section, and add it to `project.mjs`. Only the labels of the interface are shared.
+For a language: copy `resumedone.json` to `resumedone.<lang>.json`, translate the values, keep the keys, and add the language to `src/languages.mjs`. The build makes the route, the `hreflang` links and the entry in the language list, and stops on a missing key or an empty text. For a brand: write a new JSON with its own text, its sections in `src/brands/<brand>.mjs` and `assets/<brand>.css`, and add it to `project.mjs` and `page.mjs`. Only the labels of the interface are shared.
 
 - `order` is the order of the sections, `tone` the color of the sidebar of the sample resume. The other languages take both from the English file.
-- `own` is the section only that brand has.
 - `hand.words` is the table of typos that are real words. It is left out in the languages where it is not written yet: only English, German, French, Spanish, Italian, Portuguese (Brazil), Dutch and Russian have it.
 
 - `lang` and `dir` set the language, the date format, the numbers and the direction.
@@ -89,6 +107,8 @@ Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and 
 
 ## Sections
 
+This is the Resumedone page. The other brands are described above.
+
 Hero, the sections of `order`, closing buttons. The names in `order`:
 
 - `answer`: what the tool does, with the magnifier
@@ -98,10 +118,9 @@ Hero, the sections of `order`, closing buttons. The names in `order`:
 - `checklist`: 10 points in three groups, what the tool does, what the template does, what is left for the reader. The boxes can be ticked, nothing is saved
 - `hand`: four habits to proofread by hand, and typos that are real words
 - `ats`: what to do after the typos: ATS score and tailoring
-- `own`: only for that brand. Dream Resume: where typos hide in a resume. CV Lite: which tense to use. CV Elevator: UK or US spelling. Elegant CV: punctuation
 - `faq`: questions. 13 for Resumedone, 8 for the others
 
-The four brands were written separately, so that they are not duplicate pages. Between two brands 1.2 to 2.3% of the phrases of five words are the same, and those are labels of the demo.
+The four brands were written separately, so that they are not duplicate pages. Between two brands at most 0.9% of the phrases of five words are the same.
 
 ## Demo
 
@@ -113,6 +132,8 @@ The four brands were written separately, so that they are not duplicate pages. B
 - A fix made with the keyboard shows its result at once, without motion.
 
 ## Motion
+
+The four other brands follow the same rules: each motion shows something about the feature, plays again when its section comes back, and never loops. With reduced motion nothing moves. The table is about Resumedone.
 
 Every section has one, and each shows something about the feature. Titles and paragraphs do not fade in, only the hero lead does.
 
@@ -216,6 +237,6 @@ Upload is coral and create is blue, in every place, and the bar on phones has up
 
 ## Not done
 
-**Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
+**Not tested in Safari or on a real iPhone or Android phone.** The animations were checked in Chromium only, at 1440, 768, 390 and 360 px wide, and the four other brands from 320 to 1920 px. Look first at the zoom in the examples, the strike lines, the short blur on new words and the moving icons.
 
 Translations for the four other brands (after the English text is approved), search word research for 46 languages, a native check of the translations, a screen reader test, a structured data validator run, final header and footer, analytics events beyond the `data-cta` names.

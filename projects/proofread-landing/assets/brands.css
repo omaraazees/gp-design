@@ -8,32 +8,23 @@ body { --link-hover: var(--ink); --text-brand-primary: var(--ink); --bg-brand-so
 .pr-contact { min-height: 44px; display: inline-flex; align-items: center; font-size: 15px; font-weight: 600; color: var(--link-muted); text-decoration: none; }
 @media (max-width: 980px) { .pr-contact { display: none; } }
 
-/* CV Lite: one blue, a page on dashboard-bg with a thin grid under the hero, and wide quiet cards. */
+/* CV Lite: one blue. */
 [data-brand="cv-lite"] { --ink: var(--badge-text); --act: var(--cta-bg); }
-[data-brand="cv-lite"] .ed-hero { background: linear-gradient(transparent 60%, var(--bg-primary)), linear-gradient(var(--cvlite-grid-line) 1px, transparent 1px) 50% 0 / 40px 40px, linear-gradient(90deg, var(--cvlite-grid-line) 1px, transparent 1px) 50% 0 / 40px 40px, var(--dashboard-bg); }
 [data-brand="cv-lite"] .pr-header { background: var(--dashboard-bg); }
 [data-brand="cv-lite"] .pr-start { background: var(--cta-bg); color: var(--cta-text); box-shadow: none; }
-[data-brand="cv-lite"] .pr-band { background: var(--dashboard-bg); }
 
 /* CV Elevator: orange actions, blue areas, square corners. */
 [data-brand="cv-elevator"] { --ink: var(--cvelevator-blue-deep); --act: var(--cvelevator-blue-deep); --radius-lg: 8px; --radius-md: 6px; }
 [data-brand="cv-elevator"] body { --tint: var(--cvelevator-canvas); --chip-active: var(--cvelevator-sky); --landing-header-bg: var(--bg-primary); }
-[data-brand="cv-elevator"] .ed-hero { background: linear-gradient(var(--cvelevator-sky), var(--bg-primary)); }
 [data-brand="cv-elevator"] .pr-login, [data-brand="cv-elevator"] .pr-start { border-radius: 4px; }
 [data-brand="cv-elevator"] .pr-start { background: var(--cvelevator-cta); color: var(--text-white); box-shadow: none; }
-[data-brand="cv-elevator"] .pr-steps li > h3::before { border-radius: 8px; background: var(--cvelevator-blue-deep); }
-[data-brand="cv-elevator"] .pr-band { background: var(--cvelevator-blue-deep); color: var(--text-white); }
-[data-brand="cv-elevator"] .pr-band .pr-text { color: inherit; }
 @media (min-width: 981px) { [data-brand="cv-elevator"] .pr-login { padding: 9px 20px; color: var(--cvelevator-cta); box-shadow: inset 0 0 0 1px var(--cvelevator-cta); } }
 
-/* Dream Resume: the soft light of the live hero, pale blue cards and square blue numbers. */
-[data-brand="dream-resume"] { --ink: var(--start-cta); --act: var(--start-cta); --radius-lg: 10px; --glow-warm: color-mix(in oklab, var(--dreamresume-accent) 16%, transparent); --glow-cool: color-mix(in oklab, var(--start-cta) 14%, transparent); --glow-pink: color-mix(in oklab, var(--logo-pink) 14%, transparent); }
+/* Dream Resume */
+[data-brand="dream-resume"] { --ink: var(--start-cta); --act: var(--start-cta); --radius-lg: 10px; }
 [data-brand="dream-resume"] body { --tint: color-mix(in oklab, var(--start-cta) 5%, white); --chip-active: color-mix(in oklab, var(--start-cta) 9%, white); --landing-header-bg: var(--bg-primary); }
-[data-brand="dream-resume"] .ed-hero { background: linear-gradient(transparent 45%, var(--bg-primary) 92%), radial-gradient(48% 62% at 8% 30%, var(--glow-warm), transparent), radial-gradient(52% 70% at 52% 22%, var(--glow-cool), transparent), radial-gradient(44% 62% at 94% 34%, var(--glow-pink), transparent), var(--bg-primary); }
 [data-brand="dream-resume"] .pr-login { color: var(--start-cta); }
 [data-brand="dream-resume"] .pr-start { background: var(--start-cta); color: var(--text-white); }
-[data-brand="dream-resume"] .pr-steps li > h3::before { border-radius: 6px; }
-[data-brand="dream-resume"] .pr-band { background: linear-gradient(100deg, color-mix(in oklab, var(--dreamresume-accent) 16%, white), color-mix(in oklab, var(--start-cta) 14%, white)); }
 @media (min-width: 981px) { [data-brand="dream-resume"] .pr-login { padding: 9px 20px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--start-cta); } }
 
 /* Elegant CV: lighter headings, lines instead of shadows, one orange accent. */
@@ -44,8 +35,3 @@ body { --link-hover: var(--ink); --text-brand-primary: var(--ink); --bg-brand-so
 [data-brand="elegant-cv"] h1 span { color: var(--elegantcv-accent-ink); }
 [data-brand="elegant-cv"] .pr-logo { color: var(--elegantcv-wordmark); }
 [data-brand="elegant-cv"] .pr-login { color: var(--elegantcv-link); }
-[data-brand="elegant-cv"] .ed-hero { background: linear-gradient(var(--elegantcv-canvas) 0 0) 0 100% / 100% 660px no-repeat; }
-@media (max-width: 767.98px) { [data-brand="elegant-cv"] .ed-hero { background-size: 100% 350px; } }
-[data-brand="elegant-cv"] .pr-steps li { box-shadow: none; }
-[data-brand="elegant-cv"] .pr-steps li > h3::before { background: none; box-shadow: inset 0 0 0 1.5px var(--elegantcv-accent-ink); color: var(--elegantcv-accent-ink); }
-[data-brand="elegant-cv"] .pr-band { background: var(--elegantcv-canvas); }

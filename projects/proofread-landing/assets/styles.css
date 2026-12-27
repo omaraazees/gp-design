@@ -282,10 +282,10 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 
 /* By hand, and the section of the brand */
 .pr-hand ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
-.pr-hand li, .o-pairs li, .o-places li { padding: 24px; border-radius: var(--radius-lg); background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); }
+.pr-hand li { padding: 24px; border-radius: var(--radius-lg); background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); }
 .pr-hand li > svg { color: var(--link-hover); }
-.pr-hand li h3, .o-places h3 { margin: 16px 0 8px; font-size: 20px; }
-.pr-hand li p, .o-pairs p, .o-places p { font-size: 16px; line-height: 25px; color: var(--link-muted); }
+.pr-hand li h3 { margin: 16px 0 8px; font-size: 20px; }
+.pr-hand li p { font-size: 16px; line-height: 25px; color: var(--link-muted); }
 .h-words { margin-top: 64px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px 64px; }
 .h-words p { margin-top: 13px; font-size: 16px; line-height: 25px; color: var(--link-muted); }
 .pr-table { overflow: hidden; border-radius: var(--radius-lg); background: var(--bg-primary); box-shadow: 0 0 0 1px var(--border-primary); }
@@ -295,19 +295,7 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
 .pr-table td { border-top: 1px solid var(--rule); }
 .pr-table td b { padding: 1px 3px; margin-inline: -3px; border-radius: 2px; background: var(--chip-active); font-weight: 600; }
 .h-words td b { background: var(--banner-error-border); }
-.o-pairs, .o-places { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.o-pairs h3 { margin-bottom: 8px; font-size: 20px; }
-.o-pairs dl { margin-top: 16px; padding-top: 16px; display: grid; gap: 11px; border-top: 1px solid var(--rule); }
-.o-pairs dt { font-size: 14px; line-height: 20px; color: var(--link-muted); }
-.o-pairs dd { font-size: 16px; line-height: 24px; font-weight: 600; }
-.o-pairs dl div:first-child dd { color: var(--text-error-primary); }
-.o-pairs dl div:last-child dd { color: var(--success-text-strong); }
 /* Five places: two wide ones, then three. */
-.o-places { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-.o-places li { grid-column: span 2; }
-.o-places li:nth-child(-n+2) { grid-column: span 3; }
-.o-places svg { width: 28px; height: 28px; color: var(--link-hover); }
-.o-note { max-width: 720px; margin-top: 32px; font-size: 16px; line-height: 25px; color: var(--link-muted); }
 
 /* The match with the job */
 .pr-ats ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
@@ -460,9 +448,6 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .pr-answer { grid-template: "text" "view" "side" / minmax(0, 1fr); }
   .l-view { width: 100%; height: 560px; }
   .pr-vs ul, .pr-hand ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .o-pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .o-places li, .o-places li:nth-child(-n+2) { grid-column: span 3; }
-  .o-places li:last-child { grid-column: 1 / -1; }
   .h-words { margin-top: 48px; grid-template-columns: minmax(0, 1fr); }
   .ed-catch article, .ed-catch article:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .ed-catch article:nth-of-type(even) > div:first-child { order: 0; }
@@ -506,10 +491,9 @@ details p { padding-bottom: 20px; font-size: 16px; line-height: 26px; color: var
   .l-page .bp { zoom: 0.4; }
   .l-glass { width: 210px; height: 210px; border-width: 6px; }
   .l-in .bp { zoom: 1.15; }
-  .pr-steps ol, .pr-vs ul, .pr-hand ul, .k-groups, .o-pairs, .o-places, .pr-ats ul { grid-template-columns: minmax(0, 1fr); }
+  .pr-steps ol, .pr-vs ul, .pr-hand ul, .k-groups, .pr-ats ul { grid-template-columns: minmax(0, 1fr); }
   .pr-steps ol { gap: 24px; }
-  .o-places li:nth-child(n) { grid-column: auto; }
-  .pr-hand ul, .k-groups, .o-pairs, .o-places { gap: 16px; }
+  .pr-hand ul, .k-groups { gap: 16px; }
   .k-groups { grid-template-rows: none; }
   .k-group { padding: 20px 16px 8px; }
   .k-group:last-child { grid-area: auto; }

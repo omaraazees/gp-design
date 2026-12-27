@@ -3,8 +3,14 @@
 import fs from "node:fs";
 import { css, sheet } from "./budapest.mjs";
 import { LANGUAGES, SCRIPTS } from "./languages.mjs";
+import dreamResume from "./brands/dream-resume.mjs";
+import cvLite from "./brands/cv-lite.mjs";
+import cvElevator from "./brands/cv-elevator.mjs";
+import elegantCv from "./brands/elegant-cv.mjs";
 
 const ASSETS = "/proofread-landing/assets";
+// The sections here are those of Resumedone. The other brands draw their own from the same parts of the story.
+const PAGES = { "dream-resume": dreamResume, "cv-lite": cvLite, "cv-elevator": cvElevator, "elegant-cv": elegantCv };
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fill = (s, v, locale = "en") => s.replace(/\{(\w+)\}/g, (all, k) => (typeof v[k] === "number" ? new Intl.NumberFormat(locale).format(v[k]) : v[k] ?? all));
 
@@ -131,17 +137,6 @@ const hand = (c, tint) => { const t = c.hand, w = t.words; return `<section clas
 const cell = (x) => (Array.isArray(x) ? `${esc(x[0])}<b>${esc(x[1])}</b>${esc(x[2])}` : esc(x));
 const table = (t, label) => `<div class="pr-table${t.stack ? " is-stack" : ""}"><table aria-labelledby="${label}"><thead><tr>${t.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${t.rows.map((r) => `<tr>${r.map((x, i) => `<td data-col="${esc(t.cols[i])}"><span>${cell(x)}</span></td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 
-// The section that only one brand has: a table, pairs of wrong and right, or the parts of a resume.
-const own = (c, tint) => { const t = c.own; return `<section class="pr-sec pr-own${tint}" aria-labelledby="pr-own">
-      ${head("pr-own", t)}
-      ${{
-        table: () => table(t, "pr-own"),
-        pairs: () => `<ul class="o-pairs">${t.items.map(([h, d, no, yes]) => `<li><h3>${esc(h)}</h3><p>${esc(d)}</p><dl><div><dt>${esc(t.labels[0])}</dt><dd>${esc(no)}</dd></div><div><dt>${esc(t.labels[1])}</dt><dd>${esc(yes)}</dd></div></dl></li>`).join("")}</ul>`,
-        places: () => `<ul class="o-places">${t.items.map(([name, h, d]) => `<li>${product(name)}<h3>${esc(h)}</h3><p>${esc(d)}</p></li>`).join("")}</ul>`,
-      }[t.type]()}${t.note ? `
-      <p class="o-note">${esc(t.note)}</p>` : ""}
-    </section>`; };
-
 // The next step after the language: the match with the job. The pictures use the skills and job titles of the sample, and no score.
 const ats = (c, tint, button) => { const t = c.ats, f = c.sample.fields, line = (n) => "<i></i>".repeat(n); return `<section class="pr-sec pr-ats${tint}" aria-labelledby="pr-ats">
       ${head("pr-ats", t)}
@@ -161,7 +156,7 @@ function jsonLd(c, brand, url, base) {
     { "@type": "Organization", "@id": org, name: brand.name, url: `${site}/` },
     { "@type": "WebSite", "@id": `${site}/#website`, name: brand.name, url: `${site}/`, publisher: { "@id": org } },
     { "@type": "WebPage", "@id": `${url}#webpage`, url, name: c.title, description: c.description, inLanguage: c.lang, dateModified: c.updated, isPartOf: { "@id": `${site}/#website` }, about: { "@id": `${url}#app` }, breadcrumb: { "@id": `${url}#breadcrumb` } },
-    { "@type": "WebApplication", "@id": `${url}#app`, name: fill(c.ui.appName, { brand: brand.name }), url, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: c.answer.text, featureList: [...c.checks.items.map((x) => c.ui.types[x.type]), ...c.ui.features], publisher: { "@id": org } },
+    { "@type": "WebApplication", "@id": `${url}#app`, name: fill(c.ui.appName, { brand: brand.name }), url, applicationCategory: "BusinessApplication", operatingSystem: "Web", description: c.answer.text, featureList: [...(c.ui.types ? c.checks.items.map((x) => c.ui.types[x.type]) : []), ...c.ui.features], publisher: { "@id": org } },
     { "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: [{ "@type": "ListItem", position: 1, name: c.ui.home, item: `${base}/` }, { "@type": "ListItem", position: 2, name: c.crumb, item: url }] },
     { "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
   ] };
@@ -221,10 +216,13 @@ export function render(id, brand) {
   const upload = (at) => `<a href="${BASE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${ctaIcon.upload}${esc(c.ctaUpload)}</a>`;
   const ctas = (at) => `<div class="pr-ctas">${upload(at)}<a href="${BASE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>`;
   const image = `${SITE}/og${ROUTE}${l.path && `-${l.id}`}.jpg`;
-  const steps = shots(c), tools = rivals(c);
 
-  // White and tinted sections take turns, whatever the order of the brand is.
-  const section = {
+  const crumbs = `<nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${BASE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>`;
+  const updated = `<p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.locale, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>`;
+
+  // Resumedone has its sections here, with white and tinted ones in turn. The other brands draw every section themselves, in brands/.
+  const steps = all && shots(c), tools = all && rivals(c);
+  const section = all ? {
     answer: (tint) => lens(c, tint),
     checks: (tint) => `<section class="pr-sec ed-catch${tint}" aria-labelledby="pr-checks">
       <div class="pr-head"><h2 id="pr-checks">${esc(c.checks.h2)}</h2><p class="pr-text">${esc(c.checks.intro)}</p></div>
@@ -241,14 +239,13 @@ export function render(id, brand) {
     </section>`,
     checklist: (tint) => checklist(c, tint, BASE),
     hand: (tint) => hand(c, tint),
-    own: (tint) => own(c, tint),
     ats: (tint) => ats(c, tint, upload("ats")),
     faq: (tint) => `<section class="pr-sec pr-faq${tint}" aria-labelledby="pr-faq">
       <h2 id="pr-faq">${esc(t.faq)}</h2>
       <div>${c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon(I.caret)}</summary><p>${esc(a)}${more(source, BASE)}</p></details>`).join("\n      ")}</div>
-      <p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.locale, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>
+      ${updated}
     </section>`,
-  };
+  } : PAGES[brand.slug](c, { ctas, upload, crumbs, updated, caret: icon(I.caret), more: (to) => more(to, BASE), icon: (name, size) => icon(phosphor(name), size) });
 
   return `<!doctype html>
 <html lang="${c.lang}" dir="${c.dir}" data-brand="${brand.slug}">
@@ -276,14 +273,15 @@ ${all ? `${LANGUAGES.map((x) => `<link rel="alternate" hreflang="${x.lang}" href
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
 <link rel="stylesheet" href="/shared/brands.css">
-<style>${css(script, c.dir === "rtl", c.tone)}</style>
-<link rel="stylesheet" href="${ASSETS}/styles.css">${all ? "" : `\n<link rel="stylesheet" href="${ASSETS}/brands.css">`}
+${all ? `<style>${css(script, c.dir === "rtl", c.tone)}</style>
+` : ""}<link rel="stylesheet" href="${ASSETS}/styles.css">${all ? "" : ["brands", "brand", brand.slug].map((f) => `\n<link rel="stylesheet" href="${ASSETS}/${f}.css">`).join("")}
 <script>if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") document.documentElement.classList.add("is-back");</script>
-<noscript><style>.ed-top .apply, .ed-chips, .ed-acts, .sh-acts, .sh-end { display: none !important; } .sh-card.is-next { grid-area: auto; margin-top: 24px; opacity: 1; visibility: visible; translate: none; } .ed-frame, .l-view, .l-tabs, .c-shot, .pr-band-art { display: none !important; }</style></noscript>
+${all ? `<noscript><style>.ed-top .apply, .ed-chips, .ed-acts, .sh-acts, .sh-end { display: none !important; } .sh-card.is-next { grid-area: auto; margin-top: 24px; opacity: 1; visibility: visible; translate: none; } .ed-frame, .l-view, .l-tabs, .c-shot, .pr-band-art { display: none !important; }</style></noscript>
 <script src="${ASSETS}/copies.js" defer></script>
 <script src="${ASSETS}/demo.js" defer></script>
 <script src="${ASSETS}/lens.js" defer></script>
-<script src="${ASSETS}/motion.js" defer></script>${all ? `\n<script src="${ASSETS}/lang.js" defer></script>` : ""}
+<script src="${ASSETS}/motion.js" defer></script>
+<script src="${ASSETS}/lang.js" defer></script>` : `<script src="${ASSETS}/brand.js" defer></script>`}
 <script type="application/ld+json">
 ${JSON.stringify(jsonLd(c, brand, url, BASE), null, 2).replace(/</g, "\\u003c")}
 </script>
@@ -296,21 +294,21 @@ ${JSON.stringify(jsonLd(c, brand, url, BASE), null, 2).replace(/</g, "\\u003c")}
   </header>
 
   <main id="main">
-    <section class="ed-hero" aria-labelledby="pr-h1">
-      <nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${BASE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>
+    ${all ? `<section class="ed-hero" aria-labelledby="pr-h1">
+      ${crumbs}
       <h1 id="pr-h1">${c.h1.length === 3 ? `${esc(c.h1[0])}<span>${esc(c.h1[1])}</span>${esc(c.h1[2])}` : `<span>${esc(c.h1[0])}</span>${["japanese", "chinese"].includes(l.script) ? "" : " "}${esc(c.h1[1])}`}</h1>
       <p class="pr-lead">${esc(c.lead)}</p>
       ${ctas("hero")}
       <ul class="pr-facts">${c.facts.map((x) => `<li>${icon(I.check, 16)}${esc(x)}</li>`).join("")}</ul>
       ${demo(c)}
-    </section>
+    </section>` : section.hero()}
 
-    ${c.order.map((k, i) => section[k](i % 2 ? " is-tint" : "")).join("\n\n    ")}
+    ${c.order.map((k, i) => section[k](all ? (i % 2 ? " is-tint" : "") : undefined)).join("\n\n    ")}
 
-    <section class="pr-band" aria-labelledby="pr-band">
+    ${all ? `<section class="pr-band" aria-labelledby="pr-band">
       <div><p class="pr-band-title" id="pr-band">${esc(c.band.title)}</p><p class="pr-text">${esc(c.band.text)}</p>${ctas("footer")}</div>
       <div class="pr-band-art" data-copy="${c.sample.issues.map((x, i) => i).join(" ")}" data-fixed aria-hidden="true"></div>
-    </section>
+    </section>` : section.band()}
   </main>
 
   ${footer(c, brand, BASE)}

@@ -1,340 +1,442 @@
 {
-  "lang": "en",
-  "dir": "ltr",
-  "updated": "2026-12-27",
-  "order": ["answer", "own", "checks", "hand", "steps", "compare", "checklist", "faq"],
-  "icons": ["briefcase", "text-b", "list-bullets", "calendar-blank"],
-  "tone": "#583193",
-  "photo": "photo-sl",
-  "title": "Resume Grammar Checker: Tenses and Bullets | CV Lite",
-  "description": "Check the grammar of your resume. CV Lite finds mixed tenses, missing plurals and typos in bullet points, explains each one and corrects it when you approve.",
-  "crumb": "Resume grammar checker",
-  "h1": ["Resume ", "grammar checker", " that knows bullet points"],
-  "lead": "Resume lines have no subject and often no period. Get grammar corrections that fit this short style, each with the reason in one sentence.",
-  "ctaUpload": "Upload my resume",
-  "ctaCreate": "Create new resume",
-  "ctaHeader": "Create my resume",
-  "facts": ["Results in about 10 seconds", "Word, PDF and photos work", "Grammar explained in plain words"],
-  "answer": {
-    "h2": "What does a resume grammar checker do?",
-    "text": "A resume grammar checker looks at the language of a resume: verb tenses, plurals, punctuation and spelling. The one in CV Lite also reports information that is listed twice. It goes through all parts of the resume, quotes the words that are wrong and proposes new ones. You stay the editor: a correction is made only after you agree.",
-    "tabs": "Look at a grammar issue in the resume",
-    "issues": [3, 0, 1],
-    "note": "Import a resume as DOCX, DOC, PDF, ODT, TXT, RTF, HTML or as a photo. Downloads are part of a subscription."
-  },
-  "checks": {
-    "h2": "Grammar, spelling and repeats in one check",
-    "intro": "Tenses cause the most doubt, so we start there.",
-    "items": [
-      {
-        "type": "grammar",
-        "title": "Two tenses in one bullet",
-        "text": "“Answer 60 calls and solved most” mixes now and then. The checker proposes one tense and tells you which job the line belongs to.",
-        "issue": 3
-      },
-      {
-        "type": "spelling",
-        "title": "A slip in a word you use daily",
-        "text": "The word you type most is the word you check least. In a customer service resume, that is “customer”.",
-        "issue": 0
-      },
-      {
-        "type": "repeated",
-        "title": "A list that says it twice",
-        "text": "Skills come from an old resume, from LinkedIn and from memory. The checker removes the second copy and leaves the first.",
-        "issue": 1
-      }
-    ]
-  },
-  "steps": {
-    "h2": "How to check resume grammar with CV Lite",
-    "items": [
-      ["Import or write", "Use the resume you have. If there is none, fill in a template first."],
-      ["Choose Proofread resume", "The button is in the last step of the editor, called Finish it."],
-      ["Read the reason", "Every issue has a short explanation. Agree, and the line is corrected. Disagree, and it stays."],
-      ["Export the result", "Take the PDF for applications and the Word file for recruiters who ask for it."]
-    ]
-  },
-  "compare": {
-    "h2": "Grammar tools and people, compared",
-    "intro": "Most grammar tools are made for full sentences. A resume has almost none, and that changes the result.",
-    "cols": ["CV Lite", "General grammar tool", "AI chat", "Teacher or colleague"],
-    "rows": [
-      ["Used to resume style", "Yes", "Often asks for a subject", "If you explain it", "Depends on the person"],
-      ["Gives a reason", "For every issue", "For most issues", "On request", "If they have time"],
-      ["Sees the whole resume", "Yes, by section", "Only pasted text", "Only pasted text", "Yes"],
-      ["Time you need", "Seconds for the check", "Seconds, then moving text", "Seconds, then moving text", "An hour or a few days"],
-      ["Good choice for", "The final version", "Emails and letters", "Finding another phrase", "A first resume"]
-    ],
-    "note": "Unsure about a correction? Ask a colleague about that one line instead of the full page."
-  },
-  "own": {
-    "type": "table",
-    "stack": true,
-    "h2": "Which tense goes where on a resume?",
-    "intro": "One rule covers nearly all of it: present tense for what you still do, past tense for what is finished.",
-    "cols": ["Part of the resume", "Tense", "Example"],
-    "rows": [
-      [
-        "Current job, daily tasks",
-        "Present",
-        ["", "Answer", " calls and train new staff."]
-      ],
-      [
-        "Current job, finished project",
-        "Past",
-        ["", "Moved", " the team to a new help desk."]
-      ],
-      [
-        "Earlier jobs",
-        "Past",
-        ["", "Handled", " orders and refunds."]
-      ],
-      [
-        "Summary",
-        "Present, or no verb",
-        ["Service representative who ", "enjoys", " hard cases."]
-      ],
-      [
-        "Degree in progress",
-        "Present",
-        ["", "Study", " communication, graduating in 2028."]
-      ]
-    ],
-    "note": "Leave out “I” and do not use “was responsible for”. Start with the verb, and the tense is clear from the first word."
-  },
-  "hand": {
-    "h2": "Check resume grammar without a tool",
-    "intro": "Mark the verbs first. Most grammar mistakes on a resume are in the first or the last word of a line.",
-    "items": [
-      ["Go job by job", "Decide if the job is current or finished, and write the tense in the margin."],
-      ["Underline each verb", "Then look only at the underlined words. An odd one stands out at once."],
-      ["Test the start of each bullet", "Put “I” in front of it. If “I managed” works and “I managing” does not, you found one."],
-      ["Count and compare", "After a number above one, the noun needs a plural: 60 calls, two years, five new hires."]
-    ]
-  },
-  "checklist": {
-    "h2": "Grammar checklist for your resume",
-    "intro": "Ten short questions. If the answer is yes to all of them, the language is ready.",
-    "groups": [
-      [
-        "CV Lite looks at",
-        ["Is every word spelled correctly?", "Do verbs and nouns agree?", "Is each skill listed once?"]
-      ],
-      [
-        "The layout takes care of",
-        ["Do all bullets start at the same place?", "Is the type size the same in every job?"]
-      ],
-      [
-        "You decide",
-        ["Is your current job in the present tense?", "Are all earlier jobs in the past tense?", "Do all bullets end the same way, with or without a period?", "Does every bullet start with a verb?", "Would you say this sentence in an interview?"]
-      ]
-    ],
-    "link": ["Want to see good bullet points?", "Browse sample resumes", "/resume-samples"]
-  },
-  "faq": [
-    ["Should a resume be in past or present tense?", "Both, for different jobs. Write tasks of your current job in the present and everything you have finished in the past. Do not switch inside one bullet point."],
-    ["Do I write “I” on a resume?", "No. Leave out “I”, “my” and “we”. “Trained five new hires” is complete on a resume, even if a teacher would ask for a subject."],
-    ["Do bullet points need a period?", "Either way is fine, as long as you are consistent. Use periods if your bullets are sentences, and leave them out if they are short phrases."],
-    ["Is it “resume” or “résumé”?", "Both spellings are correct in English. “Resume” without accents is the usual form in the US and is safer in file names and online forms."],
-    ["Why do grammar tools mark correct resume lines?", "General tools expect a subject and a verb. A bullet such as “Six years in retail” has neither, so it can be flagged although it is normal on a resume."],
-    ["Can the grammar checker write bullet points for me?", "That is not what this check does. It corrects the language you already have. The text stays yours, and so do the facts in it."],
-    ["How many mistakes are too many?", "Aim for none, because recruiters do notice. If you find several in one section, read that part again as a whole. It was probably written in a hurry."],
-    [
-      "What does CV Lite do with a correction I reject?",
-      "Nothing changes in your resume. Dismiss the issue and your own words stay as they were.",
-      ["Start from a clean resume template", "/resume-templates"]
-    ]
+ "lang": "en",
+ "dir": "ltr",
+ "updated": "2026-12-27",
+ "order": [
+  "answer",
+  "own",
+  "checks",
+  "hand",
+  "steps",
+  "compare",
+  "checklist",
+  "faq"
+ ],
+ "crumb": "Resume grammar checker",
+ "h1": [
+  "Resume ",
+  "grammar checker",
+  " that knows bullet points"
+ ],
+ "ctaUpload": "Upload my resume",
+ "ctaCreate": "Create new resume",
+ "ctaHeader": "Create my resume",
+ "title": "Resume Grammar Checker: Tenses and Bullets | CV Lite",
+ "description": "Check the grammar of your resume, bullet by bullet. CV Lite finds verbs that don't match, wrong tenses and misspelled words, and tells you the rule behind each fix.",
+ "lead": "Upload a resume from your phone. Each correction is one card: what you wrote, what it should be, one tap.",
+ "alt": {
+  "phone": "A hand holding a phone with three grammar corrections on the screen",
+  "person": "Sarah, a customer support lead, smiling"
+ },
+ "phone": {
+  "name": "Proofread",
+  "left": "{n} to review",
+  "place": "Work experience",
+  "fixed": "Fixed",
+  "apply": "Apply fix"
+ },
+ "issues": [
+  [
+   "Verb doesn't match",
+   [
+    "Lead a team of 12 and ",
+    "answers",
+    "answer",
+    " 60 calls a day."
+   ],
+   "Both verbs are about the same job, so they take the same form."
   ],
-  "band": {
-    "title": "Get the tenses right today.",
-    "text": "Upload your resume and read what the grammar check says about it."
-  },
-  "footer": {
-    "title": "Advance your career with the best professional resume tool",
-    "note": "Downloading a resume in DOCX or PDF requires a subscription.",
-    "plans": [
-      ["Starter plan:", "During the next 3 days, you will have the option of creating as many resumes as you want from multiple resume templates in our resume builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."],
-      ["Advanced savings plan:", "This subscription plan can save you money in the long run. There are multiple advantages to writing a resume with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."]
+  [
+   "Misspelled word",
+   [
+    "Cut the average ",
+    "responce",
+    "response",
+    " time from 9 hours to 2."
+   ],
+   "Response is written with an s before the last e."
+  ],
+  [
+   "Wrong noun form",
+   [
+    "Solved most ",
+    "customers",
+    "customer",
+    " questions on the first call."
+   ],
+   "The word describes the questions here, so it stays singular."
+  ]
+ ],
+ "answer": {
+  "h2": "What does a resume grammar checker do?",
+  "text": "It reads resume language: short lines, strong verbs, no “I”. The CV Lite checker looks at tense, agreement, plurals, punctuation and spelling, and flags anything you listed twice. For each issue you get your words, better words and the rule. One tap applies it. No tap, no change.",
+  "note": "Works with PDF, DOC, DOCX, ODT, RTF, TXT, HTML and photos. To download your resume you need a subscription.",
+  "try_": "Try it. These three are from Sarah's resume.",
+  "count": "{n} of 3",
+  "end": "All done",
+  "yes": "Apply fix",
+  "no": "Dismiss",
+  "done": [
+   "Three out of three",
+   "That's the whole check. Yours works the same way."
+  ],
+  "again": "Start over"
+ },
+ "own": {
+  "h2": "Current job or past job? Flip the tense",
+  "intro": "Still doing it? Present. Finished? Past. Watch the verbs change.",
+  "buttons": [
+   "I work here now",
+   "I've left"
+  ],
+  "job": "Customer Support Lead",
+  "company": "Pinecone Software, Seattle",
+  "dates": [
+   "Mar 2022 to present",
+   "Mar 2022 to Feb 2026"
+  ],
+  "lines": [
+   [
+    "Lead",
+    "Led",
+    "a team of 12."
+   ],
+   [
+    "Answer",
+    "Answered",
+    "60 calls a day."
+   ],
+   [
+    "Train",
+    "Trained",
+    "new hires in their first two weeks."
+   ],
+   [
+    "Write",
+    "Wrote",
+    "articles for the help center."
+   ]
+  ],
+  "table": {
+   "title": "Every other case",
+   "cols": [
+    "Where",
+    "Tense",
+    "Write it like this"
+   ],
+   "rows": [
+    [
+     "Finished project in your current job",
+     "Past",
+     [
+      "",
+      "Moved",
+      " the team to a new help desk."
+     ]
     ],
-    "pay": "We accept these payments:",
-    "navs": ["Footer", "Footer, continued"],
-    "address": "Address:",
-    "prices": "Example prices. The live footer shows them by country."
-  },
-  "ui": {
-    "skip": "Skip to content",
-    "home": "Home",
-    "homeLabel": "{brand} home",
-    "breadcrumb": "Breadcrumb",
-    "account": "Account",
-    "language": "Choose a language and region",
-    "close": "Close",
-    "login": "Login",
-    "updated": "Updated",
-    "faq": "Resume grammar questions, answered",
-    "imageAlt": "Grammar issues with their reasons next to a resume",
-    "appName": "{brand} grammar checker",
-    "features": ["Before and after for every fix", "Apply, dismiss or undo a fix"],
-    "name": "Proofread",
-    "types": {
-      "all": "All",
-      "spelling": "Spelling",
-      "grammar": "Grammar & punctuation",
-      "repeated": "Repeated details"
-    },
-    "sections": {
-      "contact": "Contact details",
-      "summary": "Professional Summary",
-      "employment": "Employment History",
-      "skills": "Skills"
-    },
-    "before": "Before",
-    "after": "After",
-    "removed": "Removed",
-    "fix": "Apply fix",
-    "dismiss": "Dismiss",
-    "undo": "Undo",
-    "undoAll": "Undo all",
-    "filter": "Filter issues",
-    "list": "Issues by section",
-    "preview": "Preview of the sample resume",
-    "done": "All issues resolved",
-    "doneText": "No issues left. Your resume is ready to send.",
-    "count": "{n} of {total} resolved",
-    "step": "{n} of {total}",
-    "fixAll": {
-      "one": "Apply {n} fix",
-      "other": "Apply {n} fixes"
-    },
-    "left": {
-      "zero": "No issues",
-      "one": "{n} issue",
-      "other": "{n} issues"
-    },
-    "steps": {
-      "file": "Chloe-Bennett.pdf",
-      "uploaded": "Uploaded",
-      "tile": "Proofread resume",
-      "tileText": "Typos, grammar & more",
-      "applied": {
-        "one": "{n} fix applied",
-        "other": "{n} fixes applied"
-      },
-      "formats": ["PDF", "Word"]
-    },
-    "compare": {
-      "ignore": "Ignore",
-      "ask": "Is the grammar right here?",
-      "copy": "Copy",
-      "copied": "Copied"
-    }
-  },
-  "sample": {
-    "fields": {
-      "{first}": "Chloe",
-      "{last}": "Bennett",
-      "{title}": "Customer Service Representative",
-      "{address}": ["1450 Larimer St, ", 2, ", CO 80202"],
-      "{phone}": "+1 (303) 555-0126",
-      "{email}": "chloe.bennett@example.com",
-      "{^h.summary}": "SUMMARY",
-      "{sum}": "Customer service representative with six years on phone, chat and email. Patient with people, quick with systems.",
-      "{^h.links}": "LINKS",
-      "{w.0.n}:": "LinkedIn:",
-      "{w.0.u}": "linkedin.com/in/chloe-bennett",
-      "{w.1.n}:": "Website:",
-      "{w.1.u}": "chloe-bennett.example.com",
-      "{^h.langs}": "LANGUAGES",
-      "{g.0}": "English",
-      "{g.1}": "French",
-      "{g.2}": "Slovenian",
-      "{^h.hobbies}": "HOBBIES",
-      "{hob}": "Climbing, Board games, Cooking, Hiking",
-      "{^h.pubs}": "PUBLICATIONS",
-      "{pub.t}": "Five Ways to Say No Politely",
-      "{pub.c}": "Support Notes",
-      "{pub.d}": "07 Feb 2024",
-      "{^h.work}": "WORK EXPERIENCE",
-      "{e.0.c}": "Front Range Mobile",
-      "{e.0.l}#0": "Denver",
-      "{e.0.d}": "Aug 2021 - Present",
-      "{e.0.b.0}": ["Answer about 60 calls a day and ", 3, " on the first call."],
-      "{e.0.b.1}": ["Keep a ", 0, " rating of 4.8 out of 5."],
-      "{e.1.c}": "Aspen Outfitters",
-      "{e.0.l}#1": "Boulder",
-      "{e.1.d}": "Mar 2019 - Jul 2021",
-      "{e.1.t}": "Sales Associate",
-      "{e.1.b.0}": "Helped shoppers find the right gear for the season.",
-      "{e.1.b.1}": "Trained five new hires on the cash register.",
-      "{e.2.c}": "Mile High Coffee",
-      "{e.0.l}#2": "Denver",
-      "{e.2.d}": "Jun 2017 - Feb 2019",
-      "{e.2.t}": "Barista",
-      "{e.2.b.0}": "Served up to 200 guests in a morning shift.",
-      "{e.2.b.1}": "Handled orders, payments and complaints.",
-      "{^h.edu}": "EDUCATION",
-      "{d.0.c}": "Metropolitan State University of Denver",
-      "{d.0.l}#0": "Denver",
-      "{d.0.y}": "2021",
-      "{d.0.t}": "Bachelor of Arts in Communication",
-      "{d.0.b.0}": "Evening program while working in retail.",
-      "{d.0.b.1}": "Volunteer at the student help desk.",
-      "{d.1.c}": "Community College of Denver",
-      "{d.0.l}#1": "Denver",
-      "{d.1.y}": "2018",
-      "{d.1.t}": "Associate of Arts",
-      "{d.1.b.0}": "Focus on writing and speech.",
-      "{d.1.b.1}": "Member of the debate team.",
-      "{^h.skills}": "SKILLS",
-      "{s.0}": "Zendesk",
-      "{s.1}": "Active listening",
-      "{s.2}": "Live chat",
-      "{s.3}": "Order systems",
-      "{s.4}": "Conflict resolution",
-      "{s.5}": [1]
-    },
-    "issues": [
-      {
-        "type": "spelling",
-        "section": "employment",
-        "place": "Front Range Mobile",
-        "title": "Misspelled word",
-        "why": "“Custumer” is a misspelling of “customer”.",
-        "before": "custumer",
-        "after": "customer",
-        "context": ["Keep a ", "customer", " rating of 4.8 out of 5."]
-      },
-      {
-        "type": "repeated",
-        "section": "skills",
-        "place": "Skill",
-        "title": "Repeated skill",
-        "why": "“Zendesk” appears more than once in your skills.",
-        "before": "Zendesk",
-        "after": "",
-        "context": ["Zendesk, Active listening, Live chat, Order systems, Conflict resolution", "", ""]
-      },
-      {
-        "type": "repeated",
-        "section": "contact",
-        "place": "Address",
-        "title": "Repeated address details",
-        "why": "Your city is written two times in a row.",
-        "before": "Denver, Denver",
-        "after": "Denver",
-        "context": ["1450 Larimer St, ", "Denver", ", CO 80202"]
-      },
-      {
-        "type": "grammar",
-        "section": "employment",
-        "place": "Front Range Mobile",
-        "title": "Tenses do not match",
-        "why": "Both verbs describe the job you have now, so both are in the present.",
-        "before": "solved most",
-        "after": "solve most",
-        "context": ["Answer about 60 calls a day and ", "solve most", " on the first call."]
-      }
+    [
+     "Any earlier job",
+     "Past",
+     [
+      "",
+      "Handled",
+      " orders and refunds."
+     ]
+    ],
+    [
+     "Summary",
+     "Present, or no verb",
+     [
+      "Support lead who ",
+      "likes",
+      " the hard calls."
+     ]
+    ],
+    [
+     "Degree in progress",
+     "Present",
+     [
+      "",
+      "Study",
+      " communication, graduating in 2028."
+     ]
     ]
+   ]
+  },
+  "note": "Skip “I” and “was responsible for”. Open with the verb."
+ },
+ "checks": {
+  "h2": "Three rules it checks on every line",
+  "intro": "Up close, from the same resume.",
+  "items": [
+   [
+    "Verbs agree",
+    "“Lead” and “answers” can't share a bullet. Same job, same form.",
+    "Close-up of the line Lead a team of 12 and answers 60 calls a day"
+   ],
+   [
+    "Words are spelled right",
+    "“Responce” sounds fine in your head. That's why it stays.",
+    "Close-up of the line with the misspelled word responce"
+   ],
+   [
+    "Nouns that describe stay singular",
+    "Customer questions, not customers questions. The first word only describes the second.",
+    "Close-up of the line Solved most customers questions"
+   ]
+  ],
+  "note": "Skills or cities that you entered twice are flagged too."
+ },
+ "hand": {
+  "h2": "Check resume grammar with a pen",
+  "intro": "Four passes. Look for one thing each time.",
+  "alt": "Sarah underlining verbs on a printed page with a blue pen",
+  "items": [
+   [
+    "Write now or then",
+    "Do it in the margin, next to each job. That settles the tense.",
+    [
+     "then",
+     "Handled orders and refunds."
+    ]
+   ],
+   [
+    "Underline the verbs",
+    "Read only those. The odd one gives itself away.",
+    [
+     "",
+     "<u>Trained</u> staff, <u>answer</u> calls, <u>wrote</u> guides."
+    ]
+   ],
+   [
+    "Put “I” in front",
+    "“I managed” works. “I managing” doesn't, so fix that line.",
+    [
+     "I",
+     "managing the front desk"
+    ]
+   ],
+   [
+    "Check after every number",
+    "More than one needs a plural: 60 calls, two years.",
+    [
+     "",
+     "five new <u>hire</u>"
+    ]
+   ]
+  ]
+ },
+ "steps": {
+  "h2": "Four screens from start to finish",
+  "items": [
+   [
+    "Add your resume",
+    "Pick a file or take a photo. Or fill in a template."
+   ],
+   [
+    "Tap Proofread resume",
+    "You'll find it in Finish it, the last step."
+   ],
+   [
+    "Accept or dismiss",
+    "Each card shows the rule. You make the call."
+   ],
+   [
+    "Download",
+    "PDF to apply. Word if a recruiter asks for it."
+   ]
+  ],
+  "art": {
+   "add": "Add your resume",
+   "ways": [
+    "Choose a file",
+    "Take a photo",
+    "Start empty"
+   ],
+   "finish": "Finish it",
+   "tools": [
+    "Proofread resume",
+    "ATS score",
+    "Download"
+   ],
+   "ready": "Your resume is ready",
+   "formats": [
+    "PDF",
+    "Word"
+   ]
   }
+ },
+ "compare": {
+  "h2": "Same bullet, four grammar tools",
+  "intro": "Most tools were made for full sentences. A resume hardly has any. This is the kind of answer you can expect.",
+  "line": "Lead a team of 12 and answers 60 calls a day.",
+  "cols": [
+   "Typical answer",
+   "What to know",
+   "Use it for"
+  ],
+  "rows": [
+   [
+    "CV Lite",
+    [
+     "Lead a team of 12 and ",
+     "answer",
+     " 60 calls a day."
+    ],
+    "Fixes the verb and keeps the bullet short.",
+    "The final version"
+   ],
+   [
+    "General grammar tool",
+    [
+     "",
+     "I lead",
+     " a team of 12 and answer 60 calls a day."
+    ],
+    "Often asks for a subject. A resume doesn't want one.",
+    "Emails and letters"
+   ],
+   [
+    "AI chat",
+    [
+     "",
+     "Direct a high-performing",
+     " team of 12, handling 60 daily calls."
+    ],
+    "Tends to rewrite. Check that it's still true.",
+    "Finding another phrase"
+   ],
+   [
+    "Teacher or colleague",
+    [
+     "Lead a team of 12 and ",
+     "answer?",
+     " 60 calls a day."
+    ],
+    "Knows you. Needs an hour or a few days.",
+    "A first resume"
+   ]
+  ],
+  "note": "Not sure about one correction? Ask a person about that line, not about the full page."
+ },
+ "checklist": {
+  "h2": "Resume grammar checklist: 10 quick ticks",
+  "intro": "Three are done by the checker, two by the template. Five are yours.",
+  "count": "{n} of 10",
+  "groups": [
+   [
+    "Grammar check",
+    [
+     "Every word is spelled right",
+     "Verbs match their nouns",
+     "No skill is in there twice"
+    ]
+   ],
+   [
+    "Template",
+    [
+     "Bullets line up",
+     "One type size for every job"
+    ]
+   ],
+   [
+    "You",
+    [
+     "Current job in the present",
+     "Earlier jobs in the past",
+     "A period after each bullet, or after none",
+     "Each bullet opens with a verb",
+     "You'd say it like this in an interview"
+    ]
+   ]
+  ],
+  "link": [
+   "Need a model?",
+   "Look at sample resumes",
+   "/resume-samples"
+  ]
+ },
+ "faq": [
+  [
+   "Should a resume be in past or present tense?",
+   "Both. Present for what you do now, past for what's behind you. Just don't mix them inside one bullet."
+  ],
+  [
+   "Do I write “I” on a resume?",
+   "No. Drop “I”, “my” and “we”. “Trained five new hires” is a complete line here, whatever your English teacher said."
+  ],
+  [
+   "Do bullet points need a period?",
+   "Your choice, as long as it's the same choice all the way down. Sentences look better with one, short phrases without."
+  ],
+  [
+   "Is it “resume” or “résumé”?",
+   "Both are right. In the US most people write “resume”, and it's safer in file names and online forms."
+  ],
+  [
+   "Why do grammar tools flag correct bullets?",
+   "They look for a subject and a verb. “Six years in retail” has neither, so a general tool may object. On a resume it's fine."
+  ],
+  [
+   "Will it write bullet points for me?",
+   "No. It corrects what's there. The words and the facts stay yours."
+  ],
+  [
+   "How many mistakes are too many?",
+   "Aim for zero. If one section has several, read that whole part again. You probably wrote it in a rush."
+  ],
+  [
+   "What if I don't agree with a correction?",
+   "Dismiss it. Your line stays exactly as it was.",
+   [
+    "Start from a clean template",
+    "/resume-templates"
+   ]
+  ]
+ ],
+ "band": {
+  "title": "Grammar done. Go apply.",
+  "text": "Upload your resume and tap through the cards."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "home": "Home",
+  "homeLabel": "{brand} home",
+  "breadcrumb": "Breadcrumb",
+  "account": "Account",
+  "language": "Choose a language and region",
+  "login": "Login",
+  "updated": "Updated",
+  "appName": "{brand} grammar checker",
+  "faq": "Resume grammar, short answers",
+  "imageAlt": "A phone with grammar corrections for a resume",
+  "features": [
+   "Spelling check",
+   "Grammar and punctuation check",
+   "Repeated details",
+   "Before and after for every fix",
+   "Apply, dismiss or undo a fix"
+  ]
+ },
+ "footer": {
+  "title": "Advance your career with the best professional resume tool",
+  "note": "Downloading a resume in DOCX or PDF requires a subscription.",
+  "plans": [
+   [
+    "Starter plan:",
+    "During the next 3 days, you will have the option of creating as many resumes as you want from multiple resume templates in our resume builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."
+   ],
+   [
+    "Advanced savings plan:",
+    "This subscription plan can save you money in the long run. There are multiple advantages to writing a resume with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."
+   ]
+  ],
+  "pay": "We accept these payments:",
+  "navs": [
+   "Footer",
+   "Footer, continued"
+  ],
+  "address": "Address:",
+  "prices": "Example prices. The live footer shows them by country."
+ }
 }

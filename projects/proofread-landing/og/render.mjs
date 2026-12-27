@@ -1,5 +1,5 @@
-// node projects/proofread-landing/og/render.mjs [brand or id ...]: draws the share image of each brand and language, or of those given, from the hero demo of the built page (run node serve.mjs first).
-// No text besides the demo, so it works next to any title. Run it again for a new brand or language. CHROME sets the browser.
+// node projects/proofread-landing/og/render.mjs [brand or id ...]: draws the share image of each brand and language, or of those given, from the hero of the built page (run node serve.mjs first).
+// Resumedone shows only the demo, so it needs no translation. The other brands are in English only and show their hero with its headline. Run it again for a new brand or language. CHROME sets the browser.
 import { spawn } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
@@ -26,7 +26,14 @@ fs.mkdirSync(path.dirname(OUT), { recursive: true });
 const done = new Promise((ok) => (loaded = ok));
 await send("Page.navigate", { url: `http://localhost:4810/proofread-landing/${brand}${route}` });
 await done;
-await run(`(async () => {
+await run(brand !== "resumedone" ? `(async () => {
+  const hero = document.querySelector(".hx");
+  document.querySelectorAll(".pr-header, .hx-crumbs, .hx ~ *, .pr-footer, .hx .pr-ctas, .pr-sticky").forEach((el) => el.remove());
+  document.documentElement.style.setProperty("--head", "0px");
+  await document.fonts.ready;
+  await Promise.all([...hero.querySelectorAll("img")].map((x) => x.decode()));
+  await new Promise((ok) => setTimeout(ok, 4000)); // until the mistakes in the resume are corrected
+})()` : `(async () => {
   const demo = document.querySelector("[data-demo]");
   document.body.replaceChildren(demo);
   document.body.style.cssText = "height:630px;display:grid;place-items:center;overflow:hidden;background:var(--dashboard-bg)";

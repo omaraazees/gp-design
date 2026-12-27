@@ -1,312 +1,348 @@
 {
-  "lang": "en",
-  "dir": "ltr",
-  "updated": "2026-12-27",
-  "order": ["checks", "own", "answer", "steps", "compare", "hand", "ats", "faq"],
-  "icons": ["file-text", "arrow-up", "phone", "user"],
-  "tone": "#2c2e81",
-  "photo": "photo-pt-br",
-  "title": "Resume Typo Checker for Every Section | Dream Resume",
-  "description": "Check a resume for typos, wrong tenses and repeated details, section by section. Dream Resume shows the correction first and changes the text only if you agree.",
-  "crumb": "Resume typo checker",
-  "h1": ["Resume ", "typo checker", " for every section"],
-  "lead": "Typos hide in job titles, in the skills list and even in your own address. Check them all at once and fix them without touching the design.",
-  "ctaUpload": "Upload my resume",
-  "ctaCreate": "Create new resume",
-  "ctaHeader": "Build my resume",
-  "facts": ["Checked in about 10 seconds", "From a file or a photo", "Every fix can be undone"],
-  "answer": {
-    "h2": "How does the Dream Resume typo checker work?",
-    "text": "Dream Resume reads the resume the way it is built: contact details, summary, jobs, education, skills. In each part it looks for spelling, grammar, punctuation and entries that repeat. You get a card per typo with the wrong text, the right text and one sentence that explains the change. A click on the card corrects the resume next to it.",
-    "tabs": "Pick a typo to see it up close",
-    "issues": [3, 0, 2],
-    "note": "Accepted files: PDF, DOC, DOCX, ODT, RTF, TXT and HTML, plus photos. A subscription is needed to download the finished resume."
-  },
-  "checks": {
-    "h2": "Typos that slip past a tired reader",
-    "intro": "Three examples from the sample resume above. Did you spot them?",
-    "items": [
-      {
-        "type": "spelling",
-        "title": "A letter goes missing",
-        "text": "“Managment” looks right at first glance, because you recognize long words by their shape. A check that reads letter by letter does not get tired.",
-        "issue": 0
-      },
-      {
-        "type": "repeated",
-        "title": "The form filled it in, and so did you",
-        "text": "You type the city, the form adds it again. Repeated cities and skills waste space on a page that has little of it.",
-        "issue": 2
-      },
-      {
-        "type": "grammar",
-        "title": "One verb stays behind",
-        "text": "You rewrite a line for a job you have left and forget the second verb. The checker points to the one that is still in the present.",
-        "issue": 3
-      }
-    ]
-  },
-  "steps": {
-    "h2": "Check your resume for typos: how it goes",
-    "items": [
-      ["Pick your resume", "Drop in the latest version, or make a new one here from a template."],
-      ["Start the check", "Go to Finish it and click Proofread resume. The whole resume is read in one pass."],
-      ["Work through the cards", "Keep the good fixes and dismiss the others. In a hurry? Apply all of them, then review."],
-      ["Save and send", "Check the phone number one more time. Download the resume in Word or PDF format."]
-    ]
-  },
-  "compare": {
-    "h2": "Four ways to find typos in a resume",
-    "intro": "No method finds everything. They fail in different places, and that is why two together work well.",
-    "cols": ["Dream Resume", "Browser spell check", "Chat assistant", "Proofreading service"],
-    "rows": [
-      ["Best at", "Every section in one list", "Typos while you type", "Explaining a grammar rule", "Style and meaning"],
-      ["Weak at", "Knowing if a fact is true", "Names, short lines, repeats", "Keeping your format", "Speed"],
-      ["What happens to the text", "Corrected in the resume", "Corrected word by word", "Copied out and back in", "Returned as a new file"],
-      ["Wait", "About 10 seconds", "None", "Seconds, plus the copying", "Often a day or more"],
-      ["You still have to", "Confirm each fix", "Look for the red line", "Rebuild the layout", "Explain the job you want"]
-    ],
-    "note": "Big application? Clear the typos here, then let a person judge the story."
-  },
-  "own": {
-    "type": "places",
-    "h2": "Where typos hide in a resume",
-    "intro": "People read the first job carefully and skim the rest. These five places get the least attention.",
-    "items": [
-      ["contact", "Contact details", "Swapped digits, a missing dot in the email address, the city written twice. Call your own number once."],
-      ["summary", "Summary", "It is rewritten for every application, so half of an old sentence often stays behind."],
-      ["employment", "Job titles and employers", "Headings are short and bold, and nobody reads them as text. Check them against your contract."],
-      ["education", "Degrees and schools", "Official names are long. Copy the degree from your diploma instead of typing it from memory."],
-      ["skills", "Skills", "Product names have fixed capitals: JavaScript, PowerPoint, QuickBooks. One wrong letter makes you look new to the tool."]
-    ]
-  },
-  "hand": {
-    "h2": "No tool at hand? Find typos yourself",
-    "intro": "Change the way the page looks or sounds, and your brain stops filling in the gaps.",
-    "items": [
-      ["Print it", "On paper you notice things that you scroll past on a screen. Use a ruler to stay on one line."],
-      ["Turn it upside down", "Go from the skills to the summary. Out of order, you see words instead of your story."],
-      ["Let your phone read it", "Text to speech says exactly what is there, including the word you typed twice."],
-      ["Swap with someone", "Read their resume while they read yours. A stranger to your job sees more than you do."]
-    ]
-  },
-  "ats": {
-    "h2": "Typos gone. Will the resume match?",
-    "intro": "Recruiting software compares words. Make sure the important ones from the job post are in your resume, if they are true for you.",
-    "items": [
-      ["Score it against the job post", "The ATS score in Dream Resume shows which skills from the post you cover and which are absent."],
-      ["Keep one copy per job", "Save your main resume, then adjust a copy for each post. You never have to undo changes for the next one."]
-    ],
-    "note": "Check the copy for typos too. That is where new ones appear."
-  },
-  "faq": [
-    ["How do I check my resume for typos?", "Use a tool for the first round and your own eyes for the second. The tool is good at spelling and tenses. You are the only one who knows whether the employer names, dates and amounts are right."],
+ "lang": "en",
+ "dir": "ltr",
+ "updated": "2026-12-27",
+ "order": [
+  "checks",
+  "own",
+  "answer",
+  "steps",
+  "compare",
+  "hand",
+  "ats",
+  "faq"
+ ],
+ "crumb": "Resume typo checker",
+ "h1": [
+  "Resume ",
+  "typo checker",
+  " for every section"
+ ],
+ "ctaUpload": "Upload my resume",
+ "ctaCreate": "Create new resume",
+ "ctaHeader": "Build my resume",
+ "title": "Resume Typo Checker for Every Section | Dream Resume",
+ "description": "Check a resume for typos, tenses that slipped and details typed twice. Dream Resume shows you each correction first and changes the text only when you say yes.",
+ "lead": "The AI reads your whole resume and points at each typo, repeat and slip in grammar. You approve the fix.",
+ "alt": {
+  "page": "Maya's resume in the Berlin template with three mistakes marked",
+  "person": "Maya, a project manager, pointing at her resume"
+ },
+ "card": [
+  "Spelling",
+  "managment",
+  "management"
+ ],
+ "checks": {
+  "h2": "Three typos Maya read right past",
+  "intro": "Maya is our sample applicant. She knows her resume by heart, and that's the problem: she reads what she meant, not what she typed.",
+  "items": [
+   [
+    "Austin, meet Austin",
+    "She typed her city, and the address field typed it again. Dream Resume keeps one and gives you the space back.",
+    "Close-up of the address line, where Austin is written twice"
+   ],
+   [
+    "Delivered, and then save",
+    "The first half of the line is in the past. The second half forgot to follow. You'll see “save” and “saved” next to each other, with the reason.",
+    "Close-up of a line that switches from delivered to save"
+   ],
+   [
+    "Managment, one e short",
+    "You know a long word by its shape, so a lost letter doesn't look lost. The checker has no such habit.",
+    "Close-up of a line with the misspelled word managment"
+   ]
+  ]
+ },
+ "own": {
+  "h2": "Five places where typos like to hide",
+  "intro": "You polish your first job and skim the rest. Pick a spot to see where to slow down.",
+  "alt": "Maya's resume with the picked section in the light",
+  "items": [
+   [
+    "Contact details",
+    "One swapped digit and the call goes to someone else. Dial your own number once, straight from the page.",
     [
-      "Is it bad to have a typo on a resume?",
-      "It can cost you an interview. In an experiment with 445 recruiters, resumes with five spelling errors had an 18.5 percentage point lower chance of an invitation than resumes with none.",
-      ["Sterkens and colleagues, 2023, open access", "https://doi.org/10.1371/journal.pone.0283280"]
-    ],
-    ["I already sent a resume with a typo. What now?", "Look at where it is. A typo in a bullet point is no reason to write again. A wrong phone number, email address or job title is: reply with the new file and one line that says it replaces the first."],
-    ["Why do I never see my own typos?", "You know what the text should say, so you read your intention and not the letters. Distance helps: another day, another font, or another reader."],
-    ["Does the checker understand industry terms?", "It may flag a rare term, a brand or an abbreviation. Dismiss the card and your word stays. Spell out an abbreviation the first time if the reader may not know it."],
-    ["Will it change the design of my resume?", "No. Only the letters change. The template, the colors and the order of your sections stay as you set them."],
+     20,
+     14,
+     300,
+     146
+    ]
+   ],
+   [
+    "Summary",
+    "You rewrite it for each application, and half of last week's sentence stays behind.",
     [
-      "Can I check a resume that I made somewhere else?",
-      "Yes. Upload it as PDF, Word, ODT, RTF, TXT or HTML, or as a picture. Your text is placed in a Dream Resume template, where you can correct it.",
-      ["Look at the resume templates", "/resume-templates"]
-    ],
-    ["Does it also check my cover letter?", "This check is for the resume. Read the letter yourself, and compare the job title and company name with those in the job post."]
+     20,
+     196,
+     470,
+     106
+    ]
+   ],
+   [
+    "Job titles",
+    "Short, bold and never read as text. Say each title out loud and hold it next to your contract.",
+    [
+     20,
+     344,
+     300,
+     66
+    ]
+   ],
+   [
+    "Education",
+    "Degrees have long official names. Copy yours from the diploma instead of from memory.",
+    [
+     20,
+     806,
+     470,
+     276
+    ]
+   ],
+   [
+    "Skills",
+    "Product names come with their own capitals: PowerPoint, JavaScript, QuickBooks. Look each one up once.",
+    [
+     494,
+     196,
+     282,
+     384
+    ]
+   ]
+  ]
+ },
+ "answer": {
+  "h2": "So what does the Dream Resume typo checker do?",
+  "text": "It's an AI proofreader inside the resume editor. It goes from your contact details to your last skill and looks for misspelled words, grammar that slipped, stray punctuation and details you entered twice. Every find becomes a card with your words, the suggested words and the reason in one sentence. Say yes, and your resume is corrected right there. The design stays put.",
+  "note": "Bring a PDF, DOC, DOCX, ODT, RTF, TXT or HTML file, or take a photo of the page. Downloading the finished resume needs a subscription.",
+  "alt": "Maya at her kitchen table in the evening, reading a printed resume next to her laptop"
+ },
+ "steps": {
+  "h2": "Check your resume while the pasta cooks",
+  "items": [
+   [
+    "Water on",
+    "Upload what you have",
+    "Your latest file, or a photo of the printout on the fridge. No resume yet? Start one from a template."
+   ],
+   [
+    "Before it boils",
+    "Click Proofread resume",
+    "It's in the last step, Finish it. Reading the whole resume takes about 10 seconds."
+   ],
+   [
+    "Pasta in",
+    "Go through the cards",
+    "Keep the ones that help, dismiss the ones that don't. You can take back any fix."
+   ],
+   [
+    "Dinner's ready",
+    "Save it as PDF or Word",
+    "One last look at your phone number, and it can go out tonight."
+   ]
   ],
-  "band": {
-    "title": "One typo less to worry about.",
-    "text": "Check all sections now and send a resume you do not have to apologize for."
-  },
-  "footer": {
-    "title": "Advance your career with the best professional resume tool",
-    "note": "Downloading a resume in DOCX or PDF requires a subscription.",
-    "plans": [
-      ["Starter plan:", "During the next 3 days, you will have the option of creating as many resumes as you want from multiple resume templates in our resume builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."],
-      ["Advanced savings plan:", "This subscription plan can save you money in the long run. There are multiple advantages to writing a resume with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."]
-    ],
-    "pay": "We accept these payments:",
-    "navs": ["Footer", "Footer, continued"],
-    "address": "Address:",
-    "prices": "Example prices. The live footer shows them by country."
-  },
-  "ui": {
-    "skip": "Skip to content",
-    "home": "Home",
-    "homeLabel": "{brand} home",
-    "breadcrumb": "Breadcrumb",
-    "account": "Account",
-    "language": "Choose a language and region",
-    "close": "Close",
-    "login": "Login",
-    "updated": "Updated",
-    "faq": "Typos on a resume: common questions",
-    "imageAlt": "Cards with typos and their corrections next to a resume",
-    "appName": "{brand} typo checker",
-    "features": ["Before and after for every fix", "Apply, dismiss or undo a fix"],
-    "name": "Proofread",
-    "types": {
-      "all": "All",
-      "spelling": "Spelling",
-      "grammar": "Grammar & punctuation",
-      "repeated": "Repeated details"
-    },
-    "sections": {
-      "contact": "Contact details",
-      "summary": "Professional Summary",
-      "employment": "Employment History",
-      "skills": "Skills"
-    },
-    "before": "Before",
-    "after": "After",
-    "removed": "Removed",
-    "fix": "Apply fix",
-    "dismiss": "Dismiss",
-    "undo": "Undo",
-    "undoAll": "Undo all",
-    "filter": "Filter issues",
-    "list": "Issues by section",
-    "preview": "Preview of the sample resume",
-    "done": "All issues resolved",
-    "doneText": "No issues left. Your resume is ready to send.",
-    "count": "{n} of {total} resolved",
-    "step": "{n} of {total}",
-    "fixAll": {
-      "one": "Apply {n} fix",
-      "other": "Apply {n} fixes"
-    },
-    "left": {
-      "zero": "No issues",
-      "one": "{n} issue",
-      "other": "{n} issues"
-    },
-    "steps": {
-      "file": "Maya-Robinson.pdf",
-      "uploaded": "Uploaded",
-      "tile": "Proofread resume",
-      "tileText": "Typos, grammar & more",
-      "applied": {
-        "one": "{n} fix applied",
-        "other": "{n} fixes applied"
-      },
-      "formats": ["PDF", "Word"]
-    },
-    "compare": {
-      "ignore": "Ignore",
-      "ask": "Any typos here?",
-      "copy": "Copy",
-      "copied": "Copied"
-    },
-    "contact": "Contact Us"
-  },
-  "sample": {
-    "fields": {
-      "{first}": "Maya",
-      "{last}": "Robinson",
-      "{title}": "Project Manager",
-      "{address}": ["2208 Barton Hills Dr, ", 2, ", TX 78704"],
-      "{phone}": "+1 (512) 555-0147",
-      "{email}": "maya.robinson@example.com",
-      "{^h.summary}": "SUMMARY",
-      "{sum}": "Project manager for construction and energy teams. Known for calm planning, clear reports and budgets that hold.",
-      "{^h.links}": "LINKS",
-      "{w.0.n}:": "LinkedIn:",
-      "{w.0.u}": "linkedin.com/in/maya-robinson",
-      "{w.1.n}:": "Website:",
-      "{w.1.u}": "maya-robinson.example.com",
-      "{^h.langs}": "LANGUAGES",
-      "{g.0}": "English",
-      "{g.1}": "Portuguese",
-      "{g.2}": "Spanish",
-      "{^h.hobbies}": "HOBBIES",
-      "{hob}": "Trail running, Pottery, Live music, Volunteering",
-      "{^h.pubs}": "PUBLICATIONS",
-      "{pub.t}": "What a Risk Log Is Good For",
-      "{pub.c}": "The Project Desk",
-      "{pub.d}": "18 Sep 2022",
-      "{^h.work}": "WORK EXPERIENCE",
-      "{e.0.c}": "Bluebonnet Energy",
-      "{e.0.l}#0": "Austin",
-      "{e.0.d}": "Feb 2021 - Present",
-      "{e.0.b.0}": ["Delivered 9 projects on time and ", 3, " $240,000 in vendor costs."],
-      "{e.0.b.1}": ["Set up a risk ", 0, " plan used on 9 projects."],
-      "{e.1.c}": "Lamar Construction",
-      "{e.0.l}#1": "Houston",
-      "{e.1.d}": "May 2017 - Jan 2021",
-      "{e.1.t}": "Project Coordinator",
-      "{e.1.b.0}": "Tracked schedules and permits for 25 building sites.",
-      "{e.1.b.1}": "Wrote weekly reports for clients and the board.",
-      "{e.2.c}": "Cedar Ridge Homes",
-      "{e.0.l}#2": "Dallas",
-      "{e.2.d}": "Jun 2014 - Apr 2017",
-      "{e.2.t}": "Office Assistant",
-      "{e.2.b.0}": "Prepared contracts and invoices for 200 orders a year.",
-      "{e.2.b.1}": "Answered client questions by phone and email.",
-      "{^h.edu}": "EDUCATION",
-      "{d.0.c}": "Texas State University",
-      "{d.0.l}#0": "San Marcos",
-      "{d.0.y}": "2014",
-      "{d.0.t}": "Bachelor of Business Administration",
-      "{d.0.b.0}": "Minor in construction science.",
-      "{d.0.b.1}": "Dean’s list in four semesters.",
-      "{d.1.c}": "Austin Community College",
-      "{d.0.l}#1": "Austin",
-      "{d.1.y}": "2012",
-      "{d.1.t}": "Associate Degree in Business",
-      "{d.1.b.0}": "Evening classes next to a full-time job.",
-      "{d.1.b.1}": "Tutor for first-year math.",
-      "{^h.skills}": "SKILLS",
-      "{s.0}": "Budgeting",
-      "{s.1}": "MS Project",
-      "{s.2}": "Risk planning",
-      "{s.3}": "Negotiation",
-      "{s.4}": "Reporting",
-      "{s.5}": [1]
-    },
-    "issues": [
-      {
-        "type": "spelling",
-        "section": "employment",
-        "place": "Bluebonnet Energy",
-        "title": "Misspelled word",
-        "why": "“Managment” is a misspelling of “management”.",
-        "before": "managment",
-        "after": "management",
-        "context": ["Set up a risk ", "management", " plan used on 9 projects."]
-      },
-      {
-        "type": "repeated",
-        "section": "skills",
-        "place": "Skill",
-        "title": "Repeated skill",
-        "why": "“Budgeting” appears more than once in your skills.",
-        "before": "Budgeting",
-        "after": "",
-        "context": ["Budgeting, MS Project, Risk planning, Negotiation, Reporting", "", ""]
-      },
-      {
-        "type": "repeated",
-        "section": "contact",
-        "place": "Address",
-        "title": "Repeated address details",
-        "why": "Austin is in your address two times.",
-        "before": "Austin, Austin",
-        "after": "Austin",
-        "context": ["2208 Barton Hills Dr, ", "Austin", ", TX 78704"]
-      },
-      {
-        "type": "grammar",
-        "section": "employment",
-        "place": "Bluebonnet Energy",
-        "title": "Wrong verb tense",
-        "why": "“Delivered” is in the past, so the second verb is too.",
-        "before": "save",
-        "after": "saved",
-        "context": ["Delivered 9 projects on time and ", "saved", " $240,000 in vendor costs."]
-      }
-    ]
+  "art": {
+   "file": "resume-maya.pdf",
+   "run": "Proofread resume",
+   "was": "save",
+   "now": "saved",
+   "formats": [
+    "PDF",
+    "Word"
+   ]
   }
+ },
+ "compare": {
+  "h2": "One typo, four kinds of help",
+  "intro": "Here is how each kind of help usually treats the same bullet from Maya's resume.",
+  "line": [
+   "Set up a risk ",
+   "managment",
+   "management",
+   " plan used on 9 projects."
+  ],
+  "ask": "Is this right?",
+  "items": [
+   [
+    "Dream Resume",
+    "Points at the word, explains it and corrects it inside your resume. It can't know whether you really ran nine projects. That part is on you."
+   ],
+   [
+    "Browser spell check",
+    "Draws a red line while you type and leaves the rest to you. A city that's there twice usually gets by."
+   ],
+   [
+    "Chat assistant",
+    "Great when you want to know why. But you carry the text out, bring it back in and put the layout together again."
+   ],
+   [
+    "Paid proofreader",
+    "Reads for tone and meaning as well, and no tool is as good at that. Count on a wait, often a day or more."
+   ]
+  ],
+  "note": "Big application? Clear the typos here tonight, then ask a person about the story."
+ },
+ "hand": {
+  "h2": "How to spot typos without a tool",
+  "intro": "A familiar page lets your brain fill in the gaps. So make the page look strange.",
+  "items": [
+   [
+    "dream-ruler",
+    "Go line by line",
+    "Lay a ruler under the line you're on. Your eyes can't run ahead.",
+    "Two hands holding a wooden ruler under a line of text"
+   ],
+   [
+    "dream-turn",
+    "Turn it around",
+    "Flip the page and start at the end. Out of order, words are just words.",
+    "A printed resume lying upside down next to a pair of glasses"
+   ],
+   [
+    "dream-listen",
+    "Have it read to you",
+    "Text to speech says what's there, not what you meant. A missing word sticks out.",
+    "Maya on the sofa, listening to her resume with earbuds"
+   ],
+   [
+    "dream-swap",
+    "Trade with a friend",
+    "You read theirs, they read yours. Coffee is a fair price.",
+    "Maya and a friend reading each other's resumes in a cafe"
+   ]
+  ]
+ },
+ "ats": {
+  "h2": "No typos left. Does it match the job?",
+  "intro": "Many companies search applications by keyword. Use the words from the job post wherever they're true for you.",
+  "post": [
+   "Project manager, Austin",
+   [
+    "You'll own the ",
+    [
+     "budgeting",
+     1
+    ],
+    " for two sites, keep the ",
+    [
+     "risk plan",
+     1
+    ],
+    " current, send ",
+    [
+     "weekly reports",
+     1
+    ],
+    " to the board and plan every task in ",
+    [
+     "Primavera",
+     0
+    ],
+    "."
+   ]
+  ],
+  "legend": [
+   "On Maya's resume",
+   "Not there yet"
+  ],
+  "items": [
+   [
+    "See what's missing",
+    "The ATS score in Dream Resume holds your resume next to a job post and lists the skills you haven't mentioned."
+   ],
+   [
+    "Make a copy for each job",
+    "Leave your main resume alone and change the copy. Last week's version is always there."
+   ]
+  ],
+  "note": "Then check the copy for typos too. New lines bring new ones."
+ },
+ "faq": [
+  [
+   "How do I check my resume for typos?",
+   "Let a tool do the first round and do the second one yourself. The tool catches spelling and tenses. Only you know if the employer names, dates and amounts are true."
+  ],
+  [
+   "Is it bad to have a typo on a resume?",
+   "It can cost you the interview. When 445 recruiters judged test resumes, five spelling errors lowered the chance of an invitation by 18.5 percentage points.",
+   [
+    "Sterkens and colleagues, 2023",
+    "https://doi.org/10.1371/journal.pone.0283280"
+   ]
+  ],
+  [
+   "I already sent a resume with a typo. What now?",
+   "Check where it is. One in a bullet point isn't worth a second email. If it's in your phone number, your email address or a job title, reply with the new file and one line saying it replaces the first."
+  ],
+  [
+   "Why don't I see my own typos?",
+   "Because you know what the sentence is supposed to say. Give it a night, change the font, or hand it to someone who hasn't read it yet."
+  ],
+  [
+   "Will it know the terms of my field?",
+   "Mostly. A rare term, a brand or an abbreviation may still be flagged. Dismiss that card and your word stays."
+  ],
+  [
+   "Does my resume keep its design?",
+   "Yes. Letters change, nothing else does. Template, colors and section order stay the way you set them."
+  ],
+  [
+   "Can I check a resume I made somewhere else?",
+   "Sure. Upload it as a document or a picture. Your text moves into a Dream Resume template, and you correct it there.",
+   [
+    "See the templates",
+    "/resume-templates"
+   ]
+  ],
+  [
+   "Does it read my cover letter too?",
+   "No, this one is for resumes. For the letter, double check the company name and the job title. Those are the two that hurt."
+  ]
+ ],
+ "band": {
+  "title": "Tonight's a good night for it.",
+  "text": "Upload your resume, clear the typos and close the laptop."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "home": "Home",
+  "homeLabel": "{brand} home",
+  "breadcrumb": "Breadcrumb",
+  "account": "Account",
+  "language": "Choose a language and region",
+  "login": "Login",
+  "updated": "Updated",
+  "appName": "{brand} typo checker",
+  "contact": "Contact Us",
+  "faq": "Typo questions people ask us",
+  "imageAlt": "Maya pointing at her resume, with a typo marked and corrected",
+  "features": [
+   "Spelling check",
+   "Grammar and punctuation check",
+   "Repeated details",
+   "Before and after for every fix",
+   "Apply, dismiss or undo a fix"
+  ]
+ },
+ "footer": {
+  "title": "Advance your career with the best professional resume tool",
+  "note": "Downloading a resume in DOCX or PDF requires a subscription.",
+  "plans": [
+   [
+    "Starter plan:",
+    "During the next 3 days, you will have the option of creating as many resumes as you want from multiple resume templates in our resume builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."
+   ],
+   [
+    "Advanced savings plan:",
+    "This subscription plan can save you money in the long run. There are multiple advantages to writing a resume with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."
+   ]
+  ],
+  "pay": "We accept these payments:",
+  "navs": [
+   "Footer",
+   "Footer, continued"
+  ],
+  "address": "Address:",
+  "prices": "Example prices. The live footer shows them by country."
+ }
 }
