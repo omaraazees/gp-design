@@ -24,14 +24,31 @@
 
 <style>
 body{margin:0}
-/* CTA banner under the sample (Ruben, 24 Dec 2026; layout from Shiv, centred; option B: filled and outlined) */
+/* CTA banner under the sample: Use this template filled, Create my resume with AI outlined as the second action. */
 .cta-band{display:flex;flex-direction:column;align-items:center;gap:20px;padding:32px 24px;border-radius:12px;background:var(--dashboard-bg);text-align:center}
 .cta-band-h{margin:0;font-size:24px;line-height:32px;font-weight:700;color:var(--wordmark);text-wrap:balance}
 .cta-band-s{margin:6px 0 0;font-size:16px;line-height:24px;font-weight:500;color:var(--text-secondary);text-wrap:pretty}
-.cta-band-btns{width:100%;max-width:480px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cta-band-btns{width:100%;max-width:640px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cta-band-btns a{height:52px;box-sizing:border-box;padding:0 20px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;transition:background-color 150ms cubic-bezier(.23,1,.32,1),transform 160ms cubic-bezier(.23,1,.32,1)}
-.cta-band-btns svg{flex:none;width:20px;height:20px}
-@media (max-width:600px){.cta-band{padding:24px 16px}.cta-band-btns{grid-template-columns:minmax(0,1fr)}.cta-band-btns a{white-space:normal}}
+@media (max-width:720px){.cta-band-btns{max-width:400px;grid-template-columns:minmax(0,1fr)}.cta-band-btns a{white-space:normal}}
+@media (max-width:600px){.cta-band{padding:24px 16px}}
+/* Banner icons act out their button on hover, as on the CV templates pages: the pencil leans in and draws a line, the page tips and its plus grows.
+   Transitions only, so leaving halfway turns the movement around. The plus never turns: halfway it would read as a cross. */
+.ci{flex:none;overflow:visible}
+.ci,.ci *{transition:260ms var(--ease-out);transition-property:translate,rotate,scale,opacity}
+.ci-pen,.ci-line,.ci-file,.ci-plus{transform-box:view-box;transform-origin:128px 128px}
+.ci-pen{transform-origin:40px 216px}
+.ci-line{transform-origin:136px 216px;scale:0 1;opacity:0}
+.ci-plus{transform-origin:128px 152px}
+@media (hover:hover) and (pointer:fine){
+.cta-band-btns a:hover :is(.ci,.ci *){transition-duration:550ms;transition-timing-function:var(--spring-soft)}
+.cta-band-btns a:hover .ci{translate:0 -1px}
+.cta-band-btns a:hover .ci-pen{rotate:-8deg}
+.cta-band-btns a:hover .ci-line{scale:1;opacity:1;transition-duration:320ms,320ms,320ms,80ms;transition-timing-function:var(--ease-out)}
+.cta-band-btns a:hover .ci-file{rotate:-6deg}
+.cta-band-btns a:hover .ci-plus{scale:1.3}
+}
+@media (prefers-reduced-motion:reduce){.ci,.ci *{transition:none!important;translate:none!important;rotate:none!important}.cta-band-btns .ci-plus{scale:none!important}.cta-band-btns .ci-line{scale:1!important}}
 /* Header CTA: primary button (Ruben, 24 Dec 2026: make Get started more visible) */
 a.site-cta{height:40px;box-sizing:border-box;display:inline-flex;align-items:center;padding:0 20px;border-radius:4px;background:var(--bg-brand-solid);color:var(--text-white);font-size:16px;font-weight:600;white-space:nowrap;transition:background-color 150ms cubic-bezier(.23,1,.32,1),transform 160ms cubic-bezier(.23,1,.32,1)}
 @media (hover:hover) and (pointer:fine){a.site-cta:hover{background:var(--button-primary-bg_hover);color:var(--text-white)}}
@@ -40,7 +57,7 @@ a.site-cta:active{background:var(--button-primary-bg_active);transform:scale(.97
 a{color:var(--text-brand-primary);text-decoration:none}@media (hover:hover) and (pointer:fine){a:hover{color:var(--link-hover)}}
 .chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:4px;background:var(--bg-brand-subtle);font-size:16px;font-weight:500;color:var(--wordmark)}
 .step{width:40px;height:40px;border-radius:8px;background:var(--samples-step-bg);color:var(--text-white);display:flex;align-items:center;justify-content:center;font-weight:700}
-:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--spring-soft: linear(0,0.022,0.079,0.156,0.244,0.335,0.425,0.511,0.589,0.659,0.722,0.775,0.821,0.86,0.892,0.919,0.94,0.957,0.97,0.98,0.988,0.994,0.998,1.001,1.003,1.004,1.005,1.005,1.005,1.005,1.004,1.004,1.003,1.003,1.003,1.002,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
 .press{transition:transform 160ms var(--ease-out)}.press:active{transform:scale(0.97)}
 @media (prefers-reduced-motion:reduce){.press:active,.fchip:active{transform:none!important}.caret{transition:none!important}}
 .faq{margin:0;padding:0;list-style:none;border-top:1px solid var(--border-primary)}
@@ -68,9 +85,9 @@ html{scroll-behavior:smooth}
 @media (max-width:640px){.pj-h1{font-size:34px!important;line-height:40px!important}.pj-h2{font-size:30px!important;line-height:36px!important}.pj-lead{font-size:16px!important;line-height:24px!important}.crumb-cat{display:none!important}.pj-main{padding-top:20px!important;padding-bottom:56px!important}.pj-sec{padding-top:56px!important;padding-bottom:64px!important}.pj-cv{padding:12px!important}.pj-col{gap:48px!important}.chip{height:36px;font-size:14px;padding:0 14px}}
 @media (max-width:640px){.site-h nav>a:not(:last-child){display:none!important}}
 @media (max-width:640px){.pj-faq{margin-top:64px!important}.pj-faq h2{margin-bottom:24px!important}}
-/* Outlined secondary in the CTA banner: same size and label weight as the primary. */
-.cta-band a.btn-secondary{background:var(--bg-primary);color:var(--button-secondary-fg);box-shadow:inset 0 0 0 1.5px var(--button-secondary-border)}
-@media (hover:hover) and (pointer:fine){.cta-band a.btn-secondary:hover{box-shadow:inset 0 0 0 1.5px var(--link-hover)}}
+/* Outlined secondary next to a filled primary: same size and label weight. */
+.cta-band a.btn-secondary,.side-cta .btn-secondary,.ai-pop .btn-secondary{background:var(--bg-primary);color:var(--button-secondary-fg);box-shadow:inset 0 0 0 1.5px var(--button-secondary-border)}
+@media (hover:hover) and (pointer:fine){.cta-band a.btn-secondary:hover,.side-cta .btn-secondary:hover,.ai-pop .btn-secondary:hover{box-shadow:inset 0 0 0 1.5px var(--link-hover)}}
 /* Buttons: one hover and press behaviour for every button (24 Dec 2026, from CTA option B).
    Filled: darker blue on hover, darkest while pressed. Outlined: light blue fill and darker blue text and edge. Text buttons: darker blue text. */
 .btn-primary,.btn-secondary,.btn-text{transition:background-color 150ms var(--ease-out),color 150ms var(--ease-out),border-color 150ms var(--ease-out),box-shadow 150ms var(--ease-out),transform 160ms var(--ease-out)}
@@ -93,6 +110,60 @@ button:not(:disabled):not([aria-expanded]):active{transform:scale(.97)}
 </style><style>
 body{margin:0}
 </style>
+<style>
+/* AI actions, 26 Dec 2026. Sidebar pair, button on the resume, popup. */
+.side-cta{display:flex;flex-direction:column;gap:11px}
+.side-cta a{min-height:52px;box-sizing:border-box;padding:6px 11px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;line-height:22px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
+.cv-sheet{position:relative}
+/* The whole resume opens the popup. On touch, a labelled button sits at its foot.
+   With a mouse there is no separate button: #ai-open covers the resume unseen, and the pointer itself becomes a blue
+   arrow that carries the button's label. The arrow is the mouse, so it never lags; only the label has motion. */
+.cv-sheet img{cursor:pointer}
+.cv-over{position:absolute;inset:0;display:flex;align-items:flex-end;pointer-events:none}
+.cv-foot{position:relative;width:100%;box-sizing:border-box;padding:0 16px 24px;display:flex;justify-content:center}
+.cv-over .btn-primary{position:relative;pointer-events:auto;min-height:52px;padding:0 24px;border:0;border-radius:12px;background:var(--bg-primary);color:var(--button-secondary-fg);font-family:inherit;font-size:18px;line-height:24px;font-weight:700;box-shadow:inset 0 0 0 1.5px var(--button-secondary-border),var(--shadow-lg);cursor:pointer}
+.cv-sheet img:active+.cv-over .btn-primary{transform:scale(.97)}
+@media (max-width:640px){.cv-over .btn-primary{min-height:48px;padding:0 20px;font-size:16px}}
+.cv-cur{display:none}
+@media (hover:hover) and (pointer:fine){
+.cv-foot{position:absolute;inset:0;padding:0}
+.cv-over .btn-primary#ai-open{position:absolute;inset:0;width:100%;padding:0;border-radius:0;background:none!important;color:transparent!important;box-shadow:none;transform:none!important}
+.cv-sheet[data-in] #ai-open{cursor:none}
+#ai-open:focus-visible{outline:3px solid var(--wordmark);outline-offset:3px}
+.cv-over::before{content:"";position:absolute;inset:0;box-shadow:0 0 0 3px var(--bg-brand-solid);opacity:0;transition:opacity 120ms var(--ease-out)}
+.cv-sheet:hover .cv-over::before{opacity:1}
+.cv-cur{display:block;position:fixed;left:0;top:0;z-index:30;pointer-events:none;visibility:hidden;opacity:0;transition:opacity 100ms var(--ease-out),visibility 100ms}
+.cv-cur[data-on]{visibility:visible;opacity:1;transition-duration:0s}
+.cv-cur svg{display:block;width:32px;height:32px;filter:drop-shadow(0 2px 4px rgb(29 44 67/.3))}
+.cv-cur span{position:absolute;left:24px;top:28px;padding:11px 18px;border-radius:4px 24px 24px;background:var(--bg-brand-solid);color:var(--text-white);font-size:20px;line-height:24px;font-weight:700;white-space:nowrap;box-shadow:var(--shadow-lg);transform-origin:0 0;scale:.9;transition:scale 160ms var(--ease-out)}
+.cv-cur[data-on] span{scale:1}
+.cv-cur[data-on][data-down] span{scale:.95}
+.cv-cur[data-left] span{left:auto;right:8px;border-radius:24px 4px 24px 24px;transform-origin:100% 0}
+}
+/* The bottom bar steps aside while the banner shows the same button. */
+.m-only{transition:transform 200ms var(--ease-out),visibility 200ms}
+.m-only[data-off]{transform:translateY(100%);visibility:hidden}
+.ai-pop{width:min(480px,100vw - 32px);max-width:none;max-height:calc(100dvh - 32px);box-sizing:border-box;margin:auto;padding:0;border:0;border-radius:12px;overflow:auto;overscroll-behavior:contain;background:var(--bg-primary);color:var(--wordmark);box-shadow:var(--shadow-modal);font-family:Gilroy,'Plus Jakarta Sans',system-ui,sans-serif;text-align:center;
+opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transform 150ms var(--ease-out),overlay 150ms allow-discrete,display 150ms allow-discrete}
+.ai-pop:not([open]),.ai-pop:not([open])::backdrop{pointer-events:none}
+.ai-pop[open]{opacity:1;transform:none;transition-duration:var(--duration-modal)}
+.ai-pop::backdrop{background:var(--overlay);opacity:0;transition:opacity 150ms ease,overlay 150ms allow-discrete,display 150ms allow-discrete}
+.ai-pop[open]::backdrop{opacity:1;transition-duration:var(--duration-modal)}
+@starting-style{.ai-pop[open]{opacity:0;transform:scale(.96)}.ai-pop[open]::backdrop{opacity:0}}
+.ai-pop-pic{height:176px;overflow:hidden;background:var(--dashboard-bg)}
+.ai-pop-pic img{display:block;width:min(260px,100% - 112px);height:auto;margin:28px auto 0;outline:1px solid rgb(0 0 0/.1);outline-offset:-1px;box-shadow:var(--shadow-md)}
+.ai-pop-body{padding:28px 32px 32px}
+.ai-pop h2{margin:0;font-size:28px;line-height:36px;font-weight:700;text-wrap:balance}
+.ai-pop p{margin:8px 0 24px;font-size:16px;line-height:24px;font-weight:500;color:var(--text-secondary);text-wrap:balance}
+.ai-pop-btns{display:flex;flex-direction:column;gap:11px}
+.ai-pop-btns a{min-height:52px;box-sizing:border-box;padding:8px 16px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;line-height:22px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px}
+.ai-pop-x{position:absolute;top:8px;right:8px;width:44px;height:44px;padding:0;border:0;border-radius:8px;background:none;color:var(--wordmark);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ai-pop-x svg{width:20px;height:20px}
+@media (hover:hover) and (pointer:fine){.ai-pop-x:hover{background:rgb(29 44 67/.08)}}
+@media (max-width:480px){.ai-pop-body{padding:24px 20px 20px}.ai-pop-pic{height:144px}.ai-pop h2{font-size:24px;line-height:32px}.ai-pop-btns a{font-size:16px;line-height:20px}}
+@media (max-height:520px){.ai-pop-pic{display:none}}
+@media (prefers-reduced-motion:reduce){.m-only{transition:none}.ai-pop,.ai-pop[open]{transform:none}.cv-sheet .btn-primary{transform:none!important}.cv-cur span{scale:none!important}@starting-style{.ai-pop[open]{transform:none}}}
+</style>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
 <link rel="stylesheet" href="/shared/brands.css">
@@ -113,7 +184,7 @@ body{margin:0}
 <nav aria-label="Breadcrumb">
 <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: var(--text-secondary)">
 <li><a href="#" style="color: var(--text-secondary)">Home</a></li><li aria-hidden="true">/</li>
-<li><a href="Hub.dc.html" style="color: var(--text-secondary)">Resume Samples</a></li><li aria-hidden="true">/</li>
+<li><a href="{{site}}/resume-samples" style="color: var(--text-secondary)">Resume Samples</a></li><li aria-hidden="true">/</li>
 <li class="crumb-cat"><a href="#" style="color: var(--text-secondary)">Information Technology</a></li><li class="crumb-cat" aria-hidden="true">/</li>
 <li aria-current="page" style="color: var(--wordmark); font-weight: 600">Full Stack Developer</li>
 </ol>
@@ -135,7 +206,11 @@ body{margin:0}
 
 <div style="display: flex; flex-direction: column; gap: 16px">
 <article class="pj-cv" aria-label="Full Stack Developer sample resume" style="background: var(--dashboard-bg); border-radius: 12px; padding: 24px">
+<div class="cv-sheet">
 <img src="{{A}}/img/sample-cv-full-stack-developer.webp" alt="Full Stack Developer sample resume" width="794" height="1123" fetchpriority="high" style="display: block; width: 100%; height: auto; aspect-ratio: 794 / 1123; background: var(--bg-primary); box-shadow: 0 1px 2px rgba(0,0,0,.08)">
+<div class="cv-over"><div class="cv-foot"><button type="button" class="btn-primary" id="ai-open" lang="{{ctaLang}}" aria-haspopup="dialog" aria-controls="ai-pop" data-track="sample_preview_open">{{ctaCreate}}</button></div></div>
+<div class="cv-cur" lang="{{ctaLang}}" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 3l9.5 25 4.2-10.8L27.5 13z" fill="var(--bg-brand-solid)" stroke="var(--bg-primary)" stroke-width="2" stroke-linejoin="round"></path></svg><span>{{ctaCreate}}</span></div>
+</div>
 </article>
 <div class="cta-band" lang="{{ctaLang}}">
 <div>
@@ -143,8 +218,8 @@ body{margin:0}
 <p class="cta-band-s">{{ctaSub}}</p>
 </div>
 <div class="cta-band-btns">
-<a href="#" class="btn-primary" data-track="sample_cta_use_template"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M227.31,73.37,182.63,28.68a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H92.69A15.86,15.86,0,0,0,104,219.31L227.31,96a16,16,0,0,0,0-22.63ZM92.69,208H48V163.31l88-88L180.69,120ZM192,108.68,147.31,64l24-24L216,84.68Z"></path></svg>{{ctaUse}}</a>
-<a href="#" class="btn-secondary" data-track="sample_cta_create_resume"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>{{ctaCreate}}</a>
+<a href="#" class="btn-primary" data-track="sample_cta_use_template"><svg class="ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="ci-pen" d="M92.7 216H48a8 8 0 0 1-8-8v-44.7a8 8 0 0 1 2.3-5.6L165.7 34.3a8 8 0 0 1 11.3 0L221.7 79a8 8 0 0 1 0 11.3L98.3 213.7a8 8 0 0 1-5.6 2.3ZM136 64l56 56"/><path class="ci-line" d="M136 216h80"/></svg>{{ctaUse}}</a>
+<a href="{{site}}/onboard/start" class="btn-secondary" data-track="sample_cta_create_resume"><svg class="ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="ci-file"><path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/><path class="ci-plus" d="M104 152h48M128 128v48"/></g></svg>{{aiLabel}}</a>
 </div>
 </div>
 </div>
@@ -185,8 +260,10 @@ body{margin:0}
 </figure>
 </section>
 </div><aside class="pj-aside" style="position: sticky; top: 24px; display: flex; flex-direction: column; gap: 24px; padding: 28px; border: 1px solid var(--border-primary); border-radius: 12px; background: var(--bg-primary)">
-<a href="#" class="press btn-primary" style="height: 52px; border-radius: 12px; background: var(--bg-brand-solid); color: var(--text-white); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px">Use this sample <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
-<p style="margin: -12px 0 0; font-size: 14px; line-height: 20px; color: var(--text-secondary)">Opens in the builder with this content, ready to edit.</p>
+<div class="side-cta" lang="{{ctaLang}}">
+<a href="#" class="btn-primary" data-track="sample_sidebar_use_template">{{ctaUse}}</a>
+<a href="{{site}}/onboard/start" class="btn-secondary" data-track="sample_sidebar_create_ai">{{aiLabel}}</a>
+</div>
 <div style="height: 1px; background: var(--border-primary)"></div>
 <dl style="margin: 0; display: flex; flex-direction: column; gap: 16px">
 <div><dt style="font-size: 14px; font-weight: 700; color: var(--text-secondary)">Industry</dt><dd style="margin: 4px 0 0; font-size: 16px; font-weight: 600">Information Technology</dd></div>
@@ -216,7 +293,7 @@ body{margin:0}
 <section class="pj-sec" style="background: var(--dashboard-bg); padding: 80px max(16px, calc((100% - 1200px) / 2))">
 <div style="display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap">
 <h2 class="pj-h2" style="margin: 0; font-size: 40px; line-height: 46px; font-weight: 700">More Information Technology resume samples</h2>
-<a href="Hub.dc.html" style="display: inline-flex; align-items: center; gap: 6px; height: 40px; font-size: 16px; font-weight: 700; color: var(--text-brand-primary)">See all IT samples <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
+<a href="{{site}}/resume-samples" style="display: inline-flex; align-items: center; gap: 6px; height: 40px; font-size: 16px; font-weight: 700; color: var(--text-brand-primary)">See all IT samples <svg width="16" height="16" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
 </div>
 <div class="rel" style="margin-top: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px">
 <div><a href="{{site}}/resume-samples/devops-engineer" style="display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; width: 100%; padding: 16px; background: var(--samples-card-bg); border: 1px solid var(--border-primary); border-radius: 4px; text-decoration: none; font-family: Gilroy, 'Plus Jakarta Sans', system-ui, sans-serif">
@@ -253,8 +330,75 @@ body{margin:0}
 </div>
 </footer>
 <div class="m-only" style="position: sticky; bottom: 0; z-index: 20; padding: 12px 16px 16px; background: var(--bg-primary); box-shadow: 0 -4px 15px rgba(95,95,95,.12)">
-<a href="#" class="press btn-primary" style="flex: 1; height: 52px; border-radius: 12px; background: var(--bg-brand-solid); color: var(--text-white); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px">Use this sample <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
+<a href="#" lang="{{ctaLang}}" class="press btn-primary" data-track="sample_bar_use_template" style="flex: 1; height: 52px; border-radius: 12px; background: var(--bg-brand-solid); color: var(--text-white); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px">{{ctaUse}} <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true" style="flex: none"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
 </div>
 </div>
+<dialog class="ai-pop" id="ai-pop" lang="{{ctaLang}}" aria-labelledby="ai-pop-title" aria-describedby="ai-pop-text">
+<div class="ai-pop-pic" aria-hidden="true"><img src="{{A}}/img/sample-cv-full-stack-developer.webp" alt="" width="794" height="1123" loading="lazy"></div>
+<div class="ai-pop-body">
+<h2 id="ai-pop-title">{{ctaHead}}</h2>
+<p id="ai-pop-text">{{popText}}</p>
+<div class="ai-pop-btns">
+<a href="{{site}}/onboard/start" class="btn-primary" data-track="sample_popup_create_ai" autofocus>{{aiLabel}}</a>
+<a href="#" class="btn-secondary" data-track="sample_popup_use_content">{{popUse}}</a>
+</div>
+</div>
+<button type="button" class="ai-pop-x" aria-label="{{popClose}}"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg></button>
+</dialog>
+<script>
+{
+  const pop = document.getElementById("ai-pop"), open = document.getElementById("ai-open"), root = document.documentElement;
+  // The picture is a bigger target for the same button. Focus goes to the button first, so it returns there on close.
+  const sheet = document.querySelector(".cv-sheet");
+  sheet.querySelector("img").addEventListener("click", () => { open.focus({ preventScroll: true }); open.click(); });
+  // The pointer over the resume: an arrow with the label, which moves to the left side near the edge of the screen.
+  const cur = sheet.querySelector(".cv-cur"), tag = cur.querySelector("span");
+  const point = (x, y) => {
+    cur.style.transform = `translate(${x - 3}px,${y - 3}px)`;
+    cur.toggleAttribute("data-left", x + tag.offsetWidth + 40 > root.clientWidth);
+    cur.setAttribute("data-on", "");
+  };
+  const away = () => { cur.removeAttribute("data-on"); cur.removeAttribute("data-down"); sheet.removeAttribute("data-in"); };
+  sheet.addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse") return;
+    point(e.clientX, e.clientY);
+    sheet.setAttribute("data-in", "");
+  });
+  sheet.addEventListener("pointerdown", () => cur.setAttribute("data-down", ""));
+  addEventListener("pointerup", () => cur.removeAttribute("data-down"));
+  sheet.addEventListener("pointerleave", away);
+  open.addEventListener("click", away);
+  open.addEventListener("blur", away);
+  // Tabbing to the resume shows the same arrow in the middle of its visible part, so the action has a name on screen.
+  let tab = false;
+  addEventListener("keydown", (e) => { tab = e.key === "Tab"; }, true);
+  addEventListener("pointerdown", () => { tab = false; }, true);
+  open.addEventListener("focus", () => requestAnimationFrame(() => {
+    if (!tab) return;
+    const r = sheet.getBoundingClientRect();
+    point(r.left + r.width / 2, (Math.max(r.top, 0) + Math.min(r.bottom, innerHeight)) / 2);
+  }));
+  open.addEventListener("click", () => {
+    // Lock the page behind the popup and keep its width when the scrollbar goes.
+    root.style.paddingRight = `${innerWidth - root.clientWidth}px`;
+    root.style.overflow = "hidden";
+    open.setAttribute("aria-expanded", "true");
+    pop.showModal();
+  });
+  pop.addEventListener("close", () => {
+    root.style.paddingRight = root.style.overflow = "";
+    open.removeAttribute("aria-expanded");
+  });
+  // The cross, a link, or a press that starts and ends on the backdrop closes it. Escape is native.
+  let pressed;
+  pop.addEventListener("pointerdown", (e) => { pressed = e.target; });
+  pop.addEventListener("click", (e) => {
+    if (e.target.closest("a, .ai-pop-x") || (e.target === pop && pressed === pop)) pop.close();
+  });
+  const bar = document.querySelector(".m-only");
+  new IntersectionObserver(([band]) => bar.toggleAttribute("data-off", band.isIntersecting), { rootMargin: "0px 0px -80px" })
+    .observe(document.querySelector(".cta-band-btns"));
+}
+</script>
 </body>
 </html>
