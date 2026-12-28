@@ -624,7 +624,7 @@ ${each(g.faq, faqItem)}
         </div>
       </div>`;
   };
-  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, esc, each, faqItem, match: OVERVIEW_MATCH, band: brand.slug === "cv-lite" && band(overview), slug: brand.slug, alt, uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
+  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, esc, each, faqItem, match: OVERVIEW_MATCH, band: brand.slug === "cv-lite" && band(overview), wall: ALL.map((n) => `${ASSETS}/wall/${bySlug[n].slug}.webp`), slug: brand.slug, alt, uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
     // In the category sections a template repeats, so there it has no id, and a template of the hero list shows its second color.
     card: (n, again) => { const html = card(n, 0).replaceAll("Photo slot", "With photo"); return again ? html.replace(/<li [^>]*>/, "<li>").replace(img(n), hero.includes(n) ? paint(n, first(n)) : img(n)).replace("gallery_use", "category_use") : html.replace(/data-kinds="[^"]*"/, `data-kinds="${overview.filters.map(([k]) => k).filter((k) => OVERVIEW_MATCH[k](bySlug[n])).join(" ")}"`); } }) : `    <section class="rd-hero${filter ? " rd-hero-page" : ""}" aria-labelledby="rd-h1">
       ${copy}${filter ? "" : `
