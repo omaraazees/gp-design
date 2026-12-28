@@ -175,6 +175,8 @@
 .e-list { padding-bottom: 120px; }
 .e-climb { position: absolute; z-index: -1; inset: 0; overflow: hidden; mask-image: linear-gradient(transparent, black 34%, black 82%, transparent); }
 .e-climb img { width: 100%; height: 150%; object-fit: cover; object-position: 50% 100%; transform: translateY(calc((var(--n) - 1) * 33.33%)); transition: transform 900ms var(--ease-out); }
+.e-climb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(255 255 255 / 0.92) 290px, rgb(255 255 255 / 0.25) 480px); }
+.e-list .e-lead p, .e-paper .t-group input ~ span { color: var(--wordmark); }
 .e-lead { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px 64px; align-items: end; }
 .e-count { padding: 16px 20px 20px; border-radius: 8px; background: var(--bg-primary); box-shadow: var(--card); }
 .e-count p { font-size: 22px; line-height: 30px; font-weight: 600; color: var(--wordmark); font-variant-numeric: tabular-nums; }
@@ -186,7 +188,7 @@
 .e-paper li + li { border-top: 1px solid var(--line); }
 .e-paper .t-group label { min-height: 52px; padding: 14px 0; }
 .e-paper .t-group input:checked + i { background: var(--ok); }
-.e-list > .b-link { width: max-content; max-width: 100%; margin: 24px auto 0; padding: 8px 16px; border-radius: 6px; background: rgb(255 255 255 / 0.85); }
+.e-list > .b-link { width: max-content; max-width: 100%; margin: 24px auto 0; padding: 8px 16px; border-radius: 6px; background: var(--bg-primary); }
 @media (max-width: 899.98px) { .e-list { padding-bottom: 72px; } .e-lead { grid-template-columns: minmax(0, 1fr); gap: 24px; } .e-paper { margin-top: 24px; padding: 24px 18px 14px; grid-template-columns: minmax(0, 1fr); } .e-paper .t-group:last-child { grid-area: auto; } }
 
 /* By hand: Hannah at the window */
@@ -217,8 +219,9 @@
 /* Dusk: the job advert */
 .e-ats { padding-bottom: 120px; background: rgb(6 12 30); color: var(--text-white); }
 .e-ats .e-sky { object-position: 50% 100%; }
+.e-ats::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(rgb(6 12 30 / 0.1) 30%, rgb(6 12 30 / 0.62) 66%); }
 .e-ats :is(h2, h3) { color: var(--text-white); }
-.e-ats :is(.b-head .pr-text, .e-small, .b-note) { color: rgb(255 255 255 / 0.82); }
+.e-ats :is(.b-head .pr-text, .e-small, .b-note) { color: rgb(255 255 255 / 0.92); }
 .e-ats table { width: 100%; margin-top: 48px; border-collapse: collapse; border-radius: 10px; background: var(--bg-primary); color: var(--wordmark); font-size: 20px; line-height: 28px; }
 .e-ats :is(th, td) { width: 50%; padding: 18px 28px; text-align: start; font-weight: 500; vertical-align: top; }
 .e-ats thead th { padding-bottom: 12px; font-size: 15px; line-height: 22px; color: var(--link-muted); }
