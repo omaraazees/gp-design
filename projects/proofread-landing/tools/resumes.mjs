@@ -14,11 +14,11 @@ const { chromium } = createRequire(import.meta.url)(path.join(process.env.NODE_P
 // The names, companies and numbers are invented. [[wrong|right]] is a mistake. `accent` is one of the accent colours of the template (resume-accent in tokens.css), `boxes` are the close-ups: x, y, width, height on the page of 794 by 1123, `order` is the order of the mistakes on the landing page.
 const PEOPLE = {
   dream: {
-    accent: null, boxes: [[494, 44, 300, 125], [410, 240, 360, 150], [410, 240, 360, 150]], city: "Austin", first: "Maya", last: "Robinson", title: "Project Manager",
+    accent: null, boxes: [[534, 48, 260, 113], [394, 238, 392, 148], [394, 238, 392, 148]], city: "Austin", first: "Maya", last: "Robinson", title: "Project Manager",
     address: "[[Austin, Austin|Austin]], TX 78704", phone: "+1 512-555-0147", site: "maya-robinson",
     sum: "Project manager for construction and energy teams. Known for calm planning, clear reports and budgets that hold from kick-off to handover. Certified PMP with nine years on site and in the office.",
     jobs: [
-      ["Bluebonnet Energy", "Mar 2022 - Present", "Project Manager", ["Delivered 9 projects on time and [[save|saved]] $240,000 in costs.", "Set up a risk [[managment|management]] plan used on 9 projects.", "Wrote weekly reports for clients and the board.", "Trained four coordinators, two of whom now lead teams."]],
+      ["Bluebonnet Energy", "Mar 2022 - Present", "Project Manager", ["Delivered 9 projects on time and [[save|saved]] $240,000 in costs.", "Set up a risk [[managment|management]] plan used on 9 projects.", "Wrote weekly reports for clients and the board.", "Trained four [[coordinator|coordinators]], two of whom now lead teams."]],
       ["Lamar Construction", "Jun 2019 - Feb 2022", "Project Coordinator", ["Scheduled crews of up to 45 people across three sites.", "Kept change orders under 2% of the total budget.", "Introduced one shared calendar for every contractor."]],
       ["Hill Country Solar", "Jul 2016 - Apr 2019", "Site Assistant", ["Tracked deliveries and permits for the site office.", "Prepared safety folders for each new building site."]]],
     edu: [["The University of Texas", "2016", "Bachelor of Science in Civil Engineering", ["Graduated with honors, final project on planning.", "Tutored first year students twice a week."]], ["Austin Community College", "2014", "Associate Degree in Business", ["Evening program next to a full time job.", "Organized the yearly careers day."]]],

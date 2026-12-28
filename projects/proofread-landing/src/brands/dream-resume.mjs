@@ -28,7 +28,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, 
         <div class="dw-bar">${photo("dream-face", 96, 96, "", "", true)}<b>${esc(t.person)}</b><span>${esc(t.template)}</span></div>
         <div class="dw-main"><div class="dw-page">${page("dream", c.alt.page, "is-hero")}</div>
           <div class="dw-panel" data-approve data-left="${esc(t.left)}" data-done="${esc(t.done)}"><div class="dw-head"><b>${esc(t.title)}</b><span aria-live="polite">${esc(t.left.replace("{n}", t.items.length))}</span></div>
-            <ul>${t.items.map(([kind, was, now], i) => `<li data-card="${i}"${i ? "" : ' class="is-now"'}><div><span>${esc(kind)}</span><p><s>${esc(was)}</s>${arrow(14)}<b>${esc(now)}</b></p></div><button type="button" aria-label="${esc(t.approve.replace("{word}", now))}">${tick(18)}</button></li>`).join("")}</ul></div></div>
+            <ul>${t.items.map(([kind, was, now], i) => `<li data-card="${i}"${i ? "" : ' class="is-now"'}><div><span>${esc(kind)}</span><p><s>${esc(was)}</s>${arrow(14)}<b>${esc(now)}</b></p></div><button type="button" aria-pressed="false" aria-label="${esc(t.approve.replace("{word}", now))}">${tick(18)}</button></li>`).join("")}</ul></div></div>
       </div>`, crumbs),
 
   // One correction up close: the line on the resume, and the card that belongs to it.
@@ -48,10 +48,6 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, 
         `<span class="d-swap"><s class="w-no">${esc(a.was)}</s>${arrow()}<b class="w-yes">${esc(a.now)}</b><i class="d-yes">${tick(14)}</i></span>`,
         a.formats.map((f) => `<span class="d-out">${icon(f === "PDF" ? "file-pdf" : "file-doc", 22)}<b>${esc(f)}</b></span>`).join(""),
       ].map((art, i) => { const [when, h, d] = t.items[i]; return `<li data-play data-loop><p class="d-when">${esc(when)}</p><div class="d-do"><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div><div class="d-plate" aria-hidden="true">${art}</div></li>`; }).join("")}</ol>${pause(c.motion)}`),
-
-  own: (t = c.own) => sec("d-own", "pr-own", `${top("pr-own", t)}
-      <div class="d-win" data-set="hover" data-now="0"><div class="d-spots">${t.items.map(([h, d], i) => `<button type="button" data-pick="${i}" aria-pressed="${!i}"><b>${esc(h)}</b><span>${esc(d)}</span></button>`).join("")}</div>
-        <div class="d-desk"><div class="d-page">${clean("dream", t.alt)}<div class="d-lights" aria-hidden="true">${t.items.map(([, , [x, y, w, h]]) => `<i style="left:${(x / 7.94).toFixed(2)}%;top:${(y / 11.23).toFixed(2)}%;width:${(w / 7.94).toFixed(2)}%;height:${(h / 11.23).toFixed(2)}%"></i>`).join("")}</div></div></div></div>`),
 
   // Dream Resume on the large card, the three others next to it.
   compare: (t = c.compare, [a, was, now, z] = c.compare.line.map(esc)) => sec("d-compare", "pr-compare", `${top("pr-compare", t)}

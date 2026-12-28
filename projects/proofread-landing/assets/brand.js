@@ -13,31 +13,45 @@ function reset(root, soft) {
   $$(".is-done, .is-on, .is-fixed", root).forEach((el) => el.classList.remove("is-done", "is-on", "is-fixed"));
   count(root);
 }
-function correct(root, i) {
+function correct(root, i, on = true) {
   $$(`.rs-fix[data-k="${i}"]`, root).forEach((el) => {
-    const [t, r, b, l] = el.dataset.clip.split(" "), open = `inset(${t}% ${r}% ${b}% ${l}%)`, shut = el.style.clipPath;
-    el.style.clipPath = open;
-    if (calm) move(el); else el.animate([{ clipPath: shut }, { clipPath: open }], { duration: 450, easing: INOUT });
+    const [t, r, b, l] = el.dataset.clip.split(" "), to = `inset(${t}% ${on ? r : 100 - l}% ${b}% ${l}%)`, from = getComputedStyle(el).clipPath; // from where it is now, also halfway
+    el.getAnimations().forEach((a) => a.cancel());
+    el.style.clipPath = to;
+    if (calm) move(el); else el.animate([{ clipPath: from }, { clipPath: to }], { duration: on ? 450 : 300, easing: INOUT });
   });
-  $$(`.rs-bad[data-k="${i}"]`, root).forEach((el) => el.classList.add("is-done"));
-  $$(`.rs-good[data-k="${i}"]`, root).forEach((el) => el.classList.add("is-on"));
-  $$(`[data-card="${i}"]`, root).forEach((el) => el.classList.add("is-fixed"));
-  count(root);
+  $$(`.rs-bad[data-k="${i}"]`, root).forEach((el) => el.classList.toggle("is-done", on));
+  $$(`.rs-good[data-k="${i}"]`, root).forEach((el) => el.classList.toggle("is-on", on));
+  $$(`[data-card="${i}"]`, root).forEach((el) => el.classList.toggle("is-fixed", on));
+  count(root, 500);
 }
-// Dream Resume hero: a list of corrections to approve. It says how many are left, and phones show the next one only.
-function count(root) {
+// Dream Resume hero: a list of corrections to approve, or to take back. It says how many are left. Phones show the next one only, after the tick of the last one was seen.
+let swap = 0;
+function count(root, wait = 0) {
   const list = $("[data-approve]", root);
   if (!list) return;
   const rows = $$("[data-card]", list), left = rows.filter((el) => !el.matches(".is-fixed")), now = left[0] ?? rows.at(-1);
   $("[aria-live]", list).textContent = left.length ? list.dataset.left.replace("{n}", left.length) : list.dataset.done;
-  rows.forEach((el) => el.classList.toggle("is-now", el === now));
+  list.classList.toggle("is-all", !left.length);
+  rows.forEach((el) => $("button", el).setAttribute("aria-pressed", el.matches(".is-fixed")));
+  clearTimeout(swap);
+  const show = () => { const had = list.contains(document.activeElement); rows.forEach((el) => el.classList.toggle("is-now", el === now)); if (had && !document.activeElement.checkVisibility()) $("button", now).focus({ preventScroll: true }); };
+  if (wait) swap = setTimeout(show, wait); else show();
 }
 $$("[data-approve]").forEach((list) => list.addEventListener("click", ({ target }) => {
   const row = target.closest("button")?.closest("[data-card]"), root = list.closest("[data-proof]");
-  if (!row || row.matches(".is-fixed")) return;
+  if (!row) return;
   clearTimeout(runs.get(root));
-  correct(root, row.dataset.card);
+  correct(root, row.dataset.card, !row.matches(".is-fixed"));
 }));
+// A row under the mouse or with the focus shows its place on the resume.
+$$("[data-approve]").forEach((list) => {
+  const root = list.closest("[data-proof]"), look = (row) => $$(".rs-bad, .rs-good", root).forEach((el) => el.classList.toggle("is-look", el.dataset.k === row?.dataset.card));
+  list.addEventListener("pointerover", (e) => e.pointerType === "mouse" && look(e.target.closest("[data-card]")));
+  list.addEventListener("pointerleave", () => look());
+  list.addEventListener("focusin", ({ target }) => target.matches(":focus-visible") && look(target.closest("[data-card]")));
+  list.addEventListener("focusout", () => look());
+});
 function play(root, wait = 900, gap = 650) {
   const all = [...new Set($$("[data-k]", root).map((el) => el.dataset.k))];
   if ($("[data-approve]", root)) all.length = 1; // the visitor approves the rest

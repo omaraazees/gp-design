@@ -11,7 +11,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(new URL("resumes.json", import.meta.ur
 // The picture with the mistakes, and over each line the corrected picture, clipped to that line. brand.js opens the clip.
 function view(name, [x, y, w, h], marks, size, alt, cls) {
   const pc = (v, of) => +((v / of) * 100).toFixed(3);
-  const box = ([a, b, c, d]) => `left:${pc(a - x - 3, w)}%;top:${pc(b - y - 1, h)}%;width:${pc(c + 6, w)}%;height:${pc(d + 2, h)}%`;
+  const box = ([a, b, c, d]) => `left:${pc(a - x - 1.5, w)}%;top:${pc(b - y - 1, h)}%;width:${pc(c + 3, w)}%;height:${pc(d + 2, h)}%`;
   const over = marks.map(({ was, now, right, dark }, i) => {
     const clip = [pc(was[1] - 1 - y, h), pc(x + w - right, w), pc(y + h - was[1] - was[3] - 1, h), pc(was[0] - 3 - x, w)];
     return `<img class="rs-fix" data-k="${i}" data-clip="${clip.join(" ")}" style="clip-path:inset(${clip[0]}% ${+(100 - clip[3]).toFixed(3)}% ${clip[2]}% ${clip[3]}%)" src="${PHOTO}/${name}-1.webp" width="${size[0]}" height="${size[1]}" alt="" loading="lazy"><i class="rs-bad${dark ? " on-dark" : ""}" data-k="${i}" style="${box(was)}"></i><i class="rs-good${dark ? " on-dark" : ""}" data-k="${i}" style="${box(now)}"></i>`;

@@ -5,7 +5,7 @@ Landing page for the Proofread resume feature. Resumedone in the 54 languages of
 | Brand | Route | Main query | Order of the sections |
 | --- | --- | --- | --- |
 | Resumedone | `/ai-resume-proofreader` | ai resume proofreader | answer, checks, steps, compare, checklist, hand, ats, faq |
-| Dream Resume | `/ai-resume-proofreader` | resume typo checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
+| Dream Resume | `/ai-resume-proofreader` | resume typo checker | answer, checks, steps, compare, checklist, hand, ats, faq |
 | CV Lite | `/ai-resume-proofreader` | resume grammar checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
 | CV Elevator | `/ai-cv-proofreader` | cv spell checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
 | Elegant CV | `/ai-cv-proofreader` | cv proofreading | answer, checks, steps, own, compare, checklist, hand, ats, faq |
@@ -44,18 +44,19 @@ Three sections were compared as variants on 25 Dec 2026:
 
 ## The four other brands
 
-Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. Since 28 Dec 2026 all pages have the same sections in the same order, so that they can be reviewed side by side. The four brands have one more section, `own`, that no other brand has. Each brand has its own hero, pictures, layout and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
+Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. Since 28 Dec 2026 all pages have the same sections in the same order, so that they can be reviewed side by side. CV Lite, CV Elevator and Elegant CV have one more section, `own`. Dream Resume had it too, until it was matched with the brief on 28 Dec 2026. Each brand has its own hero, pictures, layout and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
 
 | Brand | Idea | Hero | Sections of its own kind |
 | --- | --- | --- | --- |
-| Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, a list that shows one part of the resume, ours large next to three other kinds of help, a checklist that starts half done, four small screen scenes for proofreading by hand with a table of typos that are real words, a job ad with marked words, the window of the hero again with everything checked |
+| Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, ours large next to three other kinds of help, a checklist that starts half done, four small screen scenes for proofreading by hand with a table of typos that are real words, a job ad with marked words, the window of the hero again with everything checked |
 | CV Lite | On the phone | In hand: the corrections on a phone | A pile of correction cards to tap, a switch between current and past job, close-ups in three panels, steps as phone screens, a checklist that counts, the words of a job ad as chips |
 | CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, checks by hand on a departure board, advert next to CV |
 | Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, the words of the advert as the index of a book, every answer open |
 
 - Rejected on 27 Dec 2026: Spot it, Letter by letter, Tense switch, Sentence map, The lift, UK or US, In the margin and One mark as heroes (drawn, without people or the real template), and Fan, Close-up, Layers and Portrait (Elegant CV).
-- Dream Resume, decided on 28 Dec 2026: the hero is Workspace, and every section below it follows the same look: white windows with 1px lines and 16px corners on white or pale blue, blue for what is picked, green for what is corrected. No tilted cards, orange circles or kitchen words any more. In the hero the first correction is approved by itself, the visitor can approve the other two. Rejected as heroes: Portrait (the version before), Scan, Prompt, Horizon, Night, Studio, Grid and Poster.
+- Dream Resume, decided on 28 Dec 2026: the hero is Workspace, and every section below it follows the same look: white windows with 1px lines and 16px corners on white or pale blue, blue for what is picked, green for what is corrected. No tilted cards, orange circles or kitchen words any more. In the hero the first correction is approved by itself, the visitor can approve the other three and take each one back. The row under the pointer shows its place on the resume. Phones show one correction at a time, with the number that is left. Rejected as heroes: Portrait (the version before), Scan, Prompt, Horizon, Night, Studio, Grid and Poster.
 - Waiting for a choice: "What does it do?" uses Card, one correction with its reason, because the hero does not show the reason. Other versions to compare with: Run, Sentence, Daylight and Zoom.
+- Reviewed on 28 Dec 2026 for polish, type, layout, color, motion and access, also with texts 35% longer, from right to left and at 320px. Open: "typo checker" in the headline is orange on near white, 1.9:1, below the 3:1 for large text. The orange is the brand's, so it is a choice for the design owner.
 - `dream-maya.webp` and `dream-table.webp` are not used any more.
 - Step 2 shows the Proofread card as it is in the builder of Resumedone (Finish step, AI superpowers), checked on the live product on 28 Dec 2026: 279px wide, white, 1px line, the A with a check, "Typos, grammar & more" and an arrow. The line turns blue under the pointer, as in the product.
 - Every brand shows its resume in the Budapest template, asked on 28 Dec 2026, each with its own person, mistakes and accent (a `resume-accent` color of the design system). `tools/resumes.mjs` holds the content, draws the pictures and writes the places of the mistakes to `src/brands/resumes.json`. Run it again after a change of the content.
@@ -126,7 +127,7 @@ Hero, the sections of `order`, closing buttons. The names in `order`:
 - `checklist`: 10 points in three groups, what the tool does, what the template does, what is left for the reader. The boxes can be ticked, nothing is saved
 - `hand`: four habits to proofread by hand, and typos that are real words. Dream Resume has the same four habits (wait, start at the end, one thing at a time, check the final file) in its own words, with its own four typos. CV Lite, CV Elevator and Elegant CV still have other tips and no table: decide this in the review of each brand
 - `ats`: what to do after the typos: ATS score and tailoring
-- `own`: only on the four brands: five places where typos hide, tense, UK and US spelling, six punctuation marks
+- `own`: only on CV Lite, CV Elevator and Elegant CV: tense, UK and US spelling, six punctuation marks
 - `faq`: questions. 13 for Resumedone and Dream Resume, on the same topics in other words, 8 for the others until their review
 
 The four brands were written separately, so that they are not duplicate pages. Between two brands at most 0.8% of the phrases of five words are the same.
