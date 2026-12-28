@@ -3,11 +3,12 @@
  "dir": "ltr",
  "updated": "2026-12-27",
  "order": [
-  "checks",
-  "own",
   "answer",
+  "checks",
   "steps",
+  "own",
   "compare",
+  "checklist",
   "hand",
   "ats",
   "faq"
@@ -25,7 +26,7 @@
  "description": "Check a resume for typos, tenses that slipped and details typed twice. Dream Resume shows you each correction first and changes the text only when you say yes.",
  "lead": "The AI reads your whole resume and points at each typo, repeat and slip in grammar. You approve the fix.",
  "alt": {
-  "page": "Maya's resume in the Berlin template with three mistakes marked",
+  "page": "Maya's resume in the Budapest template with three mistakes marked",
   "person": "Maya, a project manager, pointing at her resume"
  },
  "card": [
@@ -33,6 +34,12 @@
   "managment",
   "management"
  ],
+ "answer": {
+  "h2": "So what does the Dream Resume typo checker do?",
+  "text": "It's an AI proofreader inside the resume editor. It goes from your contact details to your last skill and looks for misspelled words, grammar that slipped, stray punctuation and details you entered twice. Every find becomes a card with your words, the suggested words and the reason in one sentence. Say yes, and your resume is corrected right there. The design stays put.",
+  "note": "Bring a PDF, DOC, DOCX, ODT, RTF, TXT or HTML file, or take a photo of the page. Downloading the finished resume needs a subscription.",
+  "alt": "Maya at her kitchen table in the evening, reading a printed resume next to her laptop"
+ },
  "checks": {
   "h2": "Three typos Maya read right past",
   "intro": "Maya is our sample applicant. She knows her resume by heart, and that's the problem: she reads what she meant, not what she typed.",
@@ -53,69 +60,6 @@
     "Close-up of a line with the misspelled word managment"
    ]
   ]
- },
- "own": {
-  "h2": "Five places where typos like to hide",
-  "intro": "You polish your first job and skim the rest. Pick a spot to see where to slow down.",
-  "alt": "Maya's resume with the picked section in the light",
-  "items": [
-   [
-    "Contact details",
-    "One swapped digit and the call goes to someone else. Dial your own number once, straight from the page.",
-    [
-     20,
-     14,
-     300,
-     146
-    ]
-   ],
-   [
-    "Summary",
-    "You rewrite it for each application, and half of last week's sentence stays behind.",
-    [
-     20,
-     196,
-     470,
-     106
-    ]
-   ],
-   [
-    "Job titles",
-    "Short, bold and never read as text. Say each title out loud and hold it next to your contract.",
-    [
-     20,
-     344,
-     300,
-     66
-    ]
-   ],
-   [
-    "Education",
-    "Degrees have long official names. Copy yours from the diploma instead of from memory.",
-    [
-     20,
-     806,
-     470,
-     276
-    ]
-   ],
-   [
-    "Skills",
-    "Product names come with their own capitals: PowerPoint, JavaScript, QuickBooks. Look each one up once.",
-    [
-     494,
-     196,
-     282,
-     384
-    ]
-   ]
-  ]
- },
- "answer": {
-  "h2": "So what does the Dream Resume typo checker do?",
-  "text": "It's an AI proofreader inside the resume editor. It goes from your contact details to your last skill and looks for misspelled words, grammar that slipped, stray punctuation and details you entered twice. Every find becomes a card with your words, the suggested words and the reason in one sentence. Say yes, and your resume is corrected right there. The design stays put.",
-  "note": "Bring a PDF, DOC, DOCX, ODT, RTF, TXT or HTML file, or take a photo of the page. Downloading the finished resume needs a subscription.",
-  "alt": "Maya at her kitchen table in the evening, reading a printed resume next to her laptop"
  },
  "steps": {
   "h2": "Check your resume while the pasta cooks",
@@ -152,6 +96,63 @@
    ]
   }
  },
+ "own": {
+  "h2": "Five places where typos like to hide",
+  "intro": "You polish your first job and skim the rest. Pick a spot to see where to slow down.",
+  "alt": "Maya's resume with the picked section in the light",
+  "items": [
+   [
+    "Contact details",
+    "One swapped digit and the call goes to someone else. Dial your own number once, straight from the page.",
+    [
+     556,
+     54,
+     222,
+     96
+    ]
+   ],
+   [
+    "Summary",
+    "You rewrite it for each application, and half of last week's sentence stays behind.",
+    [
+     24,
+     190,
+     212,
+     160
+    ]
+   ],
+   [
+    "Job titles",
+    "Short, bold and never read as text. Say each title out loud and hold it next to your contract.",
+    [
+     268,
+     242,
+     320,
+     78
+    ]
+   ],
+   [
+    "Education",
+    "Degrees have long official names. Copy yours from the diploma instead of from memory.",
+    [
+     266,
+     628,
+     516,
+     256
+    ]
+   ],
+   [
+    "Skills",
+    "Product names come with their own capitals: PowerPoint, JavaScript, QuickBooks. Look each one up once.",
+    [
+     266,
+     922,
+     516,
+     156
+    ]
+   ]
+  ]
+ },
  "compare": {
   "h2": "One typo, four kinds of help",
   "intro": "Here is how each kind of help usually treats the same bullet from Maya's resume.",
@@ -181,6 +182,42 @@
    ]
   ],
   "note": "Big application? Clear the typos here tonight, then ask a person about the story."
+ },
+ "checklist": {
+  "h2": "A resume checklist for the fridge door",
+  "intro": "Ten small things. Cross them off while the dishwasher runs.",
+  "groups": [
+   [
+    "Already off your list",
+    [
+     "Typos in every section",
+     "Two tenses in one sentence",
+     "Cities and skills you typed twice"
+    ]
+   ],
+   [
+    "The template keeps an eye on",
+    [
+     "Even space between sections",
+     "The same font from top to bottom"
+    ]
+   ],
+   [
+    "Only you can know",
+    [
+     "Your number rings your own phone",
+     "The summary names the right company",
+     "Every date matches your contracts",
+     "You could explain each figure in a call",
+     "A friend got it in one read"
+    ]
+   ]
+  ],
+  "link": [
+   "Want to see a finished one?",
+   "Browse resume examples",
+   "/resume-samples"
+  ]
  },
  "hand": {
   "h2": "How to spot typos without a tool",

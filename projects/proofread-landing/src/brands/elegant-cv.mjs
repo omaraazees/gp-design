@@ -3,7 +3,7 @@ import { clean, esc, fix, hero, lines, page, photo, sec, ticks, top } from "./pa
 
 const abc = ["a", "b", "c"];
 
-export default (c, { ctas, more, crumbs, updated }) => ({
+export default (c, { ctas, upload, more, crumbs, updated }) => ({
   hero: () => hero("gd", c, ctas("hero"), `${photo("elegant-desk", 2000, 1125, "", "gd-bg", true)}<div class="gd-in">${page("elegant", c.alt.page, "is-hero").replace("<div", '<div data-in="0 60px -5"')}${fix(c.card, 0)}</div>`, crumbs),
 
   steps: (t = c.steps, [, , now] = c.card) => sec("g-steps", "pr-steps", `${top("pr-steps", t)}
@@ -37,6 +37,10 @@ export default (c, { ctas, more, crumbs, updated }) => ({
         `${a}<b class="g-ok">${y}</b>${z}`, `${a}<span class="g-wave">${x}</span>${z}`, esc(t.chat), `${a}<span class="g-pen">${x}<b>${y}</b></span>${z}`,
       ].map((art, i) => { const [n, d, time, use] = t.rows[i]; return `<tr role="row"><th scope="row" role="rowheader">${esc(n)}</th><td role="cell"><p class="g-line" aria-hidden="true">${art}</p><p>${esc(d)}</p></td><td role="cell">${esc(time)}</td><td role="cell">${esc(use)}</td></tr>`; }).join("")}</tbody></table>
       <p class="b-note">${esc(t.note)}</p>`),
+
+  // The words of the advert as the index of a book: the term, dots, and where it stands in the CV.
+  ats: (t = c.ats) => sec("g-ats", "pr-ats", `<div>${top("pr-ats", t)}${t.items.map(([h, d]) => `<h3>${esc(h)}</h3><p>${esc(d)}</p>`).join("")}${upload("ats")}<p class="b-note">${esc(t.note)}</p></div>
+      <dl class="g-index">${t.rows.map(([w, at, ok]) => `<div${ok ? "" : ' class="is-out"'}><dt>${esc(w)}</dt><i aria-hidden="true"></i><dd>${esc(at)}</dd></div>`).join("")}</dl>`),
 
   // All the answers are open: eight short ones read faster than eight taps.
   faq: () => sec("g-faq", "pr-faq", `<h2 id="pr-faq">${esc(c.ui.faq)}</h2>

@@ -4,13 +4,14 @@
  "dir": "ltr",
  "updated": "2026-12-27",
  "order": [
-  "steps",
-  "checks",
-  "own",
   "answer",
+  "checks",
+  "steps",
+  "own",
+  "compare",
   "checklist",
   "hand",
-  "compare",
+  "ats",
   "faq"
  ],
  "crumb": "CV proofreading",
@@ -26,13 +27,39 @@
  "description": "CV proofreading for people who care about the page. Elegant CV marks spelling, grammar and punctuation, gives the reason and leaves your design untouched.",
  "lead": "A quiet read of the finished page. Each mark comes with a reason, and nothing changes until you agree.",
  "alt": {
-  "page": "Isla's printed CV in the Vienna template with three mistakes marked"
+  "page": "Isla's printed CV in the Budapest template with three mistakes marked"
  },
  "card": [
   "Apostrophe",
   "clients",
   "client’s"
  ],
+ "answer": {
+  "h2": "What does CV proofreading include?",
+  "text": "Proofreading is the last reading before a CV leaves the house. Elegant CV does it with AI, for spelling, grammar, punctuation and details given twice. It corrects and does not rewrite. You are shown the original, the correction and the reason, and the decision is yours. Type, columns and portrait remain exactly as designed.",
+  "note": "We accept Word, PDF, ODT, RTF, TXT and HTML files, and images. A subscription is required to download the CV.",
+  "alt": "Isla reading a page by the window"
+ },
+ "checks": {
+  "h2": "Three marks on one page",
+  "intro": "Isla plans events in Edinburgh. She had already read this twice.",
+  "alt": "The work experience of Isla's CV with three mistakes marked",
+  "items": [
+   [
+    "The missing apostrophe",
+    "The needs belong to the client, so the word takes an apostrophe and an s. With several clients it would be clients’."
+   ],
+   [
+    "Two c’s and two m’s",
+    "Accommodation is misspelt so often that the wrong version has begun to look right."
+   ],
+   [
+    "A verb that wandered off",
+    "“Negotiates” is how others would describe Isla. The lines around it use the plain form, and so should this one."
+   ]
+  ],
+  "note": "Places and skills that appear twice are marked too."
+ },
  "steps": {
   "h2": "Proofreading, in four unhurried steps",
   "items": [
@@ -59,26 +86,6 @@
    "A hand correcting a page with a gold pen",
    "A sheet of paper sliding into a navy envelope"
   ]
- },
- "checks": {
-  "h2": "Three marks on one page",
-  "intro": "Isla plans events in Edinburgh. She had already read this twice.",
-  "alt": "The work experience of Isla's CV with three mistakes marked",
-  "items": [
-   [
-    "The missing apostrophe",
-    "The needs belong to the client, so the word takes an apostrophe and an s. With several clients it would be clients’."
-   ],
-   [
-    "Two c’s and two m’s",
-    "Accommodation is misspelt so often that the wrong version has begun to look right."
-   ],
-   [
-    "A verb that wandered off",
-    "“Negotiates” is how others would describe Isla. The lines around it use the plain form, and so should this one."
-   ]
-  ],
-  "note": "Places and skills that appear twice are marked too."
  },
  "own": {
   "h2": "Six small signs and how to use them",
@@ -132,11 +139,49 @@
    ]
   ]
  },
- "answer": {
-  "h2": "What does CV proofreading include?",
-  "text": "Proofreading is the last reading before a CV leaves the house. Elegant CV does it with AI, for spelling, grammar, punctuation and details given twice. It corrects and does not rewrite. You are shown the original, the correction and the reason, and the decision is yours. Type, columns and portrait remain exactly as designed.",
-  "note": "We accept Word, PDF, ODT, RTF, TXT and HTML files, and images. A subscription is required to download the CV.",
-  "alt": "Isla reading a page by the window"
+ "compare": {
+  "h2": "Software, chatbot or professional proofreader?",
+  "intro": "It depends on how much of the line you want someone else to touch.",
+  "line": [
+   "Plan 22 events a year around each ",
+   "clients",
+   "client’s",
+   " needs."
+  ],
+  "cols": [
+   "Reader",
+   "How the line tends to come back",
+   "Time",
+   "Suited to"
+  ],
+  "rows": [
+   [
+    "Elegant CV",
+    "Corrected, once you approve",
+    "About 10 seconds",
+    "A CV that is ready to go"
+   ],
+   [
+    "Office software",
+    "Underlined, if it is noticed at all",
+    "As you type",
+    "A first draft"
+   ],
+   [
+    "Chatbot",
+    "Rewritten, often from start to finish",
+    "Seconds, then pasting",
+    "Finding other words"
+   ],
+   [
+    "Professional",
+    "Marked by hand, with a remark on tone",
+    "By appointment",
+    "A senior post"
+   ]
+  ],
+  "chat": "Create bespoke experiences for 22 clients a year.",
+  "note": "For a senior post, do both: corrections here, tone with a professional."
  },
  "checklist": {
   "h2": "The last reading: ten details",
@@ -198,49 +243,47 @@
    ]
   ]
  },
- "compare": {
-  "h2": "Software, chatbot or professional proofreader?",
-  "intro": "It depends on how much of the line you want someone else to touch.",
-  "line": [
-   "Plan 22 events a year around each ",
-   "clients",
-   "client’s",
-   " needs."
-  ],
-  "cols": [
-   "Reader",
-   "How the line tends to come back",
-   "Time",
-   "Suited to"
-  ],
+ "ats": {
+  "h2": "Will an ATS find the right words in your CV?",
+  "intro": "Recruiters and their software look a term up, much as you would in the back of a book.",
   "rows": [
    [
-    "Elegant CV",
-    "Corrected, once you approve",
-    "About 10 seconds",
-    "A CV that is ready to go"
+    "Budget",
+    "Work experience, line 3",
+    1
    ],
    [
-    "Office software",
-    "Underlined, if it is noticed at all",
-    "As you type",
-    "A first draft"
+    "Catering",
+    "Work experience, line 2",
+    1
    ],
    [
-    "Chatbot",
-    "Rewritten, often from start to finish",
-    "Seconds, then pasting",
-    "Finding other words"
+    "Suppliers",
+    "Work experience, line 3",
+    1
    ],
    [
-    "Professional",
-    "Marked by hand, with a remark on tone",
-    "By appointment",
-    "A senior post"
+    "Venue sourcing",
+    "Skills",
+    1
+   ],
+   [
+    "Risk assessment",
+    "No entry yet",
+    0
    ]
   ],
-  "chat": "Create bespoke experiences for 22 clients a year.",
-  "note": "For a senior post, do both: corrections here, tone with a professional."
+  "items": [
+   [
+    "Look it up",
+    "The ATS score sets your CV beside the advert and names the terms without an entry."
+   ],
+   [
+    "Write the entry",
+    "If you have done the work, say so in the advert's own word. One honest line is enough."
+   ]
+  ],
+  "note": "A new line deserves a new reading."
  },
  "faq": [
   [

@@ -4,7 +4,7 @@ import { clean, esc, hero, line, photo, questions, sec, tick, ticks, top } from 
 const was = ([a, x, y, z]) => `${esc(a)}<s>${esc(x)}</s> <b>${esc(y)}</b>${esc(z)}`;
 const now = ([a, b, c]) => `${esc(a)}<b>${esc(b)}</b>${esc(c)}`;
 
-export default (c, { ctas, more, caret, crumbs, updated, icon }) => ({
+export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
   hero: (p = c.phone) => hero("lp", c, ctas("hero"), `<div class="lp-bg"></div>${clean("lite").replace("<div", '<div data-in="-60px 0 -6"')}<div class="lp-hand" data-in="0 80px">${photo("lite-phone", 1100, 1774, c.alt.phone, "", true)}<div class="lp-s" data-left="${esc(p.left)}" aria-hidden="true"><header>${esc(p.name)}<span>${esc(p.left.replace("{n}", 3))}</span></header><div class="lp-bar"><i></i></div>${c.issues.map(([, l]) => `<div class="lp-c"><small>${esc(p.place)}<b>${esc(p.fixed)}</b></small><p>${was(l)}</p><em><span>${esc(p.apply)}</span><span>${esc(p.fixed)}</span></em></div>`).join("")}</div></div>`, crumbs),
 
   answer: (t = c.answer) => sec("l-answer", "pr-what", `<div><h2 id="pr-what">${esc(t.h2)}</h2><p class="pr-text">${esc(t.text)}</p><p class="b-note">${esc(t.note)}</p></div>
@@ -39,6 +39,11 @@ export default (c, { ctas, more, caret, crumbs, updated, icon }) => ({
 
   checklist: (t = c.checklist) => sec("l-list", "pr-list", `<div>${top("pr-list", t)}<p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p></div>
       <div class="l-tick" data-tally><p class="l-tally"><b data-tally-text data-text="${esc(t.count)}">${esc(t.count.replace("{n}", 0))}</b><span class="l-prog"><i data-tally-bar></i></span></p>${ticks(t)}</div>`),
+
+  // The words of a job ad as chips: blue is in the resume, a dashed line is missing.
+  ats: (t = c.ats) => sec("l-ats", "pr-ats", `${top("pr-ats", t, "is-mid")}
+      <div class="l-ad"><p><b>${esc(t.ad)}</b></p><ul>${t.words.map(([w, ok]) => `<li class="${ok ? "is-in" : "is-out"}">${ok ? tick(18) : ""}${esc(w)}<span class="sr-only">: ${esc(t.legend[ok ? 0 : 1])}</span></li>`).join("")}</ul><p class="l-legend" aria-hidden="true"><span class="is-in">${esc(t.legend[0])}</span><span class="is-out">${esc(t.legend[1])}</span></p></div>
+      <div class="l-next">${t.items.map(([h, d]) => `<div><h3>${esc(h)}</h3><p>${esc(d)}</p></div>`).join("")}<div>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div></div>`),
 
   faq: () => sec("b-faq l-faq", "pr-faq", `<h2 id="pr-faq">${esc(c.ui.faq)}</h2>
       <div>${questions(c, more, caret)}</div>

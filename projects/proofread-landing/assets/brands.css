@@ -20,12 +20,12 @@ body { --link-hover: var(--ink); --text-brand-primary: var(--ink); --bg-brand-so
 [data-brand="cv-elevator"] .pr-start { background: var(--cvelevator-cta); color: var(--text-white); box-shadow: none; }
 @media (min-width: 981px) { [data-brand="cv-elevator"] .pr-login { padding: 9px 20px; color: var(--cvelevator-cta); box-shadow: inset 0 0 0 1px var(--cvelevator-cta); } }
 
-/* Dream Resume */
-[data-brand="dream-resume"] { --ink: var(--start-cta); --act: var(--start-cta); --radius-lg: 10px; }
-[data-brand="dream-resume"] body { --tint: color-mix(in oklab, var(--start-cta) 5%, white); --chip-active: color-mix(in oklab, var(--start-cta) 9%, white); --landing-header-bg: var(--bg-primary); }
-[data-brand="dream-resume"] .pr-login { color: var(--start-cta); }
-[data-brand="dream-resume"] .pr-start { background: var(--start-cta); color: var(--text-white); }
-@media (min-width: 981px) { [data-brand="dream-resume"] .pr-login { padding: 9px 20px; border-radius: 6px; box-shadow: inset 0 0 0 1px var(--start-cta); } }
+/* Dream Resume: brand blue, orange and pale blue, as on dreamresume.app. */
+[data-brand="dream-resume"] { --blue: var(--bg-brand-solid); --ink: var(--link-hover); --act: var(--bg-brand-solid); --radius-lg: 8px; --cta-bg: var(--blue); --cta-bg-hover: var(--link-hover); }
+[data-brand="dream-resume"] body { --tint: var(--inline-cta-bg); --chip-active: var(--samples-chip-bg); --landing-header-bg: var(--bg-primary); }
+[data-brand="dream-resume"] .pr-login { color: var(--link-hover); }
+[data-brand="dream-resume"] .pr-start { border-radius: 4px; background: var(--blue); color: var(--text-white); }
+@media (min-width: 981px) { [data-brand="dream-resume"] .pr-login { padding: 9px 20px; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--border-brand); } }
 
 /* Elegant CV: lighter headings, lines instead of shadows, one orange accent. */
 [data-brand="elegant-cv"] { --ink: var(--elegantcv-link); --act: var(--elegantcv-link); --radius-lg: 5px; --radius-md: 4px; }

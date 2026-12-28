@@ -5,11 +5,12 @@
  "updated": "2026-12-27",
  "order": [
   "answer",
+  "checks",
   "steps",
   "own",
-  "checks",
   "compare",
   "checklist",
+  "hand",
   "ats",
   "faq"
  ],
@@ -26,7 +27,7 @@
  "description": "Spell check your whole CV before the interview. CV Elevator lists misspelt words, grammar slips and repeated details, and corrects each one where it stands.",
  "lead": "Walk in with a CV that reads as well as you speak. Every section is checked before you download it.",
  "alt": {
-  "page": "Hannah's CV in the Madrid template with three mistakes marked",
+  "page": "Hannah's CV in the Budapest template with three mistakes marked",
   "person": "Hannah, an operations manager in a navy suit, on her way to an interview"
  },
  "card": [
@@ -52,6 +53,31 @@
    ]
   ],
   "note": "Takes DOC, DOCX, PDF, ODT, RTF, TXT and HTML files. You'll need a subscription to download the CV."
+ },
+ "checks": {
+  "h2": "What it found on Hannah's CV",
+  "intro": "Hannah runs a warehouse and has nine years to talk about. These three would have come along to the interview.",
+  "items": [
+   [
+    "Repeated",
+    "Manchester, twice",
+    "The city sits in the address, and the postcode field added it again. One is plenty.",
+    "Close-up of the address line with Manchester written twice"
+   ],
+   [
+    "Spelling",
+    "Retail became retial",
+    "Two letters swapped, in the first sentence a recruiter reads.",
+    "Close-up of the summary with the misspelt word retial"
+   ],
+   [
+    "Spelling",
+    "Colleagues lost its a",
+    "Some words go wrong whenever you type at speed. Liaison and maintenance are others to watch.",
+    "Close-up of a line with the misspelt word collegues"
+   ]
+  ],
+  "note": "It reads for grammar as well: verbs that don't agree, a missing article, a stray comma."
  },
  "steps": {
   "h2": "Interview on Thursday? Do this today",
@@ -126,31 +152,6 @@
    ]
   ],
   "note": "Two things to know. Words such as organize are accepted with a z in Britain too. And names never change: it is the World Trade Center on every CV."
- },
- "checks": {
-  "h2": "What it found on Hannah's CV",
-  "intro": "Hannah runs a warehouse and has nine years to talk about. These three would have come along to the interview.",
-  "items": [
-   [
-    "Repeated",
-    "Manchester, twice",
-    "The city sits in the address, and the postcode field added it again. One is plenty.",
-    "Close-up of the address line with Manchester written twice"
-   ],
-   [
-    "Spelling",
-    "Retail became retial",
-    "Two letters swapped, in the first sentence a recruiter reads.",
-    "Close-up of the summary with the misspelt word retial"
-   ],
-   [
-    "Spelling",
-    "Colleagues lost its a",
-    "Some words go wrong whenever you type at speed. Liaison and maintenance are others to watch.",
-    "Close-up of a line with the misspelt word collegues"
-   ]
-  ],
-  "note": "It reads for grammar as well: verbs that don't agree, a missing article, a stray comma."
  },
  "compare": {
   "h2": "Which CV spell check leaves the least to do?",
@@ -233,6 +234,36 @@
    "Stuck for words?",
    "Read CV examples by job",
    "/resume-samples"
+  ]
+ },
+ "hand": {
+  "h2": "Check CV spelling yourself, stop by stop",
+  "intro": "A printed copy and a pen will do. Every stop has one job.",
+  "items": [
+   [
+    "07:50",
+    "Kitchen",
+    "Say every word out loud",
+    "A missing word is easier to hear than to see."
+   ],
+   [
+    "08:15",
+    "Platform",
+    "Point at the words",
+    "Your finger slows your eyes down to one word at a time."
+   ],
+   [
+    "08:30",
+    "Train",
+    "Go from the last line to the first",
+    "Without the story, misspelt words have nowhere to hide."
+   ],
+   [
+    "08:55",
+    "Lobby",
+    "Check the names once more",
+    "The company first, then the person you're about to meet."
+   ]
   ]
  },
  "ats": {

@@ -1,10 +1,11 @@
-/* Dream Resume below the hero: an evening at the kitchen table. Warm ground, amber circles, soft corners. */
-[data-brand="dream-resume"] { --amber: var(--dreamresume-accent); --warm: color-mix(in oklab, var(--amber) 8%, white); --warm-2: color-mix(in oklab, var(--amber) 20%, white); --cool: color-mix(in oklab, var(--start-cta) 6%, white); }
+/* Dream Resume below the hero: an evening at the kitchen table. White and pale blue ground, orange circles, soft corners. */
+[data-brand="dream-resume"] { --amber: var(--dreamresume-accent); --peach: color-mix(in oklab, var(--amber) 20%, white); --cool: var(--inline-cta-bg); --cool-2: var(--samples-chip-bg);
+  --aurora: radial-gradient(48% 72% at 4% 0%, color-mix(in oklab, var(--amber) 20%, transparent), transparent), radial-gradient(44% 80% at 42% 108%, color-mix(in oklab, var(--logo-pink) 26%, transparent), transparent), radial-gradient(56% 90% at 98% 20%, color-mix(in oklab, var(--bg-brand-solid) 22%, transparent), transparent); }
 [data-brand="dream-resume"] h2 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1.12; letter-spacing: -0.022em; }
 .is-mid { margin-inline: auto; text-align: center; }
 
 /* Hero: Portrait */
-.dp { background: linear-gradient(var(--bg-primary), var(--warm)); }
+.dp { background: var(--aurora) var(--bg-primary); }
 .dp-shape { position: absolute; z-index: -1; aspect-ratio: 1; border-radius: 50%; background: var(--amber); }
 .dp-maya { position: absolute; z-index: 2; width: auto; }
 .dp .rs { position: absolute; z-index: 1; transform: rotate(-5deg); }
@@ -26,6 +27,7 @@
 }
 
 /* What it finds: pieces of the resume, one lower than the other */
+.d-checks, .d-list, .d-ats { background: var(--cool); }
 .d-checks ol { margin-top: 56px; display: grid; gap: 24px; }
 .d-checks li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 400px); gap: 56px; align-items: center; }
 .d-checks .rs { width: 86%; border-radius: 10px; }
@@ -37,8 +39,8 @@
 @media (max-width: 899.98px) {
   .d-checks ol { margin-top: 32px; gap: 48px; }
   .d-checks li { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-  .d-checks li .rs { width: 100%; margin: 0; aspect-ratio: 300 / 150 !important; }
-  .d-checks .rs-in { width: 146.7%; right: auto; } /* larger letters: the end of the line leaves the piece */
+  .d-checks li .rs { width: 100%; max-width: 560px; margin: 0; aspect-ratio: 300 / 150 !important; }
+  .d-checks .rs-in { width: 120%; right: auto; } /* larger letters: the end of the line leaves the piece */
 }
 
 /* Where typos hide: the picked part of the resume stays in the light */
@@ -49,11 +51,11 @@
 .d-spots b { font-size: 20px; line-height: 26px; }
 .d-spots span { color: var(--link-muted); }
 .d-spots [aria-pressed="true"] { background: var(--bg-primary); box-shadow: var(--card); }
-.d-spots [aria-pressed="true"] b { color: var(--start-cta); }
+.d-spots [aria-pressed="true"] b { color: var(--link-hover); }
 .d-page { position: relative; border-radius: 4px; box-shadow: var(--soft); }
 .d-page .rs { box-shadow: none; }
 .d-lights { position: absolute; inset: 0; overflow: hidden; border-radius: 4px; }
-.d-lights i { position: absolute; border-radius: 8px; box-shadow: 0 0 0 3px var(--amber), 0 0 0 1200px rgb(20 24 60 / 0.62); opacity: 0; transition: opacity 250ms ease; }
+.d-lights i { position: absolute; border-radius: 8px; box-shadow: 0 0 0 3px var(--amber), 0 0 0 1200px rgb(20 24 60 / 0.5); opacity: 0; transition: opacity 250ms ease; }
 [data-now="0"] .d-lights i:nth-child(1), [data-now="1"] .d-lights i:nth-child(2), [data-now="2"] .d-lights i:nth-child(3), [data-now="3"] .d-lights i:nth-child(4), [data-now="4"] .d-lights i:nth-child(5) { opacity: 1; }
 @media (max-width: 1099.98px) and (min-width: 768px) { .d-own { grid-template-columns: minmax(0, 1fr) minmax(0, 380px); gap: 40px; } }
 @media (max-width: 767.98px) {
@@ -64,7 +66,7 @@
   .d-spots button { min-height: 44px; padding: 10px 16px; align-content: center; border-radius: 22px; background: var(--bg-primary); }
   .d-spots b { font-size: 16px; line-height: 24px; }
   .d-spots span { position: absolute; left: 0; right: 0; bottom: 0; height: 76px; text-align: center; text-wrap: balance; opacity: 0; transition: opacity 150ms ease; pointer-events: none; }
-  .d-spots [aria-pressed="true"] { background: var(--start-cta); box-shadow: none; }
+  .d-spots [aria-pressed="true"] { background: var(--blue); box-shadow: none; }
   .d-spots [aria-pressed="true"] b { color: var(--text-white); }
   .d-spots [aria-pressed="true"] span { opacity: 1; }
 }
@@ -77,19 +79,18 @@
 @media (max-width: 767.98px) { .d-photo { margin-inline: calc(var(--gutter) * -1); border-radius: 0; } .d-photo img { height: 340px; object-position: 62% 0; } .d-card { width: 100%; margin-top: -56px; padding: 28px 24px; } }
 
 /* Steps: one evening on one line */
-.d-steps { background: var(--warm); }
 .d-steps ol { margin-top: 56px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
 .d-steps li { position: relative; text-align: center; }
 .d-steps li:not(:last-child)::before { content: ""; position: absolute; top: 104px; left: calc(50% + 104px); width: calc(100% + 32px - 208px); border-top: 3px dotted var(--amber); }
-.d-plate { position: relative; width: 208px; height: 208px; margin: 0 auto 24px; display: flex; align-items: center; justify-content: center; gap: 10px; border-radius: 50%; background: var(--warm-2); }
+.d-plate { position: relative; width: 208px; height: 208px; margin: 0 auto 24px; display: flex; align-items: center; justify-content: center; gap: 10px; border-radius: 50%; background: var(--cool-2); }
 .d-plate > span { position: relative; padding: 14px 16px; display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; background: var(--bg-primary); box-shadow: var(--card); font-size: 15px; line-height: 20px; white-space: nowrap; }
 .d-plate .d-file { padding: 20px 22px; display: grid; justify-items: center; }
-.d-plate .d-run { background: var(--start-cta); color: var(--text-white); font-weight: 600; }
+.d-plate .d-run { background: var(--blue); color: var(--text-white); font-weight: 600; }
 .d-plate .d-swap { padding: 16px 20px; font-size: 18px; }
 .d-plate .d-swap svg { color: var(--link-muted); }
 .d-plate .d-yes { position: absolute; right: 22px; bottom: 44px; width: 36px; height: 36px; padding: 0; justify-content: center; border-radius: 50%; background: var(--ok); color: var(--text-white); }
 .d-plate .d-out { padding: 18px 16px; display: grid; justify-items: center; }
-.d-plate .d-file svg, .d-plate .d-out svg { color: var(--start-cta); }
+.d-plate .d-file svg, .d-plate .d-out svg { color: var(--link-hover); }
 .d-when { width: max-content; margin: 0 auto 8px; font-size: 15px; line-height: 22px; font-weight: 700; color: color-mix(in oklab, var(--amber) 48%, var(--wordmark)); }
 .d-steps li h3 + p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--link-muted); }
 @media (max-width: 1099.98px) { .d-steps ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; } .d-steps li:nth-child(2)::before { display: none; } }
@@ -108,10 +109,10 @@
 /* Four kinds of help */
 .d-compare ul { margin: 48px 0 32px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; }
 .d-art { position: relative; height: 260px; margin-bottom: 20px; padding: 32px; display: flex; flex-direction: column; justify-content: center; gap: 12px; overflow: hidden; border-radius: 16px; font-size: 18px; line-height: 28px; }
-.d-compare li:nth-child(1) .d-art { background: var(--warm-2); }
-.d-compare li:nth-child(2) .d-art { background: var(--cool); }
+.d-compare li:nth-child(1) .d-art { background: var(--peach); }
+.d-compare li:nth-child(2) .d-art { background: var(--cool-2); }
 .d-compare li:nth-child(3) .d-art { background: color-mix(in oklab, var(--logo-pink) 10%, white); }
-.d-compare li:nth-child(4) .d-art { background: rgb(241 237 230); }
+.d-compare li:nth-child(4) .d-art { background: var(--bg-secondary); }
 .d-line { padding: 20px 24px; border-radius: 10px; background: var(--bg-primary); box-shadow: var(--card); }
 .d-line .is-now { margin: 0 -2px; padding: 0 2px; border-radius: 3px; background: var(--ok-bg); color: var(--ok); font-weight: 600; }
 .d-art .fc { position: static; align-self: center; margin-top: -24px; }
@@ -128,8 +129,22 @@
 .d-compare > .b-note { font-size: 17px; line-height: 27px; font-weight: 600; color: var(--wordmark); }
 @media (max-width: 767.98px) { .d-compare ul { margin-top: 32px; grid-template-columns: minmax(0, 1fr); } .d-art { height: 220px; padding: 20px 16px; font-size: 16px; line-height: 25px; } .d-line { padding: 16px 18px 24px; } }
 
+/* The checklist: three notes on the fridge */
+.d-notes { margin: 64px 0 48px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; align-items: start; }
+.d-notes .t-group { --t-radius: 50%; position: relative; padding: 40px 28px 20px; border-radius: 4px; background: var(--bg-primary); box-shadow: var(--card); }
+.d-notes .t-group:nth-child(1) { rotate: -1.4deg; }
+.d-notes .t-group:nth-child(2) { margin-top: 32px; rotate: 1deg; }
+.d-notes .t-group:nth-child(3) { rotate: -0.6deg; }
+.d-notes .t-group::before { content: ""; position: absolute; left: 50%; top: -14px; width: 28px; height: 28px; margin-left: -14px; border-radius: 50%; background: var(--amber); box-shadow: var(--card); }
+.d-notes .t-group:nth-child(2)::before { background: var(--blue); }
+.d-notes .t-group:nth-child(3)::before { background: var(--logo-pink); }
+.d-notes h3 { margin-bottom: 8px; }
+.d-notes .t-group label { min-height: 48px; padding: 12px 0; }
+.d-list .b-link { text-align: center; }
+@media (max-width: 1099.98px) { .d-notes { margin: 48px auto 32px; max-width: 520px; grid-template-columns: minmax(0, 1fr); gap: 36px; } .d-notes .t-group:nth-child(2) { margin-top: 0; } }
+@media (max-width: 639.98px) { .d-notes .t-group { padding: 32px 20px 16px; } }
+
 /* By hand: four photos, every second one lower */
-.d-hand { background: var(--warm); }
 .d-hand ul { margin-top: 48px; padding-bottom: 48px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .d-hand li:nth-child(even) { translate: 0 48px; }
 .d-hand img { width: 100%; height: auto; aspect-ratio: 4 / 5; margin-bottom: 20px; object-fit: cover; border-radius: 16px; }
@@ -144,11 +159,11 @@
 .d-post mark { padding: 3px 10px 4px; border-radius: 8px; color: inherit; font-weight: 600; white-space: nowrap; }
 .d-post mark svg { margin-inline-end: 6px; }
 .d-post mark.is-in { background: color-mix(in oklab, var(--amber) 34%, white); }
-.d-post mark.is-out { background: none; box-shadow: inset 0 0 0 1.5px var(--start-cta); color: var(--start-cta); }
+.d-post mark.is-out { background: none; box-shadow: inset 0 0 0 1.5px var(--link-hover); color: var(--link-hover); }
 .d-legend { margin-top: 28px; padding-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 24px; border-top: 1px solid var(--rule); font-size: 15px; line-height: 22px; }
 .d-legend span { background: none; display: flex; align-items: center; gap: 8px; }
 .d-legend span::before { content: ""; width: 18px; height: 18px; border-radius: 5px; background: color-mix(in oklab, var(--amber) 34%, white); }
-.d-legend .is-out::before { background: none; box-shadow: inset 0 0 0 1.5px var(--start-cta); }
+.d-legend .is-out::before { background: none; box-shadow: inset 0 0 0 1.5px var(--link-hover); }
 .d-ats dl { margin: 28px 0 32px; display: grid; gap: 20px; }
 .d-ats dt { font-size: 19px; line-height: 26px; font-weight: 700; }
 .d-ats dd { margin-top: 4px; font-size: 17px; line-height: 26px; color: var(--link-muted); }
@@ -156,14 +171,13 @@
 @media (max-width: 899.98px) { .d-ats { grid-template-columns: minmax(0, 1fr); gap: 40px; } .d-post { order: 2; padding: 32px 24px; font-size: 18px; line-height: 36px; } .d-ats .pr-cta { width: 100%; } }
 
 /* Questions on cards */
-.d-faq { background: var(--cool); }
 .d-faq h2 { max-width: 760px; margin: 0 auto 32px; text-align: center; }
 .d-faq > div { max-width: 800px; margin-inline: auto; display: grid; gap: 10px; }
-.d-faq details { padding: 0 28px; border: 0; border-radius: 12px; background: var(--bg-primary); }
+.d-faq details { padding: 0 28px; border: 0; border-radius: 12px; background: var(--cool); }
 @media (max-width: 767.98px) { .d-faq details { padding: 0 18px; } }
 
 /* The end */
-.d-band { position: relative; isolation: isolate; overflow: hidden; min-height: 480px; padding: 64px var(--gutter); display: grid; align-items: center; background: var(--warm); }
+.d-band { position: relative; isolation: isolate; overflow: hidden; min-height: 480px; padding: 64px var(--gutter); display: grid; align-items: center; background: var(--aurora) var(--bg-primary); }
 .d-band > div:first-child { position: relative; z-index: 1; max-width: 520px; }
 .d-band .pr-text { margin: 12px 0 32px; }
 .d-band-art { position: absolute; z-index: -1; right: var(--gutter); top: 0; bottom: 0; width: 520px; }

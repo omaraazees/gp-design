@@ -41,7 +41,7 @@
 }
 
 /* The answer, with a pile of three cards to try. Without the script the cards are one below the other. */
-.l-answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 88px; align-items: center; }
+.l-answer { background: var(--pale); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 88px; align-items: center; }
 .l-answer .pr-text { margin: 20px 0; }
 .l-deck-top { min-height: 24px; margin-bottom: 16px; display: flex; justify-content: space-between; gap: 16px; font-size: 16px; line-height: 24px; }
 .l-deck-top span { flex: none; color: var(--link-muted); font-variant-numeric: tabular-nums; }
@@ -117,13 +117,12 @@
 
 /* Three rules: three tall panels with a close-up at the bottom */
 .l-checks ol { margin: 48px 0 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.l-checks li { height: 540px; padding: 36px 0 0 36px; display: flex; flex-direction: column; overflow: hidden; border-radius: 28px; }
+.l-checks li { height: 568px; padding: 36px 0 0 36px; display: flex; flex-direction: column; overflow: hidden; border-radius: 28px; }
 .l-checks li:nth-child(1) { background: var(--blue); color: var(--text-white); }
 .l-checks li:nth-child(2) { background: var(--pale); }
 .l-checks li:nth-child(3) { background: var(--wordmark); color: var(--text-white); }
 .l-checks h3 { padding-right: 32px; font-size: 28px; line-height: 34px; letter-spacing: -0.018em; }
 .l-checks li p { margin-top: 12px; padding-right: 32px; font-size: 17px; line-height: 26px; }
-.l-checks li:nth-child(3) .rs-in { top: -7%; }
 .l-checks .rs { width: 480px; flex: none; margin-top: auto; border-radius: 18px 0 0 0; }
 @media (max-width: 1099.98px) { .l-checks ol { grid-template-columns: minmax(0, 1fr); gap: 16px; } .l-checks li { height: auto; padding: 32px 0 0 32px; } .l-checks .rs { width: calc(100% + 24px); margin-top: 28px; } }
 @media (max-width: 639.98px) { .l-checks ol { margin-top: 32px; } .l-checks li { padding: 28px 0 0 24px; border-radius: 22px; } .l-checks h3 { font-size: 24px; line-height: 30px; } .l-checks .rs { width: calc(100% + 40px); } }
@@ -185,6 +184,29 @@
   .l-compare tbody tr { padding: 24px 0; }
   .l-says { margin: 6px 0 10px; }
   .l-compare td small { display: inline; font-size: inherit; color: var(--link-muted); }
+}
+
+/* The words of a job ad as big chips */
+.l-ats { background: var(--pale); }
+.l-ad { margin-top: 48px; padding: 48px; border-radius: 32px; background: var(--blue); color: var(--text-white); }
+.l-ad > p:first-child { font-size: 26px; line-height: 32px; letter-spacing: -0.015em; }
+.l-ad ul { margin: 28px 0 32px; display: flex; flex-wrap: wrap; gap: 14px; }
+.l-ad li { min-height: 64px; padding: 0 26px; display: inline-flex; align-items: center; gap: 10px; border-radius: 32px; font-size: 24px; line-height: 32px; font-weight: 600; letter-spacing: -0.012em; }
+.l-ad .is-in { background: var(--bg-primary); color: var(--ink); }
+.l-ad .is-out { box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.75); }
+.l-legend { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; line-height: 24px; }
+.l-legend span { display: inline-flex; align-items: center; gap: 8px; background: none !important; box-shadow: none !important; color: inherit !important; }
+.l-legend span::before { content: ""; width: 26px; height: 16px; border-radius: 8px; background: var(--bg-primary); }
+.l-legend .is-out::before { background: none; box-shadow: inset 0 0 0 2px rgb(255 255 255 / 0.75); }
+.l-next { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; align-items: start; }
+.l-next h3 + p { margin-top: 6px; font-size: 17px; line-height: 26px; color: var(--link-muted); }
+.l-next .b-note { margin-top: 12px; }
+@media (max-width: 899.98px) {
+  .l-ad { margin-top: 32px; padding: 28px 20px; border-radius: 24px; }
+  .l-ad ul { margin: 20px 0 24px; gap: 10px; }
+  .l-ad li { min-height: 48px; padding: 0 18px; font-size: 18px; line-height: 24px; }
+  .l-next { margin-top: 28px; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .l-next .pr-cta { width: 100%; }
 }
 
 /* Ten ticks, as a list on a phone */

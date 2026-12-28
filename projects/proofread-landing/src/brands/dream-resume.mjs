@@ -1,5 +1,5 @@
 // Dream Resume: an evening at the kitchen table. Warm photos, big pieces of the resume, round amber shapes.
-import { arrow, clean, esc, fix, hero, line, page, photo, questions, sec, tick, top } from "./parts.mjs";
+import { arrow, clean, esc, fix, hero, line, page, photo, questions, sec, tick, ticks, top } from "./parts.mjs";
 
 const card = (art, h, d) => `<li><div class="d-art" aria-hidden="true">${art}</div><h3>${esc(h)}</h3><p>${esc(d)}</p></li>`;
 
@@ -7,7 +7,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
   hero: () => hero("dp", c, ctas("hero"), `<div class="dp-shape" data-in="0 0"></div>${page("dream", c.alt.page, "is-hero").replace("<div", '<div data-in="0 60px 4"')}${photo("dream-maya", 960, 1208, c.alt.person, "dp-maya", true).replace("<img", '<img data-in="48px 0"')}${fix(c.card, 2)}`, crumbs),
 
   checks: (t = c.checks) => sec("d-checks", "pr-checks", `${top("pr-checks", t)}
-      <ol>${t.items.map(([h, d, alt], i) => `<li data-proof>${line("dream", i, alt, i ? "" : "is-dark")}<div><h3>${esc(h)}</h3><p class="pr-text">${esc(d)}</p></div></li>`).join("")}</ol>`),
+      <ol>${t.items.map(([h, d, alt], i) => `<li data-proof>${line("dream", i, alt)}<div><h3>${esc(h)}</h3><p class="pr-text">${esc(d)}</p></div></li>`).join("")}</ol>`),
 
   own: (t = c.own) => sec("d-own", "pr-own", `<div class="d-own-text">${top("pr-own", t)}
         <div class="d-spots">${t.items.map(([h, d], i) => `<button type="button" data-pick="${i}" aria-pressed="${!i}"><b>${esc(h)}</b><span>${esc(d)}</span></button>`).join("")}</div></div>
@@ -35,6 +35,11 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
 
   hand: (t = c.hand) => sec("d-hand", "pr-hand", `${top("pr-hand", t)}
       <ul>${t.items.map(([img, h, d, alt]) => `<li>${photo(img, img === "dream-turn" ? 660 : 900, img === "dream-turn" ? 660 : 900, alt)}<h3>${esc(h)}</h3><p>${esc(d)}</p></li>`).join("")}</ul>`),
+
+  // Three notes on the fridge, each held by a magnet.
+  checklist: (t = c.checklist) => sec("d-list", "pr-list", `${top("pr-list", t, "is-mid")}
+      <div class="d-notes">${ticks(t)}</div>
+      <p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p>`),
 
   ats: (t = c.ats) => sec("d-ats", "pr-ats", `<div class="d-post" aria-hidden="true"><p class="d-post-title">${esc(t.post[0])}</p><p>${t.post[1].map((x) => (Array.isArray(x) ? `<mark class="${x[1] ? "is-in" : "is-out"}">${x[1] ? tick(14) : ""}${esc(x[0])}</mark>` : esc(x))).join("")}</p><p class="d-legend"><span class="is-in">${esc(t.legend[0])}</span><span class="is-out">${esc(t.legend[1])}</span></p></div>
       <div>${top("pr-ats", t)}<dl>${t.items.map(([h, d]) => `<div><dt>${esc(h)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div>`),

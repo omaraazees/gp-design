@@ -28,6 +28,10 @@ export default (c, { ctas, upload, more, caret, crumbs, updated }) => ({
   checklist: (t = c.checklist) => sec("e-list", "pr-list", `${photo("elevator-talk", 2000, 1125, t.alt)}
       <div class="e-sheet">${top("pr-list", t)}${ticks(t)}<p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p></div>`),
 
+  // The way to the interview as a departure board: one stop, one thing to check.
+  hand: (t = c.hand) => sec("e-hand", "pr-hand", `${top("pr-hand", t)}
+      <ol class="e-board">${t.items.map(([time, stop, h, d]) => `<li><time>${esc(time)}</time><p class="e-stop">${esc(stop)}</p><div><h3>${esc(h)}</h3><p>${esc(d)}</p></div></li>`).join("")}</ol>`),
+
   ats: (t = c.ats) => sec("e-ats", "pr-ats", `${top("pr-ats", t)}
       <table role="table"><thead role="rowgroup"><tr role="row">${t.cols.map((x) => `<th scope="col" role="columnheader">${esc(x)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${t.rows.map(([ad, cv, ok]) => `<tr role="row" class="${ok ? "is-ok" : "is-gap"}"><th scope="row" role="rowheader">${esc(ad)}</th><td role="cell"><i aria-hidden="true">${ok ? tick(18) : ""}</i>${esc(cv)}</td></tr>`).join("")}</tbody></table>
       <div class="e-do">${t.items.map(([h, d]) => `<div><h3>${esc(h)}</h3><p>${esc(d)}</p></div>`).join("")}<div>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div></div>`),

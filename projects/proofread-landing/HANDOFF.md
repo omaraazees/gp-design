@@ -5,10 +5,10 @@ Landing page for the Proofread resume feature. Resumedone in the 54 languages of
 | Brand | Route | Main query | Order of the sections |
 | --- | --- | --- | --- |
 | Resumedone | `/ai-resume-proofreader` | ai resume proofreader | answer, checks, steps, compare, checklist, hand, ats, faq |
-| Dream Resume | `/ai-resume-proofreader` | resume typo checker | checks, own, answer, steps, compare, hand, ats, faq |
-| CV Lite | `/ai-resume-proofreader` | resume grammar checker | answer, own, checks, hand, steps, compare, checklist, faq |
-| CV Elevator | `/ai-cv-proofreader` | cv spell checker | answer, steps, own, checks, compare, checklist, ats, faq |
-| Elegant CV | `/ai-cv-proofreader` | cv proofreading | steps, checks, own, answer, checklist, hand, compare, faq |
+| Dream Resume | `/ai-resume-proofreader` | resume typo checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
+| CV Lite | `/ai-resume-proofreader` | resume grammar checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
+| CV Elevator | `/ai-cv-proofreader` | cv spell checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
+| Elegant CV | `/ai-cv-proofreader` | cv proofreading | answer, checks, steps, own, compare, checklist, hand, ats, faq |
 
 The main queries of the four new brands are a choice of ours, without search volumes. The routes of those brands were not checked against their live sites.
 
@@ -44,16 +44,18 @@ Three sections were compared as variants on 25 Dec 2026:
 
 ## The four other brands
 
-Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. The types of section are the same, and each brand has its own hero, pictures, layout, order and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
+Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. Since 28 Dec 2026 all pages have the same sections in the same order, so that they can be reviewed side by side. The four brands have one more section, `own`, that no other brand has. Each brand has its own hero, pictures, layout and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
 
 | Brand | Idea | Hero | Sections of its own kind |
 | --- | --- | --- | --- |
-| Dream Resume | An evening at the kitchen table | Portrait: Maya next to her resume | Overlapping pieces of the resume, five buttons that light up one part of it, steps as cooking times, a job ad with marked words |
-| CV Lite | On the phone | In hand: the corrections on a phone | A pile of correction cards to tap, a switch between current and past job, close-ups in three panels, steps as phone screens, a checklist that counts |
-| CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, advert next to CV |
-| Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, every answer open |
+| Dream Resume | An evening at the kitchen table | Portrait: Maya next to her resume | Overlapping pieces of the resume, five buttons that light up one part of it, steps as cooking times, a checklist on three notes on the fridge, a job ad with marked words |
+| CV Lite | On the phone | In hand: the corrections on a phone | A pile of correction cards to tap, a switch between current and past job, close-ups in three panels, steps as phone screens, a checklist that counts, the words of a job ad as chips |
+| CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, checks by hand on a departure board, advert next to CV |
+| Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, the words of the advert as the index of a book, every answer open |
 
 - Rejected on 27 Dec 2026: Spot it, Letter by letter, Tense switch, Sentence map, The lift, UK or US, In the margin and One mark as heroes (drawn, without people or the real template), and Fan, Close-up, Layers and Portrait (Elegant CV).
+- Every brand shows its resume in the Budapest template, asked on 28 Dec 2026, each with its own person, mistakes and accent (a `resume-accent` color of the design system). `tools/resumes.mjs` holds the content, draws the pictures and writes the places of the mistakes to `src/brands/resumes.json`. Run it again after a change of the content.
+- Dream Resume uses the colors of dreamresume.app, checked on 28 Dec 2026, through tokens: `bg-brand-solid` for Upload, `dreamresume-accent` for Create, `inline-cta-bg` and `samples-chip-bg` for the pale grounds. `design-system/brands.css` still sets its first button to `start-cta`, a darker blue that belongs to one modal, so `assets/brands.css` overrides it. The text on orange is dark as in the design system; the live site has white, at 2.1:1.
 - The people, hands and rooms are AI-generated pictures of people who do not exist. Names and addresses are fictional.
 - The phone in the CV Lite hero and steps is an illustration of the panel, not a screenshot.
 - `cv-lite`, `dream-resume` and the others share no section markup, so a change in one brand cannot break another.
@@ -120,9 +122,10 @@ Hero, the sections of `order`, closing buttons. The names in `order`:
 - `checklist`: 10 points in three groups, what the tool does, what the template does, what is left for the reader. The boxes can be ticked, nothing is saved
 - `hand`: four habits to proofread by hand, and typos that are real words
 - `ats`: what to do after the typos: ATS score and tailoring
+- `own`: only on the four brands: five places where typos hide, tense, UK and US spelling, six punctuation marks
 - `faq`: questions. 13 for Resumedone, 8 for the others
 
-The four brands were written separately, so that they are not duplicate pages. Between two brands at most 0.9% of the phrases of five words are the same.
+The four brands were written separately, so that they are not duplicate pages. Between two brands at most 0.8% of the phrases of five words are the same.
 
 ## Demo
 

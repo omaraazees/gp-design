@@ -4,12 +4,13 @@
  "updated": "2026-12-27",
  "order": [
   "answer",
-  "own",
   "checks",
-  "hand",
   "steps",
+  "own",
   "compare",
   "checklist",
+  "hand",
+  "ats",
   "faq"
  ],
  "crumb": "Resume grammar checker",
@@ -81,6 +82,68 @@
    "That's the whole check. Yours works the same way."
   ],
   "again": "Start over"
+ },
+ "checks": {
+  "h2": "Three rules it checks on every line",
+  "intro": "Up close, from the same resume.",
+  "items": [
+   [
+    "Verbs agree",
+    "“Lead” and “answers” can't share a bullet. Same job, same form.",
+    "Close-up of the line Lead a team of 12 and answers 60 calls a day"
+   ],
+   [
+    "Words are spelled right",
+    "“Responce” sounds fine in your head. That's why it stays.",
+    "Close-up of the line with the misspelled word responce"
+   ],
+   [
+    "Nouns that describe stay singular",
+    "Customer questions, not customers questions. The first word only describes the second.",
+    "Close-up of the line Solved most customers questions"
+   ]
+  ],
+  "note": "Skills or cities that you entered twice are flagged too."
+ },
+ "steps": {
+  "h2": "Four screens from start to finish",
+  "items": [
+   [
+    "Add your resume",
+    "Pick a file or take a photo. Or fill in a template."
+   ],
+   [
+    "Tap Proofread resume",
+    "You'll find it in Finish it, the last step."
+   ],
+   [
+    "Accept or dismiss",
+    "Each card shows the rule. You make the call."
+   ],
+   [
+    "Download",
+    "PDF to apply. Word if a recruiter asks for it."
+   ]
+  ],
+  "art": {
+   "add": "Add your resume",
+   "ways": [
+    "Choose a file",
+    "Take a photo",
+    "Start empty"
+   ],
+   "finish": "Finish it",
+   "tools": [
+    "Proofread resume",
+    "ATS score",
+    "Download"
+   ],
+   "ready": "Your resume is ready",
+   "formats": [
+    "PDF",
+    "Word"
+   ]
+  }
  },
  "own": {
   "h2": "Current job or past job? Flip the tense",
@@ -164,107 +227,6 @@
    ]
   },
   "note": "Skip “I” and “was responsible for”. Open with the verb."
- },
- "checks": {
-  "h2": "Three rules it checks on every line",
-  "intro": "Up close, from the same resume.",
-  "items": [
-   [
-    "Verbs agree",
-    "“Lead” and “answers” can't share a bullet. Same job, same form.",
-    "Close-up of the line Lead a team of 12 and answers 60 calls a day"
-   ],
-   [
-    "Words are spelled right",
-    "“Responce” sounds fine in your head. That's why it stays.",
-    "Close-up of the line with the misspelled word responce"
-   ],
-   [
-    "Nouns that describe stay singular",
-    "Customer questions, not customers questions. The first word only describes the second.",
-    "Close-up of the line Solved most customers questions"
-   ]
-  ],
-  "note": "Skills or cities that you entered twice are flagged too."
- },
- "hand": {
-  "h2": "Check resume grammar with a pen",
-  "intro": "Four passes. Look for one thing each time.",
-  "alt": "Sarah underlining verbs on a printed page with a blue pen",
-  "items": [
-   [
-    "Write now or then",
-    "Do it in the margin, next to each job. That settles the tense.",
-    [
-     "then",
-     "Handled orders and refunds."
-    ]
-   ],
-   [
-    "Underline the verbs",
-    "Read only those. The odd one gives itself away.",
-    [
-     "",
-     "<u>Trained</u> staff, <u>answer</u> calls, <u>wrote</u> guides."
-    ]
-   ],
-   [
-    "Put “I” in front",
-    "“I managed” works. “I managing” doesn't, so fix that line.",
-    [
-     "I",
-     "managing the front desk"
-    ]
-   ],
-   [
-    "Check after every number",
-    "More than one needs a plural: 60 calls, two years.",
-    [
-     "",
-     "five new <u>hire</u>"
-    ]
-   ]
-  ]
- },
- "steps": {
-  "h2": "Four screens from start to finish",
-  "items": [
-   [
-    "Add your resume",
-    "Pick a file or take a photo. Or fill in a template."
-   ],
-   [
-    "Tap Proofread resume",
-    "You'll find it in Finish it, the last step."
-   ],
-   [
-    "Accept or dismiss",
-    "Each card shows the rule. You make the call."
-   ],
-   [
-    "Download",
-    "PDF to apply. Word if a recruiter asks for it."
-   ]
-  ],
-  "art": {
-   "add": "Add your resume",
-   "ways": [
-    "Choose a file",
-    "Take a photo",
-    "Start empty"
-   ],
-   "finish": "Finish it",
-   "tools": [
-    "Proofread resume",
-    "ATS score",
-    "Download"
-   ],
-   "ready": "Your resume is ready",
-   "formats": [
-    "PDF",
-    "Word"
-   ]
-  }
  },
  "compare": {
   "h2": "Same bullet, four grammar tools",
@@ -355,6 +317,99 @@
    "Look at sample resumes",
    "/resume-samples"
   ]
+ },
+ "hand": {
+  "h2": "Check resume grammar with a pen",
+  "intro": "Four passes. Look for one thing each time.",
+  "alt": "Sarah underlining verbs on a printed page with a blue pen",
+  "items": [
+   [
+    "Write now or then",
+    "Do it in the margin, next to each job. That settles the tense.",
+    [
+     "then",
+     "Handled orders and refunds."
+    ]
+   ],
+   [
+    "Underline the verbs",
+    "Read only those. The odd one gives itself away.",
+    [
+     "",
+     "<u>Trained</u> staff, <u>answer</u> calls, <u>wrote</u> guides."
+    ]
+   ],
+   [
+    "Put “I” in front",
+    "“I managed” works. “I managing” doesn't, so fix that line.",
+    [
+     "I",
+     "managing the front desk"
+    ]
+   ],
+   [
+    "Check after every number",
+    "More than one needs a plural: 60 calls, two years.",
+    [
+     "",
+     "five new <u>hire</u>"
+    ]
+   ]
+  ]
+ },
+ "ats": {
+  "h2": "Does your resume use the words an ATS looks for?",
+  "intro": "The job ad tells you which ones. Here is one ad, held next to Sarah's resume.",
+  "ad": "Support Team Lead, Seattle",
+  "words": [
+   [
+    "Zendesk",
+    1
+   ],
+   [
+    "Live chat",
+    1
+   ],
+   [
+    "Coaching",
+    1
+   ],
+   [
+    "Response time",
+    1
+   ],
+   [
+    "Help center",
+    1
+   ],
+   [
+    "Salesforce",
+    0
+   ],
+   [
+    "Phone support",
+    1
+   ],
+   [
+    "Shift planning",
+    0
+   ]
+  ],
+  "legend": [
+   "In the resume",
+   "Missing"
+  ],
+  "items": [
+   [
+    "Find what's missing",
+    "Add the ad to the ATS score in CV Lite and it lists the words you left out."
+   ],
+   [
+    "Add only what's true",
+    "Used Salesforce? Put it in a bullet, verb first. Never used it? Skip it."
+   ]
+  ],
+  "note": "New bullet, new check. It takes seconds."
  },
  "faq": [
   [
