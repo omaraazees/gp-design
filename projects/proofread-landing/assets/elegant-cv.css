@@ -250,6 +250,8 @@
   .g-end { width: min(82%, 420px); }
 }
 @media (max-width: 639.98px) { .g-band .pr-ctas a { width: 100%; } }
+/* Wider than a phone, two full-width buttons are too long for two words: side by side, up to the two-column layout. */
+@media (min-width: 480px) and (max-width: 899.98px) { :is(.g-hero, .g-band) .pr-ctas { width: max-content; grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Motion. The last look is the static one, so nothing is missing without it. */
 :is(.g-type, svg .g-sheet, .g-drop) { transform-box: fill-box; transform-origin: center; }
