@@ -64,6 +64,7 @@ Requested: a way to start with AI in three places on every sample page. **This s
 - **Banner layout.** Button row max 640 px; below 720 px the buttons stack, max 400 px.
 - **Banner order.** Secondary (Use this template) on the left, primary (Create my resume with AI) on the right. Stacked on phones in the same order.
 - **Banner icons** (28 Dec 2026), Phosphor strokes, 20 px, 10 px before the label. Create my resume with AI has the `file-plus` from the CV templates pages: on hover the page tips 6 degrees and its plus grows to 1.3. Use this template has `pencil-simple`: on hover the pencil leans 8 degrees and draws a line under itself. Both use `--spring-soft` for 550 ms in and 260 ms ease-out back, as transitions, so leaving early turns them around. With reduced motion nothing moves; the line only appears. Touch has no hover, so the icons are still.
+- **What to include.** The number tile and its text are centred on each other (28 Dec 2026), at every width.
 - **Tracking** (`data-track`): `sample_sidebar_create_ai`, `sample_sidebar_use_template`, `sample_preview_open`, `sample_popup_create_ai`, `sample_popup_use_content`, `sample_bar_create_ai`. The banner keeps `sample_cta_use_template` and `sample_cta_create_resume`.
 - The breadcrumb and See all IT samples now link to the hub.
 - Checked in Chromium at 1440, 768, 390 and 320 px, EN and FR. Still to check on a real iPhone: scroll lock behind the popup.
