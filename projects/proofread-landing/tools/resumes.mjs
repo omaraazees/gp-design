@@ -1,5 +1,5 @@
 // Draws the resumes of Dream Resume, CV Lite, CV Elevator and Elegant CV in the Budapest template of the design system, once with the mistakes and once corrected.
-// Writes the pictures to assets/photo and the places of the mistakes to src/brands/resumes.json, which parts.mjs reads.
+// Writes the pictures to assets/photo, the page without words for the share image to og/resumes, and the places of the mistakes to src/brands/resumes.json, which parts.mjs reads.
 // Run after a change here or in the template: NODE_PATH=$(npm root -g) node projects/proofread-landing/tools/resumes.mjs [brand ...]   (needs Playwright, and cwebp or Python with Pillow)
 import fs from "node:fs";
 import http from "node:http";
@@ -7,6 +7,7 @@ import path from "node:path";
 import { createRequire } from "node:module";
 import { execFileSync } from "node:child_process";
 import { css, sheet } from "../src/budapest.mjs";
+import { bars } from "../og/bars.mjs";
 
 const HERE = path.dirname(new URL(import.meta.url).pathname), LANDING = path.join(HERE, ".."), PHOTO = path.join(LANDING, "assets/photo"), PLACES = path.join(LANDING, "src/brands/resumes.json");
 const { chromium } = createRequire(import.meta.url)(path.join(process.env.NODE_PATH ?? "", "playwright"));
@@ -118,6 +119,7 @@ for (const name of names) {
     const clip = ([x, y, width, height]) => ({ x, y, width, height });
     await shot(`${name}-page`, { x: 0, y: 0, width: 794, height: 1123 }, [1300, 1839]);
     for (const [i, b] of PEOPLE[name].boxes.entries()) await shot(PEOPLE[name].together ? `${name}-lines` : `${name}-line-${i}`, clip(b), [b[2] * 3, b[3] * 3]);
+    if (!right) { await tab.evaluate(bars, await tab.evaluateHandle(() => document.querySelector(".bp"))); const png = path.join(tmp, `${name}.png`); await tab.screenshot({ path: png }); save(png, `../../og/resumes/${name}`, [1588, 2246]); }
     if (process.env.KEEP) await tab.screenshot({ path: `/tmp/bp-${name}-${right}.png` });
     await tab.close();
   }

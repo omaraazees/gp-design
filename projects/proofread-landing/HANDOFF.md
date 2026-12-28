@@ -86,7 +86,7 @@ Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedo
 - `assets/lens.js`: the magnifier. It measures the words on the page, so it has no places per language
 - `assets/lang.js`: opens and closes the language list
 - `assets/motion.js`: starts the motion of a section when it comes into view, and shows the bar with the upload button on phones
-- `og/render.mjs`: draws the share images, 2400 by 1260, without a headline or logo. Resumedone shows its demo in the language of the page, the other brands a scene of their own from `og/scenes.mjs`. Run it again when a correction, a name or the resume changes
+- `og/render.mjs`: draws the share image of each brand, 2400 by 1260. There are no words in it, so every language uses the same file. `og/scenes.mjs` has the scenes, `og/bars.mjs` turns text into bars, `og/resumes` comes from `tools/resumes.mjs`
 - `tools/fonts.py`: cuts the Noto and Oswald files down, one file per script, loaded only by the languages that need it. The Japanese, Chinese and Korean files hold only the characters of the page: run it again after a change in those texts (`python3 tools/fonts.py <folder with the source fonts> noto-japanese`), or new characters fall back to a system font
 - Header, footer, prices and payment logos are placeholders for the product's own components.
 
