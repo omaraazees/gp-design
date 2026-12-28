@@ -215,7 +215,7 @@ export function render(id, brand) {
   const c = load(brand, l), t = c.ui, SITE = brand.site, BASE = SITE + l.path, url = BASE + ROUTE, script = SCRIPTS[l.script];
   const upload = (at) => `<a href="${BASE}/upload-resume" class="pr-btn pr-cta" data-cta="${at}_upload">${ctaIcon.upload}${esc(c.ctaUpload)}</a>`;
   const ctas = (at) => `<div class="pr-ctas">${upload(at)}<a href="${BASE}/onboard/start" class="pr-btn pr-cta-2" data-cta="${at}_create">${ctaIcon.create}${esc(c.ctaCreate)}</a></div>`;
-  const image = `${SITE}/og${ROUTE}.jpg`;
+  const image = `${SITE}/og${ROUTE}${l.path && `-${l.id}`}.jpg`;
 
   const crumbs = `<nav class="pr-crumbs" aria-label="${esc(t.breadcrumb)}"><ol><li><a href="${BASE}/">${esc(t.home)}</a></li><li aria-current="page">${esc(c.crumb)}</li></ol></nav>`;
   const updated = `<p class="pr-updated">${esc(t.updated)} <time datetime="${c.updated}">${new Date(c.updated).toLocaleDateString(c.locale, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</time></p>`;
