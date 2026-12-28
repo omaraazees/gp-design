@@ -1199,7 +1199,7 @@
   }
 }
 
-/* CV Lite: all templates as a tilted wall that runs off the page. Decoration, the list to choose from is right below. */
+/* CV Lite: all templates as a tilted wall that runs off the page. On a wide screen it fades out just past the content instead. Decoration, the list to choose from is right below. */
 [data-brand="cv-lite"] .lg-hero {
   --edge: max(var(--gutter), calc((100vw - 1200px) / 2));
   position: relative;
@@ -1235,7 +1235,7 @@
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 20px;
-  width: max(960px, 50vw);
+  width: 960px;
   transform: rotate(8deg);
   transform-origin: 0 50%;
 }
@@ -1249,6 +1249,19 @@
 }
 .lg-wall > :nth-child(3) {
   margin-top: -48px;
+}
+@media (min-width: 1600px) {
+  /* Solid up to the edge of the 1200px content, gone 200px further. The steps follow an ease, a straight fade shows its start. */
+  [data-brand="cv-lite"] .lg-art {
+    mask-image: linear-gradient(
+      to right,
+      rgb(0 0 0) calc(50% + 600px),
+      rgb(0 0 0 / 0.74) calc(50% + 638px),
+      rgb(0 0 0 / 0.38) calc(50% + 687px),
+      rgb(0 0 0 / 0.13) calc(50% + 735px),
+      transparent calc(50% + 800px)
+    );
+  }
 }
 @media (max-width: 1099.98px) {
   [data-brand="cv-lite"] .lg-hero {
