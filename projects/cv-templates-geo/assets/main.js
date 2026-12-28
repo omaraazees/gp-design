@@ -84,10 +84,33 @@
       const strip = $(".rd-filters ul");
       strip.scrollLeft = chip.offsetLeft - (strip.clientWidth - chip.offsetWidth) / 2;
     };
+    // Tabs on a phone (CV Lite). No view transition: that waits for a picture of the page and swallows taps while it runs.
+    // The pill starts from where it is right now, so a quick second tap turns it around.
+    const ease = "cubic-bezier(0.32, 0.72, 0, 1)", out = "cubic-bezier(0.23, 1, 0.32, 1)";
+    const spot = () => { const a = pill.getBoundingClientRect(), b = pill.closest("ul").getBoundingClientRect(); return { x: a.left - b.left, y: a.top - b.top, w: a.width }; };
+    const icons = { "": "rotate(-90deg)", photo: "translateY(3px) scale(0.86)", "with-photo": "translateY(3px) scale(0.86)", word: "translateY(-4px)", ats: "scale(1.3)" };
+    const tap = (update) => {
+      const from = spot();
+      pill.getAnimations().forEach((a) => a.cancel());
+      update();
+      const to = spot();
+      pill.animate([{ transform: `translate(${from.x - to.x}px, ${from.y - to.y}px) scaleX(${from.w / to.w})` }, { transform: "none" }], { duration: 320, easing: ease });
+      const icon = $("svg", pill.parentElement);
+      icon.getAnimations().forEach((a) => a.cancel());
+      icon.animate([{ transform: icons[picked] || "scale(0.8)" }, { transform: "none" }], { duration: 320, easing: out });
+      [title, hint].forEach((el) => el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: "ease" }));
+      // Two rows of cards are on screen at most, the rest is just there.
+      cards.filter((li) => !li.hidden).slice(0, 4).forEach((li, i) => {
+        li.getAnimations().forEach((a) => a.cancel());
+        li.animate([{ opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "none" }], { duration: 280, delay: [0, 30, 70, 90][i], easing: out, fill: "backwards" });
+      });
+    };
     pick = (key, jump = false) => {
       if (key === picked) { if (jump) section.scrollIntoView({ behavior: "instant" }); return; }
       const update = () => { show(key); if (jump || section.getBoundingClientRect().top < 0) section.scrollIntoView({ behavior: "instant" }); };
-      if (!document.startViewTransition || still.matches) return update();
+      if (still.matches) return update();
+      if (getComputedStyle($(".rd-filters ul")).display === "grid") return tap(update);
+      if (!document.startViewTransition) return update();
       const seen = (li) => { const box = li.getBoundingClientRect(); return box.bottom > 0 && box.top < innerHeight; };
       // Cards off screen stay out of it, otherwise they would fly in from far away.
       const name = () => cards.forEach((li, i) => { li.style.viewTransitionName = seen(li) ? names[i] : "none"; });

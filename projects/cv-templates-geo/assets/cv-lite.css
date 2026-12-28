@@ -199,6 +199,7 @@ body {
     min-height: 56px;
     padding: 0;
     justify-content: center;
+    -webkit-tap-highlight-color: transparent;
     font-size: 13px;
     line-height: 16px;
   }
@@ -209,6 +210,20 @@ body {
     flex-direction: column;
     gap: 4px;
     view-transition-name: var(--vt);
+  }
+  /* The pill slides under every label, so the press may not make a layer of the whole chip. */
+  .rd-chip:active {
+    scale: 1;
+  }
+  .rd-chip-on {
+    transform-origin: 0 50%;
+  }
+  .rd-chip-in {
+    z-index: 1;
+    transition: scale 150ms var(--ease-out);
+  }
+  .rd-chip:active .rd-chip-in {
+    scale: 0.94;
   }
   .rd-chip-rest,
   .rd-chip .rd-tnum {
