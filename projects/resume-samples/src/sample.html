@@ -113,7 +113,7 @@ body{margin:0}
 <style>
 /* AI actions, 26 Dec 2026. Sidebar pair, button on the resume, popup. */
 .side-cta{display:flex;flex-direction:column;gap:11px}
-.side-cta a{min-height:52px;box-sizing:border-box;padding:6px 11px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;line-height:22px;font-weight:700;display:flex;align-items:center;justify-content:center;text-align:center}
+.side-cta a{min-height:52px;box-sizing:border-box;padding:6px 11px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;line-height:22px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;text-align:center}
 .cv-sheet{position:relative}
 /* The whole resume opens the popup. On touch, a labelled button sits at its foot.
    With a mouse there is no separate button: #ai-open covers the resume unseen, and the pointer itself becomes a blue
@@ -261,8 +261,8 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 </section>
 </div><aside class="pj-aside" style="position: sticky; top: 24px; display: flex; flex-direction: column; gap: 24px; padding: 28px; border: 1px solid var(--border-primary); border-radius: 12px; background: var(--bg-primary)">
 <div class="side-cta" lang="{{ctaLang}}">
-<a href="{{site}}/onboard/start" class="btn-primary" data-track="sample_sidebar_create_ai">{{aiLabel}}</a>
-<a href="#" class="btn-secondary" data-track="sample_sidebar_use_template">{{ctaUse}}</a>
+<a href="{{site}}/onboard/start" class="btn-secondary" data-track="sample_sidebar_create_ai">{{aiLabel}}</a>
+<a href="#" class="btn-primary" data-track="sample_sidebar_use_template">{{ctaUse}} <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true" style="flex: none"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
 </div>
 <div style="height: 1px; background: var(--border-primary)"></div>
 <dl style="margin: 0; display: flex; flex-direction: column; gap: 16px">
@@ -330,7 +330,7 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 </div>
 </footer>
 <div class="m-only" style="position: sticky; bottom: 0; z-index: 20; padding: 12px 16px 16px; background: var(--bg-primary); box-shadow: 0 -4px 15px rgba(95,95,95,.12)">
-<a href="{{site}}/onboard/start" lang="{{ctaLang}}" class="press btn-primary" data-track="sample_bar_create_ai" style="flex: 1; height: 52px; border-radius: 12px; background: var(--bg-brand-solid); color: var(--text-white); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px">{{aiLabel}}</a>
+<a href="#" lang="{{ctaLang}}" class="press btn-primary" data-track="sample_bar_use_template" style="flex: 1; height: 52px; border-radius: 12px; background: var(--bg-brand-solid); color: var(--text-white); font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px">{{ctaUse}} <svg width="20" height="20" viewBox="0 0 256 256" aria-hidden="true" style="flex: none"><path fill="currentColor" d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></a>
 </div>
 </div>
 <dialog class="ai-pop" id="ai-pop" lang="{{ctaLang}}" aria-labelledby="ai-pop-title" aria-describedby="ai-pop-text">
