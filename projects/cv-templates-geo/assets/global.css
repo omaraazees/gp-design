@@ -1279,20 +1279,33 @@
   }
   [data-brand="cv-lite"] .lg-hero .rd-hero-copy {
     width: auto;
+    max-width: none;
+    justify-self: stretch;
   }
   [data-brand="cv-lite"] .lg-art {
     top: auto;
     height: 272px;
   }
   .lg-wall {
-    top: -90px;
-    left: -40px;
+    /* The middle column stays in the middle and the wall grows with the screen. It turns around the middle of the part in view. */
+    --wall: max(560px, 124vw);
+    top: -110px;
+    left: calc(50% - var(--wall) / 2);
     gap: 12px;
-    width: 560px;
-    transform-origin: 50% 50%;
+    width: var(--wall);
+    transform-origin: 50% 246px;
   }
   .lg-wall > div {
     gap: 12px;
+  }
+}
+@media (min-width: 560px) and (max-width: 767.98px) {
+  /* Room for both buttons next to each other */
+  [data-brand="cv-lite"] .lg-hero .rd-ctas {
+    flex-direction: row;
+  }
+  [data-brand="cv-lite"] .lg-hero .rd-ctas > * {
+    flex: 1 1 0;
   }
 }
 @media (prefers-reduced-motion: no-preference) {

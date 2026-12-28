@@ -186,7 +186,7 @@ body {
 @media (max-width: 767.98px) {
   /* Every filter is in view: the icon over a short label, in equal columns. The number is in the text for screen readers. */
   .rd-filters {
-    width: min(100%, 480px);
+    width: 100%;
   }
   .rd-filters ul {
     display: grid;
