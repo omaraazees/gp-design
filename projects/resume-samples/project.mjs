@@ -10,11 +10,19 @@ export const pages = [
   { id: "hub", route: "/resume-samples", label: "Samples hub", og: "hub.png" },
 ];
 
-// CTA banner under the sample (Ruben, 24 Dec 2026). Same text on every sample page.
+// Text of the sample page actions: sidebar, button on the resume, popup and banner. Same on every sample page.
 const CTA = {
-  en: { ctaLang: "en", ctaHead: "Like this resume?", ctaSub: "Make it yours, or start with a blank one.", ctaUse: "Use this template", ctaCreate: "Create my resume" },
+  en: {
+    ctaLang: "en", ctaHead: "Like this resume?", ctaSub: "Edit this one, or create your own with AI.",
+    ctaUse: "Use this template", ctaCreate: "Create my resume", aiLabel: "Create my resume with AI",
+    popText: "Create your own professional resume in minutes with AI.", popUse: "Use this content to create my resume", popClose: "Close",
+  },
   // U+202F narrow no-break space before the question mark, as French typography wants.
-  fr: { ctaLang: "fr", ctaHead: "Ce CV vous plaît\u202f?", ctaSub: "Personnalisez-le ou partez de zéro.", ctaUse: "Utiliser ce modèle", ctaCreate: "Créer mon CV" },
+  fr: {
+    ctaLang: "fr", ctaHead: "Ce CV vous plaît\u202f?", ctaSub: "Modifiez celui-ci ou créez le vôtre avec l’IA.",
+    ctaUse: "Utiliser ce modèle", ctaCreate: "Créer mon CV", aiLabel: "Créer mon CV avec l’IA",
+    popText: "Créez votre CV professionnel en quelques minutes avec l’IA.", popUse: "Utiliser ce contenu pour créer mon CV", popClose: "Fermer",
+  },
 };
 const read = (file) => fs.readFileSync(new URL(`src/${file}`, import.meta.url), "utf8");
 
@@ -24,5 +32,5 @@ export function render(id, brand) {
   return html
     .replaceAll("{{A}}", "/resume-samples/assets")
     .replaceAll("{{site}}", brand.site)
-    .replace(/\{\{(cta\w+)\}\}/g, (_, key) => copy[key]);
+    .replace(/\{\{((?:cta|ai|pop)[A-Z]\w*)\}\}/g, (_, key) => copy[key]);
 }
