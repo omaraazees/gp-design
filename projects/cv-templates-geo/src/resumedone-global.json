@@ -1,0 +1,62 @@
+{
+ "cells": ["photo", "columns", "files"],
+ "title": "24 Resume Templates for PDF and Word",
+ "description": "Pick from 24 resume templates, from one-column ATS layouts to two-column designs with a photo. Download your resume as a PDF or Word file.",
+ "h1": ["Resume", "templates", ""],
+ "lead": "Pick a layout that fits your career stage and build your resume in minutes. Download it as a PDF or an editable Word file.",
+ "ctaUpload": "Upload my resume",
+ "galH": "All resume templates",
+ "galP": "Every layout keeps your text when you switch, so your first pick does not have to be your last.",
+ "filters": [
+   ["photo", "With photo", "filterPhoto", "templates with a photo", "Common in Europe and for client-facing roles."],
+   ["word", "Word", "filterWord", "Word templates", "Download an editable .docx file, or a PDF of the same page."],
+   ["ats", "ATS", "filterAts", "ATS templates", "One column, standard headings and a clear reading order."]
+  ],
+ "finder": ["Can’t find the right template?", "Explore by category:", "Categories"],
+ "groups": [
+   ["ats", "ATS resume templates", "Standard headings and a clear reading order, so applicant tracking systems read every section.", ["Tokyo", "Oslo", "Gibraltar"], "Show all 4 ATS templates"],
+   ["word", "Word resume templates", "Build your resume here, then download an editable Word file when you need one.", ["Budapest", "Riga", "Sydney"], "Show all 16 Word templates"],
+   ["photo", "Resume templates with photo", "Put a face to your name. Common in Europe and for client-facing roles.", ["Vienna", "Lima", "Cali"], "Show all 20 templates with photo"]
+  ],
+ "takeawaysH": "Key takeaways",
+ "takeaways": ["Choose a template based on how your resume will be read.", "Tokyo is the safest choice for online job portals.", "Budapest works for most other roles.", "Add a photo only where it is expected.", "Send a PDF unless Word is requested."],
+ "blocks": [
+   ["p", "The right template does the formatting for you, so the first thing a recruiter notices is your experience, not the layout."],
+   ["p", "Resumedone has 24 templates, from simple one-column designs to two-column layouts with a photo. Pick the one that fits your situation, add your details, and download a finished resume."],
+   ["h2", "How to choose a resume template"],
+   ["p", "Start with three questions:"],
+   ["ol", ["How will it be read? If you apply through online job portals, start with an ATS template like Tokyo.", "Is a photo expected? In much of Europe, Asia, and the Middle East it often is. In the US, UK, and Canada it usually is not.", "Do you need an editable file? If an employer or recruiter asks for Word, pick one of the 16 templates that support it."]],
+   ["table", "Compare all templates"],
+   ["h2", "One column or two columns?"],
+   ["p", "A one-column layout reads top to bottom, which makes it easy for tracking systems and fast for recruiters. A two-column layout fits more on one page and gives skills, languages, and links their own space."],
+   ["p", "If you are unsure, start with Tokyo for online applications and Budapest for everything else."],
+   ["h2", "Should your resume have a photo?"],
+   ["p", "Add a photo when the job post asks for one, when it is the norm in the country you apply to, or when the role is client-facing. 20 of our templates have a photo slot. Tokyo, Sydney, Prague, and Chicago do not."],
+   ["h2", "PDF or Word?"],
+   ["p", "Send a PDF by default, because it looks the same on every screen. Use Word when an employer or recruiter asks for an editable file. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston are PDF only."]
+  ],
+ "tableHeads": ["Template", "Photo", "Columns", "Download"],
+ "side": ["Build your resume faster", "Upload the one you have, pick a template, and download when it is ready."],
+ "countriesH": "Resume templates by country",
+ "countriesP": "The same 24 layouts, with advice on length, photo and personal details for one job market.",
+ "countries": [
+   ["/resume-templates-us", "United States", "One page, no photo, US Letter paper"],
+   ["/cv-templates-uk", "United Kingdom", "A two-page CV without a photo"],
+   ["/cv-templates-uae", "United Arab Emirates", "Where nationality and visa status go"],
+   ["/resume-templates-australia", "Australia", "A longer resume that ends with referees"]
+  ],
+ "faqH": "Frequently asked questions",
+ "faq": [
+   ["Which resume template should I choose?", "If you apply through online job portals, start with Tokyo, our ATS template. For most other roles, Budapest is a safe choice. Add a photo with Vienna, Riga, or Cali if it is common in your country or field."],
+   ["Are the templates ATS-friendly?", "Four are made for it: Tokyo, Oslo, Gibraltar, and Napoli. They have one column and standard headings. The other 20 also keep your details as real text, but some systems mix up the order of two columns."],
+   ["Can I download my resume as a Word file?", "Yes, with 16 templates, including Budapest, Riga, Kiev, and Rotterdam. Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin, and Boston download as PDF only."],
+   ["Can I use a template with a photo?", "Yes. 20 of our 24 templates have a photo slot next to your name, including Budapest, Vienna, Kiev, and Berlin."],
+   ["Can I change the colors of a template?", "Yes. Most templates come with up to six colors. Pick one under the preview and your resume updates right away."],
+   ["Can I upload the resume I already have?", "Yes. Upload your current resume and your details are filled in for you, so you can pick a new template without retyping."],
+   ["How many templates does Resumedone have?", "There are 24 templates, from Budapest and Vienna to Kiev, Shanghai, and Berlin."]
+  ],
+ "contact": ["Didn’t find what you’re looking for?", "Contact us"],
+ "samples": "Resume examples by job",
+ "end": ["Start fresh", "or bring your old resume"],
+ "ctaP": "Build a new resume from any of our 24 templates, or upload the one you already have and give it a new design. Download it as a PDF or a Word file."
+}

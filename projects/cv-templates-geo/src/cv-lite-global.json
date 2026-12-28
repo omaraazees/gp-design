@@ -42,6 +42,7 @@
   ["h2", "Is PDF or Word better for a resume?"],
   ["p", "Send a PDF unless the employer asks for Word, because a PDF looks the same on every screen. Eight templates save as PDF only: Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin and Boston."]
  ],
+ "cells": ["columns", "style", "files"],
  "tableHeads": ["Template", "Columns", "Style", "Saves as"],
  "side": ["Have a resume already?", "Upload it. Your text moves into the template you pick."],
  "countriesH": "Pick your country",
