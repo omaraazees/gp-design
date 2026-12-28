@@ -18,25 +18,25 @@ svg{display:block;flex:none}
 
 /* Builder parts */
 .ui{background:var(--bg-secondary);overflow:hidden}
-.pane{background:#e5e4ea}
+.pane{background:rgb(229 228 234)}
 .ui h2{font-weight:700;font-size:34px;line-height:40px;letter-spacing:-.01em;color:var(--text-primary);white-space:nowrap}
 .ui h2 b,.blue{color:var(--bg-brand-solid)}
 .steps{position:relative;display:flex;justify-content:space-between;font-weight:500;font-size:12px;line-height:16px;text-transform:uppercase;color:var(--text-secondary)}
 .steps span{position:relative;flex:1;text-align:center;padding-bottom:20px}
-.steps span::before{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:#e6e6ff}
-.steps span::after{content:"";position:absolute;left:50%;bottom:0;width:10px;height:10px;margin-left:-5px;border-radius:50%;border:2px solid #e6e6ff;background:white}
+.steps span::before{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--border-tertiary)}
+.steps span::after{content:"";position:absolute;left:50%;bottom:0;width:10px;height:10px;margin-left:-5px;border-radius:50%;border:2px solid var(--border-tertiary);background:white}
 .steps .on{color:var(--bg-brand-solid)}.steps .on::before{background:var(--bg-brand-solid)}.steps .on::after{border-color:var(--bg-brand-solid)}
-.f{position:relative;display:flex;align-items:center;height:48px;padding-left:16px;border:1px solid #e3e3e4;border-radius:8px;background:white;color:var(--field-text);white-space:nowrap}
-.f i{position:absolute;top:-10px;left:11px;padding:0 5px;font:600 11px/20px Gilroy;letter-spacing:.02em;text-transform:uppercase;color:#46466b;background:linear-gradient(var(--bg-secondary) 50%,white 50%)}
-.f .ok{position:absolute;right:-1px;top:-1px;display:grid;place-items:center;width:37px;height:48px;border-radius:0 8px 8px 0;background:#19cca3;color:#19cca3}
+.f{position:relative;display:flex;align-items:center;height:48px;padding-left:16px;border:1px solid var(--field-border);border-radius:8px;background:white;color:var(--field-text);white-space:nowrap}
+.f i{position:absolute;top:-10px;left:11px;padding:0 5px;font:600 11px/20px Gilroy;letter-spacing:.02em;text-transform:uppercase;color:var(--field-label);background:linear-gradient(var(--bg-secondary) 50%,white 50%)}
+.f .ok{position:absolute;right:-1px;top:-1px;display:grid;place-items:center;width:37px;height:48px;border-radius:0 8px 8px 0;background:var(--field-valid-bg);color:var(--field-valid-bg)}
 .f .ok svg{padding:4px 3.5px;width:18px;height:18px;border-radius:50%;background:white}
 .f.now{border-color:var(--bg-brand-solid)}
 .f.now::after{content:"";width:2px;height:22px;margin-left:2px;background:var(--bg-brand-solid)}
 .f .car{position:absolute;right:16px;color:var(--bg-brand-solid)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:26px 20px}
 .next{display:inline-flex;align-items:center;gap:16px;height:48px;padding:0 20px;border-radius:4px;background:var(--bg-brand-solid);color:white;font-weight:700;font-size:16px;white-space:nowrap}
-.ed{position:relative;border:1px solid #e3e3e4;border-radius:8px;background:white;color:var(--field-text)}
-.ed .bar{display:flex;align-items:center;gap:8px;color:#14141f}
+.ed{position:relative;border:1px solid var(--field-border);border-radius:8px;background:white;color:var(--field-text)}
+.ed .bar{display:flex;align-items:center;gap:8px;color:var(--text-body-strong)}
 .sw{display:flex;gap:12px}.sw u{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:white}
 
 /* Resumedone: the four tiles of the mark, with the builder on top */
@@ -54,7 +54,7 @@ svg{display:block;flex:none}
 #resumedone .pane{padding:28px 32px 0}
 
 /* Dream Resume: the pinwheel, with the summary step */
-#dream-resume{background:#fff6e9}
+#dream-resume{background:rgb(255 246 233)}
 #dream-resume .wheel{left:470px;top:-150px;width:900px;height:900px}
 #dream-resume .name{left:64px;top:48px}
 #dream-resume .cv{left:664px;top:64px;width:440px;border-radius:6px;overflow:hidden}
@@ -84,12 +84,12 @@ svg{display:block;flex:none}
 #cv-lite{background:linear-gradient(rgb(255 255 255/.1) 1px,transparent 1px) 0 -1px/40px 40px,linear-gradient(90deg,rgb(255 255 255/.1) 1px,transparent 1px) -1px 0/40px 40px,var(--bg-brand-solid)}
 #cv-lite .name{left:72px;top:270px;color:white;font-size:64px;gap:24px}
 #cv-lite .name .tile{width:96px;height:96px;border-radius:24px}#cv-lite .name .tile svg{height:64px}
-.ph{width:324px;height:700px;border-radius:52px;padding:10px;background:#14141f}
+.ph{width:324px;height:700px;border-radius:52px;padding:10px;background:var(--text-body-strong)}
 .ph>div{height:100%;border-radius:42px;overflow:hidden;background:var(--bg-secondary)}
 .mh{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;height:76px;padding-top:14px;font-size:18px;color:var(--text-primary)}
-.mh>svg:first-child{position:absolute;left:22px;width:14px;transform:rotate(90deg);color:#14141f}
+.mh>svg:first-child{position:absolute;left:22px;width:14px;transform:rotate(90deg);color:var(--text-body-strong)}
 .mh em{position:absolute;right:20px;width:34px;height:34px;border:2px solid;border-radius:50%;font:700 12px/30px Gilroy;text-align:center;color:var(--bg-brand-solid)}
-.mh.dark{justify-content:space-between;height:84px;padding:14px 18px 0 24px;background:#10131c;color:#a9acb6}
+.mh.dark{justify-content:space-between;height:84px;padding:14px 18px 0 24px;background:rgb(16 19 28);color:rgb(169 172 182)}
 .mh.dark svg{position:static;width:16px;height:16px;transform:none;color:inherit}
 .mh.dark span{padding:0 20px;border-radius:4px;background:var(--bg-brand-solid);color:white;font:700 15px/42px Gilroy}
 #cv-lite .p1 h2{font-size:26px;line-height:32px;white-space:normal;margin-bottom:30px}

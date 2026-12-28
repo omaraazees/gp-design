@@ -10,7 +10,7 @@ const STEPS = ["Contact", "Experience", "Education", "Skills", "Summary", "Finis
 const steps = (n) => `<div class="steps">${STEPS.map((s, i) => `<span class="${i < n ? "on" : ""}">${s}</span>`).join("")}</div>`;
 const page = (n) => `<img class="page" src="resume/${n}.webp" alt="">`;
 const next = (t) => `<span class="next">${t} ${arrow}</span>`;
-const sw = (on) => `<div class="sw">${["#282b32", "#2c3a4b", "#583193", "#2c2e81", "#63a143", "#c0202b"].map((c) => `<u style="background:${c}">${c === on ? check : ""}</u>`).join("")}</div>`;
+const sw = (on) => `<div class="sw">${["var(--resume-accent-1)", "var(--resume-accent-2)", "var(--resume-accent-3)", "var(--resume-accent-4)", "var(--resume-accent-5)", "var(--resume-accent-6)"].map((c) => `<u style="background:${c}">${c === on ? check : ""}</u>`).join("")}</div>`;
 const OG = {
   resumedone: `<div class="t"></div><div class="t y"></div><div class="t p"></div><div class="t k"></div>
     <div class="name"><span class="tile">${M.resumedone}</span>Resumedone</div>
@@ -29,12 +29,12 @@ const OG = {
     <div class="fl c ui lift">${page("elevator")}</div>`,
   "elegant-cv": `<div class="half"></div><div class="name">${M["elegant-cv"]}Elegant CV</div><div class="cv lift">${page("elegant")}</div>
     <div class="win ui lift"><h3>Resume formatting</h3><div class="two">${f("Template", "Budapest", "sel")}${f("Resume language", "English", "sel")}</div>
-      <p style="margin:26px 0 12px;font-size:11px;line-height:20px;letter-spacing:.02em;text-transform:uppercase;color:#46466b">Accent color</p>${sw("#2c3a4b")}
+      <p style="margin:26px 0 12px;font-size:11px;line-height:20px;letter-spacing:.02em;text-transform:uppercase;color:var(--field-label)">Accent color</p>${sw("var(--resume-accent-2)")}
       <div class="two" style="margin-top:30px">${f("Title font", '<span style="font:20px Bebas">Bebas Neue</span>', "sel")}${f("Body font", '<span style="font:16px Lato">Lato</span>', "sel")}</div></div>`,
   "cv-lite": `<div class="name"><span class="tile">${M["cv-lite"]}</span>CV Lite</div>
     <div class="ph p1 lift"><div class="ui"><div class="mh">${caret}Experience ${caret}<em>2/6</em></div><div style="padding:16px 20px"><h2><b>Tell us</b> about your experience</h2>
       <div style="display:grid;gap:26px">${f("Job title", "Marketing Manager")}${f("Employer", "Tidewell Coffee")}${f("Start date", "Mar 2022")}${f("City", "San Die", "now")}<div class="ed"><div class="f lab"><i>Description</i></div>Lead a team of 5 and plan 12 launches a year.</div></div></div></div></div>
-    <div class="ph p2 lift"><div class="pane" style="background:#e5e4ea"><div class="mh dark">${close}<span>DOWNLOAD</span></div><div style="padding:18px 16px">${page("lite")}</div></div></div>`,
+    <div class="ph p2 lift"><div class="pane" style="background:rgb(229 228 234)"><div class="mh dark">${close}<span>DOWNLOAD</span></div><div style="padding:18px 16px">${page("lite")}</div></div></div>`,
 };
 document.body.innerHTML = Object.entries(OG).map(([id, html]) => `<section class="og" id="${id}" data-brand="${id}">${html}</section>`).join("");
 await document.fonts.ready;

@@ -13,7 +13,7 @@ const { chromium } = createRequire(import.meta.url)(path.join(process.env.NODE_P
 // The names, companies and numbers are invented. The portraits are AI pictures, the same ones as on the Proofread landing.
 const PEOPLE = {
   done: {
-    accent: "#282b32", city: "New York", first: "Emily", last: "Carter", title: "Senior Brand Designer",
+    accent: "rgb(40, 43, 50)", city: "New York", first: "Emily", last: "Carter", title: "Senior Brand Designer",
     address: "New York, NY 10019", phone: "+1 212-555-0193", site: "emily-carter",
     sum: "Senior brand designer who shapes identity, packaging and digital products. Experienced in leading small design teams from first sketch to launch.",
     jobs: [
@@ -25,7 +25,7 @@ const PEOPLE = {
     hobbies: "Art, Traveling, Photography, Movies", pub: ["Visual identity in digital branding", "Design Notes", "01 May 2021"],
   },
   dream: {
-    accent: "#583193", city: "Austin", first: "Maya", last: "Robinson", title: "Project Manager",
+    accent: "rgb(88, 49, 147)", city: "Austin", first: "Maya", last: "Robinson", title: "Project Manager",
     address: "Austin, TX 78704", phone: "+1 512-555-0147", site: "maya-robinson",
     sum: "Project manager for construction and energy teams. Known for calm planning, clear reports and budgets that hold from kick-off to handover. Certified PMP with nine years on site and in the office.",
     jobs: [
@@ -37,7 +37,7 @@ const PEOPLE = {
     hobbies: "Hiking, Baking, Photography, Pub quizzes", pub: ["Planning a site in the rainy season", "Texas Builders Weekly", "01 May 2021"],
   },
   lite: {
-    accent: "#282b32", city: "San Diego", first: "Grace", last: "Park", title: "Marketing Manager",
+    accent: "rgb(40, 43, 50)", city: "San Diego", first: "Grace", last: "Park", title: "Marketing Manager",
     address: "San Diego, CA 92104", phone: "+1 619-555-0136", site: "grace-park",
     sum: "Marketing manager who turns small budgets into steady sales. Seven years in food and retail, with a newsletter that 40,000 people open and launches that finish on time.",
     jobs: [
@@ -49,7 +49,7 @@ const PEOPLE = {
     hobbies: "Surfing, Pottery, Film, Trail running", pub: ["A launch plan on one page", "Small Brand Weekly", "14 Sep 2023"],
   },
   elevator: {
-    accent: "#2c2e81", city: "Manchester", first: "Hannah", last: "Whitfield", title: "Operations Manager",
+    accent: "rgb(44, 46, 129)", city: "Manchester", first: "Hannah", last: "Whitfield", title: "Operations Manager",
     address: "Manchester M4 6JA", phone: "+44 7700 900182", site: "hannah-whitfield",
     sum: "Operations manager with nine years in warehousing and retail. I keep stock moving, teams safe and costs where they should be, on normal days and in the busy weeks before Christmas.",
     jobs: [
@@ -61,7 +61,7 @@ const PEOPLE = {
     hobbies: "Running, Allotment, Vinyl, Football", pub: ["The week before Christmas", "Warehouse Today", "03 Dec 2021"],
   },
   elegant: {
-    accent: "#2c3a4b", city: "Edinburgh", first: "Isla", last: "Campbell", title: "Events Manager",
+    accent: "rgb(44, 58, 75)", city: "Edinburgh", first: "Isla", last: "Campbell", title: "Events Manager",
     address: "7 Dublin Street Lane, Edinburgh", phone: "+44 7700 900146", site: "isla-campbell",
     sum: "Events manager for conferences, dinners and launches. Calm on the day, exact in the weeks before it, and trusted by clients who come back every year.",
     jobs: [

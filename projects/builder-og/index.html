@@ -5,6 +5,7 @@
 <title>Builder share images</title>
 <meta name="claude:search" content="Review page for the Open Graph share images of five resume builders: Resumedone, Dream Resume, CV Elevator, Elegant CV and CV Lite. Shows the five images side by side, then each one in full size, in a chat link preview and in a square crop.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../design-system/tokens.css">
 <style>
 @font-face{font-family:Gilroy;src:url(../../design-system/fonts/Gilroy-Medium.otf);font-weight:500}
 @font-face{font-family:Gilroy;src:url(../../design-system/fonts/Gilroy-SemiBold.otf);font-weight:600}
@@ -12,31 +13,31 @@
 :root{color-scheme:light}
 *{box-sizing:border-box;margin:0;min-width:0}
 html{scroll-padding-top:64px}
-body{font:500 16px/1.5 Gilroy,"Plus Jakarta Sans",sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased;color:#1d2c43;background:white}
+body{font:500 16px/1.5 Gilroy,"Plus Jakarta Sans",sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased;color:var(--wordmark);background:white}
 .w{width:min(1240px,100% - 32px);margin:auto}
 nav{position:sticky;top:0;z-index:1;background:white;box-shadow:0 1px 0 rgb(29 44 67/.1)}
 nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;padding:0 14px;font-weight:600;font-size:15px;line-height:48px;color:#4d515d;text-decoration:none}
+nav a{flex:none;padding:0 14px;font-weight:600;font-size:15px;line-height:48px;color:var(--cvelevator-text-muted);text-decoration:none}
 nav a:first-child{padding-left:0}
-nav a:hover{color:#1d2c43}
-a:focus-visible{outline:2px solid #1d2c43;outline-offset:-4px;border-radius:8px}
+nav a:hover{color:var(--wordmark)}
+a:focus-visible{outline:2px solid var(--wordmark);outline-offset:-4px;border-radius:8px}
 img{display:block;width:100%;height:auto}
 .im{border-radius:12px;box-shadow:0 0 0 1px rgb(0 0 0/.08)}
 h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
 h2{font-size:32px;line-height:1.15;letter-spacing:-.02em}
-p{color:#4d515d;max-width:62ch;text-wrap:pretty}
+p{color:var(--cvelevator-text-muted);max-width:62ch;text-wrap:pretty}
 header{padding:40px 0 32px}header p{margin-top:12px}
 .all{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:80px}
 figcaption{margin-top:10px;font-weight:600;font-size:15px}
-.old figcaption{color:#4d515d}
-section{padding:64px 0;background:#f4f5f9}section:nth-of-type(even){background:white}
+.old figcaption{color:var(--cvelevator-text-muted)}
+section{padding:64px 0;background:rgb(244 245 249)}section:nth-of-type(even){background:white}
 section h2+p{margin:8px 0 24px}
 .use{display:grid;grid-template-columns:minmax(0,480px) 200px;gap:48px;align-items:start;margin-top:40px}
 h3{font-size:15px;line-height:20px;margin-bottom:12px;font-weight:600}
-.chat{padding:16px;border-radius:12px;background:#1f2329}
-.chat div{padding-left:12px;border-left:2px solid #4a5260}
-.chat b{display:block;color:#6cb2ff;font-weight:600;font-size:15px;line-height:20px}
-.chat span{display:block;margin:4px 0 12px;color:#b5bac4;font-size:14px;line-height:20px}
+.chat{padding:16px;border-radius:12px;background:rgb(31 35 41)}
+.chat div{padding-left:12px;border-left:2px solid rgb(74 82 96)}
+.chat b{display:block;color:rgb(108 178 255);font-weight:600;font-size:15px;line-height:20px}
+.chat span{display:block;margin:4px 0 12px;color:rgb(181 186 196);font-size:14px;line-height:20px}
 .chat img{border-radius:6px}
 .sq img{aspect-ratio:1;object-fit:cover;border-radius:12px}
 @media(max-width:800px){.all{grid-template-columns:1fr 1fr;gap:16px}h1{font-size:32px}h2{font-size:28px}.use{grid-template-columns:1fr;gap:32px}.sq img{width:160px}section{padding:48px 0}}
