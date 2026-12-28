@@ -2,12 +2,14 @@
 
 Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript. No framework and no dependencies.
 
-| Project | Brands | Handoff | Artifact |
-| --- | --- | --- | --- |
-| [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [CV templates working preview](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf) |
-| [Resume proofreader](projects/proofread-landing/) | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Proofreader landing, five brands](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
-| [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | [Resume samples, live screens](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
-| [Best resume layout](projects/best-resume-layout/), builder screen, waiting for review | Elegant CV | [HANDOFF.md](projects/best-resume-layout/HANDOFF.md) | [Best resume layout](https://claude.ai/artifact/UBviVS1pBgk7VDrETB3M9g) (private) |
+Latest design change first. A change to the documents alone does not count.
+
+| Project | Updated | Brands | Handoff | Artifact |
+| --- | --- | --- | --- | --- |
+| [Resume proofreader](projects/proofread-landing/) | 28 Dec 2026 | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Proofreader landing, five brands](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
+| [Resume samples](projects/resume-samples/) | 28 Dec 2026 | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | [Resume samples, live screens](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
+| [Best resume layout](projects/best-resume-layout/), builder screen, waiting for review | 27 Dec 2026 | Elegant CV | [HANDOFF.md](projects/best-resume-layout/HANDOFF.md) | [Best resume layout](https://claude.ai/artifact/UBviVS1pBgk7VDrETB3M9g) (private) |
+| [CV templates by country](projects/cv-templates-geo/) | 26 Dec 2026 | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [CV templates working preview](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf) |
 
 ## Run
 
@@ -51,7 +53,7 @@ preview/              the width and brand check
 dist/                 built, not in git
 ```
 
-**Add a project**: create `projects/<name>/project.mjs` that exports `title`, `brands`, `pages` (`{ id, route, label }`) and `render(id, brand)`. Put its files in `assets/`, served at `/<name>/assets/`. Add a row to the table above, and start its HANDOFF.md with the clone command.
+**Add a project**: create `projects/<name>/project.mjs` that exports `title`, `brands`, `pages` (`{ id, route, label }`) and `render(id, brand)`. Put its files in `assets/`, served at `/<name>/assets/`. Add a row to the table above, newest first, and change its date and place when the design changes, and start its HANDOFF.md with the clone command.
 
 **Add a brand**: put `<slug>.svg` in `shared/brands/`, add a line in `index.mjs`, and add its colors to `design-system/brands.css`. Then list the slug in the project.
 
