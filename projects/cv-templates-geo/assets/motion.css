@@ -190,7 +190,10 @@
     height: 100%;
     animation: none;
   }
+  /* Every label lies over the pill. A new filter needs a line here, otherwise its label disappears behind the bar while the pill moves. */
   ::view-transition-group(rd-f-all),
+  ::view-transition-group(rd-f-photo),
+  ::view-transition-group(rd-f-with-photo),
   ::view-transition-group(rd-f-ats),
   ::view-transition-group(rd-f-word),
   ::view-transition-group(rd-f-modern),
