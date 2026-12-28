@@ -1,6 +1,6 @@
 # Builder share images
 
-One Open Graph image per brand, 1200 x 630. Asked for on 28 Dec 2026, because all five sites send the same picture. Status: waiting for review.
+One Open Graph image per brand, 2400 x 1260 (1200 x 630 at 2x), each under 500 KB. Asked for on 28 Dec 2026, because all five sites send the same picture. Status: design approved on 28 Dec 2026, not live yet.
 
 | Brand | File | What it shows |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ One Open Graph image per brand, 1200 x 630. Asked for on 28 Dec 2026, because al
 
 - On 28 Dec 2026 the home page and `/builder` of every site point `og:image` and `twitter:image` to `/static/img/homepageV2/og-image.jpg`, and the five files are byte for byte the same (`images/today.jpg`).
 - Use a new file name, for example `og-image-<brand>.jpg`, and update both tags. Chat apps and social networks keep the old picture for an address they already know.
-- Width, height and type in the tags stay as they are. `og:image:alt` is missing today, add it: "The <brand> builder with a sample resume".
+- Set `og:image:width` to 2400 and `og:image:height` to 1260. The type stays `image/jpeg`. `og:image:alt` is missing today, add it: "The <brand> builder with a sample resume".
 
 ## Rules
 
