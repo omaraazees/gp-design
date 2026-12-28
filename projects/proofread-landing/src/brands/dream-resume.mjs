@@ -20,11 +20,11 @@ const live = (w, h, width, paths) => `<svg width="${w}" height="${h}" viewBox="0
 // Stops and starts every loop of the page. brand.js shows it, so it is not there without motion.
 const pause = ([stop, go]) => `<button class="d-pause" type="button" data-pause data-stop="${esc(stop)}" data-go="${esc(go)}" hidden>${stroke("M88 56v144M168 56v144", 18, 24)}${stroke("M80 48l128 80-128 80z", 18, 24)}<span>${esc(stop)}</span></button>`;
 
-const card = (art, h, d) => `<li><div class="d-art" aria-hidden="true">${art}</div><div><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div></li>`;
+const card = (art, h, d, more = "") => `<li><div class="d-art" aria-hidden="true">${art}</div><div><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p>${more}</div></li>`;
 
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, icon = (name, size) => moving(whole(name, size), name)) => ({
   // The window shows the resume and the list of corrections. The first one is approved by itself, the visitor can approve the others.
-  hero: (t = c.panel) => hero("dw", c, ctas("hero"), `<div class="dw-window" data-in="0 48px">
+  hero: (t = c.panel) => hero("dw", c, `${ctas("hero")}<ul class="d-facts">${c.facts.map((x) => `<li>${still(16)}${esc(x)}</li>`).join("")}</ul>`, `<div class="dw-window" data-in="0 48px">
         <div class="dw-bar">${photo("dream-face", 96, 96, "", "", true)}<b>${esc(t.person)}</b><span>${esc(t.template)}</span></div>
         <div class="dw-main"><div class="dw-page">${page("dream", c.alt.page, "is-hero")}</div>
           <div class="dw-panel" data-approve data-left="${esc(t.left)}" data-done="${esc(t.done)}"><div class="dw-head"><b>${esc(t.title)}</b><span aria-live="polite">${esc(t.left.replace("{n}", t.items.length))}</span></div>
@@ -60,7 +60,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, 
         `<p class="d-line is-field">${a}<span class="d-wave">${was}</span>${z}</p>`,
         `<p class="d-ask">${esc(t.ask)} ${a}${was}${z}</p><p class="d-reply">${a}<b>${now}</b>${z}</p>`,
         `<p class="d-line is-paper">${a}<span class="d-pen">${was}<b>${now}</b></span>${z}</p>`,
-      ].map((art, i) => card(art, ...t.items[i])).join("")}</ul>
+      ].map((art, i) => { const [h, d, ...facts] = t.items[i]; return card(art, h, d, `<dl class="d-best">${facts.map((x, n) => `<div><dt>${esc(t.labels[n])}</dt><dd>${esc(x)}</dd></div>`).join("")}</dl>`); }).join("")}</ul>
       <p class="b-note">${esc(t.note)}</p>`),
 
   // What the tool and the template took care of is ticked, the rest is up to the visitor.

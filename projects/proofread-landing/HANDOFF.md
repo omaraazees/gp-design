@@ -127,7 +127,7 @@ Hero, the sections of `order`, closing buttons. The names in `order`:
 - `hand`: four habits to proofread by hand, and typos that are real words. Dream Resume has the same four habits (wait, start at the end, one thing at a time, check the final file) in its own words, with its own four typos. CV Lite, CV Elevator and Elegant CV still have other tips and no table: decide this in the review of each brand
 - `ats`: what to do after the typos: ATS score and tailoring
 - `own`: only on the four brands: five places where typos hide, tense, UK and US spelling, six punctuation marks
-- `faq`: questions. 13 for Resumedone, 8 for the others
+- `faq`: questions. 13 for Resumedone and Dream Resume, on the same topics in other words, 8 for the others until their review
 
 The four brands were written separately, so that they are not duplicate pages. Between two brands at most 0.8% of the phrases of five words are the same.
 

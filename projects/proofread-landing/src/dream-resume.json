@@ -24,7 +24,12 @@
  "ctaHeader": "Build my resume",
  "title": "Resume Typo Checker for Every Section | Dream Resume",
  "description": "Check a resume for typos, tenses that slipped and details typed twice. Dream Resume shows you each correction first and changes the text only when you say yes.",
- "lead": "The AI reads your whole resume and points at each typo, repeat and slip in grammar. You approve the fix.",
+ "lead": "The AI reads your whole resume and points at each typo, repeat and slip in grammar.",
+ "facts": [
+  "About 10 seconds",
+  "PDF, Word or photo",
+  "Nothing changes until you say yes"
+ ],
  "alt": {
   "page": "Maya's resume in the Budapest template with three mistakes marked"
  },
@@ -197,22 +202,34 @@
   "items": [
    [
     "Dream Resume",
-    "Points at the word, explains it and corrects it inside your resume. It can't know whether you really ran nine projects. That part is on you."
+    "Corrects the word inside your resume, so the layout stays. It names the section and looks for repeats every time.",
+    "About 10 seconds",
+    "The whole resume, right before you send it"
    ],
    [
     "Browser spell check",
-    "Draws a red line while you type and leaves the rest to you. A city that's there twice usually gets by."
+    "Draws a red line under the word you typed. A city that's there twice usually gets by.",
+    "While you type",
+    "Short texts in any app"
    ],
    [
     "Chat assistant",
-    "Great when you want to know why. But you carry the text out, bring it back in and put the layout together again."
+    "Finds repeats if you ask. Then you carry the text back into your file.",
+    "Seconds, and then the copying",
+    "Another way to say it"
    ],
    [
-    "Paid proofreader",
-    "Reads for tone and meaning as well, and no tool is as good at that. Count on a wait, often a day or more."
+    "Human proofreader",
+    "Puts the fix in a comment or a corrected file, and usually notices a repeat.",
+    "Often hours, sometimes days",
+    "Tone, and a word about your career"
    ]
   ],
-  "note": "Big application? Clear the typos here first, then ask a person about the story."
+  "note": "Big application? Clear the typos here first, then ask a person about the story.",
+  "labels": [
+   "Time",
+   "Best for"
+  ]
  },
  "checklist": {
   "h2": "A resume checklist for the last five minutes",
@@ -221,26 +238,26 @@
    [
     "Already off your list",
     [
-     "Typos in every section",
-     "Two tenses in one sentence",
+     "Spelling, headings and job titles included",
+     "Tenses, plurals and punctuation",
      "Cities and skills you typed twice"
     ]
    ],
    [
     "The template keeps an eye on",
     [
-     "Even space between sections",
-     "The same font from top to bottom"
+     "The same font and bullets from top to bottom",
+     "Even space between sections"
     ]
    ],
    [
     "Only you can know",
     [
-     "Your number rings your own phone",
-     "The summary names the right company",
-     "Every date matches your contracts",
-     "You could explain each figure in a call",
-     "A friend got it in one read"
+     "Every line shows what you did, not what the job was",
+     "Your dates are right, and all written the same way",
+     "A result stands where “successfully” used to be",
+     "Your phone rings and your email arrives when you try them",
+     "Names, job titles and figures are true"
     ]
    ]
   ],
@@ -353,7 +370,7 @@
  },
  "ats": {
   "h2": "No typos left. Does it match the job?",
-  "intro": "Many companies search applications by keyword. Use the words from the job post wherever they're true for you.",
+  "intro": "Correct doesn't mean right for the job. Take these two steps each time you apply.",
   "post": [
    "Project manager, Austin",
    [
@@ -391,7 +408,7 @@
    ],
    [
     "Make a copy for each job",
-    "Leave your main resume alone and change the copy. Last week's version is always there."
+    "Leave your main resume alone and change the copy. Use the words from the job post, but only where they're true for you."
    ]
   ],
   "note": "Then check the copy for typos too. New lines bring new ones."
@@ -399,7 +416,35 @@
  "faq": [
   [
    "How do I check my resume for typos?",
-   "Let a tool do the first round and do the second one yourself. The tool catches spelling and tenses. Only you know if the employer names, dates and amounts are true."
+   "Finish writing and take a break. Then go through it for spelling, for tenses and for dates, one at a time. Let the checker go over it once more, and compare names and numbers yourself."
+  ],
+  [
+   "Can AI find the typos in my resume?",
+   "Yes. It's good at spelling, tenses, plurals and things you typed twice. It can't tell if an employer, a date or an amount is true. That part is yours."
+  ],
+  [
+   "How long does it take?",
+   "About 10 seconds for the whole resume. After that you decide on each card, and your text stays as it is until you do."
+  ],
+  [
+   "Should I ask a person instead?",
+   "A person takes longer, but hears the tone and can tell if your experience suits the job. The checker is quick and reads every section with the same care. When the job matters a lot, do both."
+  ],
+  [
+   "Can't I just paste my resume into ChatGPT?",
+   "You can. You'll have to say what to look for, then copy each correction into your file. Here the correction lands in the resume itself, and the layout stays put."
+  ],
+  [
+   "Will it rewrite my sentences?",
+   "No. It corrects mistakes and takes out repeats. Your template, colors and section order stay the way you set them."
+  ],
+  [
+   "What if I approved the wrong fix?",
+   "Undo it. You can take back one fix or all of them, and dismiss any card you don't agree with."
+  ],
+  [
+   "What should I look for besides typos?",
+   "Dates that don't add up, an old phone number, a skill listed twice, and one resume sent to every job. The checker finds the repeats. The dates, the number and the fit with the job are for you to check."
   ],
   [
    "Is it bad to have a typo on a resume?",
@@ -410,32 +455,24 @@
    ]
   ],
   [
-   "I already sent a resume with a typo. What now?",
-   "Check where it is. One in a bullet point isn't worth a second email. If it's in your phone number, your email address or a job title, reply with the new file and one line saying it replaces the first."
+   "Is a typo checker the same as an ATS checker?",
+   "No. An ATS checker looks at how well software can read your resume, or how close it comes to a job ad. The typo checker only looks at the language. For the job ad, Dream Resume has an ATS score."
   ],
   [
-   "Why don't I see my own typos?",
-   "Because you know what the sentence is supposed to say. Give it a night, change the font, or hand it to someone who hasn't read it yet."
-  ],
-  [
-   "Will it know the terms of my field?",
-   "Mostly. A rare term, a brand or an abbreviation may still be flagged. Dismiss that card and your word stays."
-  ],
-  [
-   "Does my resume keep its design?",
-   "Yes. Letters change, nothing else does. Template, colors and section order stay the way you set them."
+   "Does it work for a CV as well?",
+   "Yes. Call it a CV or a resume, it goes through every section in the same way."
   ],
   [
    "Can I check a resume I made somewhere else?",
-   "Sure. Upload it as a document or a picture. Your text moves into a Dream Resume template, and you correct it there.",
+   "Sure. Upload a PDF, DOC, DOCX, ODT, RTF, TXT or HTML file, or a photo in JPG, PNG or HEIC. Your text moves into a Dream Resume template, and you correct it there.",
    [
     "See the templates",
     "/resume-templates"
    ]
   ],
   [
-   "Does it read my cover letter too?",
-   "No, this one is for resumes. For the letter, double check the company name and the job title. Those are the two that hurt."
+   "I already sent a resume with a typo. What now?",
+   "Check where it is. One in a bullet point isn't worth a second email. If it's in your phone number, your email address or a date, reply with the new file and one line saying it replaces the first."
   ]
  ],
  "band": {
