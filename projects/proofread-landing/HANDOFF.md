@@ -23,6 +23,8 @@ git sparse-checkout set projects/proofread-landing shared design-system preview
 node serve.mjs   # http://localhost:4810/preview/proofread-landing
 ```
 
+**Review preview**: https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU holds all five brands and the 54 languages of Resumedone, as pages without a frame. A small bar on top switches brand.
+
 Live route: `/ai-resume-proofreader`, other languages at `/<lang>/ai-resume-proofreader`, next to `/ai-resume-translator`. It returned a 404 on 24 Dec 2026, so it is free to use.
 
 ## Decision
@@ -103,7 +105,7 @@ For a language: copy `resumedone.json` to `resumedone.<lang>.json`, translate th
 - Write a real typo of the language in issue 0. Do not translate "releaunch".
 - Issue 3 is the grammar mistake. For a language without articles, take a mistake that language does have.
 
-Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. The magnifier was checked at 320 and 1440 px with long German words, Arabic (RTL), Japanese, Hindi and Thai, with Noto Sans: the word stays in the middle of the glass, and a word that is too long is made smaller. Only the Arabic and Japanese fonts are loaded: add the font files of another script together with its language. `lang` must be right, because the line breaks of Japanese and Korean depend on it.
+Checked with every text 35% longer and with `dir="rtl"`: nothing is cut off and the corrected word stays in view. The magnifier was checked at 320 and 1440 px with long German words, Arabic (RTL), Japanese, Hindi and Thai, with Noto Sans: the word stays in the middle of the glass, and a word that is too long is made smaller. Every script that Gilroy does not cover has its own font file, loaded only by the languages that need it (`tools/fonts.py`). `lang` must be right, because the line breaks of Japanese and Korean depend on it.
 
 ## Sections
 
@@ -162,7 +164,7 @@ Every section has one, and each shows something about the feature. Titles and pa
 
 The page follows the Great Ponton Design System in `design-system/`.
 
-- **Type** uses "Landing type steps" (H1 64, 52, 36), not the older 52px `landing-display` token.
+- **Type** uses "Landing type steps" (H1 64, 52, 36). The `landing-display` token has the same desktop size since 25 Dec 2026.
 - **Spacing** is 96, 80, 64 on white and 80, 64, 64 on `dashboard-bg`. White and tinted sections alternate.
 - **Components:** SiteHeader, Breadcrumb, CtaButtons, NumberedSteps, Faq, SiteFooter. The demo copies the live Proofread panel and keeps its own sizes.
 - **Text** is `text-secondary` on white. The hero and the tinted sections use `link-muted`, because `text-secondary` is below 4.5:1 there.

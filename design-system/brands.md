@@ -16,7 +16,7 @@ The [CV Elevator Landing - A/B Test](https://claude.ai/artifact/9D1ZjeDuWHfUXcGN
 
 ## Brand slots in code
 
-`brands.css` holds what a landing page changes per brand: main and second CTA, CTA radius, headline accent and badge. Resumedone is the default; CV-Lite, CV Elevator and Elegant CV override it with `data-brand`. Dream Resume is not in it yet. CV Elevator uses `cvelevator-accent` for the headline and both CTAs, as in the live hero. Its text links use `cvelevator-ink`, 5.3:1.
+`brands.css` holds what a landing page changes per brand: main and second CTA, CTA radius, headline accent and badge. Resumedone is the default; CV-Lite, CV Elevator, Elegant CV and Dream Resume override it with `data-brand`. Text on the Dream Resume orange is dark (`wordmark`), because white on it is 2.1:1. CV Elevator uses `cvelevator-accent` for the headline and both CTAs, as in the live hero. Its text links use `cvelevator-ink`, 5.3:1.
 
 ### Colours of a CV Elevator landing page
 

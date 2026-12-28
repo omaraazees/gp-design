@@ -20,16 +20,16 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 | [ATS Score](https://claude.ai/artifact/Wt9kac3qkrTkx9fUxv1vs8) | Resumedone | ATS components (see below) |
 | [AI Resume Translator](https://claude.ai/artifact/BU1fRAfJMRAbe4oRjDxSbk) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Tool landing per brand, OG image per brand |
 | [Resume Template Landing Page](https://claude.ai/artifact/Y8Jr6qpioNBSv5U5qS3caq) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Landing scale and breakpoints; four page types (Resume templates, With photo, Word, ATS) per brand at the full viewport set, OG image per brand |
-| [Resume Samples SEO rework](https://claude.ai/artifact/HmSS9BbudWzXayvJg1Th4Q) | Resumedone | Samples hub, category and sample pages. Link not found when checked on 25 Dec 2026 |
+| [Resume Samples SEO rework](https://claude.ai/artifact/HmSS9BbudWzXayvJg1Th4Q) | Resumedone | Samples hub, category and sample pages. Link not found when checked on 25 and 28 Dec 2026. The current pages are in GP Design, `projects/resume-samples`, with a [preview](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
 | [Resumedone - Share feature](https://claude.ai/artifact/7PWjdN8irC9kzZoJ2poFVG) | Resumedone | Share group |
-| [Resumedone LinkedIn to Resume - Redesign](https://claude.ai/artifact/3cDMh3AoqpLfJb6aUSU38S) | Resumedone | In progress (14 Dec): URL import hero (**UrlImportField**), per-viewport landing type steps. Checked 25 Dec 2026: this canvas is now titled "Resumedone Resume to Website (.cv) - Redesign" |
+| [Resumedone Resume to Website (.cv) - Redesign](https://claude.ai/artifact/3cDMh3AoqpLfJb6aUSU38S) | Resumedone | In progress (14 Dec): URL import hero (**UrlImportField**), per-viewport landing type steps. Until 25 Dec 2026 this row was called "Resumedone LinkedIn to Resume - Redesign" |
 | [CV Elevator Landing - A/B Test](https://claude.ai/artifact/9D1ZjeDuWHfUXcGNFH9Cbe) | CV Elevator | Brand - CV Elevator group, upload dropzone with all states, landing spacing rules, 54-language check |
 | [CV-Lite Dashboard - Redesign](https://claude.ai/artifact/UGkNJQQozTjP9VRBXdbaPV) | CV-Lite | In progress (14 Dec): Brand - CV-Lite group, three dashboard directions, 54-language dashboard with RTL |
-| [AI Cover Letter landing - Prototype](https://claude.ai/artifact/868VKmSZq8AS751dkEtyiQ) | Resumedone, Dream Resume, CV Elevator, Elegant CV | Landing ends in the live cover letter builder, copied 1:1 (LiveCoverLetterBuilder) |
+| [AI Cover Letter landing - Prototype](https://claude.ai/artifact/868VKmSZq8AS751dkEtyiQ) | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite | Landing ends in the live cover letter builder, copied 1:1 (LiveCoverLetterBuilder) |
 | [Resumedone AI Cover Letter Generator - Landing](https://claude.ai/artifact/YAp1RNc1j7kFZ9iGfpfbon) | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite | Design canvas of the AI Cover Letter landing: one hero per brand, upload card states, dev, motion and SEO handoff |
 | [Resumedone Canva Alternative - Landing](https://claude.ai/artifact/MwvKwgbiT2F2vyLYYeJqgh) | Resumedone | Comparison landing at the full viewport set, OG image, SEO and GEO handoff |
 | [Resumedone CV and Resume Templates - Geo landings](https://claude.ai/artifact/324mALtpU8gz9EXdvbw7D8) | Resumedone | UK, UAE and US template landings at the full viewport set, OG image per country |
-| [GP Design](https://github.com/omaraazees/gp-design) | Resumedone, CV-Lite | Landing pages in code. This folder lives in that repo; first project: CV templates by country |
+| [GP Design](https://github.com/omaraazees/gp-design) | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite | Landing pages in code, and the home of this folder: [CV templates by country](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf), [Resume proofreader](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) and [Resume samples](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
 
 ## How to use it
 
@@ -108,7 +108,7 @@ Set on the CV Elevator landing on 11 Dec and meant for every landing:
 
 Below 980px a landing never offers file upload (dev rule for every Great Ponton landing). The hero keeps only Create a new CV, and a sticky bottom CTA appears once the hero CTA has scrolled out of view. On desktop, upload uses **HeroUpload** and its six states.
 
-Two exceptions, decided 25 Dec 2026: the Resume proofreader and CV templates by country landings show upload at every width, in the sticky bar too, because their visitors already have a resume. Any other landing needs a new decision.
+Three exceptions, decided 25 Dec 2026. The Resume proofreader and CV templates by country landings show upload at every width, in the sticky bar too, because their visitors already have a resume. The AI Cover Letter landing also shows upload at every width. Any other landing needs a new decision.
 
 ### Languages
 
@@ -156,7 +156,7 @@ Besides the builder steps, the system covers the **Dashboard** (My resumes) and 
 
 ## Cover letter builder (redesign)
 
-> **19 Dec 2026: not used.** Umar decided the builder must match the product 1:1, not a redesign. The AI Cover Letter landing now opens **LiveCoverLetterBuilder** (group *Live app - builder*, built by `tools/build_live_cover_letter_builder.py`). The cards below stay as an exploration only.
+> **19 Dec 2026: not used.** Decided: the builder must match the product 1:1, not a redesign. The AI Cover Letter landing now opens **LiveCoverLetterBuilder** (group *Live app - builder*, built by `tools/build_live_cover_letter_builder.py`). The cards below stay as an exploration only.
 
 Redesign of the live builder at `resumedone.co/cover-letter/<id>/finish`, 19 Dec 2026, where the AI Cover Letter landing hands people over after Generate. Cards are in the **Cover letter builder** group, built by `tools/build_cover_letter_builder.py` (edit the script, then rerun it). Styles are in the *Cover letter builder* block at the end of `bundle.css`.
 
@@ -184,7 +184,7 @@ Status colours reuse the ATS set: copied and live state are green (`#0B7A62` tex
 
 ## LinkedIn to Resume (redesign, in progress)
 
-From the [Resumedone LinkedIn to Resume - Redesign](https://claude.ai/artifact/3cDMh3AoqpLfJb6aUSU38S) project, started 14 Dec 2026 on request to follow the structure of the Macaly LinkedIn-to-website page while keeping Resumedone's Gilroy, brand blue and Phosphor icons.
+From the [Resumedone Resume to Website (.cv) - Redesign](https://claude.ai/artifact/3cDMh3AoqpLfJb6aUSU38S) project, started 14 Dec 2026 on request to follow the structure of the Macaly LinkedIn-to-website page while keeping Resumedone's Gilroy, brand blue and Phosphor icons.
 
 - Page order: pale blue `#EAF3FF` hero with a LinkedIn pill and **UrlImportField**, a LinkedIn profile to resume showcase with a template switcher, three illustrated steps on `#F5F8FC`, alternating feature rows with a tag pill, a 4-up "why not just export your LinkedIn PDF" grid, FAQ (the 9 live answers), and a closing `#EAF3FF` band with the field again.
 - Product UI instead of mascots; the persona (Daniel Okafor) is invented, with no photos and no social proof.
