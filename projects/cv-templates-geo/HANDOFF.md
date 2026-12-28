@@ -42,7 +42,7 @@ The last row is the page with the live text of Resumedone, CV Elevator and Elega
 - Filters sort in place and write `#photo`, `#word` or `#ats` in the address. They have no pages of their own here.
 - The photo is optional in all 24 templates. The 20 with the tag "With photo" are the ones shown with one.
 - Code: `src/global.mjs`, pictures of the hero and the last section in `src/global-art.mjs`, copy in `src/<brand>-global.json`, styles in `assets/global.css` with one part per brand. Update date: `OVERVIEW` in `page.mjs`.
-- The share images are still the ones of the US pages. Dream Resume uses the one it has online.
+- Each page has its own share image, `assets/og/<brand>/<file>.jpg`, with many templates instead of one: a hand of templates (Resumedone), the wall of the hero lying down (CV Lite), a round of templates in the dark (Dream Resume), stacks that rise like floors (CV Elevator) and a straight wall with one larger template (Elegant CV). Source: `og/global.html`. Upload it to `/og/` like the others.
 
 Every filter is a page under its country, for example `cv-templates-uk/ats`:
 
@@ -247,7 +247,7 @@ All links point to live pages, checked on 24 Dec 2026, except the new pages: UK,
 ## Placeholder or to connect
 
 - Header, footer, prices and payment logos: use the product's own components
-- Share images are in `assets/og/<brand>/`, 2400 x 1260 JPEG (1200 x 630 at 2x), one per country and brand. Upload each brand's files to `/og/` on its own domain; the metadata expects them there. They have no text besides the template, so they work in every language. The source is `og/og.html`; `node og/render.mjs` draws them again (needs Chrome).
+- Share images are in `assets/og/<brand>/`, 2400 x 1260 JPEG (1200 x 630 at 2x), one per country and brand and one for each page for all countries. Upload each brand's files to `/og/` on its own domain; the metadata expects them there. They have no text besides the template, so they work in every language. The source is `og/og.html`; `node og/render.mjs` draws them again (needs Chrome).
 
 ## Prototype only
 

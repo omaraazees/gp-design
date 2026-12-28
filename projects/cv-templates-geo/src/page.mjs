@@ -182,7 +182,7 @@ const layoutMock = {
 // The page for all countries has another address per brand, so it is listed once per address.
 const HUBS = [["/resume-templates", ["resumedone", "cv-lite"]], ["/cv-templates", ["cv-elevator", "elegant-cv"]]];
 // The live address is brand.hub. The file has another name here, because "resume-templates" is the page with the US section, which goes live as /resume-templates-us.
-const overviewPages = [["/resume-templates-global", ["resumedone", "cv-lite", "dream-resume"]], ["/cv-templates-global", ["cv-elevator", "elegant-cv"]]].map(([route, brands]) => ({ id: OVERVIEW.id, route, label: "Global", og: PAGES.us.og, brands }));
+const overviewPages = [["/resume-templates-global", ["resumedone", "cv-lite", "dream-resume"]], ["/cv-templates-global", ["cv-elevator", "elegant-cv"]]].map(([route, brands]) => ({ id: OVERVIEW.id, route, label: "Global", og: `${route.slice(1)}.jpg`, brands }));
 export const pages = [...overviewPages, ...GEOS.flatMap((geo) => (PAGES[geo].route ? [[PAGES[geo].route, Object.keys(LOOK)]] : HUBS).flatMap(([route, group]) => [
   { id: geo, route, label: LABELS[geo], og: PAGES[geo].og, brands: group },
   ...Object.entries(filters).filter(([, f]) => f.geos.includes(geo)).map(([id, f]) => ({ id: `${geo}/${id}`, route: `${route}/${id}`, label: `${LABELS[geo]} - ${f.label}`, og: PAGES[geo].og, brands: group.filter((b) => !f.brands || f.brands.includes(b)), parent: route })).filter((x) => x.brands.length),
@@ -212,7 +212,7 @@ export function render(id, brand) {
   // What a layout means for a reader of this country. A template without a line for the country keeps the general one.
   const byCountry = (own || { templatesByCountry }).templatesByCountry?.[geo] || {};
   const about = (n) => { const text = overview?.templates?.[n] || byCountry[n] || own?.templates[n] || bySlug[n].description; return isUS ? text : text.replace(/\b([Cc])olor/g, "$1olour").replace(/\b([Cc])entered\b/g, "$1entred"); };
-  const hub = routeOf(geo, brand), p = { ...PAGES[geo], og: brand.slug === "dream-resume" ? "/dreamresume/og/templates.png" : `/og/${PAGES[geo].og}`, route: filter ? `${hub}/${filter}` : hub };
+  const hub = routeOf(geo, brand), p = { ...PAGES[geo], og: overall ? `/og${hub}-global.jpg` : `/og/${PAGES[geo].og}`, route: filter ? `${hub}/${filter}` : hub };
   const SITE = brand.site, url = SITE + p.route, doc = g.doc;
   const say = (text, words = {}) => Object.entries({ doc, Doc: doc === "CV" ? "CV" : "Resume", ...words }).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, v), text); // fills {doc}, {n} and the like in the words of LOOK
   const title = `${g.title} | ${brand.name}`, description = g.description;
@@ -674,7 +674,7 @@ ${alternates(geo, brand, filter, overall)}
 <meta property="og:image" content="${SITE}${p.og}">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="${esc(`A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
+<meta property="og:image:alt" content="${esc(overall ? `A collection of ${doc} templates from ${brand.name}` : `A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}${p.og}">
 ${filter || overall ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
