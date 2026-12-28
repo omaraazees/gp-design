@@ -2,12 +2,11 @@
  "lang": "en",
  "locale": "en-GB",
  "dir": "ltr",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "order": [
   "answer",
   "checks",
   "steps",
-  "own",
   "compare",
   "checklist",
   "hand",
@@ -24,124 +23,117 @@
  "ctaCreate": "Create new CV",
  "ctaHeader": "",
  "title": "CV Proofreading Online, Down to the Comma | Elegant CV",
- "description": "CV proofreading for people who care about the page. Elegant CV marks spelling, grammar and punctuation, gives the reason and leaves your design untouched.",
+ "description": "CV proofreading for people who care about the page. Elegant CV corrects spelling, grammar and punctuation, gives a reason for each mark and keeps your design.",
  "lead": "A quiet read of the finished page. Each mark comes with a reason, and nothing changes until you agree.",
  "alt": {
-  "page": "Isla's printed CV in the Budapest template with three mistakes marked"
+  "page": "Isla's CV in the Budapest template with four mistakes marked",
+  "person": "Isla, an events manager with long red hair and a light blue blazer",
+  "read": "Isla reading her printed CV aloud",
+  "done": "Isla smiling, with her CV corrected"
  },
- "card": [
-  "Apostrophe",
-  "clients",
-  "client’s"
- ],
+ "card": {
+  "count": "{n} of {all} mistakes corrected",
+  "apply": "Accept",
+  "next": "Next",
+  "again": "Start again"
+ },
  "answer": {
   "h2": "What does CV proofreading include?",
-  "text": "Proofreading is the last reading before a CV leaves the house. Elegant CV does it with AI, for spelling, grammar, punctuation and details given twice. It corrects and does not rewrite. You are shown the original, the correction and the reason, and the decision is yours. Type, columns and portrait remain exactly as designed.",
-  "note": "We accept Word, PDF, ODT, RTF, TXT and HTML files, and images. A subscription is required to download the CV.",
-  "alt": "Isla reading a page by the window"
+  "list": [
+   "Spelling",
+   "grammar",
+   "punctuation",
+   "and anything said twice"
+  ],
+  "text": "Proofreading is the last read before a CV goes out. Elegant CV does it with AI, in the editor where the CV is made. You see the original, the correction and the reason. Agree, and the text changes on the page. Your columns, typeface and portrait stay as designed.",
+  "note": "Word, PDF, OpenDocument, RTF, plain text and HTML files are welcome, and so is a picture of the page. A subscription is required to download the CV."
  },
  "checks": {
-  "h2": "Three marks on one page",
-  "intro": "Isla plans events in Edinburgh. She had already read this twice.",
-  "alt": "The work experience of Isla's CV with three mistakes marked",
+  "h2": "Four mistakes, one character each",
+  "intro": "Isla, our sample events manager, had looked for something big. This is what was left on her page.",
   "items": [
    [
+    [
+     "client",
+     "+’",
+     "s"
+    ],
     "The missing apostrophe",
-    "The needs belong to the client, so the word takes an apostrophe and an s. With several clients it would be clients’."
+    "The needs are the client’s, so the word takes an apostrophe and an s. Without it, one client turns into several.",
+    "The bullet about 22 events, with clients marked"
    ],
    [
-    "Two c’s and two m’s",
-    "Accommodation is misspelt so often that the wrong version has begun to look right."
+    [
+     "accom",
+     "+m",
+     "odation"
+    ],
+    "The second m",
+    "Room for two c’s and two m’s. It is misspelt so often that the short version has begun to look right.",
+    "The bullet about 400 guests, with accomodation marked"
    ],
    [
-    "A verb that wandered off",
-    "“Negotiates” is how others would describe Isla. The lines around it use the plain form, and so should this one."
+    [
+     "Negotiate",
+     "-s",
+     ""
+    ],
+    "One s too many",
+    "The lines above it say plan and book. A single verb in another form breaks the rhythm of the list.",
+    "The bullet about suppliers, with Negotiates marked"
+   ],
+   [
+    [
+     "st",
+     "u>a",
+     "ff"
+    ],
+    "The wrong vowel",
+    "Stuff is a correct word, and a plain spell check can walk past it. Only the sentence shows that people were meant.",
+    "The bullet about training, with stuff marked"
    ]
   ],
-  "note": "Places and skills that appear twice are marked too."
+  "note": "The same read covers commas, missing articles, and a place or skill that appears twice."
  },
  "steps": {
-  "h2": "Proofreading, in four unhurried steps",
+  "h2": "Proofread your CV in four steps",
+  "intro": "Three short pauses, then a full stop.",
   "items": [
    [
-    "Lay it on the table",
+    "Bring the page",
     "Upload the CV you were about to send, or compose a new one here."
    ],
    [
-    "Ask for a reading",
-    "In the step called Finish it, choose Proofread resume. It takes some 10 seconds."
+    "Ask for a read",
+    "At the end of the editor, in Finish it, choose Proofread resume. It takes some 10 seconds."
    ],
    [
     "Weigh each mark",
-    "Corrections arrive section by section, each with its reason. Accept or decline."
+    "Corrections are grouped by section. Accept or dismiss, and undo whatever you regret."
    ],
    [
-    "Close the envelope",
-    "Look at the page once more as a page. Then download it for print or for email."
+    "Let it go",
+    "Look at the page as a whole one last time. Then download it as a PDF or for Word."
    ]
   ],
-  "alt": [
-   "A finished CV on a linen tablecloth",
-   "Three marks on the same CV",
-   "A hand correcting a page with a gold pen",
-   "A sheet of paper sliding into a navy envelope"
-  ]
- },
- "own": {
-  "h2": "Six small signs and how to use them",
-  "intro": "Most are a matter of taste. Changing your mind halfway down the page is what gets noticed.",
-  "labels": [
-   "Uneven",
-   "Tidy"
-  ],
-  "items": [
-   [
-    ".",
-    "Full stop",
-    "After every bullet, or after none.",
-    "Booked venues. / Managed budgets",
-    "Booked venues / Managed budgets"
-   ],
-   [
-    "’",
-    "Apostrophe",
-    "For possession. Never for a plural.",
-    "Wrote KPI’s for two teams",
-    "Wrote KPIs for two teams"
-   ],
-   [
-    "&",
-    "Ampersand",
-    "At home in company names, a guest elsewhere.",
-    "Planning & hosting",
-    "Planning and hosting"
-   ],
-   [
-    "Aa",
-    "Capitals",
-    "For a job title in a heading. Within a sentence, lower case will do.",
-    "Assisted the Marketing Manager",
-    "Assisted the marketing manager"
-   ],
-   [
-    "11",
-    "Figures",
-    "Words up to ten, figures from 11 onwards.",
-    "Led three events and 4 dinners",
-    "Led three events and four dinners"
-   ],
-   [
-    "Jan",
-    "Months",
-    "All short, or all in full.",
-    "Jan 2020, February 2021",
-    "Jan 2020, Feb 2021"
+  "art": {
+   "file": "isla-campbell.pdf",
+   "run": "Proofread resume",
+   "about": "Typos, grammar & more",
+   "kind": "Missing apostrophe",
+   "was": "clients",
+   "now": "client’s",
+   "yes": "Accept",
+   "no": "Dismiss",
+   "formats": [
+    "PDF",
+    "Word"
    ]
-  ]
+  }
  },
  "compare": {
   "h2": "Software, chatbot or professional proofreader?",
-  "intro": "It depends on how much of the line you want someone else to touch.",
+  "intro": "One line from Isla’s CV, and how it usually comes back from each of them.",
   "line": [
    "Plan 22 events a year around each ",
    "clients",
@@ -150,14 +142,14 @@
   ],
   "cols": [
    "Reader",
-   "How the line tends to come back",
+   "How the line comes back",
    "Time",
    "Suited to"
   ],
   "rows": [
    [
     "Elegant CV",
-    "Corrected, once you approve",
+    "Corrected on the page, once you approve",
     "About 10 seconds",
     "A CV that is ready to go"
    ],
@@ -169,7 +161,7 @@
    ],
    [
     "Chatbot",
-    "Rewritten, often from start to finish",
+    "Often reworded, and without your layout",
     "Seconds, then pasting",
     "Finding other words"
    ],
@@ -184,33 +176,33 @@
   "note": "For a senior post, do both: corrections here, tone with a professional."
  },
  "checklist": {
-  "h2": "The last reading: ten details",
-  "intro": "Pour the tea and read slowly. The first five are taken care of.",
-  "alt": "A teapot and a cup on a linen tablecloth by a tall window",
+  "h2": "The last read: ten details",
+  "intro": "Five are taken care of when you arrive. Tick the rest, and the comma becomes a full stop.",
+  "count": "{n} of 10",
   "groups": [
    [
     "Read for you",
     [
      "Apostrophes, commas and agreement",
-     "Spelling, in captions as well",
-     "Names and skills given once"
+     "Spelling, in headings and captions too",
+     "Places and skills given once"
     ]
    ],
    [
     "Held by the design",
     [
-     "Columns that stay in line",
+     "Columns and margins that stay in line",
      "One style each for titles, dates and text"
     ]
    ],
    [
     "Yours to read",
     [
-     "Quotation marks all curly, or all straight",
-     "No heading alone at the foot of a page",
-     "Links that open the right page",
-     "Referees who have said yes",
-     "The latest post at the top"
+     "Each bullet ends in an outcome",
+     "Months and years are right, in one style",
+     "Numbers where “many” or “several” stood",
+     "A call and an email to yourself arrive",
+     "Employers, titles and names as they are officially written"
     ]
    ]
   ],
@@ -221,111 +213,225 @@
   ]
  },
  "hand": {
-  "h2": "How a professional proofreads a CV",
-  "intro": "In several slow rounds, with one question for each.",
-  "alt": "A hand in a navy sleeve marking a page with a gold pen",
+  "h2": "How to proofread a CV by hand",
+  "intro": "Read it aloud. The ear stops where the eye glides on. Then go once more, in four slow rounds.",
   "items": [
    [
-    "On paper",
-    "Mark first, correct later. Doing both at once invites new errors."
+    "Let it rest",
+    "Put the page away until you have forgotten how the sentences go."
    ],
    [
-    "In a whisper",
-    "The ear notices a missing word before the eye does."
+    "Work upwards",
+    "Take the last bullet first and climb. Each line then stands alone."
    ],
    [
-    "At arm’s length",
-    "Held away from you, the page gives up its gaps and crooked indents."
+    "One question a round",
+    "Are the dates right? Next round: are the names? Never both together."
    ],
    [
-    "Names last",
-    "Compare every employer, school and person with an official source."
+    "End with the real file",
+    "Export it, open it, read that. After a late change, export and read again."
    ]
-  ]
+  ],
+  "words": {
+   "h3": "Spelt correctly, and still wrong",
+   "text": "One letter away from what was meant, and in the dictionary all the same.",
+   "rows": [
+    [
+     [
+      "din",
+      "+n",
+      "er"
+     ],
+     [
+      "Hosted a ",
+      "diner",
+      "dinner",
+      " for 200 guests"
+     ]
+    ],
+    [
+     [
+      "station",
+      "a>e",
+      "ry"
+     ],
+     [
+      "Ordered ",
+      "stationary",
+      "stationery",
+      " and badges"
+     ]
+    ],
+    [
+     [
+      "lo",
+      "-o",
+      "se"
+     ],
+     [
+      "Did not ",
+      "loose",
+      "lose",
+      " a single booking"
+     ]
+    ],
+    [
+     [
+      "advi",
+      "s>c",
+      "e"
+     ],
+     [
+      "Gave ",
+      "advise",
+      "advice",
+      " on venues"
+     ]
+    ]
+   ]
+  }
  },
  "ats": {
   "h2": "Will an ATS find the right words in your CV?",
-  "intro": "Recruiters and their software look a term up, much as you would in the back of a book.",
+  "intro": "An applicant tracking system looks up what the advert asks for, much as you would at the back of a book.",
   "rows": [
    [
-    "Budget",
-    "Work experience, line 3",
-    1
+    "B",
+    [
+     [
+      "Budgets",
+      "Skills",
+      1
+     ]
+    ]
    ],
    [
-    "Catering",
-    "Work experience, line 2",
-    1
+    "C",
+    [
+     [
+      "Catering",
+      "Work, line 2",
+      1
+     ]
+    ]
    ],
    [
-    "Suppliers",
-    "Work experience, line 3",
-    1
+    "R",
+    [
+     [
+      "Risk assessment",
+      "No entry yet",
+      0
+     ]
+    ]
    ],
    [
-    "Venue sourcing",
-    "Skills",
-    1
+    "S",
+    [
+     [
+      "Suppliers",
+      "Work, line 3",
+      1
+     ]
+    ]
    ],
    [
-    "Risk assessment",
-    "No entry yet",
-    0
+    "V",
+    [
+     [
+      "Venue sourcing",
+      "Skills",
+      1
+     ]
+    ]
    ]
   ],
+  "legend": [
+   "Found",
+   "Missing"
+  ],
+  "title": "Index of Isla’s CV",
   "items": [
    [
     "Look it up",
-    "The ATS score sets your CV beside the advert and names the terms without an entry."
+    "That is what the ATS score is for, a separate tool in Elegant CV. It sets your CV beside the advert and names the terms without an entry."
    ],
    [
     "Write the entry",
-    "If you have done the work, say so in the advert's own word. One honest line is enough."
+    "If you have done the work, say so in the advert’s own word. One honest line is enough, and it deserves a read of its own."
    ]
-  ],
-  "note": "A new line deserves a new reading."
+  ]
  },
  "faq": [
   [
-   "What is the difference between proofreading and editing a CV?",
-   "Proofreading puts right what is wrong. Editing decides what to say, and in which order. Edit first, since every rewritten line needs proofreading again."
+   "How do I proofread my CV?",
+   "Edit first, because every rewritten line needs another read. Then upload the CV, choose Proofread resume and settle each mark. Keep a last look for facts: names, dates, figures."
   ],
   [
-   "Who can proofread my CV?",
-   "A careers service, a colleague who writes well, a paid proofreader or a tool like this one. Choose one or two who will be candid. Five opinions make a muddle."
+   "Can AI proofread a CV?",
+   "It is good at language: spelling, agreement, punctuation, repeats. It can’t know whether you left in May or in June. That part remains yours."
   ],
   [
-   "How long does it take?",
-   "The reading itself, about 10 seconds. Allow another five or ten minutes to consider the corrections and compare names and dates."
+   "How long does proofreading a CV take?",
+   "The read itself, about 10 seconds. Allow another five or ten minutes to consider the corrections and compare the facts."
+  ],
+  [
+   "Who else can proofread my CV?",
+   "A careers service, a colleague who writes well or a paid proofreader. Choose one or two who will be candid. Five opinions make a muddle."
+  ],
+  [
+   "Isn’t ChatGPT enough?",
+   "For a paragraph, perhaps. It answers with new text, so you look for what has moved, and the page has to be laid out again. Here each correction is shown by itself, on your own page."
+  ],
+  [
+   "What is the difference between proofreading and editing?",
+   "Editing decides what to say and in which order. Proofreading puts right what is wrong once that is settled."
+  ],
+  [
+   "Will my style survive?",
+   "Yes, unusual phrases included. Only mistakes and repeats are marked, and nothing is rewritten for effect."
+  ],
+  [
+   "May I disagree with a correction?",
+   "Of course. Dismiss it, and your version stays. If you accepted too quickly, undo brings it back."
   ],
   [
    "Do bullet points on a CV need full stops?",
    "Either is acceptable. Short phrases look calmer without them, whole sentences need them. Keep to one rule in every section."
   ],
   [
-   "Should job titles have capital letters?",
-   "In a heading, yes: Events Manager. In running text British usage prefers lower case: reported to the events manager."
+   "British or American spelling?",
+   "Write for the reader. An employer in Edinburgh expects “organised”, one in Chicago “organized”. Mixing the two is what gets noticed."
   ],
   [
-   "Will my style survive?",
-   "Yes, unusual phrases included. Decline any correction that takes away something you meant."
-  ],
-  [
-   "Can a CV in another language be proofread?",
-   "Elegant CV is available in many languages. This page describes English, so read the suggestions in yours with a little more care."
+   "Does a small mistake really matter?",
+   "It can. When 445 recruiters judged CVs in a study, a pair of errors cost the applicant 7.3 percentage points in interview chance, and five of them 18.5.",
+   [
+    "See the study in PLOS ONE",
+    "https://doi.org/10.1371/journal.pone.0283280"
+   ]
   ],
   [
    "Is a proofread CV ready for an ATS?",
-   "Not by itself. Clean language helps every reader, but the software also compares keywords with the advert. Elegant CV has a separate score for that.",
+   "Not by itself. Clean language helps every reader, but the software also compares keywords with the advert. The ATS score covers that."
+  ],
+  [
+   "Which files can I bring?",
+   "Word (DOC or DOCX), PDF, ODT, HTML, RTF and TXT, or a picture: HEIC, JPG or PNG. A resume is as welcome as a CV. Whatever you bring is set in a design you choose.",
    [
     "Choose a CV design",
     "/cv-templates"
    ]
+  ],
+  [
+   "The CV has gone out with a mistake. Now what?",
+   "A stray comma can rest. A wrong phone number, date or company name can’t: send a corrected copy soon, with one polite sentence."
   ]
  ],
  "band": {
-  "title": "Beautiful, and correct.",
-  "text": "Have it read before you close the envelope."
+  "title": "Beautiful, correct, done.",
+  "text": "Have it read before you send it."
  },
  "ui": {
   "skip": "Skip to content",
@@ -338,7 +444,7 @@
   "updated": "Updated",
   "appName": "{brand} CV proofreading",
   "faq": "Questions about CV proofreading",
-  "imageAlt": "A printed CV on a linen tablecloth with an apostrophe corrected",
+  "imageAlt": "A portrait in the shape of a comma beside a CV with one mistake corrected",
   "features": [
    "Spelling check",
    "Grammar and punctuation check",
@@ -367,5 +473,51 @@
   ],
   "address": "Address:",
   "prices": "Example prices. The live footer shows them by country."
- }
+ },
+ "issues": [
+  [
+   "Missing apostrophe",
+   [
+    "Plan 22 events a year around each ",
+    "clients",
+    "client’s",
+    " needs."
+   ],
+   "The needs belong to the client."
+  ],
+  [
+   "Misspelt word",
+   [
+    "Book ",
+    "accomodation",
+    "accommodation",
+    " and catering for 400 guests."
+   ],
+   "Two c’s and two m’s."
+  ],
+  [
+   "Wrong verb form",
+   [
+    "",
+    "Negotiates",
+    "Negotiate",
+    " with suppliers and keep every budget."
+   ],
+   "Plan, book, negotiate: one form."
+  ],
+  [
+   "Wrong word",
+   [
+    "Trained new ",
+    "stuff",
+    "staff",
+    " in service and safety."
+   ],
+   "A real word, in the wrong place."
+  ]
+ ],
+ "motion": [
+  "Pause motion",
+  "Resume motion"
+ ]
 }

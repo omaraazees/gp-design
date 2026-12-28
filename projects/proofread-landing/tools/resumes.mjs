@@ -50,12 +50,12 @@ const PEOPLE = {
     hobbies: "Running, Allotment, Vinyl, Football", pub: ["The week before Christmas", "Warehouse Today", "03 Dec 2021"],
   },
   elegant: {
-    accent: "rgb(40, 43, 50)", boxes: [[262, 232, 494, 200]], together: true, city: "Edinburgh", first: "Isla", last: "Campbell", title: "Events Manager",
+    accent: null, boxes: [[421, 267, 300, 30], [421, 291, 300, 30], [421, 315, 300, 30], [421, 429, 300, 30]], city: "Edinburgh", first: "Isla", last: "Campbell", title: "Events Manager",
     address: "7 Dublin Street Lane, Edinburgh", phone: "+44 7700 900146", site: "isla-campbell",
     sum: "Events manager for conferences, dinners and launches. Calm on the day, exact in the weeks before it, and trusted by clients who come back every year.",
     jobs: [
       ["Thistle and Vale Events", "Mar 2022 - Present", "Events Manager", ["Plan 22 events a year around each [[clients|client’s]] needs.", "Book [[accomodation|accommodation]] and catering for 400 guests.", "[[Negotiates|Negotiate]] with suppliers and keep every budget."]],
-      ["Castle Row Hotel", "Jun 2019 - Feb 2022", "Banqueting Supervisor", ["Ran the banqueting team for 180 weddings.", "Raised the guest score from 8.1 to 9.3 in two years.", "Trained new staff in service and safety."]],
+      ["Castle Row Hotel", "Jun 2019 - Feb 2022", "Banqueting Supervisor", ["Ran the banqueting team for 180 weddings.", "Raised the guest score from 8.1 to 9.3 in two years.", "Trained new [[stuff|staff]] in service and safety."]],
       ["The Meadow House", "Jul 2016 - Apr 2019", "Events Assistant", ["Welcomed guests and speakers at the front desk.", "Prepared name badges, menus and seating plans."]]],
     edu: [["Edinburgh Napier University", "2016", "BA in Events Management", ["First class honours.", "Ran the degree show for three hundred visitors."]], ["Edinburgh College", "2014", "HNC in Hospitality", ["Weekend shifts in a hotel kitchen."]]],
     skills: ["Budgets", "Venue sourcing", "Guest lists", "Catering", "Contracts", "Public speaking"], langs: ["English", "French", "Italian"],

@@ -1,4 +1,4 @@
-// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop (all but Elegant CV).
+// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop.
 // Everything can be read without this file. With reduced motion the corrections appear without moving.
 const OUT = "cubic-bezier(0.23, 1, 0.32, 1)", INOUT = "cubic-bezier(0.77, 0, 0.175, 1)";
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, back = document.documentElement.classList.contains("is-back");
@@ -60,7 +60,7 @@ function play(root, wait = 900, gap = 650) {
   const next = () => { if (!all.length) return; correct(root, all.shift()); runs.set(root, setTimeout(next, gap)); };
   runs.set(root, setTimeout(next, wait));
 }
-// CV Lite and CV Elevator hero: one card that goes through the mistakes. It shows each one, then corrects it. The run waits while the mouse or the focus is on the card and in a hidden tab, then goes on from there. The button does the same by hand and ends the run.
+// Hero of CV Lite, CV Elevator and Elegant CV: one card that goes through the mistakes. It shows each one, then corrects it. The run waits while the mouse or the focus is on the card and in a hidden tab, then goes on from there. The button does the same by hand and ends the run.
 $$("[data-steps-through]").forEach((card) => {
   const root = card.closest("[data-proof]"), list = JSON.parse(card.dataset.stepsThrough), t = card.dataset, part = (name) => $(`[data-${name}]`, card), button = part("go");
   let now = 0, queue = [], timer = 0, due = 0; const done = new Set(), holds = new Set();
@@ -160,9 +160,9 @@ if (!back) {
   $$("[data-in]", hero).forEach((el, i) => { const [x, y, r = 0] = el.dataset.in.split(" "); move(el, { opacity: 0, transform: `translate(${x}, ${y}) ${turn(el)} rotate(${r}deg)` }, { opacity: 1, transform: turn(el) || "none" }, { duration: 800, delay: 80 + i * 80 }); });
   move(q(".fc"), { opacity: 0, transform: "translateY(10px) scale(0.95)" }, {}, { duration: 400, delay: 750 });
 }
-// CV Lite and CV Elevator: how many boxes are ticked. --n moves the sky of CV Elevator.
+// How many boxes are ticked. --n moves the sky of CV Elevator and fills the comma of Elegant CV, which becomes a full stop when all are ticked.
 const tally = $("[data-tally]");
-if (tally) { const boxes = $$("input", tally), bar = $("[data-tally-bar]", tally), text = $("[data-tally-text]", tally); const set = () => { const n = boxes.filter((x) => x.checked).length; bar.style.transform = `scaleX(${n / boxes.length})`; tally.style.setProperty("--n", n / boxes.length); text.textContent = text.dataset.text.replace("{n}", n); }; tally.addEventListener("change", set); set(); }
+if (tally) { const boxes = $$("input", tally), bar = $("[data-tally-bar]", tally), text = $("[data-tally-text]", tally); const set = () => { const n = boxes.filter((x) => x.checked).length; if (bar) bar.style.transform = `scaleX(${n / boxes.length})`; tally.classList.toggle("is-full", n === boxes.length); tally.style.setProperty("--n", n / boxes.length); text.textContent = text.dataset.text.replace("{n}", n); }; tally.addEventListener("change", set); set(); }
 // CV Elevator: the camera goes down the CV with the mistake that is being read and corrects it. Scrolling back up takes the later ones back.
 const track = $("[data-track]");
 if (track) {
@@ -177,6 +177,18 @@ if (track) {
   }), { rootMargin: "-45% 0px -45% 0px" });
   order.forEach((el) => read.observe(el));
 }
+
+// Elegant CV: the width of the character that comes or goes, for the letters after it.
+const letters = $$("[data-letter]"), measure = () => letters.forEach((el) => el.parentElement.style.setProperty("--w", `${el.offsetWidth / parseFloat(getComputedStyle(el).fontSize)}em`));
+if (letters.length) { measure(); document.fonts.ready.then(measure); }
+// Elegant CV: the last word of the headline is misspelt for a moment, then the missing letter comes in.
+const missing = $("[data-missing]");
+if (missing && !calm && !back) document.fonts.ready.then(() => {
+  const [m, a] = $$("i", missing), o = { duration: 450, delay: 1500, fill: "backwards" };
+  a.animate([{ transform: `translateX(${-m.offsetWidth}px)` }, { transform: "none" }], { ...o, easing: INOUT });
+  m.animate([{ opacity: 0, transform: "translateY(-0.5em)" }, { opacity: 1, transform: "none" }], { ...o, delay: 1620, easing: OUT });
+  missing.animate([{ "--sq": 1 }, { "--sq": 1, offset: 0.9 }, { "--sq": 0 }], { duration: 1600 });
+});
 
 // Phones: the bar with the main button shows while neither the hero buttons nor the closing ones are on screen, and not above the hero.
 const sticky = $("[data-sticky]"), pairs = $$(".pr-ctas"), visible = new Set();
