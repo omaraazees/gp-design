@@ -1,8 +1,8 @@
-// Pictures of the page for all countries. Resumedone and CV Lite have a centered hero without one, CV Lite ends with the band of its country pages.
-// The other brands copy the hero and the last section of their live page.
+// Pictures of the page for all countries. Resumedone has a centered hero without one.
+// CV Lite shows all templates as a wall that runs off the page, and ends with the band of its country pages. The other brands copy the hero and the last section of their live page.
 const page = (html, cls = "") => `<span class="lg-page${cls}">${html}</span>`;
 
-export function heroArt({ slug, g, picture, alt, icon, esc }) {
+export function heroArt({ slug, g, picture, alt, icon, esc, wall }) {
   const main = page(picture("Budapest").replace('alt=""', `alt="${alt("Budapest")}"`).replace(' loading="lazy"', ' fetchpriority="high"'));
   const art = {
     "dream-resume": () => `<div class="lg-tabs" aria-hidden="true"><b>PDF</b><b>Word</b></div>${main}`,
@@ -15,6 +15,11 @@ export function heroArt({ slug, g, picture, alt, icon, esc }) {
     },
     "elegant-cv": () => `<div class="lg-frame">${main}<ul>${g.art.notes.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
         <a href="#templates" class="lg-more">${["Vienna", "Riga", "Tokyo"].map(picture).join("")}<span>${g.art.count}${icon("arrow", 18)}</span></a>`,
+    // Five columns, dealt out in turn from the fourth template on, so twins (Budapest, Lima, Cali) do not meet. The last column starts over to be as long as the others.
+    "cv-lite": () => {
+      const all = [...wall.slice(3), ...wall.slice(0, 4)];
+      return `<div class="lg-wall" aria-hidden="true">${[0, 1, 2, 3, 4].map((c) => `<div>${all.filter((_, i) => i % 5 === c).map((src) => page(`<img src="${src}" alt="" width="400" height="517" decoding="async">`)).join("")}</div>`).join("")}</div>`;
+    },
   }[slug];
   return art ? `
       <div class="lg-art">

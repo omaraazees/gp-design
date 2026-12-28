@@ -1198,3 +1198,107 @@
     transform: none;
   }
 }
+
+/* CV Lite: all templates as a tilted wall that runs off the page. Decoration, the list to choose from is right below. */
+[data-brand="cv-lite"] .lg-hero {
+  --edge: max(var(--gutter), calc((100vw - 1200px) / 2));
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 640px;
+  padding: 40px var(--edge) 56px;
+}
+[data-brand="cv-lite"] .lg-hero .rd-hero-copy {
+  align-items: flex-start;
+  width: 520px;
+  margin: 0;
+  text-align: start;
+}
+[data-brand="cv-lite"] .lg-hero .rd-ctas {
+  justify-content: flex-start;
+}
+[data-brand="cv-lite"] .lg-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: auto;
+  margin: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.lg-wall {
+  position: absolute;
+  top: -130px;
+  left: calc(50% + 24px);
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  width: max(960px, 50vw);
+  transform: rotate(8deg);
+  transform-origin: 0 50%;
+}
+.lg-wall > div {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+.lg-wall > :nth-child(even) {
+  margin-top: -120px;
+}
+.lg-wall > :nth-child(3) {
+  margin-top: -48px;
+}
+@media (max-width: 1099.98px) {
+  [data-brand="cv-lite"] .lg-hero .rd-hero-copy {
+    width: 360px;
+  }
+}
+@media (max-width: 767.98px) {
+  [data-brand="cv-lite"] .lg-hero {
+    display: block;
+    min-height: 0;
+    padding-block: 28px 300px;
+  }
+  [data-brand="cv-lite"] .lg-hero .rd-hero-copy {
+    width: auto;
+  }
+  [data-brand="cv-lite"] .lg-art {
+    top: auto;
+    height: 272px;
+  }
+  .lg-wall {
+    top: -90px;
+    left: -40px;
+    gap: 12px;
+    width: 560px;
+    transform-origin: 50% 50%;
+  }
+  .lg-wall > div {
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lg-wall > div {
+    animation: lg-wall 700ms var(--ease-out) both;
+  }
+  .lg-wall > :nth-child(2) {
+    animation-delay: 60ms;
+  }
+  .lg-wall > :nth-child(3) {
+    animation-delay: 120ms;
+  }
+  .lg-wall > :nth-child(4) {
+    animation-delay: 180ms;
+  }
+  .lg-wall > :nth-child(5) {
+    animation-delay: 240ms;
+  }
+}
+@keyframes lg-wall {
+  from {
+    opacity: 0;
+    transform: translateY(48px);
+  }
+}

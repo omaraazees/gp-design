@@ -3,7 +3,7 @@
 // Copy: <brand>-global.json. Look: ../assets/global.css. What a brand shows in its hero and at the end is in global-art.mjs.
 import { heroArt, ending } from "./global-art.mjs";
 
-export function globalPage({ g, SITE, slug, alt, ALL, bySlug, updated, order, card, picture, crumbNav, ctas, uploadIcon, block, table, band, faqItem, icon, esc, each, match }) {
+export function globalPage({ g, SITE, slug, alt, ALL, bySlug, updated, order, card, picture, crumbNav, ctas, uploadIcon, block, table, band, wall, faqItem, icon, esc, each, match }) {
   const count = (key) => ALL.filter((n) => match[key](bySlug[n])).length;
   const chip = ([key, label, pic, title, hint], i) => `        <li><a href="${key ? `#${key}` : "#templates"}" data-filter="${key}"${key ? ` data-title="${count(key)} ${title}" data-hint="${esc(hint)}"` : ""} class="rd-chip"${i ? "" : ` aria-current="page"`} data-cta="filter_${key || "all"}">${i ? "" : `<span class="rd-chip-on"></span>`}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(pic)}${label}<span class="rd-tnum">${key ? count(key) : ALL.length}</span></span></a></li>`;
   const CELL = { columns: (t) => (t.columns === 1 ? "One" : "Two"), style: (t) => t.style[0].toUpperCase() + t.style.slice(1), photo: (t) => (t.photo ? "Yes" : "No"), files: (t) => (t.word ? "PDF, Word" : "PDF") };
@@ -11,7 +11,7 @@ export function globalPage({ g, SITE, slug, alt, ALL, bySlug, updated, order, ca
   const section = (cls, id, html) => `    <section class="rd-section ${cls}" aria-labelledby="${id}">
       ${html}
     </section>`;
-  const [before, words, after] = g.h1, art = heroArt({ slug, g, picture, alt, icon, esc });
+  const [before, words, after] = g.h1, art = heroArt({ slug, g, picture, alt, icon, esc, wall });
   // A category is a chip, or a card with a line of text and the number of templates.
   const pickItem = ([key, label, pic, , , text]) => `<li><a href="#${key}" data-filter="${key}" class="lg-pick${g.unit ? " lg-pick-card" : ""}" data-cta="category_${key}">${g.unit ? `<span class="lg-pick-icon">${icon(pic, 24)}</span><span class="lg-pick-text"><b>${label}</b>${text ? `<small>${esc(text)}</small>` : ""}</span><span class="rd-tnum">${count(key)} ${g.unit}</span><span class="lg-pick-go">${g.go ? `<span>${g.go}</span>` : ""}${icon("arrow", 20)}</span>` : `${icon(pic, 22)}${label}<span class="rd-tnum">${count(key)}</span>`}</a></li>`;
   // Elegant CV sets its questions in two columns, so an open answer moves only its own column.
