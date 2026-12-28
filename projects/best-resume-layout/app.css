@@ -28,6 +28,9 @@ svg{width:20px;height:20px;flex:none;display:block}
 .form{overflow-y:auto;overscroll-behavior:contain;background:var(--bg-secondary)}
 .body{max-width:860px;margin:0 auto;padding:0 50px 64px}
 .mobile-head,.mobile-bar{display:none}
+/* Quiet scrollbars. Standard properties only: ::-webkit-scrollbar would switch off the overlay scrollbar on a Mac. */
+.form,.pane{scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--text-secondary) 35%,transparent) transparent}
+@media(hover:hover){.form:hover,.pane:hover{scrollbar-color:color-mix(in srgb,var(--text-secondary) 60%,transparent) transparent}}
 
 .steps{position:relative;display:flex;align-items:flex-end;margin-top:20px}
 .steps::before,.steps::after{content:"";position:absolute;left:0;bottom:4px;height:2px;width:100%;background:var(--border-tertiary)}
