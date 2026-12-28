@@ -38,7 +38,7 @@ const PEOPLE = {
     hobbies: "Surfing, Pottery, Film, Trail running", pub: ["A launch plan on one page", "Small Brand Weekly", "14 Sep 2023"],
   },
   elevator: {
-    accent: "rgb(44, 58, 75)", boxes: [[0, 178, 384, 165], [410, 24, 384, 165], [394, 236, 384, 165], [394, 380, 384, 165]], city: "Manchester", first: "Hannah", last: "Whitfield", title: "Operations Manager",
+    accent: null, boxes: [[0, 178, 384, 165], [410, 24, 384, 165], [394, 236, 384, 165], [394, 380, 384, 165]], city: "Manchester", first: "Hannah", last: "Whitfield", title: "Operations Manager",
     address: "[[Manchester, Manchester|Manchester]] M4 6JA", phone: "+44 7700 900182", site: "hannah-whitfield",
     sum: "Operations manager with nine years in warehousing and [[retial|retail]]. I keep stock moving, teams safe and costs where they should be, on normal days and in the busy weeks before Christmas.",
     jobs: [

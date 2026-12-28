@@ -169,7 +169,7 @@ if (track) {
   const view = $("[data-view]", track), order = $$("[data-at]", track), fixed = (el) => $(`.rs-good[data-k="${el.dataset.at}"]`, view).matches(".is-on");
   const read = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
     const n = order.indexOf(target);
-    if (!isIntersecting || track.dataset.now === String(n)) return;
+    if (!isIntersecting) return;
     track.dataset.now = n;
     clearTimeout(runs.get(track));
     order.forEach((el, i) => i > n && fixed(el) && correct(view, el.dataset.at, false));
