@@ -221,7 +221,12 @@
 .e-ats .e-sky { object-position: 50% 100%; }
 .e-ats::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(rgb(6 12 30 / 0.1) 30%, rgb(6 12 30 / 0.62) 66%); }
 .e-ats :is(h2, h3) { color: var(--text-white); }
-.e-ats :is(.b-head .pr-text, .e-small, .b-note) { color: rgb(255 255 255 / 0.92); }
+.e-ats :is(.b-head .pr-text, .e-small) { color: rgb(255 255 255 / 0.92); }
+/* The button stands beside the title, before the table. */
+.e-start { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px 56px; }
+.e-start .pr-cta { flex: none; }
+@media (max-width: 1099.98px) { .e-start { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 639.98px) { .e-start .pr-cta { width: 100%; } }
 .e-ats table { width: 100%; margin-top: 48px; border-collapse: collapse; border-radius: 10px; background: var(--bg-primary); color: var(--wordmark); font-size: 20px; line-height: 28px; }
 .e-ats :is(th, td) { width: 50%; padding: 18px 28px; text-align: start; font-weight: 500; vertical-align: top; }
 .e-ats thead th { padding-bottom: 12px; font-size: 15px; line-height: 22px; color: var(--link-muted); }
@@ -231,10 +236,8 @@
 .e-ats td i { position: absolute; left: 16px; top: 20px; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: var(--ok); color: var(--text-white); }
 .e-ats .is-gap td i { background: none; outline: 1.5px dashed var(--link-muted); outline-offset: -1px; }
 .e-ats .is-gap td { color: var(--link-muted); }
-.e-do { margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)) auto; gap: 40px 56px; align-items: start; }
+.e-do { margin-top: 44px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 56px; align-items: start; }
 .e-do .e-small { margin-top: 6px; }
-.e-do .b-note { margin-top: 12px; }
-@media (max-width: 1099.98px) { .e-do { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 639.98px) {
   .e-ats { padding-bottom: 88px; }
   .e-ats table { margin-top: 28px; font-size: 17px; line-height: 24px; }
@@ -242,7 +245,6 @@
   .e-ats td { padding-inline-start: 36px; }
   .e-ats td i { left: 4px; top: 14px; }
   .e-do { margin-top: 32px; grid-template-columns: minmax(0, 1fr); gap: 24px; }
-  .e-do .pr-cta { width: 100%; }
 }
 
 /* Questions in two columns */

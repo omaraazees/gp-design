@@ -50,9 +50,9 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (na
       <table aria-labelledby="pr-words"><thead><tr>${w.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody data-play>${w.rows.map(([was, now]) => `<tr><td>${words(was, (v) => `<s>${v}</s>`)}</td><td>${esc(now)}</td></tr>`).join("")}</tbody></table>`)}`,
 
   // Dusk: the advert on the left, the answers of the CV on the right.
-  ats: (t = c.ats) => sec("e-ats", "pr-ats", `${sky("dusk")}${top("pr-ats", t)}
+  ats: (t = c.ats) => sec("e-ats", "pr-ats", `${sky("dusk")}<div class="e-start">${top("pr-ats", t)}${upload("ats")}</div>
       <table role="table" aria-labelledby="pr-ats"><thead role="rowgroup"><tr role="row">${t.cols.map((x) => `<th scope="col" role="columnheader">${esc(x)}</th>`).join("")}</tr></thead><tbody role="rowgroup" data-play>${t.rows.map(([ad, cv, ok]) => `<tr role="row" class="${ok ? "is-ok" : "is-gap"}"><th scope="row" role="rowheader">${esc(ad)}</th><td role="cell"><i aria-hidden="true">${ok ? tick(16) : ""}</i><span class="sr-only">${esc(t.legend[ok ? 0 : 1])}: </span>${esc(cv)}</td></tr>`).join("")}</tbody></table>
-      <div class="e-do">${t.items.map(([h, d]) => `<div><h3>${esc(h)}</h3><p class="e-small">${esc(d)}</p></div>`).join("")}<div>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div></div>`),
+      <div class="e-do">${t.items.map(([h, d], i) => `<div><h3>${esc(h)}</h3><p class="e-small">${esc(d)}${i ? ` ${esc(t.note)}` : ""}</p></div>`).join("")}</div>`),
 
   faq: (all = questions(c, more, caret).split(/(?<=<\/details>)\s+/), half = Math.ceil(all.length / 2)) => sec("b-faq e-faq", "pr-faq", `<h2 id="pr-faq">${esc(c.ui.faq)}</h2>
       <div class="e-cols"><div>${all.slice(0, half).join("\n        ")}</div><div>${all.slice(half).join("\n        ")}</div></div>
