@@ -1,7 +1,7 @@
 {
  "lang": "en",
  "dir": "ltr",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "order": [
   "answer",
   "checks",
@@ -26,8 +26,20 @@
  "description": "Check a resume for typos, tenses that slipped and details typed twice. Dream Resume shows you each correction first and changes the text only when you say yes.",
  "lead": "The AI reads your whole resume and points at each typo, repeat and slip in grammar. You approve the fix.",
  "alt": {
-  "page": "Maya's resume in the Budapest template with three mistakes marked",
-  "person": "Maya, a project manager, pointing at her resume"
+  "page": "Maya's resume in the Budapest template with three mistakes marked"
+ },
+ "panel": {
+  "person": "Maya Robinson",
+  "template": "Budapest template",
+  "title": "Proofread",
+  "left": "{n} to check",
+  "done": "All checked",
+  "approve": "Approve {word}",
+  "items": [
+   ["Repeated word", "Austin, Austin", "Austin"],
+   ["Tense", "save", "saved"],
+   ["Spelling", "managment", "management"]
+  ]
  },
  "card": [
   "Spelling",
@@ -38,7 +50,9 @@
   "h2": "So what does the Dream Resume typo checker do?",
   "text": "It's an AI proofreader inside the resume editor. It goes from your contact details to your last skill and looks for misspelled words, grammar that slipped, stray punctuation and details you entered twice. Every find becomes a card with your words, the suggested words and the reason in one sentence. Say yes, and your resume is corrected right there. The design stays put.",
   "note": "Bring a PDF, DOC, DOCX, ODT, RTF, TXT or HTML file, or take a photo of the page. Downloading the finished resume needs a subscription.",
-  "alt": "Maya at her kitchen table in the evening, reading a printed resume next to her laptop"
+  "alt": "A line of Maya's resume with the misspelled word managment",
+  "labels": ["Your word", "Suggested word", "Reason"],
+  "reason": "There's an e missing after the g."
  },
  "checks": {
   "h2": "Three typos Maya read right past",
@@ -62,27 +76,27 @@
   ]
  },
  "steps": {
-  "h2": "Check your resume while the pasta cooks",
+  "h2": "Check your resume for typos in four steps",
   "items": [
    [
-    "Water on",
+    "First",
     "Upload what you have",
-    "Your latest file, or a photo of the printout on the fridge. No resume yet? Start one from a template."
+    "Your latest file, or a photo of a printout. No resume yet? Start one from a template."
    ],
    [
-    "Before it boils",
+    "About 10 seconds",
     "Click Proofread resume",
-    "It's in the last step, Finish it. Reading the whole resume takes about 10 seconds."
+    "It's in the last step, Finish it. The AI reads every section in one go."
    ],
    [
-    "Pasta in",
+    "At your pace",
     "Go through the cards",
     "Keep the ones that help, dismiss the ones that don't. You can take back any fix."
    ],
    [
-    "Dinner's ready",
+    "Last",
     "Save it as PDF or Word",
-    "One last look at your phone number, and it can go out tonight."
+    "One last look at your phone number, and it's ready to send."
    ]
   ],
   "art": {
@@ -181,11 +195,11 @@
     "Reads for tone and meaning as well, and no tool is as good at that. Count on a wait, often a day or more."
    ]
   ],
-  "note": "Big application? Clear the typos here tonight, then ask a person about the story."
+  "note": "Big application? Clear the typos here first, then ask a person about the story."
  },
  "checklist": {
-  "h2": "A resume checklist for the fridge door",
-  "intro": "Ten small things. Cross them off while the dishwasher runs.",
+  "h2": "A resume checklist for the last five minutes",
+  "intro": "Ten things to look at before you send it. Half of them are done when you get here.",
   "groups": [
    [
     "Already off your list",
@@ -337,8 +351,9 @@
   ]
  ],
  "band": {
-  "title": "Tonight's a good night for it.",
-  "text": "Upload your resume, clear the typos and close the laptop."
+  "title": "Send the version without typos.",
+  "text": "Upload your resume, approve the fixes and apply.",
+  "alt": "Maya in a blue blazer, smiling on a phone call"
  },
  "ui": {
   "skip": "Skip to content",
@@ -352,7 +367,7 @@
   "appName": "{brand} typo checker",
   "contact": "Contact Us",
   "faq": "Typo questions people ask us",
-  "imageAlt": "Maya pointing at her resume, with a typo marked and corrected",
+  "imageAlt": "Maya's resume in the editor, with three typos to approve next to it",
   "features": [
    "Spelling check",
    "Grammar and punctuation check",

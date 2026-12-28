@@ -30,6 +30,7 @@ await run(brand !== "resumedone" ? `(async () => {
   const hero = document.querySelector(".hx");
   document.querySelectorAll(".pr-header, .hx-crumbs, .hx ~ *, .pr-footer, .hx .pr-ctas, .pr-sticky").forEach((el) => el.remove());
   document.documentElement.style.setProperty("--head", "0px");
+  hero.style.setProperty("--landing-cta-height", "0px"); // the buttons are gone, so is their place
   await document.fonts.ready;
   await Promise.all([...hero.querySelectorAll("img")].map((x) => x.decode()));
   await new Promise((ok) => setTimeout(ok, 4000)); // until the mistakes in the resume are corrected

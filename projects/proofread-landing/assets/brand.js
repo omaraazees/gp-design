@@ -11,6 +11,7 @@ function reset(root) {
   clearTimeout(runs.get(root));
   $$(".rs-fix", root).forEach((el) => { const [t, , b, l] = el.dataset.clip.split(" "); el.getAnimations().forEach((a) => a.cancel()); el.style.clipPath = `inset(${t}% ${100 - l}% ${b}% ${l}%)`; });
   $$(".is-done, .is-on, .is-fixed", root).forEach((el) => el.classList.remove("is-done", "is-on", "is-fixed"));
+  count(root);
 }
 function correct(root, i) {
   $$(`.rs-fix[data-k="${i}"]`, root).forEach((el) => {
@@ -21,15 +22,31 @@ function correct(root, i) {
   $$(`.rs-bad[data-k="${i}"]`, root).forEach((el) => el.classList.add("is-done"));
   $$(`.rs-good[data-k="${i}"]`, root).forEach((el) => el.classList.add("is-on"));
   $$(`[data-card="${i}"]`, root).forEach((el) => el.classList.add("is-fixed"));
+  count(root);
 }
+// Dream Resume hero: a list of corrections to approve. It says how many are left, and phones show the next one only.
+function count(root) {
+  const list = $("[data-approve]", root);
+  if (!list) return;
+  const rows = $$("[data-card]", list), left = rows.filter((el) => !el.matches(".is-fixed")), now = left[0] ?? rows.at(-1);
+  $("[aria-live]", list).textContent = left.length ? list.dataset.left.replace("{n}", left.length) : list.dataset.done;
+  rows.forEach((el) => el.classList.toggle("is-now", el === now));
+}
+$$("[data-approve]").forEach((list) => list.addEventListener("click", ({ target }) => {
+  const row = target.closest("button")?.closest("[data-card]"), root = list.closest("[data-proof]");
+  if (!row || row.matches(".is-fixed")) return;
+  clearTimeout(runs.get(root));
+  correct(root, row.dataset.card);
+}));
 function play(root, wait = 900, gap = 650) {
   const all = [...new Set($$("[data-k]", root).map((el) => el.dataset.k))];
+  if ($("[data-approve]", root)) all.length = 1; // the visitor approves the rest
   const next = () => { if (!all.length) return; correct(root, all.shift()); runs.set(root, setTimeout(next, gap)); };
   runs.set(root, setTimeout(next, wait));
 }
 const seen = new Set();
 const proofs = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting, intersectionRatio, intersectionRect }) => {
-  if (!isIntersecting) { if (seen.delete(target)) reset(target); } else if (!seen.has(target) && (intersectionRatio >= 0.55 || intersectionRect.height > innerHeight * 0.55)) { seen.add(target); play(target, target.matches(".hx") ? 1200 : 700); }
+  if (!isIntersecting) { if (seen.delete(target)) reset(target); } else if (!seen.has(target) && (intersectionRatio >= 0.55 || intersectionRect.height > innerHeight * 0.55)) { seen.add(target); play(target, target.matches(".hx") ? 1200 : 700 + (+target.dataset.wait || 0)); }
 }), { threshold: [0, 0.3, 0.55, 0.8] });
 $$("[data-proof]").forEach((el) => proofs.observe(el));
 
@@ -60,7 +77,7 @@ $$("[data-set]").forEach((set) => {
   const buttons = $$("[data-pick]", set), pick = (b) => { set.dataset.now = b.dataset.pick; buttons.forEach((x) => x.setAttribute("aria-pressed", x === b)); };
   buttons.forEach((b) => {
     b.addEventListener("click", () => pick(b));
-    if (set.dataset.set === "hover") b.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && pick(b));
+    if (set.dataset.set === "hover") b.addEventListener("pointermove", (e) => e.pointerType === "mouse" && (e.movementX || e.movementY) && b.ariaPressed !== "true" && pick(b)); // not when the page scrolls under a still mouse
   });
 });
 
