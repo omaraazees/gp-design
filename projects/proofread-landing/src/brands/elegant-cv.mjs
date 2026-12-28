@@ -6,7 +6,7 @@ const COMMA = "M50 0A50 50 0 0 0 0 50A50 50 0 0 0 47 99.9C47 112 37 121 21 126L2
 const svg = (cls, inner, label = "", box = "0 0 100 141") => `<svg class="${cls}" viewBox="${box}" ${label ? `role="img" aria-label="${esc(label)}"` : 'aria-hidden="true"'}>${inner}</svg>`;
 // The colours of the backdrop in the photos. The hero defines them once for every sign on the page.
 const glow = `<linearGradient id="g-glow" gradientUnits="userSpaceOnUse" x1="50" y1="0" x2="50" y2="141"><stop class="g-from" offset="0.05"/><stop class="g-mid" offset="0.5"/><stop class="g-to" offset="0.95"/></linearGradient>`;
-const comma = (cls = "") => svg(`g-c ${cls}`, `<path d="${COMMA}"/>`), stop = (cls = "") => svg(`g-c ${cls}`, `<path d="${STOP}"/>`);
+const comma = (cls = "") => svg(`g-c ${cls}`, `<path fill="url(#g-glow)" d="${COMMA}"/>`), stop = (cls = "") => svg(`g-c ${cls}`, `<path fill="url(#g-glow)" d="${STOP}"/>`);
 const cut = (id, shape, image, label, cls) => svg(cls, `<defs><clipPath id="${id}"><path d="${shape}"/></clipPath></defs><g clip-path="url(#${id})">${image}</g>`, label);
 const picture = (name, x, y, w, h) => `<image href="/proofread-landing/assets/photo/${name}.webp" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMin slice"/>`;
 // A word that changes by one character: "+m" comes in, "-s" goes out, "u>a" changes places. brand.js measures the character, the style sheet moves the rest of the word.
@@ -49,7 +49,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (na
       <p class="b-note">${esc(t.note)}</p>`),
 
   // The comma fills with each tick. With all ten its tail goes, and it is a full stop.
-  checklist: (t = c.checklist, all = t.groups.flatMap(([, x]) => x).length, done = t.groups[0][1].length + t.groups[1][1].length, fill = '<rect class="g-fill" width="100" height="141"/>') => sec("g-check", "pr-list", `<div class="g-lead">${top("pr-list", t)}<div class="g-mark">${cut("g-tail", COMMA, `<rect class="g-empty" width="100" height="141"/>${fill}`, "", "g-tail")}${cut("g-round", STOP, `<rect class="g-empty" width="100" height="141"/>${fill}`, "", "g-round")}<p data-tally-text data-text="${esc(t.count)}">${esc(t.count.replace("{n}", done))}</p></div></div>
+  checklist: (t = c.checklist, all = t.groups.flatMap(([, x]) => x).length, done = t.groups[0][1].length + t.groups[1][1].length, fill = '<rect class="g-fill" fill="url(#g-glow)" width="100" height="141"/>') => sec("g-check", "pr-list", `<div class="g-lead">${top("pr-list", t)}<div class="g-mark">${cut("g-tail", COMMA, `<rect class="g-empty" width="100" height="141"/>${fill}`, "", "g-tail")}${cut("g-round", STOP, `<rect class="g-empty" width="100" height="141"/>${fill}`, "", "g-round")}<p data-tally-text data-text="${esc(t.count)}">${esc(t.count.replace("{n}", done))}</p></div></div>
       <div class="g-ten">${inked(ticks(t, undefined, 2))}<p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p></div>`, ` data-tally style="--n:${done / all}"`),
 
   // Read aloud: her face in one quotation mark, the page she reads in the other.
