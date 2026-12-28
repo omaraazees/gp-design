@@ -42,6 +42,7 @@ It has no `project.mjs`, so `node build.mjs` leaves it out of `dist/`: an unrele
 
 ## Decisions
 
+- **Resume title sits 24px under the stepper**, live has 50px (owner's request, 28 Dec 2026). It belongs to the whole builder, see *The builder page* in the design system README.
 - **The example is Budapest only** (owner's choice). The three results are three layouts of the user's own template: template, photo and accent color stay, the arrangement changes. This also follows the brief: adaptations of the CV, not template switches. The Template field stays on Budapest after applying.
   - 2 columns: Sidebar left (the template as it ships), Sidebar right (skills move into the sidebar), Slim sidebar (dates go under the role).
   - 1 column: Dark header, Side headings, Compact. **Budapest has no one-column version today**, so these three are new proposals and need approval.
