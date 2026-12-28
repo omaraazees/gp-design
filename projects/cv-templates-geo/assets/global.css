@@ -1251,6 +1251,9 @@
   margin-top: -48px;
 }
 @media (max-width: 1099.98px) {
+  [data-brand="cv-lite"] .lg-hero {
+    padding-bottom: 80px;
+  }
   [data-brand="cv-lite"] .lg-hero .rd-hero-copy {
     width: 360px;
   }
