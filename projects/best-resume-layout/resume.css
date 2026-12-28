@@ -1,0 +1,82 @@
+/* The Budapest template, redrawn from the TemplateBudapest card of the design system so it can reflow, in six layouts.
+   Colours are the template's own, which belong to the resume and not to the app. */
+@font-face{font-family:"R Bebas";src:url(../../design-system/fonts/templates/BebasNeue-66a0b6.woff2) format("woff2")}
+@font-face{font-family:"R Lato";src:url(../../design-system/fonts/templates/Lato-a75407.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"R Lato";src:url(../../design-system/fonts/templates/Lato-Bold-001a00.woff2) format("woff2");font-weight:700}
+
+.bench{position:absolute;left:-9999px;top:0;visibility:hidden;contain:layout style;pointer-events:none}
+.sheet{--ink:rgb(65 65 66);--soft:rgb(99 100 102);--title:"R Bebas",sans-serif;--when:25%;position:relative;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;background:rgb(255 255 255);color:var(--soft);font:400 var(--f)/var(--lh) "R Lato",sans-serif;letter-spacing:0;text-align:left;white-space:pre-wrap;font-variant-ligatures:none}
+.sheet *{box-sizing:border-box}
+.sheet .cols{flex:1;display:flex;align-items:stretch}
+.sheet .col{flex:1;min-width:0;padding:var(--my) var(--mx)}
+.sheet .b{padding-top:var(--bg)}
+.sheet .h{padding-top:var(--sg)}
+.sheet .col>.b:first-child,.sheet .h+.b{padding-top:0}
+.sheet .ht{font:400 calc(var(--f)*.5 + 10px)/1.35 var(--title);text-transform:uppercase;color:var(--ink);margin-bottom:calc(var(--eg)*.75)}
+.sheet .main .ht{border-bottom:1px solid var(--ink)}
+.sheet .li,.sheet .contact{overflow-wrap:anywhere}
+
+.sheet .photo{width:var(--ph);height:var(--ph);flex:none;border-radius:50%;background:url(../../design-system/fonts/templates/photo.webp) center/cover}
+.sheet .name{font:400 calc(var(--ph)*.09 + 23px)/1 var(--title);letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.sheet .job{margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
+.sheet .head{display:flex;align-items:center;gap:24px}
+.sheet .who{flex:1;min-width:0}
+.sheet .contact{flex:0 0 46%;display:grid;gap:4px}
+.sheet .ci{display:flex;align-items:center;gap:8px;line-height:1.35}
+.sheet .ci>div{flex:1;min-width:0;padding:3px 0;border-bottom:1px solid rgb(230 231 232)}
+.sheet .ci svg{flex:none;width:22px;height:22px;fill:rgb(var(--accent));color:rgb(255 255 255)}
+.sheet .ci g{fill:currentColor}
+.sheet .ci g[fill=none]{fill:none}
+
+/* The timeline is one line: each row draws its own part, so it also holds when an entry runs on to the next page. */
+.sheet .e{padding-top:var(--eg)}
+.sheet .row{display:flex;position:relative}
+.sheet .when{flex:0 0 var(--when);padding-right:18px}
+.sheet .runs .when{margin-bottom:-2em}
+.sheet .what{flex:1;min-width:0;position:relative;padding-left:16px}
+.sheet .what::before{content:"";position:absolute;left:0;top:calc(-1*var(--eg));bottom:0;width:1px;background:rgb(var(--accent))}
+.sheet .more .what::before{top:calc(-1*var(--bg))}
+.sheet .first .what::before,.sheet .col>.b:first-child .what::before{top:.5em}
+.sheet .e .what::after{content:"";position:absolute;left:-4px;top:.4em;width:9px;height:9px;border-radius:50%;background:rgb(var(--accent))}
+.sheet .org,.sheet .role{font-weight:700;color:var(--soft)}
+.sheet .when .org{text-transform:uppercase;font-size:.94em}
+.sheet .role{color:var(--ink)}
+.sheet .bu{padding-left:13px;position:relative}
+.sheet .what .bu{margin-top:var(--bg)}
+.sheet .more .bu{margin-top:0}
+.sheet .bu::before{content:"•";position:absolute;left:0}
+.sheet.stacked .what{margin-left:4px}
+.sheet .skill{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-top:calc(var(--eg)*.6)}
+.sheet .bar{height:4px;margin-top:3px;background:linear-gradient(rgb(var(--accent)) 0 0) 0/var(--v) 100% no-repeat rgb(0 0 0/.1)}
+
+.sheet .side{flex:0 0 32%;padding-inline:24px;background:rgb(var(--accent));color:rgb(230 231 232)}
+.sheet .side .skill{grid-template-columns:1fr}
+.sheet .side .bar{background:linear-gradient(rgb(255 255 255) 0 0) 0/var(--v) 100% no-repeat rgb(255 255 255/.3)}
+.sheet .side .ht{color:rgb(230 231 232);margin-bottom:calc(var(--eg)*.5)}
+.sheet .side .photo{margin:0 auto}
+.sheet .side .h{position:relative;padding-top:calc(var(--sg)*1.3)}
+.sheet .side .h:not(.photo+.h)::before{content:"";position:absolute;left:0;right:0;top:calc(var(--sg)*.65);height:1px;background:rgb(255 255 255/.45)}
+.sheet .side .photo+.h{padding-top:var(--sg)}
+.t-slim .side{flex-basis:26%;padding-inline:20px}
+.t-slim .photo{max-width:126px;max-height:126px}
+
+.t-banner .head{padding:calc(var(--my)*.8) var(--mx);background:rgb(var(--accent));color:rgb(230 231 232)}
+.t-banner .photo{width:calc(var(--ph)*.8);height:calc(var(--ph)*.8)}
+.t-banner .name{color:rgb(255 255 255)}
+.t-banner .ci>div{border-color:rgb(255 255 255/.3)}
+.t-banner .ci svg{fill:rgb(255 255 255);color:rgb(var(--accent))}
+.t-banner{--when:21%}
+.t-banner .main{padding-top:calc(var(--sg)*.8)}
+
+.t-margin .head{margin:0 var(--mx);padding:var(--my) 0 calc(var(--sg)*.6);border-bottom:1px solid var(--ink)}
+.t-margin .photo{width:calc(var(--ph)*.72);height:calc(var(--ph)*.72)}
+.t-margin .main{padding-top:calc(var(--sg)*.8)}
+.t-margin .main>.b{margin-left:22%}
+.t-margin .main>.h{position:relative;margin-left:0}
+.t-margin .h .ht{position:absolute;bottom:0;left:0;width:20%;margin:0;border:0;transform:translateY(100%);line-height:1.15}
+
+.t-compact .head{padding:calc(var(--my)*.9) var(--mx) 0;border-top:10px solid rgb(var(--accent))}
+.t-compact .photo{width:calc(var(--ph)*.56);height:calc(var(--ph)*.56)}
+.t-compact .contact{grid-template-columns:1fr 1fr;flex-basis:56%;column-gap:14px}
+.t-compact .main{padding-top:calc(var(--sg)*.8)}
+.sheet.next .main{padding-top:var(--my)}
