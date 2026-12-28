@@ -39,7 +39,7 @@ Requested: a way to start with AI in three places on every sample page. **This s
 
 | Place | Actions, in order | Look |
 | --- | --- | --- |
-| Sidebar, above the sample details | Create my resume with AI, Use this template | outlined, filled |
+| Sidebar, above the sample details | Create my resume with AI, Use this template | filled, outlined |
 | Resume image | Create my resume, opens the popup | touch: outlined button. Mouse: the pointer carries the label |
 | Popup | Create my resume with AI, Use this content to create my resume | filled, outlined |
 | Banner under the resume | Use this template, Create my resume with AI | filled, outlined |
@@ -55,8 +55,8 @@ Requested: a way to start with AI in three places on every sample page. **This s
 | Banner subline | Edit this one, or create your own with AI. | Modifiez celui-ci ou créez le vôtre avec l’IA. |
 
 - **Links.** Create my resume with AI goes to the builder, `/onboard/start`. Use this template and Use this content to create my resume need the builder prefilled with this sample; they are `#` in the prototype. Confirm that both do the same thing.
-- **Filled button.** Use this template keeps the blue fill and arrow it has on the live site (sidebar and bottom bar), and leads the banner. Create my resume with AI is the outlined button next to it, above it in the sidebar and second in the banner, so the same action looks the same in both. In the popup AI is the first action, so there it is filled. White on `#1688FE` is 3.5:1, the approved exception for CTAs that match the live site.
-- **Buttons.** 52 px high, radius 12 px, 18/700. AI has no icon in the sidebar and the popup has none: the labels are long and must fit in 54 languages, so they wrap instead of being cut. The banner buttons have icons, see Banner icons. Height is a minimum (`min-height`) in the sidebar and popup.
+- **Filled button.** The first action in each place is the filled one: Create my resume with AI in the sidebar and the popup, Use this template in the banner. The bottom bar keeps the live Use this template button, filled, with its arrow. White on `#1688FE` is 3.5:1, the approved exception for CTAs that match the live site.
+- **Buttons.** 52 px high, radius 12 px, 18/700. No icons in the sidebar and popup: the labels are long and must fit in 54 languages, so they wrap instead of being cut. The banner buttons have icons, see Banner icons. Height is a minimum (`min-height`) in the sidebar and popup.
 - **Resume image.** The whole picture opens the popup. With a mouse there is no separate button: over the resume the pointer becomes a blue arrow with a Create my resume label (20/24 bold, white on brand blue, radius 24 px, 4 px at the corner next to the arrow), and the resume gets a 3 px brand blue edge. The arrow follows the mouse exactly, with no easing; the label grows from scale 0.9 in 160 ms, goes to 0.95 while pressed, and switches to the left of the arrow near the edge of the screen. `#ai-open` is still a real button: it covers the resume and is drawn empty. Tabbing to it shows the arrow in the middle of the visible part. Without JavaScript the normal pointer stays. On touch nothing changes on hover, so the outlined button sits at the bottom of the image.
 - **Rejected for the hover.** A button that is always visible, centred, follows the mouse or sits on a dark layer; a frame that fills blue; a preview of the empty template; a full blue fill; a swinging label; labels per section; a lens; a round pointer. The pointer won because the resume stays readable and the action is named where the visitor is looking.
 - **Popup.** Native `<dialog>`, max 480 px wide, radius 12 px, `--shadow-modal`, `--overlay`. Opens in 220 ms from scale 0.96, closes in 150 ms. CSS transitions, so it can be closed while it opens. Closes with the cross (44 px), Escape, a click on the backdrop, or a link; focus returns to the image button. The page behind does not scroll or shift.
