@@ -252,26 +252,77 @@
  },
  "hand": {
   "h2": "How to spot typos without a tool",
-  "intro": "A familiar page lets your brain fill in the gaps. So make the page look strange.",
+  "intro": "You read what you meant to write, not what is there. These four habits slow you down.",
   "items": [
    [
-    "Go line by line",
-    "Lay a ruler under the line you're on. Your eyes can't run ahead."
+    "Sleep on it",
+    "Close the file for a few hours, or until tomorrow. You come back with a stranger's eyes."
    ],
    [
-    "Turn it around",
-    "Flip the page and start at the end. Out of order, words are just words."
+    "Read from the bottom up",
+    "Begin with the last line. Without the story around it, each line has to make sense by itself."
    ],
    [
-    "Have it read to you",
-    "Text to speech says what's there, not what you meant. A missing word sticks out."
+    "One round, one thing",
+    "Dates in the first round, names in the second. Then only the word that opens each line."
    ],
    [
-    "Trade with a friend",
-    "You read theirs, they read yours. Coffee is a fair price."
+    "Open what you will send",
+    "Not your draft, but the PDF or Word file itself. Do it again after every edit."
    ]
   ],
+  "words": {
+   "h3": "Typos that hide in plain sight",
+   "text": "Each of these is a word in the dictionary, so a simple spell checker may let it pass.",
+   "cols": [
+    "On the page",
+    "What it should say"
+   ],
+   "rows": [
+    [
+     [
+      "",
+      "Costumer",
+      " service lead"
+     ],
+     "Customer service lead"
+    ],
+    [
+     [
+      "Worked ",
+      "form",
+      " home"
+     ],
+     "Worked from home"
+    ],
+    [
+     [
+      "Trained new ",
+      "stuff",
+      ""
+     ],
+     "Trained new staff"
+    ],
+    [
+     [
+      "More ",
+      "then",
+      " 40 orders a day"
+     ],
+     "More than 40 orders a day"
+    ]
+   ]
+  },
   "art": {
+   "times": [
+    "Closed at 6:40 pm",
+    "Opened at 8:15 am"
+   ],
+   "wait": [
+    "Set up a risk ",
+    "managment",
+    " plan."
+   ],
    "title": "Project Manager",
    "lines": [
     [
@@ -286,29 +337,18 @@
      "Trained four coordinators."
     ]
    ],
-   "heard": [
-    "Wrote weekly reports ",
-    "for",
-    " clients."
+   "rounds": [
+    "Dates",
+    "Names",
+    "First words"
    ],
-   "time": "0:14",
-   "shared": [
-    "Set up a risk ",
-    "managment",
-    " plan."
+   "job": [
+    "Bluebonnet Energy",
+    "Mar 2022 - Present",
+    "Delivered",
+    " 9 projects on time."
    ],
-   "comments": [
-    [
-     "dream-sam",
-     "Sam",
-     "Isn't there an e in that?"
-    ],
-    [
-     "dream-face",
-     "Maya",
-     "Good catch. Now yours."
-    ]
-   ]
+   "file": "resume-maya.pdf"
   }
  },
  "ats": {

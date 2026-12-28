@@ -22,9 +22,6 @@ const pause = ([stop, go]) => `<button class="d-pause" type="button" data-pause 
 
 const card = (art, h, d) => `<li><div class="d-art" aria-hidden="true">${art}</div><div><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div></li>`;
 
-// The sound of a voice, one bar for each number.
-const WAVE = `<svg viewBox="0 0 236 40" preserveAspectRatio="none">${[8, 14, 24, 34, 20, 12, 28, 38, 30, 16, 8, 6, 18, 32, 26, 14, 22, 36, 24, 10, 6, 16, 30, 38, 22, 12, 26, 18, 10, 6].map((h, i) => `<rect x="${i * 8}" y="${20 - h / 2}" width="4" height="${h}" rx="2"/>`).join("")}</svg>`;
-
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, icon = (name, size) => moving(whole(name, size), name)) => ({
   // The window shows the resume and the list of corrections. The first one is approved by itself, the visitor can approve the others.
   hero: (t = c.panel) => hero("dw", c, ctas("hero"), `<div class="dw-window" data-in="0 48px">
@@ -71,14 +68,16 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, 
       <div class="d-win">${drawn(ticks(t, undefined, 2))}</div>
       <p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p>`),
 
-  // Four ways without a tool, each drawn as something to do on the screen. brand.js holds them at their start until they are in view, and plays them again in turn.
-  hand: (t = c.hand, a = c.hand.art, part = (x, mark) => x.map((w, i) => (i === 1 ? mark(esc(w)) : esc(w))).join("")) => sec("d-hand", "pr-hand", `${top("pr-hand", t)}
+  // Four habits without a tool, each drawn as something to do on the screen. brand.js holds them at their start until they are in view, and plays them again in turn.
+  hand: (t = c.hand, w = t.words, a = t.art, part = (x, mark) => x.map((v, i) => (i === 1 ? mark(esc(v)) : esc(v))).join(""), wave = (v) => `<span class="d-wave">${v}</span>`) => sec("d-hand", "pr-hand", `${top("pr-hand", t)}
       <ul class="d-win">${[
-        `<div class="h-sheet h-rule"><b>${esc(a.title)}</b>${a.lines.map((x) => `<p>${part(x, (w) => `<span class="d-wave">${w}</span>`)}</p>`).join("")}<i></i></div>`,
-        `<div class="h-turn">${clean("dream")}</div>`,
-        `<div class="h-sheet h-play"><p><span>${stroke("M88 56v144M168 56v144", 20, 26)}${stroke("M88 56l112 72-112 72z", 20, 26)}</span><i class="h-wave">${WAVE}<i>${WAVE}</i></i><small>${esc(a.time)}</small></p><p>${part(a.heard, (w) => `<mark>${w}</mark>`)}</p></div>`,
-        `<div class="h-sheet h-talk"><p>${part(a.shared, (w) => `<mark>${w}</mark>`)}</p>${a.comments.map(([img, who, x]) => `<div>${photo(img, 96, 96, "")}<p><b>${esc(who)}</b>${esc(x)}</p></div>`).join("")}</div>`,
-      ].map((art, i) => { const [h, d] = t.items[i]; return `<li data-play data-loop="3400"><div class="h-art" aria-hidden="true">${art}</div><div class="h-text"><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div></li>`; }).join("")}</ul>${pause(c.motion)}`),
+        `<div class="h-sheet h-wait"><p>${stroke("M128 32a96 96 0 1 0 .1 0M128 76v52l36 22", 22, 18)}<span>${a.times.map((x) => `<b>${esc(x)}</b>`).join("")}</span></p><p>${part(a.wait, wave)}</p></div>`,
+        `<div class="h-sheet h-rule"><b>${esc(a.title)}</b>${a.lines.map((x) => `<p>${part(x, wave)}</p>`).join("")}<i></i></div>`,
+        `<div class="h-sheet h-round"><p>${a.rounds.map((x) => `<span>${tick(16)}${esc(x)}</span>`).join("")}</p><p><mark>${esc(a.job[0])}</mark><mark>${esc(a.job[1])}</mark></p><p><mark>${esc(a.job[2])}</mark>${esc(a.job[3])}</p></div>`,
+        `<div class="h-sheet h-file"><p>${icon("file-pdf", 24)}<b>${esc(a.file)}</b></p><div>${clean("dream")}</div></div>`,
+      ].map((art, i) => { const [h, d] = t.items[i]; return `<li data-play data-loop="3400"><div class="h-art" aria-hidden="true">${art}</div><div class="h-text"><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div></li>`; }).join("")}</ul>${pause(c.motion)}
+      <div class="d-win d-words"><div><h3 id="pr-words">${esc(w.h3)}</h3><p class="d-small">${esc(w.text)}</p></div>
+        <table aria-labelledby="pr-words"><thead><tr>${w.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${w.rows.map(([was, now]) => `<tr><td>${part(was, wave)}</td><td>${esc(now)}</td></tr>`).join("")}</tbody></table></div>`),
 
   ats: (t = c.ats) => sec("d-ats", "pr-ats", `<div class="d-win d-post" aria-hidden="true"><p class="d-post-title">${esc(t.post[0])}</p><p class="d-post-text">${t.post[1].map((x) => (Array.isArray(x) ? `<mark class="${x[1] ? "is-in" : "is-out"}">${x[1] ? tick(14) : ""}${esc(x[0])}</mark>` : esc(x))).join("")}</p><p class="d-legend"><span class="is-in">${esc(t.legend[0])}</span><span class="is-out">${esc(t.legend[1])}</span></p></div>
       <div>${top("pr-ats", t)}<dl>${t.items.map(([h, d]) => `<div><dt>${esc(h)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div>`),

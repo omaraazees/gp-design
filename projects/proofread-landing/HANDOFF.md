@@ -48,7 +48,7 @@ Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedo
 
 | Brand | Idea | Hero | Sections of its own kind |
 | --- | --- | --- | --- |
-| Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, a list that shows one part of the resume, ours large next to three other kinds of help, a checklist that starts half done, four small screen scenes for proofreading by hand, a job ad with marked words, the window of the hero again with everything checked |
+| Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, a list that shows one part of the resume, ours large next to three other kinds of help, a checklist that starts half done, four small screen scenes for proofreading by hand with a table of typos that are real words, a job ad with marked words, the window of the hero again with everything checked |
 | CV Lite | On the phone | In hand: the corrections on a phone | A pile of correction cards to tap, a switch between current and past job, close-ups in three panels, steps as phone screens, a checklist that counts, the words of a job ad as chips |
 | CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, checks by hand on a departure board, advert next to CV |
 | Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, the words of the advert as the index of a book, every answer open |
@@ -124,7 +124,7 @@ Hero, the sections of `order`, closing buttons. The names in `order`:
 - `steps`: how to proofread in 4 steps
 - `compare`: our tool, a spell checker, AI chat and a human proofreader, with the time each takes
 - `checklist`: 10 points in three groups, what the tool does, what the template does, what is left for the reader. The boxes can be ticked, nothing is saved
-- `hand`: four habits to proofread by hand, and typos that are real words
+- `hand`: four habits to proofread by hand, and typos that are real words. Dream Resume has the same four habits (wait, start at the end, one thing at a time, check the final file) in its own words, with its own four typos. CV Lite, CV Elevator and Elegant CV still have other tips and no table: decide this in the review of each brand
 - `ats`: what to do after the typos: ATS score and tailoring
 - `own`: only on the four brands: five places where typos hide, tense, UK and US spelling, six punctuation marks
 - `faq`: questions. 13 for Resumedone, 8 for the others
