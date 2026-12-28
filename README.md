@@ -7,9 +7,9 @@ Latest design change first. A change to the documents alone does not count.
 | Project | Updated | Brands | Handoff | Artifact |
 | --- | --- | --- | --- | --- |
 | [Resume proofreader](projects/proofread-landing/) | 28 Dec 2026 | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Proofreader landing, five brands](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
+| [CV templates by country](projects/cv-templates-geo/) | 28 Dec 2026 | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [CV templates working preview](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf) |
 | [Resume samples](projects/resume-samples/) | 28 Dec 2026 | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | [Resume samples, live screens](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
 | [Best resume layout](projects/best-resume-layout/), builder screen, waiting for review | 27 Dec 2026 | Elegant CV | [HANDOFF.md](projects/best-resume-layout/HANDOFF.md) | [Best resume layout](https://claude.ai/artifact/UBviVS1pBgk7VDrETB3M9g) (private) |
-| [CV templates by country](projects/cv-templates-geo/) | 26 Dec 2026 | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [CV templates working preview](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf) |
 
 ## Run
 

@@ -8,5 +8,6 @@ Builder stepper, copied 1:1 from the live app (resumedone.co, 9 Dec 2026). Every
 - Text colours: #1688FE, #7171A6.
 - Fills: #FFFFFF, #E6E6FF, #1688FE.
 - Radii: 50%, 100px.
+- **Approved change, not live yet (28 Dec 2026):** the title moves up to 24px under the stepper, from 50px on live. See *The builder page* in the README.
 - Related system component: **Stepper**. Where the two differ, this card is what ships; the system component is the cleaned-up version to design with.
 - Not captured: hover, focus and scroll states. Copy and data belong to the test account (Rizky Pratama); emails are swapped for @example.com and the resume photo for the sample avatar.

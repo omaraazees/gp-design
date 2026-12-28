@@ -1,0 +1,61 @@
+/* Dream Resume only, loaded after styles.css and motion.css. Blue and orange on white with soft, uneven corners, as on dreamresume.app. This brand has the page for all countries and no country pages yet. */
+/* The live blue is the brand blue of the system. The brand slots still hold the blue of the template picker, so the landing sets its own. White on orange copies the live buttons. */
+body {
+  --cta-bg: var(--bg-brand-solid);
+  --cta-2-text: var(--text-white);
+  --badge-text: var(--link-hover);
+  --warm: color-mix(in oklab, var(--dreamresume-accent) 14%, var(--bg-primary));
+  --cool: color-mix(in oklab, var(--bg-brand-solid) 9%, var(--bg-primary));
+}
+.rd-header {
+  padding-block: 14px;
+  background: var(--bg-primary);
+}
+.rd-account {
+  gap: 12px;
+}
+.rd-contact {
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--link-muted);
+  text-decoration: none;
+}
+.rd-login,
+.rd-start {
+  min-height: 44px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px var(--bg-brand-solid);
+  font-size: 15px;
+  font-weight: 600;
+}
+.rd-login,
+.rd-login:hover {
+  color: var(--link-hover);
+}
+.rd-start,
+.rd-start:hover {
+  background: var(--bg-brand-solid);
+  color: var(--text-white);
+}
+.rd-lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+@media (max-width: 1099.98px) {
+  .rd-contact {
+    display: none;
+  }
+}
+@media (max-width: 767.98px) {
+  .rd-account :is(.rd-login, .rd-lang) {
+    display: none;
+  }
+}
