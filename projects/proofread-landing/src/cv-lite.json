@@ -23,7 +23,8 @@
  "ctaHeader": "Create my resume",
  "title": "Resume Grammar Checker: Tenses and Bullets | CV Lite",
  "description": "Check the grammar of your resume, bullet by bullet. CV Lite finds verbs that don't match, wrong tenses and typos, and gives the rule behind each fix.",
- "lead": "Upload a PDF, a Word file or a photo. In about 10 seconds you see each mistake with the rule behind it. Nothing changes without you.",
+ "lead": "A verb that doesn't match, the wrong tense, a missing article: you see each mistake with the rule behind it.",
+ "facts": ["In about 10 seconds", "PDF, Word, photos", "Nothing changes without you"],
  "alt": {
   "page": "Four marked mistakes on Grace's marketing resume, Budapest template",
   "person": "Grace, a marketing manager, reading a printed page"
@@ -393,6 +394,10 @@
  },
  "faq": [
   [
+   "How do I check the grammar of my resume?",
+   "Settle what you want to say first. Then upload the resume to CV Lite, tap Proofread resume and read the rule under each correction. Dates, names and numbers are yours to compare."
+  ],
+  [
    "Should a resume be in past or present tense?",
    "Both. Present for the job you have, past for the ones you left. A project you finished in your current job is past too."
   ],
@@ -427,6 +432,10 @@
   [
    "What if I don't agree with a correction?",
    "Dismiss it and your line stays as you wrote it. Already applied? Undo that one, or all of them."
+  ],
+  [
+   "What grammar mistakes should I look for on a resume?",
+   "Present tense for a job that ended, a verb that doesn't match its subject, a missing “a” or “the”. Then a skill that is listed twice and dates in two styles. The checker finds the first four. Go through the dates yourself."
   ],
   [
    "Can a mistake cost me an interview?",

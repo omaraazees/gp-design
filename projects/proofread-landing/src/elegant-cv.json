@@ -24,7 +24,8 @@
  "ctaHeader": "",
  "title": "CV Proofreading Online, Down to the Comma | Elegant CV",
  "description": "CV proofreading for people who care about the page. Elegant CV corrects spelling, grammar and punctuation, gives a reason for each mark and keeps your design.",
- "lead": "A quiet read of the finished page. Each mark comes with a reason, and nothing changes until you agree.",
+ "lead": "A quiet read of the finished page, with a reason beside every mark.",
+ "facts": ["Some 10 seconds", "PDF, Word or a picture", "Nothing changes until you agree"],
  "alt": {
   "page": "Isla's CV in the Budapest template with four mistakes marked",
   "person": "Isla, an events manager with long red hair and a light blue blazer",
@@ -236,6 +237,7 @@
   "words": {
    "h3": "Spelt correctly, and still wrong",
    "text": "One letter away from what was meant, and in the dictionary all the same.",
+   "cols": ["The word that was meant", "The line it belongs to"],
    "rows": [
     [
      [
@@ -403,6 +405,10 @@
   [
    "British or American spelling?",
    "Write for the reader. An employer in Edinburgh expects “organised”, one in Chicago “organized”. Mixing the two is what gets noticed."
+  ],
+  [
+   "What mistakes should I look for on a CV?",
+   "The small ones: an apostrophe, a double letter, an s at the end of a verb. Then the quiet ones the checker cannot see, such as two dates that contradict each other or a telephone number you gave up last year."
   ],
   [
    "Does a small mistake really matter?",

@@ -1,10 +1,11 @@
-// node projects/proofread-landing/og/render.mjs [brand or id ...]: draws the share image of each brand and language, or of those given, from the hero of the built page (run node serve.mjs first).
-// Resumedone shows only the demo, so it needs no translation. The other brands are in English only and show their hero with its headline. Run it again for a new brand or language. CHROME sets the browser.
+// node projects/proofread-landing/og/render.mjs [brand or id ...]: draws the share image of each brand and language, or of those given, on the built page (run node serve.mjs first).
+// No headline in any of them, only the product. Resumedone shows its demo in the language of the page, the other brands a scene of their own: og/scenes.mjs. Run it again for a new brand or language. CHROME sets the browser.
 import { spawn } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { brands, pages } from "../project.mjs";
+import { scene } from "./scenes.mjs";
 
 const only = process.argv.slice(2), todo = brands.flatMap((brand) => pages.filter((p) => p.brands.includes(brand) && (!only.length || only.includes(brand) || only.includes(p.id))).map((p) => ({ ...p, brand })));
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
@@ -27,18 +28,17 @@ const done = new Promise((ok) => (loaded = ok));
 await send("Page.navigate", { url: `http://localhost:4810/proofread-landing/${brand}${route}` });
 await done;
 await run(brand !== "resumedone" ? `(async () => {
-  const hero = document.querySelector(".hx");
-  document.querySelectorAll(".pr-header, .hx-crumbs, .hx ~ *, .pr-footer, .hx .pr-ctas, .pr-sticky").forEach((el) => el.remove());
-  document.documentElement.style.setProperty("--head", "0px");
-  hero.style.setProperty("--landing-cta-height", "0px"); // the buttons are gone, so is their place
-  await document.fonts.ready;
-  await Promise.all([...hero.querySelectorAll("img")].map((x) => x.decode()));
-  await new Promise((ok) => setTimeout(ok, 4000)); // until the mistakes in the resume are corrected
+  document.body.innerHTML = ${JSON.stringify(scene(brand, JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "../src", brand + ".json"), "utf8"))))};
+  const images = [...document.images]; images.forEach((x) => (x.loading = "eager"));
+  await Promise.all([document.fonts.ready, ...images.map((x) => x.decode())]);
+  await new Promise((ok) => setTimeout(ok, 200));
 })()` : `(async () => {
   const demo = document.querySelector("[data-demo]");
   document.body.replaceChildren(demo);
-  document.body.style.cssText = "height:630px;display:grid;place-items:center;overflow:hidden;background:var(--dashboard-bg)";
-  demo.style.cssText = "width:1364px;height:716px;margin:0;border-radius:0;box-shadow:none;zoom:.88";
+  document.body.style.cssText = "position:relative;height:630px;overflow:hidden;background:radial-gradient(80% 110% at 85% 0, color-mix(in oklab, var(--bg-brand-solid) 45%, white), transparent 70%), linear-gradient(135deg, var(--bg-brand-solid), color-mix(in oklab, var(--bg-brand-solid) 78%, black))";
+  // A window that runs off the page at the bottom and at the end of the line, so the panel and its first correction are large.
+  demo.style.cssText = "position:absolute;top:50px;inset-inline-start:60px;width:1260px;height:700px;margin:0;border-radius:16px 0 0 0;box-shadow:0 0 0 1px rgb(20 40 70 / .08),0 40px 90px -20px rgb(6 24 60 / .6);zoom:1.08";
+  if (document.documentElement.dir === "rtl") demo.style.borderRadius = "0 16px 0 0";
   demo.querySelector("[data-list]").style.scrollbarWidth = "none";
   await document.fonts.ready;
 })()`);

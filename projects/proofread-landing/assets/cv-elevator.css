@@ -40,7 +40,7 @@
   .e-hero h1 { font-size: clamp(36px, min(4.3vw, calc(var(--h) * 0.09)), 62px); }
   .e-hero .pr-lead { max-width: none; margin-top: 14px; font-size: 18px; }
   .e-hero .pr-ctas { align-self: center; margin-top: clamp(14px, calc(var(--h) * 0.036), 26px); }
-  .e-rise { top: calc(clamp(20px, var(--h) * 0.075, 58px) + clamp(36px, min(4.3vw, var(--h) * 0.09), 62px) * 1.08 + 41px + clamp(14px, var(--h) * 0.036, 26px) + 56px + clamp(22px, var(--h) * 0.05, 38px)); width: clamp(400px, 42vw, 600px); }
+  .e-rise { top: calc(clamp(20px, var(--h) * 0.075, 58px) + clamp(36px, min(4.3vw, var(--h) * 0.09), 62px) * 1.08 + 41px + clamp(14px, var(--h) * 0.036, 26px) + 88px + clamp(22px, var(--h) * 0.05, 38px)); width: clamp(400px, 42vw, 600px); }
   .e-bar { left: 50%; bottom: clamp(14px, calc(var(--h) * 0.045), 34px); width: 580px; translate: -50% 0; }
 }
 @media (max-width: 899.98px) {

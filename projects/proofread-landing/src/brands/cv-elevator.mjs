@@ -1,5 +1,5 @@
 // CV Elevator: Above. One day over the clouds: sunrise in the hero, daylight, dusk at the job advert and the next morning at the end. The skies run from edge to edge and dissolve into the page.
-import { clean, esc, hero, kit, line, page, photo, questions, sec, spot, ticks, top } from "./parts.mjs";
+import { clean, esc, facts, hero, kit, line, page, photo, questions, sec, spot, ticks, top } from "./parts.mjs";
 
 const { inked, spark, tick, arrow, next, moving, pause } = kit("e");
 const SKY = { sky: 1238, day: 1165, rise: 1238, dusk: 1238, hannah: 1238 };
@@ -10,7 +10,7 @@ const ZOOM = 1.8;
 const camera = (i, [x, y] = spot("elevator", i)) => `translate(${Math.min(0, Math.max(100 - ZOOM * 100, 50 - ZOOM * x * 100)).toFixed(2)}%, ${(-ZOOM * y * 100).toFixed(2)}%) scale(${ZOOM})`;
 
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (name, size) => moving(name, icon(name, size)) }) => ({
-  hero: (t = c.card, [kind, text, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("e-hero", c, ctas("hero"), `${sky("sky", "", true)}
+  hero: (t = c.card, [kind, text, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("e-hero", c, ctas("hero") + facts(c), `${sky("sky", "", true)}
         <div class="e-rise" data-in="0 110px">${page("elevator", c.alt.page, "is-hero")}</div>
         <div class="e-bar" data-in="0 24px" data-steps-through="${esc(JSON.stringify(c.issues))}" data-count="${esc(count)}" data-apply="${esc(t.apply)}" data-next="${esc(t.next)}" data-again="${esc(t.again)}">${spark}<div><p class="e-kind"><b data-kind>${esc(kind)}</b> <span data-rule>${esc(rule)}</span></p><p class="e-line" data-line>${esc(text[0])}<s>${esc(text[1])}</s>${esc(text[3])}</p><span class="sr-only" data-count>${esc(count.replace("{n}", 0))}</span></div><button type="button" data-go>${esc(t.apply)}</button></div>`, crumbs),
 

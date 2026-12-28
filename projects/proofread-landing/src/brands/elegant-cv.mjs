@@ -1,5 +1,5 @@
 // Elegant CV: Comma. The smallest mark on the page is the largest shape: a portrait in the hero, a pause between the steps, a count in the checklist, a pair of quotation marks. The page ends with a full stop.
-import { clean, esc, hero, kit, line, page, photo, questions, sec, ticks, top } from "./parts.mjs";
+import { clean, esc, facts, hero, kit, line, page, photo, questions, sec, ticks, top } from "./parts.mjs";
 
 const { inked, spark, tick, arrow, next, moving, pause } = kit("g");
 const COMMA = "M50 0A50 50 0 0 0 0 50A50 50 0 0 0 47 99.9C47 112 37 121 21 126L27 141C73 132 100 99 100 50A50 50 0 0 0 50 0Z", STOP = "M50 0A50 50 0 1 0 50 100A50 50 0 1 0 50 0Z";
@@ -18,7 +18,7 @@ const change = ([a, was, now, b]) => `${esc(a)}<s>${esc(was)}</s> <b>${esc(now)}
 
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (name, size) => moving(name, icon(name, size)) }) => ({
   // The headline first misses an m. Without motion, and for crawlers, it is spelt correctly.
-  hero: (t = c.card, [kind, text, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("g-hero", c, ctas("hero"), `<div class="g-face" data-in="0 -40px">${cut("g-cut", COMMA, picture("elegant-comma", -9, -5, 118, 147.5), c.alt.person, "g-photo").replace("<defs>", `<defs>${glow}`)}</div>
+  hero: (t = c.card, [kind, text, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("g-hero", c, ctas("hero") + facts(c), `<div class="g-face" data-in="0 -40px">${cut("g-cut", COMMA, picture("elegant-comma", -9, -5, 118, 147.5), c.alt.person, "g-photo").replace("<defs>", `<defs>${glow}`)}</div>
         <div class="g-cv" data-in="0 70px">${page("elegant", c.alt.page, "is-hero")}</div>
         <div class="g-bar" data-in="0 24px" data-steps-through="${esc(JSON.stringify(c.issues))}" data-count="${esc(count)}" data-apply="${esc(t.apply)}" data-next="${esc(t.next)}" data-again="${esc(t.again)}"><div><p class="g-kind" data-kind>${esc(kind)}</p><p class="g-line" data-line>${esc(text[0])}<s>${esc(text[1])}</s>${esc(text[3])}</p><span class="sr-only" data-rule>${esc(rule)}</span><span class="sr-only" data-count>${esc(count.replace("{n}", 0))}</span></div><button type="button" data-go>${esc(t.apply)}</button></div>`, crumbs).replace("comma</h1>", '<span class="g-wd" data-missing>com<i>m</i><i>a</i></span></h1>'),
 
@@ -56,7 +56,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (na
   hand: (t = c.hand, w = c.hand.words) => `${sec("g-hand", "pr-hand", `<div class="g-quote" data-play>${["l", "r"].map((side, i) => svg("g-q", `<defs><clipPath id="g-q${side}"><path transform="rotate(180 ${50 + i * 108} 70.5) translate(${i * 108} 0)" d="${COMMA}"/></clipPath></defs><g clip-path="url(#g-q${side})">${picture("elegant-read", ...[[-105, -52], [-64, -119]][i], 324, 288)}</g>`, i ? "" : c.alt.read, "0 0 208 141")).join("")}</div>
       <div>${top("pr-hand", t)}<ol>${t.items.map(([h, d]) => `<li><h3>${esc(h)}</h3><p class="g-small">${esc(d)}</p></li>`).join("")}</ol></div>`)}
     ${sec("g-words", "pr-words", `<div class="b-head"><h2 id="pr-words">${esc(w.h3)}</h2><p class="pr-text">${esc(w.text)}</p></div>
-      <ul>${w.rows.map(([word, sentence]) => `<li data-play><p class="g-word" aria-hidden="true">${letter(word)}</p><p class="g-line">${change(sentence)}</p></li>`).join("")}</ul>`)}`,
+      <table role="table" aria-labelledby="pr-words"><thead class="sr-only" role="rowgroup"><tr role="row">${w.cols.map((k) => `<th scope="col" role="columnheader">${esc(k)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${w.rows.map(([word, sentence]) => `<tr role="row" data-play><th scope="row" role="rowheader"><span class="sr-only">${esc(sentence[2])}</span><span class="g-word" aria-hidden="true">${letter(word)}</span></th><td role="cell" class="g-line">${change(sentence)}</td></tr>`).join("")}</tbody></table>`)}`,
 
   // The words of the advert, in the index of a book.
   ats: (t = c.ats) => sec("g-ats", "pr-ats", `<div class="g-start">${top("pr-ats", t)}${upload("ats")}</div>

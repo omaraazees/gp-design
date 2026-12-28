@@ -24,7 +24,8 @@
  "ctaHeader": "Build my CV",
  "title": "CV Spell Checker: Fix Typos and Grammar | CV Elevator",
  "description": "Spell check your whole CV in about 10 seconds. CV Elevator lists misspelt words, split words, grammar slips and repeats, and corrects each one where it stands.",
- "lead": "Walk in with a CV that reads as well as you speak. The AI checks every section in about 10 seconds.",
+ "lead": "Walk in with a CV that reads as well as you speak. The AI checks every section, headings included.",
+ "facts": ["Around 10 seconds", "Word, PDF or photos", "You accept each change"],
  "alt": {
   "page": "Hannah's CV in the Budapest template with four mistakes marked",
   "person": "Hannah, an operations manager, reading her printed CV at a window high above the clouds"
@@ -354,6 +355,10 @@
   [
    "UK or US spelling on a CV?",
    "Follow the employer's country: “organised” in Leeds, “organized” in Boston. What looks careless is both on one page."
+  ],
+  [
+   "Which spelling mistakes should I look for on a CV?",
+   "Letters that swapped places, a double letter that lost its twin, words cut in two, and real words in the wrong spot, like “form” for “from”. Look at headings and job titles too. Hardly anyone rereads those."
   ],
   [
    "Do recruiters really reject a CV over spelling?",

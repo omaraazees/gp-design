@@ -1,12 +1,12 @@
 // CV Lite: Silk. White cards on framed pictures of folded blue and coral light, the same in every section.
-import { clean, esc, hero, kit, page, part, photo, questions, sec, ticks, top } from "./parts.mjs";
+import { clean, esc, facts, hero, kit, page, part, photo, questions, sec, ticks, top } from "./parts.mjs";
 
 const words = (x, mark) => x.map((v, i) => (i === 1 ? mark(esc(v)) : esc(v))).join("");
 const silk = (name, h, first) => photo(name, name.match(/tall|coral/) ? 1300 : 2400, h, "", "k-silk", first);
 const { inked, spark, tick, arrow, next, moving, dots, pause } = kit("k");
 
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (name, size) => moving(name, icon(name, size)) }) => ({
-  hero: (t = c.card, [kind, line, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("k-hero", c, ctas("hero"), `<div class="k-frame" data-in="0 60px">${silk("silk", 1350, true)}
+  hero: (t = c.card, [kind, line, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("k-hero", c, ctas("hero") + facts(c), `<div class="k-frame" data-in="0 60px">${silk("silk", 1350, true)}
         <div class="k-page">${page("lite", c.alt.page, "is-hero")}</div>
         <div class="k-card" data-steps-through="${esc(JSON.stringify(c.issues))}" data-count="${esc(count)}" data-apply="${esc(t.apply)}" data-next="${esc(t.next)}" data-again="${esc(t.again)}"><p class="k-top">${spark}<b>${esc(t.title)}</b><span data-count>${esc(count.replace("{n}", 0))}</span></p>${dots(c.issues.length)}<p class="k-kind" data-kind>${esc(kind)}</p><p class="k-line" data-line>${esc(line[0])}<s>${esc(line[1])}</s>${esc(line[3])}</p><p class="k-rule" data-rule>${esc(rule)}</p><button type="button" data-go>${esc(t.apply)}</button></div>
       </div>`, crumbs),

@@ -44,6 +44,9 @@ export const sec = (cls, id, inner, more = "") => `<section class="pr-sec ${cls}
     </section>`;
 export const top = (id, x, cls = "") => `<div class="b-head ${cls}"><h2 id="${id}">${esc(x.h2)}</h2>${x.intro ? `<p class="pr-text">${esc(x.intro)}</p>` : ""}</div>`;
 
+// Three facts under the buttons of the hero.
+export const facts = (c) => `<ul class="hx-facts">${c.facts.map((x) => `<li>${tick(14)}${esc(x)}</li>`).join("")}</ul>`;
+
 // Ten things to check in three groups. The boxes can be ticked, nothing is saved. The first `done` groups start ticked.
 export const ticks = (t, name = (g) => `<h3>${esc(g)}</h3>`, done = 0) => { let n = 1; return t.groups.map(([g, items], i) => `<div class="t-group" role="group" aria-label="${esc(g)}">${name(g, i)}<ol start="${(n += items.length) - items.length}">${items.map((x) => `<li><label><input type="checkbox" autocomplete="off"${i < done ? " checked" : ""}><i>${tick()}</i><span>${esc(x)}</span></label></li>`).join("")}</ol></div>`).join(""); };
 export const questions = (c, more, icon) => c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon}</summary><p>${esc(a)}${more(source)}</p></details>`).join("\n        ");
