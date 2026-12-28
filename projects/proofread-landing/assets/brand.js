@@ -1,4 +1,4 @@
-// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop (Dream Resume and CV Lite).
+// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop (all but Elegant CV).
 // Everything can be read without this file. With reduced motion the corrections appear without moving.
 const OUT = "cubic-bezier(0.23, 1, 0.32, 1)", INOUT = "cubic-bezier(0.77, 0, 0.175, 1)";
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, back = document.documentElement.classList.contains("is-back");
@@ -60,7 +60,7 @@ function play(root, wait = 900, gap = 650) {
   const next = () => { if (!all.length) return; correct(root, all.shift()); runs.set(root, setTimeout(next, gap)); };
   runs.set(root, setTimeout(next, wait));
 }
-// CV Lite hero: one card that goes through the mistakes. It shows each one, then corrects it. The run waits while the mouse or the focus is on the card and in a hidden tab, then goes on from there. The button does the same by hand and ends the run.
+// CV Lite and CV Elevator hero: one card that goes through the mistakes. It shows each one, then corrects it. The run waits while the mouse or the focus is on the card and in a hidden tab, then goes on from there. The button does the same by hand and ends the run.
 $$("[data-steps-through]").forEach((card) => {
   const root = card.closest("[data-proof]"), list = JSON.parse(card.dataset.stepsThrough), t = card.dataset, part = (name) => $(`[data-${name}]`, card), button = part("go");
   let now = 0, queue = [], timer = 0, due = 0; const done = new Set(), holds = new Set();
@@ -160,22 +160,22 @@ if (!back) {
   $$("[data-in]", hero).forEach((el, i) => { const [x, y, r = 0] = el.dataset.in.split(" "); move(el, { opacity: 0, transform: `translate(${x}, ${y}) ${turn(el)} rotate(${r}deg)` }, { opacity: 1, transform: turn(el) || "none" }, { duration: 800, delay: 80 + i * 80 }); });
   move(q(".fc"), { opacity: 0, transform: "translateY(10px) scale(0.95)" }, {}, { duration: 400, delay: 750 });
 }
-// CV Lite: how many boxes are ticked.
+// CV Lite and CV Elevator: how many boxes are ticked. --n moves the sky of CV Elevator.
 const tally = $("[data-tally]");
-if (tally) { const boxes = $$("input", tally), bar = $("[data-tally-bar]", tally), text = $("[data-tally-text]", tally); const set = () => { const n = boxes.filter((x) => x.checked).length; bar.style.transform = `scaleX(${n / boxes.length})`; text.textContent = text.dataset.text.replace("{n}", n); }; tally.addEventListener("change", set); set(); }
-// CV Elevator: the CV stays in place and follows the step that is being read.
+if (tally) { const boxes = $$("input", tally), bar = $("[data-tally-bar]", tally), text = $("[data-tally-text]", tally); const set = () => { const n = boxes.filter((x) => x.checked).length; bar.style.transform = `scaleX(${n / boxes.length})`; tally.style.setProperty("--n", n / boxes.length); text.textContent = text.dataset.text.replace("{n}", n); }; tally.addEventListener("change", set); set(); }
+// CV Elevator: the camera goes down the CV with the mistake that is being read and corrects it. Scrolling back up takes the later ones back.
 const track = $("[data-track]");
 if (track) {
-  const steps = $$("[data-at]", track);
+  const view = $("[data-view]", track), order = $$("[data-at]", track), fixed = (el) => $(`.rs-good[data-k="${el.dataset.at}"]`, view).matches(".is-on");
   const read = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {
-    if (!isIntersecting) return;
-    const n = +target.dataset.at;
-    if (track.dataset.now === String(n)) return;
+    const n = order.indexOf(target);
+    if (!isIntersecting || track.dataset.now === String(n)) return;
     track.dataset.now = n;
     clearTimeout(runs.get(track));
-    if (n < 2) reset(track); else if (!$(".is-on", track)) play(track, 150, 350);
+    order.forEach((el, i) => i > n && fixed(el) && correct(view, el.dataset.at, false));
+    runs.set(track, setTimeout(() => order.forEach((el, i) => i <= n && !fixed(el) && correct(view, el.dataset.at)), 1100)); // the camera arrives first
   }), { rootMargin: "-45% 0px -45% 0px" });
-  steps.forEach((el) => read.observe(el));
+  order.forEach((el) => read.observe(el));
 }
 
 // Phones: the bar with the main button shows while neither the hero buttons nor the closing ones are on screen, and not above the hero.

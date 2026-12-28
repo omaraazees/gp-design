@@ -47,3 +47,29 @@ export const top = (id, x, cls = "") => `<div class="b-head ${cls}"><h2 id="${id
 // Ten things to check in three groups. The boxes can be ticked, nothing is saved. The first `done` groups start ticked.
 export const ticks = (t, name = (g) => `<h3>${esc(g)}</h3>`, done = 0) => { let n = 1; return t.groups.map(([g, items], i) => `<div class="t-group" role="group" aria-label="${esc(g)}">${name(g, i)}<ol start="${(n += items.length) - items.length}">${items.map((x) => `<li><label><input type="checkbox" autocomplete="off"${i < done ? " checked" : ""}><i>${tick()}</i><span>${esc(x)}</span></label></li>`).join("")}</ol></div>`).join(""); };
 export const questions = (c, more, icon) => c.faq.map(([q, a, source], i) => `<details name="faq"${i ? "" : " open"}><summary><h3>${esc(q)}</h3>${icon}</summary><p>${esc(a)}${more(source)}</p></details>`).join("\n        ");
+
+// The moving icons of CV Lite and CV Elevator. The classes start with the letter of the brand, so each style sheet times its own scenes.
+// Icons in two parts, so that one can move: the letters of a file, the lens of the camera, the arrow over its tray.
+const PARTS = { "file-pdf": ["M40,112V40", "M40,112V40", "type", "sheet"], "file-doc": ["M48,120a8", "M48,120a8", "type", "sheet"], camera: ["M128,88a44", "M128,88a44", "", "lens"], "download-simple": ["m-101.66,5.66", "M122.34,149.66", "", "drop"] };
+export const kit = (p) => {
+  // The icon and the arrow of the Proofread card in the builder, from LiveAiSuperpowers in the design system. Lines with -ink can be drawn.
+  const live = (w, h, width, paths) => `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths.map((d) => `<path class="${p}-ink" pathLength="1" d="${d}"/>`).join("")}</svg>`;
+  const inked = (html) => html.replaceAll('<path d="M40 144', `<path class="${p}-ink" pathLength="1" d="M40 144`);
+  return {
+    live, inked,
+    spark: `<span class="${p}-spark">${live(24, 24, 2, ["M6 16L12 4L18 16", "M8 12H16", "M16 20L18 22L22 18"])}</span>`,
+    tick: (size) => inked(tick(size)),
+    arrow: live(14, 14, 1.2, ["M2 7H12", "M8 3L12 7L8 11"]),
+    next: live(12, 10, 1.5, ["M1 5H11", "M7 1L11 5L7 9"]),
+    moving(name, svg) {
+      const [at, start, first, second] = PARTS[name];
+      if (svg.split(at).length !== 2) throw new Error(`The icon has changed: ${name}`);
+      return svg.replace("<path", `<path class="${first && `${p}-${first}`}"`).replace(at, `"/><path class="${p}-${second}" d="${start}`);
+    },
+    dots: (n) => `<span class="${p}-dots" aria-hidden="true">${"<i></i>".repeat(n)}</span>`,
+    // Stops and starts every loop of the page. brand.js shows it, so it is not there without motion.
+    pause: ([stop, go]) => `<button class="${p}-pause" type="button" data-pause data-stop="${esc(stop)}" data-go="${esc(go)}" hidden>${stroke("M88 56v144M168 56v144", 18, 24)}${stroke("M80 48l128 80-128 80z", 18, 24)}<span>${esc(stop)}</span></button>`,
+  };
+};
+// The place of a mistake on the page, from 0 to 1, for a camera that goes to it.
+export const spot = (who, i) => { const [x, y, w, h] = PEOPLE[who].marks[i].was; return [(x + w / 2) / 794, (y + h / 2) / 1123]; };

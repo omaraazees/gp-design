@@ -2,12 +2,11 @@
  "lang": "en",
  "locale": "en-GB",
  "dir": "ltr",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "order": [
   "answer",
   "checks",
   "steps",
-  "own",
   "compare",
   "checklist",
   "hand",
@@ -24,259 +23,267 @@
  "ctaCreate": "Create new CV",
  "ctaHeader": "Build my CV",
  "title": "CV Spell Checker: Fix Typos and Grammar | CV Elevator",
- "description": "Spell check your whole CV before the interview. CV Elevator lists misspelt words, grammar slips and repeated details, and corrects each one where it stands.",
- "lead": "Walk in with a CV that reads as well as you speak. Every section is checked before you download it.",
+ "description": "Spell check your whole CV in about 10 seconds. CV Elevator lists misspelt words, split words, grammar slips and repeats, and corrects each one where it stands.",
+ "lead": "Walk in with a CV that reads as well as you speak. The AI checks every section in about 10 seconds.",
  "alt": {
-  "page": "Hannah's CV in the Budapest template with three mistakes marked",
-  "person": "Hannah, an operations manager in a navy suit, on her way to an interview"
+  "page": "Hannah's CV in the Budapest template with four mistakes marked",
+  "person": "Hannah, an operations manager, reading her printed CV at a window high above the clouds"
  },
- "card": [
-  "Spelling",
-  "collegues",
-  "colleagues"
- ],
+ "card": {
+  "count": "{n} of {all} corrected",
+  "apply": "Accept",
+  "next": "Next",
+  "again": "Start again"
+ },
  "answer": {
-  "h2": "What is the CV Elevator spell checker?",
-  "text": "A proper read of your CV, done by AI. It covers the page from your contact details to the last skill and reports spelling, grammar, punctuation and anything typed twice. You get a list, not a rewrite: the old wording, the new wording and why. Approve a line and it changes in your CV, in the template you picked.",
-  "facts": [
+  "h2": "What does the CV Elevator spell checker look at?",
+  "text": "Your whole CV, from the address line to the last hobby. It is an AI proofreader in the CV editor. It searches for misspelt and split words, wrong grammar, loose punctuation and anything entered two times. Each find shows the old wording, the new wording and why. Accept it and the word changes in place, in the template you picked.",
+  "note": "Opens PDF, DOC, DOCX, ODT, RTF, TXT and HTML files, and photos of a printed CV. Downloading takes a subscription.",
+  "path": [
    [
-    "10",
-    "seconds or so for the full CV"
+    "Contact",
+    "1 repeat",
+    1
    ],
    [
-    "7",
-    "file types, and photos as well"
+    "Summary",
+    "1 misspelt",
+    1
    ],
    [
-    "0",
-    "changes made without your yes"
+    "Work",
+    "2 to correct",
+    1
+   ],
+   [
+    "Education",
+    "All correct",
+    0
+   ],
+   [
+    "Skills",
+    "All correct",
+    0
    ]
-  ],
-  "note": "Takes DOC, DOCX, PDF, ODT, RTF, TXT and HTML files. You'll need a subscription to download the CV."
+  ]
  },
  "checks": {
-  "h2": "What it found on Hannah's CV",
-  "intro": "Hannah runs a warehouse and has nine years to talk about. These three would have come along to the interview.",
+  "h2": "Four mistakes on a CV that looked finished",
+  "intro": "Hannah, our sample operations manager, had read this page many times. Scroll down it with the checker.",
   "items": [
    [
-    "Repeated",
-    "Manchester, twice",
-    "The city sits in the address, and the postcode field added it again. One is plenty.",
+    1,
+    "Manchester, two times over",
+    "The address field added the city that was already there. Cut one, and the line fits again.",
     "Close-up of the address line with Manchester written twice"
    ],
    [
-    "Spelling",
-    "Retail became retial",
-    "Two letters swapped, in the first sentence a recruiter reads.",
+    0,
+    "Retial, in her opening sentence",
+    "Every letter is present, only the order is off. Your eye forgives that. A recruiter's might not.",
     "Close-up of the summary with the misspelt word retial"
    ],
    [
-    "Spelling",
-    "Colleagues lost its a",
-    "Some words go wrong whenever you type at speed. Liaison and maintenance are others to watch.",
-    "Close-up of a line with the misspelt word collegues"
+    2,
+    "Collegues, without the a",
+    "English spells this one nothing like it sounds. Liaison and accommodation belong in the same club.",
+    "Close-up of a bullet with the misspelt word collegues"
+   ],
+   [
+    3,
+    "With out, cut in half",
+    "Both halves are proper words, so simple tools can let them through. Read together, they are one.",
+    "Close-up of a bullet where without is written as two words"
    ]
   ],
-  "note": "It reads for grammar as well: verbs that don't agree, a missing article, a stray comma."
+  "note": "Grammar and punctuation are part of the same check: a verb that disagrees, an article gone missing, a comma too many."
  },
  "steps": {
-  "h2": "Interview on Thursday? Do this today",
-  "alt": "Hannah's CV, following the steps",
+  "h2": "How to spell check a CV, start to finish",
+  "intro": "Four short steps. The checking itself is the shortest.",
   "items": [
    [
-    "Bring your CV",
-    "Upload it from your laptop or phone. Nothing written yet? Use the editor and start with your current job."
+    "Get your CV in",
+    "Choose a file, or photograph a paper copy. Starting from nothing works too: open the editor and type."
    ],
    [
-    "Run the spell check",
-    "Open the Finish it step and press Proofread resume. All sections are read in one go."
+    "Press Proofread resume",
+    "You will find it under Finish it, where the editor ends. Give it roughly 10 seconds."
    ],
    [
-    "Rule on each finding",
-    "Accept it, skip it, or accept the lot. Changed your mind? Undo puts your wording back."
+    "Say yes or no",
+    "Accept a correction, or dismiss it. Every yes can be undone later, one by one or together."
    ],
    [
-    "Print a copy to take along",
-    "Save a PDF, or a Word file if the agency wants to edit it. Compare your dates with LinkedIn first."
+    "Take it with you",
+    "Read names, dates and figures yourself. Then save a PDF, or Word if an agency asks for it."
    ]
   ],
-  "states": [
-   "Uploaded",
-   "3 findings",
-   "Corrected",
-   "PDF and Word"
-  ]
- },
- "own": {
-  "h2": "Applying in Manchester or in Manhattan?",
-  "intro": "UK and US spelling are both right. Switching halfway down the CV isn't. Follow the country of the employer.",
-  "cols": [
-   "On a CV",
-   "UK spelling",
-   "US spelling"
-  ],
-  "alt": [
-   "Red brick warehouses along a canal in the north of England",
-   "A New York avenue with brick towers and a yellow cab"
-  ],
-  "rows": [
-   [
-    "Ran an event",
-    "organised",
-    "organized"
-   ],
-   [
-    "Training",
-    "programme",
-    "program"
-   ],
-   [
-    "Phones",
-    "call centre",
-    "call center"
-   ],
-   [
-    "Driving",
-    "driving licence",
-    "driver’s license"
-   ],
-   [
-    "Site visits",
-    "travelled",
-    "traveled"
-   ],
-   [
-    "Staffing",
-    "labour costs",
-    "labor costs"
+  "art": {
+   "file": "hannah-whitfield.docx",
+   "ready": "Added",
+   "run": "Proofread resume",
+   "about": "Typos, grammar & more",
+   "kind": "Split word",
+   "was": "with out",
+   "now": "without",
+   "yes": "Accept",
+   "no": "Dismiss",
+   "formats": [
+    "PDF",
+    "Word"
    ]
-  ],
-  "note": "Two things to know. Words such as organize are accepted with a z in Britain too. And names never change: it is the World Trade Center on every CV."
+  }
  },
  "compare": {
-  "h2": "Which CV spell check leaves the least to do?",
-  "intro": "They all help. The difference is what is still on your desk afterwards.",
-  "left": "Still to do",
+  "h2": "Four ways to check the spelling of a CV",
+  "intro": "We picked a hard one: “Worked 600 days with out an accident.” Here is what you can usually expect.",
+  "cols": [
+   "Who checks",
+   "What happens to “with out”",
+   "How long",
+   "Good for"
+  ],
   "items": [
    [
     "CV Elevator",
-    "A list of fixes, by section",
-    [
-     "Approve each fix",
-     "Check names and dates"
-    ]
+    "Joins it to “without” on the page itself and tells you why.",
+    "About 10 seconds",
+    "The final read of a full CV"
    ],
    [
     "Word processor",
-    "Red lines under single words",
-    [
-     "Click through every line",
-     "Spot repeats yourself",
-     "Check names and dates"
-    ]
-   ],
-   [
-    "A friend",
-    "Notes in the margin",
-    [
-     "Find an evening that suits",
-     "Type in the changes",
-     "Check them once more",
-     "Check names and dates"
-    ]
+    "May stay silent, since “with” and “out” both exist.",
+    "Live, while you write",
+    "First drafts"
    ],
    [
     "AI chatbot",
-    "A new version of the text",
-    [
-     "Compare it with yours",
-     "Take out what isn't true",
-     "Paste it back",
-     "Rebuild the layout",
-     "Check names and dates"
-    ]
+    "Corrects it in a copy. Moving the text back is up to you, and so is the layout.",
+    "Seconds, plus the pasting",
+    "Trying out a different phrase"
+   ],
+   [
+    "Someone you trust",
+    "Will probably see it, and might ask how you managed 600 days.",
+    "When they have an evening",
+    "Whether you sound like yourself"
    ]
   ],
-  "note": "Spell check first. Then ask your friend about what you say, not about the commas."
+  "note": "For a role you care about, use two: this check for the spelling, a person for everything between the lines."
  },
  "checklist": {
-  "h2": "Ten checks before you press send",
-  "intro": "Start on the train, finish before your stop.",
-  "alt": "Hannah smiling across the table in a job interview",
+  "h2": "The CV checklist: 10 points before you send it",
+  "intro": "The check and the template cover the first five. Tick off the others and the sky clears.",
+  "count": "{n} of 10 done",
   "groups": [
    [
-    "The spell check has done",
+    "Covered by the spell check",
     [
-     "No misspelt words in any section",
-     "Verbs agree with their nouns",
-     "Towns and skills appear once"
+     "All words spelt correctly, headings as well",
+     "Grammar and punctuation hold up",
+     "No town or skill listed double"
     ]
    ],
    [
-    "The template has done",
+    "Covered by the template",
     [
-     "Headings and margins line up",
-     "All bullets match"
+     "Same font, same bullets, every page",
+     "Regular spacing between sections"
     ]
    ],
    [
-    "You still do",
+    "Only you can do these",
     [
-     "One spelling throughout, UK or US",
-     "Company names as the companies write them",
-     "A start and an end month for each job",
-     "Your own name in the file name",
-     "A voicemail you'd want an employer to hear"
+     "Each line names a result, not a duty",
+     "Start and end dates are correct, in a single format",
+     "Figures instead of “various” and “extensive”",
+     "Your number and email work, because you tried both",
+     "Employers, job titles and amounts match the facts"
     ]
    ]
   ],
   "link": [
-   "Stuck for words?",
-   "Read CV examples by job",
+   "Need ideas for results?",
+   "See CV examples by job",
    "/resume-samples"
   ]
  },
  "hand": {
-  "h2": "Check CV spelling yourself, stop by stop",
-  "intro": "A printed copy and a pen will do. Every stop has one job.",
+  "h2": "Checking the spelling yourself? Slow down",
+  "intro": "You know what your CV says, so you skim. Four habits make you look at the letters again.",
   "items": [
    [
-    "07:50",
-    "Kitchen",
-    "Say every word out loud",
-    "A missing word is easier to hear than to see."
+    "Step away first",
+    "An hour is good, a night is better. Distance does half the work."
    ],
    [
-    "08:15",
-    "Platform",
-    "Point at the words",
-    "Your finger slows your eyes down to one word at a time."
+    "Start with the bottom line",
+    "Work your way up. Out of order, a line can't lean on the one before."
    ],
    [
-    "08:30",
-    "Train",
-    "Go from the last line to the first",
-    "Without the story, misspelt words have nowhere to hide."
+    "Look for one thing at a time",
+    "Town names, then dates, then figures. Mixing them is how one slips by."
    ],
    [
-    "08:55",
-    "Lobby",
-    "Check the names once more",
-    "The company first, then the person you're about to meet."
+    "Check the exported copy",
+    "Open the PDF or Word file an employer will get. Changed something? Open it again."
    ]
-  ]
+  ],
+  "words": {
+   "h3": "Real words, wrong place",
+   "text": "No red line will warn you about these. Search your CV for each of them.",
+   "cols": [
+    "You typed",
+    "You meant"
+   ],
+   "rows": [
+    [
+     [
+      "Assistant ",
+      "manger",
+      ""
+     ],
+     "Assistant manager"
+    ],
+    [
+     [
+      "",
+      "Lead",
+      " the night shift until 2021"
+     ],
+     "Led the night shift until 2021"
+    ],
+    [
+     [
+      "Helped shops with ",
+      "there",
+      " orders"
+     ],
+     "Helped shops with their orders"
+    ],
+    [
+     [
+      "Took on the ",
+      "roll",
+      " of supervisor"
+     ],
+     "Took on the role of supervisor"
+    ]
+   ]
+  }
  },
  "ats": {
-  "h2": "Does your CV speak the advert's language?",
-  "intro": "Software and recruiters both look for the words in the job advert. Put yours next to it.",
+  "h2": "Spelt right. Now, is it the CV they asked for?",
+  "intro": "Hold the job advert next to your CV. For Hannah, three of four requirements have an answer.",
   "cols": [
    "The advert asks for",
-   "Hannah's CV says"
+   "Hannah's CV answers"
   ],
   "rows": [
    [
     "Stock control",
-    "Stock control",
+    "Introduced a new stock system",
     1
    ],
    [
@@ -291,67 +298,92 @@
    ],
    [
     "Lean Six Sigma",
-    "Nothing yet",
+    "No answer yet",
     0
    ]
   ],
+  "legend": [
+   "Answered",
+   "Open"
+  ],
   "items": [
    [
-    "Find the gaps",
-    "Paste the advert and the ATS score shows which of its terms your CV leaves out."
+    "See what is still open",
+    "That is a job for the ATS score, a tool of its own in CV Elevator. Paste the advert and it names the skills your CV doesn't mention."
    ],
    [
-    "Cut a version for this role",
-    "Duplicate the CV and open with the experience they asked for. Claim only what you have done."
+    "Then give each job its own CV",
+    "Copy your CV, move the matching experience up and use the advert's terms where they are honest."
    ]
   ],
-  "note": "Changed a line? Run the spell check again."
+  "note": "Fresh lines deserve a fresh spell check."
  },
  "faq": [
   [
    "How do I spell check my CV?",
-   "Keep your word processor's check on while you write. Once the text is final, upload the CV here and go through the findings. Then read names, dates and figures aloud. No tool knows whether those are true."
+   "Finish the text first. Upload the CV here, press Proofread resume and go through the corrections. Then compare names, dates and figures with your papers, because no tool knows those."
   ],
   [
-   "Why does Word miss mistakes in my CV?",
-   "Depending on the settings it skips capitals, names and short lines, and it accepts a wrong word that exists. “Manger” for “manager” is the classic. Go through your headings one at a time."
+   "Can AI spell check a CV reliably?",
+   "For language, yes: misspelt words, split words, agreement, commas and repeats. For truth, no. If you write 2012 and mean 2021, only you will notice."
   ],
   [
-   "Which words are misspelt most on a CV?",
-   "The usual suspects have double or silent letters: accommodation, colleague, liaison, maintenance, referee. And curriculum vitae itself. Keep a list of your own and search for each."
+   "How much time should I plan?",
+   "The check needs about 10 seconds. Set aside five quiet minutes for your decisions and a last look at the facts."
   ],
   [
-   "Will one typo cost me the job?",
-   "Possibly not, but it counts against you. In a Belgian study with 445 recruiters, two spelling errors took 7.3 percentage points off the chance of an interview, and five took off 18.5.",
+   "Why did my word processor miss it?",
+   "It tends to test words one by one. “Manger” is a word, and so are “with” and “out”. Depending on your settings it may skip words in capitals as well, and those are often your headings."
+  ],
+  [
+   "Could ChatGPT do the same?",
+   "Partly. It can correct text you paste in. Your layout stays behind, though, and you have to compare both versions to see what it touched. Here every change is listed, and made in the CV."
+  ],
+  [
+   "Is a proofreader better than a spell checker?",
+   "For different things. A professional hears a flat sentence and can say if the CV suits the role. Software is there at midnight and is as awake in the last section as in the first."
+  ],
+  [
+   "Does it change what I say about myself?",
+   "No. Wrong letters, wrong forms and doubles, that is all it touches. Your claims, your order and your design are left alone."
+  ],
+  [
+   "What if a correction is wrong?",
+   "Dismiss it, for example when it is a brand name. If you accepted it already, Undo restores your wording."
+  ],
+  [
+   "UK or US spelling on a CV?",
+   "Follow the employer's country: “organised” in Leeds, “organized” in Boston. What looks careless is both on one page."
+  ],
+  [
+   "Do recruiters really reject a CV over spelling?",
+   "It lowers your odds. In an experiment with 445 recruiters, CVs with two errors were 7.3 percentage points less likely to lead to an interview. With five errors it was 18.5.",
    [
-    "The study in PLOS ONE",
+    "Read the experiment in PLOS ONE",
     "https://doi.org/10.1371/journal.pone.0283280"
    ]
   ],
   [
-   "Can it change my CV without asking?",
-   "No. Findings are suggestions until you accept them, and Undo reverses each one."
+   "Does correct spelling help with an ATS?",
+   "A misspelt skill may not be recognised as that skill, so it can. But spelling and fit are separate questions, and the ATS score is the tool for fit."
   ],
   [
-   "Will my layout move?",
-   "No. The new word goes where the old one stood. Fonts, columns and spacing belong to the template."
-  ],
-  [
-   "Is this the same as an ATS check?",
-   "No, they answer different questions. This one asks if the language is right. The ATS score asks if the CV fits the advert."
-  ],
-  [
-   "I only have my CV on paper. Can I check it?",
-   "Yes. Take a sharp photo in JPG, PNG or HEIC and upload that. Read the imported text once before you run the check.",
+   "Can I check a CV from another website, or a resume?",
+   "Either one. Bring PDF, DOC, DOCX, ODT, RTF, TXT, HTML or a JPG, PNG or HEIC photo. The text is placed in a CV Elevator template, ready to check.",
    [
-    "Or start fresh with a CV template",
+    "Pick a CV template",
     "/cv-templates"
    ]
+  ],
+  [
+   "I already sent it, and there's a typo. What now?",
+   "Leave a small one. If the mistake is in your phone number, a date or the employer's name, send the corrected CV the same day with a short note."
   ]
  ],
  "band": {
-  "title": "Walk in prepared.",
-  "text": "Upload your CV, clear the list and print a copy for the table."
+  "title": "Clear view. Clean CV.",
+  "text": "Upload it now and see what the check finds.",
+  "done": "4 of 4 corrected"
  },
  "ui": {
   "skip": "Skip to content",
@@ -364,8 +396,8 @@
   "updated": "Updated",
   "appName": "{brand} CV spell checker",
   "contact": "Contact Us",
-  "faq": "CV spelling: what people ask",
-  "imageAlt": "A CV with a spelling mistake corrected, in front of an office lobby",
+  "faq": "Questions about CV spelling",
+  "imageAlt": "A CV rising above the clouds at sunrise, with a spelling mistake being corrected",
   "features": [
    "Spelling check",
    "Grammar and punctuation check",
@@ -390,5 +422,51 @@
   ],
   "address": "Address:",
   "prices": "Example prices. The live footer shows them by country."
- }
+ },
+ "motion": [
+  "Pause animation",
+  "Play animation"
+ ],
+ "issues": [
+  [
+   "Misspelt word",
+   [
+    "Nine years in warehousing and ",
+    "retial",
+    "retail",
+    "."
+   ],
+   "Two letters swapped places."
+  ],
+  [
+   "Typed twice",
+   [
+    "",
+    "Manchester, Manchester",
+    "Manchester",
+    " M4 6JA"
+   ],
+   "One city, entered two times."
+  ],
+  [
+   "Misspelt word",
+   [
+    "Trained 30 ",
+    "collegues",
+    "colleagues",
+    "."
+   ],
+   "Colleagues, with an a before the g."
+  ],
+  [
+   "Split word",
+   [
+    "Worked 600 days ",
+    "with out",
+    "without",
+    " an accident."
+   ],
+   "Without is a single word."
+  ]
+ ]
 }

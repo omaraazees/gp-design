@@ -7,7 +7,7 @@ Landing page for the Proofread resume feature. Resumedone in the 54 languages of
 | Resumedone | `/ai-resume-proofreader` | ai resume proofreader | answer, checks, steps, compare, checklist, hand, ats, faq |
 | Dream Resume | `/ai-resume-proofreader` | resume typo checker | answer, checks, steps, compare, checklist, hand, ats, faq |
 | CV Lite | `/ai-resume-proofreader` | resume grammar checker | answer, checks, steps, compare, checklist, hand, ats, faq |
-| CV Elevator | `/ai-cv-proofreader` | cv spell checker | answer, checks, steps, own, compare, checklist, hand, ats, faq |
+| CV Elevator | `/ai-cv-proofreader` | cv spell checker | answer, checks, steps, compare, checklist, hand, ats, faq |
 | Elegant CV | `/ai-cv-proofreader` | cv proofreading | answer, checks, steps, own, compare, checklist, hand, ats, faq |
 
 The main queries of the four new brands are a choice of ours, without search volumes. The routes of those brands were not checked against their live sites.
@@ -44,13 +44,13 @@ Three sections were compared as variants on 25 Dec 2026:
 
 ## The four other brands
 
-Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. Since 28 Dec 2026 all pages have the same sections in the same order, so that they can be reviewed side by side. CV Elevator and Elegant CV have one more section, `own`. Dream Resume and CV Lite had it too, until they were matched with the brief on 28 Dec 2026. Each brand has its own hero, pictures, layout and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
+Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedone. Since 28 Dec 2026 all pages have the same sections in the same order, so that they can be reviewed side by side. Elegant CV has one more section, `own`. The others had it too, until they were matched with the brief on 28 Dec 2026. Each brand has its own hero, pictures, layout and text. Above the fold every hero shows its title and both buttons, from 360x560 to 1920x950.
 
 | Brand | Idea | Hero | Sections of its own kind |
 | --- | --- | --- | --- |
 | Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, ours large next to three other kinds of help, a checklist that starts half done, four small screen scenes for proofreading by hand with a table of typos that are real words, a job ad with marked words, the window of the hero again with everything checked |
 | CV Lite | Silk | Silk: the resume of Grace on folds of blue and coral silk, with one correction to apply | The same silk behind the pictures of every section, close-ups cut from the resume, steps as rows, a checklist that counts, a photo of Grace next to the habits and the typo table, the finished resume on silk at the end |
-| CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, checks by hand on a departure board, advert next to CV |
+| CV Elevator | Above the clouds | Above: the CV of Hannah rises out of the clouds over a city, with one correction to accept | The sky changes with the page: sunrise, day, dusk at the job advert and the next morning at the end. A flight path through the parts of the CV, one window whose view goes to each mistake, steps as a staircase, a comparison table, a checklist that climbs out of the clouds with each tick, Hannah at the window next to the habits, a table of real words, and the advert against the CV on a dark sky |
 | Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, the words of the advert as the index of a book, every answer open |
 
 - Rejected on 27 Dec 2026: Spot it, Letter by letter, Tense switch, Sentence map, The lift, UK or US, In the margin and One mark as heroes (drawn, without people or the real template), and Fan, Close-up, Layers and Portrait (Elegant CV).
@@ -59,7 +59,8 @@ Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedo
 - Reviewed on 28 Dec 2026 for polish, type, layout, color, motion and access, also with texts 35% longer, from right to left and at 320px. "typo checker" in the headline is the brand blue, 3.5:1, because the orange was 1.9:1, below the 3:1 for large text. The design of Dream Resume is approved.
 - CV Lite, decided on 28 Dec 2026: the hero is Silk, and every section follows it: pictures of silk in blue and coral with white product cards on them, white grounds, brand blue for what is picked. The person is Grace Park, a marketing manager in San Diego, on the black Budapest. Rejected as heroes: Field, Wires, Gallery, Billboard, Sarah, Paper, Objects, Halo, Orbit, Stream, Glass, Machine, Dots, Sky, Dawn, Desk and Tour. The user approved the design on 28 Dec 2026, then asked for more motion and for moving icons.
 - In the CV Lite hero the four corrections run once by themselves, about 10 seconds. The run waits while the mouse or the keyboard focus is on the card and in a hidden tab, then goes on from there. A press on the button ends the run and the visitor goes on by hand.
-- Photos that no page uses any more: `dream-maya`, `dream-table`, `lite-pen`, `lite-phone` and `lite-sarah`.
+- CV Elevator, decided on 28 Dec 2026: the hero is Above, and every section follows it. White cards with 8px corners on the sky, orange only for the headline word and the buttons, brand blue for the product. The skies dissolve into the white page, so text stands on white or on a light part of the sky. Rejected as heroes: Lobby (the version before), Ride, Shaft, Board and Floors. The design below the hero is waiting for the review of the user.
+- Photos that no page uses any more: `elevator-office`, `elevator-talk`, `elevator-uk`, `elevator-us`, `dream-maya`, `dream-table`, `lite-pen`, `lite-phone` and `lite-sarah`.
 - Step 2 shows the Proofread card as it is in the builder of Resumedone (Finish step, AI superpowers), checked on the live product on 28 Dec 2026: 279px wide, white, 1px line, the A with a check, "Typos, grammar & more" and an arrow. The line turns blue under the pointer, as in the product.
 - Every brand shows its resume in the Budapest template, asked on 28 Dec 2026, each with its own person, mistakes and accent (a `resume-accent` color of the design system). `tools/resumes.mjs` holds the content, draws the pictures and writes the places of the mistakes to `src/brands/resumes.json`. Run it again after a change of the content.
 - Dream Resume uses the colors of dreamresume.app, checked on 28 Dec 2026, through tokens: `bg-brand-solid` for Upload, `dreamresume-accent` for Create, `inline-cta-bg` and `samples-chip-bg` for the pale grounds. `design-system/brands.css` still sets its first button to `start-cta`, a darker blue that belongs to one modal, so `assets/brands.css` overrides it. The text on the orange button is white, as on the live site and in the design system (decided on 28 Dec 2026). It is 2.1:1, below AA.
@@ -126,10 +127,10 @@ Hero, the sections of `order`, closing buttons. The names in `order`:
 - `steps`: how to proofread in 4 steps
 - `compare`: our tool, a spell checker, AI chat and a human proofreader, with the time each takes
 - `checklist`: 10 points in three groups, what the tool does, what the template does, what is left for the reader. The boxes can be ticked, nothing is saved
-- `hand`: four habits to proofread by hand, and typos that are real words. Dream Resume and CV Lite have the same four habits (wait, start at the end, one thing at a time, check the final file), each in its own words and with its own four typos. CV Elevator and Elegant CV still have other tips and no table: decide this in the review of each brand
+- `hand`: four habits to proofread by hand, and typos that are real words. Dream Resume, CV Lite and CV Elevator have the same four habits (wait, start at the end, one thing at a time, check the final file), each in its own words and with its own four typos. Elegant CV still has other tips and no table: decide this in its review
 - `ats`: what to do after the typos: ATS score and tailoring
-- `own`: only on CV Elevator and Elegant CV: tense, UK and US spelling, six punctuation marks
-- `faq`: questions. 13 for Resumedone, Dream Resume and CV Lite, on the same topics in other words, 8 for the others until their review
+- `own`: only on Elegant CV: tense, UK and US spelling, six punctuation marks
+- `faq`: questions. 13 for Resumedone, Dream Resume, CV Lite and CV Elevator, on the same topics in other words, 8 for Elegant CV until its review
 
 The four brands were written separately, so that they are not duplicate pages. Between two brands at most 0.8% of the phrases of five words are the same.
 
@@ -144,13 +145,13 @@ The four brands were written separately, so that they are not duplicate pages. B
 
 ## Motion
 
-The four other brands follow the same rules: each motion shows something about the feature, plays again when its section comes back, and does not loop, except on Dream Resume and CV Lite. With reduced motion nothing moves. The table is about Resumedone.
+The four other brands follow the same rules: each motion shows something about the feature, plays again when its section comes back, and does not loop, except on Dream Resume, CV Lite and CV Elevator. With reduced motion nothing moves. The table is about Resumedone.
 
 Loops on Dream Resume, asked on 28 Dec 2026: the correction up close, the three typos, the four steps and the four scenes without a tool. Only parts with `data-loop` loop. One part plays at a time on the whole page, then rests for a few seconds with the finished result on screen. Loops stop off screen and in a hidden tab, and "Pause animations" under each of these windows stops all of them, because motion of more than 5 seconds needs a way to stop it (WCAG 2.2.2). The hero does not loop, the visitor approves the corrections there. The closing window does not loop either, it is the end of the work.
 
-CV Lite uses the same loops and the same rules, with "Pause motion" under each looping picture.
+CV Lite uses the same loops and the same rules, with "Pause motion" under each looping picture. On CV Elevator the flight path and the four steps loop, with "Pause animation". The window of `checks` follows the scroll and corrects a mistake when its text is read; scrolled back, it shows the later mistakes again. On phones each text has its own close-up instead.
 
-Icons on CV Lite move in their own way: lines with `.k-ink` are drawn, and `PARTS` in `src/brands/cv-lite.mjs` splits the other icons. The mark of Proofread writes its A, and its tick comes when the scene is done (in the hero with each correction). A file lands and its type is stamped, the lens of the camera opens, the download arrow drops into its tray. In the comparison each kind of help marks the bullet in its own way, the typo table sweeps its marks row by row, the words of the job ad get their ticks out of order. These three play once each time they come into view. Kept still on purpose: titles, paragraphs, the four habits, the outlined words that are missing, and the facts in the comparison.
+Icons on CV Lite and CV Elevator move in their own way: lines with `.k-ink` (`.e-ink` on CV Elevator) are drawn, and `PARTS` in `src/brands/parts.mjs` splits the other icons. The mark of Proofread writes its A, and its tick comes when the scene is done (in the hero with each correction). A file lands and its type is stamped, the lens of the camera opens, the download arrow drops into its tray. In the comparison each kind of help marks the bullet in its own way, the typo table sweeps its marks row by row, the words of the job ad get their ticks out of order. These three play once each time they come into view. Kept still on purpose: titles, paragraphs, the four habits, the outlined words that are missing, and the facts in the comparison.
 
 Icons on Dream Resume move in parts (`PARTS` in `src/brands/dream-resume.mjs`): the lines of the file are written, the letter A and its check are drawn, PDF and DOC drop into the file, ticks are drawn. They move with the loop, so touch screens show it too, and when a mouse points at the row.
 
