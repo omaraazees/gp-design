@@ -118,6 +118,7 @@
   "art": {
    "file": "resume-maya.pdf",
    "run": "Proofread resume",
+   "about": "Typos, grammar & more",
    "was": "save",
    "now": "saved",
    "formats": [

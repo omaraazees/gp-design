@@ -112,7 +112,11 @@
 .d-plate { height: 128px; display: flex; align-items: center; justify-content: center; gap: 12px; border-radius: 16px; background: linear-gradient(var(--cool), var(--cool-2)); }
 .d-plate > span { padding: 14px 16px; display: inline-flex; align-items: center; gap: 10px; border-radius: 12px; background: var(--bg-primary); box-shadow: var(--card); font-size: 16px; line-height: 24px; white-space: nowrap; }
 .d-plate svg { flex: none; }
-.d-plate .d-run { border-radius: var(--cta-radius); background: var(--bg-brand-solid); color: var(--text-white); font-weight: 600; }
+/* The Proofread card of the builder, with the sizes of the live one. */
+.d-plate .d-run { width: 279px; min-height: 92px; padding: 12px; gap: 12px; border: 1px solid var(--border-primary); border-radius: 8px; box-shadow: none; color: var(--bg-brand-solid); }
+.d-run > span { flex: 1; display: grid; gap: 4px; }
+.d-run b { font-size: 15px; line-height: 22.5px; font-weight: 600; }
+.d-run small { font-size: 13px; line-height: 19.5px; font-weight: 500; color: var(--text-body-strong); }
 .d-plate .d-swap > svg { color: var(--link-muted); }
 .d-plate :is(.d-file, .d-out) > svg { color: var(--link-hover); }
 @media (max-width: 1099.98px) { .d-steps li { grid-template-columns: minmax(0, 1fr) 300px; gap: 12px 32px; } .d-when { grid-column: 1; align-self: end; } .d-do { grid-column: 1; align-self: start; } .d-plate { grid-area: 1 / 2 / 3 / 3; } }
@@ -314,9 +318,8 @@
 @media (hover: hover) and (pointer: fine) { .d-pause:hover { color: var(--wordmark); } }
 
 /* Moving icons. Parts of an icon are measured on their own box. */
-:is(.i-row, .i-star, .i-wand, .i-name) { transform-box: fill-box; transform-origin: center; }
+:is(.i-row, .i-name) { transform-box: fill-box; transform-origin: center; }
 .i-row { transform-origin: 0 50%; }
-.i-wand { transform-origin: 0 100%; }
 @media (prefers-reduced-motion: no-preference) {
   /* Ticks are drawn when a correction or a box is accepted. */
   .i-tick { stroke-dasharray: 1 1.1; transition: stroke-dashoffset 350ms var(--ease-out) 80ms; }
@@ -329,38 +332,39 @@
   .d-yes .i-tick { transition-delay: 750ms; }
   .i-row { transition: transform 400ms var(--ease-out) 250ms; }
   .i-row + .i-row { transition-delay: 370ms; }
-  .i-wand { transition: transform 600ms var(--ease-in-out); }
-  .i-star { transition: opacity 200ms ease 450ms, transform 400ms var(--ease-out) 450ms; }
-  .i-star + .i-star { transition-delay: 540ms; }
-  .i-star + .i-star + .i-star { transition-delay: 610ms; }
   .i-name { transition: opacity 200ms ease 300ms, transform 400ms var(--ease-out) 300ms; }
   .d-out + .d-out .i-name, li + li .i-name { transition-delay: 420ms; }
+  /* Pressed, with the blue line it has under a pointer in the builder. Then the letter and its check are drawn. */
+  .d-plate .d-run { transition: border-color 150ms ease 900ms, scale 250ms var(--ease-out); }
+  .d-run > svg:last-child { transition: transform 300ms var(--ease-out); }
+  .d-run .i-tick { transition-delay: 150ms; }
+  .d-run .i-tick + .i-tick { transition-delay: 350ms; }
+  .d-run .i-tick + .i-tick + .i-tick { transition-delay: 550ms; }
+  .is-wait .d-plate .d-run { border-color: var(--bg-brand-solid); scale: 0.97; }
+  .is-wait .d-run > svg:last-child { transform: translateX(-6px); }
+  .is-wait .d-run .i-tick { transition-delay: 0ms; }
   .d-swap b, .d-swap > svg { transition: opacity 250ms ease 300ms, transform 400ms var(--ease-out) 300ms; }
   .is-wait .d-file, .is-wait .d-out { opacity: 0; transform: translateY(12px); }
   .is-wait .d-yes { opacity: 0; scale: 0.9; }
   .is-wait .i-row { transform: scaleX(0.1); }
-  .is-wait .i-wand { transform: rotate(-24deg); }
-  .is-wait .i-star { opacity: 0; transform: scale(0.6); }
   .is-wait .i-name { opacity: 0; transform: translateY(-30%); }
   .is-wait :is(.d-swap b, .d-swap > svg) { opacity: 0; transform: translateX(-8px); }
-  .is-wait .d-plate :is(.d-file, .d-out, .d-yes, .d-swap b, .d-swap > svg, .i-row, .i-star, .i-wand, .i-name) { transition-duration: 250ms; transition-delay: 0ms; }
+  .is-wait .d-plate :is(.d-file, .d-out, .d-yes, .d-swap b, .d-swap > svg, .d-run, .d-run > svg:last-child, .i-row, .i-name) { transition-duration: 250ms; transition-delay: 0ms; }
 }
 .d-faq summary svg { transition: rotate 200ms var(--ease-out), translate 200ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .d-steps li:hover .i-row { animation: i-row 450ms var(--ease-out) backwards; }
   .d-steps li:hover .i-row + .i-row { animation-delay: 100ms; }
-  .d-steps li:hover .i-wand { animation: i-wand 600ms var(--ease-in-out); }
-  .d-steps li:hover .i-star { animation: i-star 400ms var(--ease-out) 200ms backwards; }
-  .d-steps li:hover .i-star + .i-star { animation-delay: 280ms; }
-  .d-steps li:hover .i-star + .i-star + .i-star { animation-delay: 340ms; }
   :is(.d-steps li, .d-end-done li):hover .i-name { animation: i-name 400ms var(--ease-out); }
   .d-steps li:hover .d-out + .d-out .i-name { animation-delay: 80ms; animation-fill-mode: backwards; }
-  :is(.d-steps li:hover .d-yes, .d-checks li:hover .is-fixed .fc-ok, .dw-panel li:not(.is-fixed) button:hover) .i-tick { animation: i-tick 400ms var(--ease-out); }
+  :is(.d-steps li:hover :is(.d-yes, .d-run), .d-checks li:hover .is-fixed .fc-ok, .dw-panel li:not(.is-fixed) button:hover) .i-tick { animation: i-tick 400ms var(--ease-out); }
+  .d-steps li:hover .d-run .i-tick + .i-tick { animation-delay: 120ms; animation-fill-mode: backwards; }
+  .d-steps li:hover .d-run .i-tick + .i-tick + .i-tick { animation-delay: 240ms; }
+  .d-plate .d-run:hover { border-color: var(--bg-brand-solid); transition-delay: 0ms; }
+  .d-steps li:hover .d-run > svg:last-child { transform: translateX(2px); }
   .d-faq summary:hover svg { translate: 0 3px; }
   .d-faq [open] summary:hover svg { translate: 0 -3px; }
 }
 @keyframes i-row { from { transform: scaleX(0.1); } }
-@keyframes i-wand { 40% { transform: rotate(-20deg); } }
-@keyframes i-star { from { opacity: 0; transform: scale(0.6); } }
 @keyframes i-name { from { opacity: 0; transform: translateY(-30%); } }
 @keyframes i-tick { from { stroke-dashoffset: 1.05; } }

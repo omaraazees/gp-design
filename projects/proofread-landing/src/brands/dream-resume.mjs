@@ -7,15 +7,16 @@ const tick = (size) => drawn(still(size));
 // Phosphor icons in parts, so that the style sheet can move a part: where a part starts in the path, how it starts on its own, and its class.
 const PARTS = {
   "file-text": [["m-32-80a8", "M168,136a8", "i-row"], ["m0,32a8,8,0,0,1-8,8H96", "M168,168a8,8,0,0,1-8,8H96", "i-row"]],
-  "magic-wand": [["M184,192h-8", "M184,192h-8", "i-star"], ["m56-48H224", "M240,144H224", "i-star"], ["M219.31,80", "M219.31,80", "i-wand"]],
   "file-pdf": [["M40,112V40", "M40,112V40", "i-page"]],
   "file-doc": [["M48,120a8", "M48,120a8", "i-page"]],
 };
-const FIRST = { "file-text": "i-page", "magic-wand": "i-star", "file-pdf": "i-name", "file-doc": "i-name" };
+const FIRST = { "file-text": "i-page", "file-pdf": "i-name", "file-doc": "i-name" };
 const moving = (svg, name) => PARTS[name].reduce((s, [at, start, cls]) => {
   if (s.split(at).length !== 2) throw new Error(`Icon ${name} has changed: ${at}`);
   return s.replace(at, `"/><path class="${cls}" d="${start}`);
 }, svg.replace("<path", `<path class="${FIRST[name]}"`));
+// The icon and the arrow of the Proofread card in the builder, from LiveAiSuperpowers in the design system.
+const live = (w, h, width, paths) => `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths.map((d) => `<path class="i-tick" pathLength="1" d="${d}"/>`).join("")}</svg>`;
 // Stops and starts every loop of the page. brand.js shows it, so it is not there without motion.
 const pause = ([stop, go]) => `<button class="d-pause" type="button" data-pause data-stop="${esc(stop)}" data-go="${esc(go)}" hidden>${stroke("M88 56v144M168 56v144", 18, 24)}${stroke("M80 48l128 80-128 80z", 18, 24)}<span>${esc(stop)}</span></button>`;
 
@@ -46,7 +47,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon: whole }, 
   steps: (t = c.steps, a = c.steps.art) => sec("d-steps", "pr-steps", `${top("pr-steps", t)}
       <ol>${[
         `<span class="d-file">${icon("file-text", 24)}<b>${esc(a.file)}</b><i class="d-yes">${tick(14)}</i></span>`,
-        `<span class="d-run">${icon("magic-wand", 20)}${esc(a.run)}</span>`,
+        `<span class="d-run">${live(24, 24, 2, ["M6 16L12 4L18 16", "M8 12H16", "M16 20L18 22L22 18"])}<span><b>${esc(a.run)}</b><small>${esc(a.about)}</small></span>${live(12, 10, 1.5, ["M1 5H11M11 5L7 1M11 5L7 9"]).replaceAll(' class="i-tick" pathLength="1"', "")}</span>`,
         `<span class="d-swap"><s class="w-no">${esc(a.was)}</s>${arrow()}<b class="w-yes">${esc(a.now)}</b><i class="d-yes">${tick(14)}</i></span>`,
         a.formats.map((f) => `<span class="d-out">${icon(f === "PDF" ? "file-pdf" : "file-doc", 22)}<b>${esc(f)}</b></span>`).join(""),
       ].map((art, i) => { const [when, h, d] = t.items[i]; return `<li data-play data-loop><p class="d-when">${esc(when)}</p><div class="d-do"><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div><div class="d-plate" aria-hidden="true">${art}</div></li>`; }).join("")}</ol>${pause(c.motion)}`),
