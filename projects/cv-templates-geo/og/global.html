@@ -1,0 +1,81 @@
+<!doctype html>
+<!-- Source of the share images of the pages for all countries, ?brand=<slug>. render.mjs turns it into the files in assets/og.
+     Each shows many templates at once, where the image of a country shows one or three. No words outside the templates, no logo, no device.
+     Resumedone: a hand of templates, held like cards. CV Lite: the wall of its hero, lying down to the horizon. Dream Resume: a round of templates in the dark.
+     CV Elevator: templates stacked like floors. Elegant CV: a straight wall with one template larger than the others.
+     A picture is 720px wide (1440 or 2160 in templates/), and the image is 2400px, so no sheet from assets/ may be wider than 360px here. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>Share image</title>
+<link rel="stylesheet" href="../../../design-system/tokens.css">
+<style>
+  :root { --shade: 29 44 67; }
+  body { margin: 0; width: 1200px; height: 630px; overflow: hidden; position: relative; }
+  .scene, .sheet { position: absolute; }
+  .sheet { width: var(--w); height: calc(var(--w) * 931 / 720); border-radius: calc(var(--w) / 60); background: var(--bg-primary) center / 100% 100%; }
+  .sheet::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.07); }
+
+  [data-brand="resumedone"] { background: var(--logo-coral); }
+  [data-brand="resumedone"] .sheet { left: 600px; top: 78px; margin-left: calc(var(--w) / -2); transform-origin: 50% 1180px; box-shadow: -2px 3px 6px rgb(var(--shade) / 0.14), -14px 18px 40px rgb(var(--shade) / 0.26); }
+
+  [data-brand="cv-lite"] { background: var(--bg-brand-solid); perspective: 900px; perspective-origin: 50% -40px; }
+  [data-brand="cv-lite"] .scene { left: 600px; top: 640px; transform-style: preserve-3d; transform: rotateX(52deg) rotateZ(-16deg); }
+  [data-brand="cv-lite"] .sheet { box-shadow: 0 2px 4px rgb(var(--shade) / 0.16), 0 14px 28px rgb(var(--shade) / 0.24); }
+
+  [data-brand="dream-resume"] { background: radial-gradient(90% 120% at 50% 40%, color-mix(in oklab, var(--wordmark), var(--bg-brand-solid) 34%), var(--wordmark) 78%); perspective: 760px; perspective-origin: 50% 46%; }
+  [data-brand="dream-resume"] .scene { left: 600px; top: 315px; transform-style: preserve-3d; transform: translateZ(-60px) rotateX(-5deg); }
+  [data-brand="dream-resume"] .sheet { margin: calc(var(--w) * -931 / 1440) calc(var(--w) / -2); }
+
+  .mirror { opacity: 0.3; mask-image: linear-gradient(to top, black, transparent 46%); }
+
+  [data-brand="cv-elevator"] { background: var(--cvelevator-mark-orange); }
+  [data-brand="cv-elevator"] .scene { left: 600px; top: 0; }
+  [data-brand="cv-elevator"] .sheet { box-shadow: -6px 8px 10px rgb(var(--shade) / 0.12), -40px 48px 60px rgb(var(--shade) / 0.3); }
+
+  [data-brand="elegant-cv"] { background: var(--elegantcv-canvas); }
+  [data-brand="elegant-cv"] .sheet { box-shadow: 0 1px 2px rgb(var(--shade) / 0.08), 0 10px 24px rgb(var(--shade) / 0.1); }
+  [data-brand="elegant-cv"] .front { box-shadow: 0 2px 6px rgb(var(--shade) / 0.12), 0 18px 40px rgb(var(--shade) / 0.18), 0 48px 96px rgb(var(--shade) / 0.26); }
+</style>
+<body>
+<div class="scene"></div>
+<script>
+  const brand = new URLSearchParams(location.search).get("brand") || "resumedone";
+  document.documentElement.dataset.brand = brand;
+  // The names of the templates a brand has pictures of its own for, see assets/templates/us.
+  const OWN = {
+    "cv-lite": ["budapest", "chicago", "gibraltar", "oslo", "prague", "riga", "sydney", "tokyo", "vienna"],
+    "cv-elevator": ["berlin", "budapest", "chicago", "gibraltar", "napoli", "oslo", "prague", "sydney", "tokyo"],
+    "elegant-cv": ["budapest", "chicago", "gibraltar", "napoli", "prague", "riga", "sydney", "tokyo", "vienna"],
+  }[brand] || [];
+  const picture = (n) => `url(${n.includes("/") ? `${n}.webp` : `../assets/templates/us/${OWN.includes(n) ? `${brand}/` : ""}${n}.webp`})`;
+  const scene = document.querySelector(".scene");
+  const sheet = (n, width, css = {}, cls = "") => {
+    const el = document.createElement("div");
+    el.className = `sheet ${cls}`; el.style.setProperty("--w", `${width}px`); el.style.backgroundImage = picture(n);
+    Object.assign(el.style, css); scene.append(el); return el;
+  };
+  ({
+    resumedone: () => ["vladivostok", "vienna", "brunei", "lima", "riga", "madrid", "budapest"].forEach((n, i) => sheet(n, 340, { transform: `rotate(${(i - 3) * 11.5}deg)` })),
+    "cv-lite": () => {
+      const all = ["oslo", "kiev", "riga", "shanghai", "vienna", "cannes", "madrid", "lima", "brunei", "tokyo", "budapest", "perth", "vladivostok", "sydney", "berlin", "monte-carlo", "chicago", "rotterdam", "prague", "cali", "san-francisco", "gibraltar", "boston", "napoli"];
+      for (let c = 0; c < 9; c++) for (let r = 0; r < 7; r++) sheet(all[(c + r * 7) % 24], 230, { left: `${(c - 4.5) * 254}px`, top: `${(r - 5.4) * 322 + (c % 2) * 130}px` });
+    },
+    "dream-resume": () => ["prague", "rotterdam", "brunei", "riga", "vienna", "budapest", "shanghai", "lima", "madrid", "vladivostok", "kiev"].forEach((n, i) => {
+      const at = `rotateY(${(i - 5) * -21}deg) translateZ(-860px)`;
+      sheet(n, 300, { transform: `${at} translateY(-34px)` });
+      sheet(n, 300, { transform: `${at} translateY(362px) scaleY(-1)` }, "mirror");
+    }),
+    // Three towers, each one higher than the one before.
+    "cv-elevator": () => [[-500, 400, ["vienna", "kiev", "lima"]], [500, -40, ["rotterdam", "oslo", "madrid", "brunei", "riga"]], [0, 170, ["prague", "chicago", "vladivostok", "budapest"]]].forEach(([x, top, names]) =>
+      names.forEach((n, i) => sheet(n, 330, { left: `${x - 165}px`, top: `${top - 213}px`, transform: `translateY(${(names.length - 1 - i) * 176}px) rotateX(56deg) rotateZ(-40deg)` }))),
+    // The one in front takes the place of two by two others.
+    "elegant-cv": () => {
+      const all = ["oslo", "riga", "tokyo", "madrid", "prague", "lima", "chicago", "vienna", "perth", "shanghai", "gibraltar", "monte-carlo", "sydney", "kiev", "napoli", "boston", "rotterdam", "brunei", "cannes", "berlin", "san-francisco", "vladivostok", "cali"];
+      let k = 0;
+      for (let r = 0; r < 4; r++) for (let c = 0; c < 8; c++) if (r % 3 === 0 || c < 3 || c > 4) sheet(all[k++ % all.length], 176, { left: `${-188 + c * 200}px`, top: `${-187 + r * 259}px` });
+      sheet("templates/elegant-cv-us-0", 376, { left: "412px", top: "72px" }, "front");
+    },
+  })[brand]();
+</script>
+</body>
+</html>

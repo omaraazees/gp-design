@@ -1,28 +1,28 @@
 {
- "title": "Resume Templates: 24 Layouts for PDF and Word",
- "description": "See all 24 CV Lite resume templates on one page. Filter by photo, Word or ATS, compare them in a table, then fill one in and save it as a PDF.",
- "h1": ["24", "Resume Templates", "to Choose From"],
- "lead": "Pick one, fill in your details once and save a PDF. Sixteen of them also save as a Word file.",
+ "title": "Resume Templates to Save as PDF or Word",
+ "description": "See all CV Lite resume templates on one page. Filter by photo, Word or ATS, compare them in a table, then fill one in and save it as a PDF.",
+ "h1": ["", "Resume Templates", "for the Job You Want"],
+ "lead": "Upload your old resume or start a new one. Your words drop into any design, so there are no margins to fight. Download it and apply today.",
  "ctaUpload": "Upload my resume",
- "galH": "All 24 templates",
- "galP": "Like more than one? Start with either. Your text comes along when you switch.",
+ "galH": "All resume templates",
+ "galP": "Choose one to start writing. The tags show its columns and the files it saves as.",
  "filters": [
   ["photo", "With photo", "filterPhoto", "resume templates with photo", "Shown with a headshot. The photo is optional in every template."],
   ["word", "Word", "filterWord", "Word resume templates", "These save as a DOCX file and as a PDF."],
-  ["ats", "ATS", "filterAts", "ATS resume templates", "All four have one column and usual headings."]
+  ["ats", "ATS", "filterAts", "ATS resume templates", "All of them have one column and usual headings."]
  ],
  "finder": ["Still looking?", "Start with what you need", "Resume template categories"],
  "groups": [
-  ["ats", "ATS resume templates", "One column and usual headings, which makes the file easier to read for the software behind a job portal.", ["Tokyo", "Oslo", "Gibraltar"], "Show all 4 ATS templates"],
-  ["word", "Word resume templates", "Save a DOCX file and keep editing on your own computer. Each one also saves as a PDF.", ["Riga", "Prague", "Brunei"], "Show all 16 Word templates"],
-  ["photo", "Resume templates with photo", "Your headshot sits next to your name or at the top of the side column. You can leave it out.", ["Vienna", "Berlin", "Kiev"], "Show all 20 with photo"]
+  ["ats", "ATS resume templates", "One column and usual headings, which makes the file easier to read for the software behind a job portal.", ["Tokyo", "Oslo", "Gibraltar"], "Show all ATS templates"],
+  ["word", "Word resume templates", "Save a DOCX file and keep editing on your own computer. Each one also saves as a PDF.", ["Riga", "Prague", "Brunei"], "Show all Word templates"],
+  ["photo", "Resume templates with photo", "Your headshot sits next to your name or at the top of the side column. You can leave it out.", ["Vienna", "Berlin", "Kiev"], "Show all with photo"]
  ],
  "takeawaysH": "In a hurry?",
  "takeaways": [
   "Online form: Tokyo, Oslo, Gibraltar or Napoli. They have one column.",
-  "Someone else edits your resume: one of the 16 that save as Word.",
+  "Someone else edits your resume: one that saves as Word, use the filter above.",
   "A lot to fit on one page: a template with two columns.",
-  "The photo is optional in all 24."
+  "The photo is optional in every template."
  ],
  "blocks": [
   ["p", "A resume template sets the layout, the type and the color. You bring the words. CV Lite keeps the two apart, so you can change the template after you have written everything."],
@@ -30,17 +30,17 @@
   ["p", "Go down this list and stop at the first yes."],
   ["ol", [
    "Do you apply through an online form? Choose one column: Tokyo, Oslo, Gibraltar or Napoli.",
-   "Will a recruiter or a colleague edit the file? Choose one of the 16 Word templates.",
+   "Will a recruiter or a colleague edit the file? Choose a Word template.",
    "Do you have many skills, languages or certificates? Choose two columns, such as Budapest or Madrid.",
    "None of these? Take the one you like best."
   ]],
-  ["table", "Compare all 24 resume templates"],
+  ["table", "Compare all resume templates"],
   ["h2", "Should a resume have one column or two?"],
   ["p", "One column for online forms, two when space is tight. Software reads one column in order, but it can mix up the left and right side of a page with two. A person has no trouble with either."],
   ["h2", "Should you put a photo on your resume?"],
   ["p", "That depends on where the job is. Leave it out in the US, the UK and Australia. In the UAE and parts of Europe a photo is common. If the job ad mentions it, do what the ad says."],
   ["h2", "Is PDF or Word better for a resume?"],
-  ["p", "Send a PDF unless the employer asks for Word, because a PDF looks the same on every screen. Eight templates save as PDF only: Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin and Boston."]
+  ["p", "Send a PDF unless the employer asks for Word, because a PDF looks the same on every screen. Every template saves as a PDF, and the table above shows which ones also save as Word."]
  ],
  "cells": ["columns", "style", "files"],
  "tableHeads": ["Template", "Columns", "Style", "Saves as"],
@@ -57,7 +57,7 @@
  "faq": [
   ["Which resume template is best for an ATS?", "Tokyo, Oslo, Gibraltar or Napoli. They have one column and usual headings. No template can promise a perfect result, so copy the text out of your PDF once and check that it is in the right order."],
   ["Can I switch to another template later?", "Yes. Your text moves into the new template. Look at the page breaks afterwards, because some layouts hold more text than others."],
-  ["Can I edit my resume in Word?", "Yes, with 16 of the 24. Use the Word filter above the templates to see them. The other eight save as a PDF."],
+  ["Can I edit my resume in Word?", "Yes, with most templates. Use the Word filter above the templates to see them. The others save as a PDF."],
   ["Can I leave out the photo?", "Yes, in every template. The photo is a separate step and you can skip it."],
   ["Can I change the color?", "Yes, in most templates. Vienna, Budapest, Tokyo, Oslo and Gibraltar each come in six colors."],
   ["Can I use the resume I already have?", "Yes. Upload it, check each section, then choose a template."],

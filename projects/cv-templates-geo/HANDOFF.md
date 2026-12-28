@@ -37,10 +37,12 @@ The last row is the page with the live text of Resumedone, CV Elevator and Elega
 - All five follow the section order of [resumedone.co/resume-templates](https://resumedone.co/resume-templates): hero, filters, all 24 templates, categories, three cards each for ATS, Word and photo, article with a comparison table and a side card, FAQ, last call. The look is that of each live page.
 - New next to the live pages: links to the country pages before the FAQ (not on Dream Resume, which has none), the filter "With photo" and corrected facts: four ATS templates instead of a list with Budapest, and Sydney has two columns. Leave out a country link until its page is online.
 - Put this page and the one with the US section at two addresses, never at the same one. Both files still carry the hub address as canonical: change the one of the US page when it moves.
+- CV Lite opens with all 24 templates as a tilted wall that runs off the page, so it does not look like Resumedone. The wall is decoration, hidden from screen readers and not clickable: the gallery right below is for choosing. Its pictures are 400px copies in `assets/wall`, about 390 KB together, made by `tools/wall.py`. Run that again when a template picture changes. Tried and not chosen: a list of names with one large preview, a row to swipe through, a hero in the color of the resume.
+- CV Lite's copy on this page has no number of templates, so a new template needs no new text. The numbers next to the filters are counted by the build. The other four brands still write 24, 20 and 16 in their copy.
 - Filters sort in place and write `#photo`, `#word` or `#ats` in the address. They have no pages of their own here.
 - The photo is optional in all 24 templates. The 20 with the tag "With photo" are the ones shown with one.
 - Code: `src/global.mjs`, pictures of the hero and the last section in `src/global-art.mjs`, copy in `src/<brand>-global.json`, styles in `assets/global.css` with one part per brand. Update date: `OVERVIEW` in `page.mjs`.
-- The share images are still the ones of the US pages. Dream Resume uses the one it has online.
+- Each page has its own share image, `assets/og/<brand>/<file>.jpg`, with many templates instead of one: a hand of templates (Resumedone), the wall of the hero lying down (CV Lite), a round of templates in the dark (Dream Resume), stacks that rise like floors (CV Elevator) and a straight wall with one larger template (Elegant CV). Source: `og/global.html`. Upload it to `/og/` like the others.
 
 Every filter is a page under its country, for example `cv-templates-uk/ats`:
 
@@ -186,7 +188,9 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 | --- | --- |
 | 1100px and up | Two-column hero, 3 gallery columns, categories in one row (five cards: three, then two) |
 | 768 to 1099px | Stacked hero, 3 gallery columns, steps become rows, categories 2 by 2, or in rows when the number is odd |
-| Under 768px | Full-width buttons, 2 gallery columns, filter bar scrolls sideways, sticky Upload bar |
+| From 1600px | CV Lite, page for all countries: the wall of templates fades out within 200px past the 1200px content |
+| Under 768px | Full-width buttons, 2 gallery columns, filter bar scrolls sideways (CV Lite: every filter in view, icon over label, no sideways scroll; on a tap the pill slides in 320ms and turns around on a quick second tap, the icon moves once, the first four cards come up, `tap` in `main.js`), sticky Upload bar |
+| 560 to 767px | CV Lite, page for all countries: the two buttons share one row. Under 768px the wall is centred and as wide as the screen needs |
 | 380px and under | Smaller logo, heading and hero preview; the header tightens again at 340px |
 
 ## Behavior
@@ -245,7 +249,7 @@ All links point to live pages, checked on 24 Dec 2026, except the new pages: UK,
 ## Placeholder or to connect
 
 - Header, footer, prices and payment logos: use the product's own components
-- Share images are in `assets/og/<brand>/`, 2400 x 1260 JPEG (1200 x 630 at 2x), one per country and brand. Upload each brand's files to `/og/` on its own domain; the metadata expects them there. They have no text besides the template, so they work in every language. The source is `og/og.html`; `node og/render.mjs` draws them again (needs Chrome).
+- Share images are in `assets/og/<brand>/`, 2400 x 1260 JPEG (1200 x 630 at 2x), one per country and brand and one for each page for all countries. Upload each brand's files to `/og/` on its own domain; the metadata expects them there. They have no text besides the template, so they work in every language. The source is `og/og.html`; `node og/render.mjs` draws them again (needs Chrome).
 
 ## Prototype only
 

@@ -171,33 +171,36 @@
   z-index: 1;
 }
 @media (min-width: 768px) {
-  /* On a phone the bar scrolls sideways, and names would let the labels leave it. */
+  /* On a phone the bar scrolls sideways, and names would let the labels leave it. CV Lite shows every filter there, so it names them in cv-lite.css. */
   .rd-chip-on {
     view-transition-name: rd-filter-on;
   }
   .rd-chip-in {
     view-transition-name: var(--vt);
   }
-  /* Same timing as the bar, otherwise the pill leaves it when the bar changes height. */
-  ::view-transition-group(rd-filter-on) {
-    z-index: 2;
-  }
-  /* One pill that stretches, instead of the old and the new one fading over each other. */
-  ::view-transition-old(rd-filter-on) {
-    display: none;
-  }
-  ::view-transition-new(rd-filter-on) {
-    height: 100%;
-    animation: none;
-  }
-  ::view-transition-group(rd-f-all),
-  ::view-transition-group(rd-f-ats),
-  ::view-transition-group(rd-f-word),
-  ::view-transition-group(rd-f-modern),
-  ::view-transition-group(rd-f-creative),
-  ::view-transition-group(rd-f-simple) {
-    z-index: 3;
-  }
+}
+/* Same timing as the bar, otherwise the pill leaves it when the bar changes height. */
+::view-transition-group(rd-filter-on) {
+  z-index: 2;
+}
+/* One pill that stretches, instead of the old and the new one fading over each other. */
+::view-transition-old(rd-filter-on) {
+  display: none;
+}
+::view-transition-new(rd-filter-on) {
+  height: 100%;
+  animation: none;
+}
+/* Every label lies over the pill. A new filter needs a line here, otherwise its label disappears behind the bar while the pill moves. */
+::view-transition-group(rd-f-all),
+::view-transition-group(rd-f-photo),
+::view-transition-group(rd-f-with-photo),
+::view-transition-group(rd-f-ats),
+::view-transition-group(rd-f-word),
+::view-transition-group(rd-f-modern),
+::view-transition-group(rd-f-creative),
+::view-transition-group(rd-f-simple) {
+  z-index: 3;
 }
 
 /* Country guide: the lines of the drawn page come in from the left, the pen strikes the weak lines one after another. Once, when they come into view. */
