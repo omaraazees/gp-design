@@ -136,6 +136,8 @@ const GEOS = Object.keys(PAGES);
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const each = (list, fn) => list.map(fn).join("\n");
 const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
+// "templates" is hidden on a phone where the filters share one row (CV Lite)
+const chipLabel = (label) => `<span>${label.replace(/ templates$/, `<span class="rd-chip-rest"> templates</span>`)}</span>`;
 const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" style="--n:${i}"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="--n:${i};width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="--n:${i};width:${x}%"></i>`)).join("");
 
 const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-AU": "au", en: "us" };
@@ -354,7 +356,7 @@ export function render(id, brand) {
 
   const gallery = `    <section id="templates" class="rd-section rd-gallery" aria-labelledby="rd-gal">
       <nav class="rd-filters" aria-label="Template filters"><ul>
-${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc((filterCopy(key).card || [, filterCopy(key).hint])[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
+${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc((filterCopy(key).card || [, filterCopy(key).hint])[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${chipLabel(f.label)}<span class="rd-tnum">${count}</span></span></a></li>`; })}
       </ul></nav>
       <div class="rd-gal-head">
         <h2 id="rd-gal">${filter ? `${order.length} ${grid(filter)}` : g.galH}</h2>
@@ -624,7 +626,7 @@ ${each(g.faq, faqItem)}
         </div>
       </div>`;
   };
-  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, esc, each, faqItem, match: OVERVIEW_MATCH, band: brand.slug === "cv-lite" && band(overview), wall: ALL.map((n) => `${ASSETS}/wall/${bySlug[n].slug}.webp`), slug: brand.slug, alt, uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
+  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, chipLabel, esc, each, faqItem, match: OVERVIEW_MATCH, band: brand.slug === "cv-lite" && band(overview), wall: ALL.map((n) => `${ASSETS}/wall/${bySlug[n].slug}.webp`), slug: brand.slug, alt, uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
     // In the category sections a template repeats, so there it has no id, and a template of the hero list shows its second color.
     card: (n, again) => { const html = card(n, 0).replaceAll("Photo slot", "With photo"); return again ? html.replace(/<li [^>]*>/, "<li>").replace(img(n), hero.includes(n) ? paint(n, first(n)) : img(n)).replace("gallery_use", "category_use") : html.replace(/data-kinds="[^"]*"/, `data-kinds="${overview.filters.map(([k]) => k).filter((k) => OVERVIEW_MATCH[k](bySlug[n])).join(" ")}"`); } }) : `    <section class="rd-hero${filter ? " rd-hero-page" : ""}" aria-labelledby="rd-h1">
       ${copy}${filter ? "" : `

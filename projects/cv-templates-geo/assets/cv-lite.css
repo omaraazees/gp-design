@@ -183,6 +183,57 @@ body {
   color: var(--link-hover);
 }
 
+@media (max-width: 767.98px) {
+  /* Every filter is in view: the icon over a short label, in equal columns. The number is in the text for screen readers. */
+  .rd-filters {
+    width: min(100%, 480px);
+  }
+  .rd-filters ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    overflow: visible;
+    mask-image: none;
+  }
+  .rd-chip {
+    width: 100%;
+    min-height: 56px;
+    padding: 0;
+    justify-content: center;
+    font-size: 13px;
+    line-height: 16px;
+  }
+  .rd-chip-on {
+    view-transition-name: rd-filter-on;
+  }
+  .rd-chip-in {
+    flex-direction: column;
+    gap: 4px;
+    view-transition-name: var(--vt);
+  }
+  .rd-chip-rest,
+  .rd-chip .rd-tnum {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  /* Six filters are 3 and 3, seven are 4 and 3. Two rows are too tall to stay on screen while the templates scroll. */
+  .rd-filters:has(li:nth-child(6)) {
+    position: relative;
+    top: 0;
+  }
+  .rd-filters ul:has(> :nth-child(6)) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+  .rd-filters ul:has(> :nth-child(6)) > li {
+    grid-column: span 4;
+  }
+  .rd-filters ul:has(> :nth-child(7)) > li:nth-child(-n + 4) {
+    grid-column: span 3;
+  }
+}
+
 /* Template and category cards: one white card around the picture and the text */
 .rd-cards {
   gap: 24px;

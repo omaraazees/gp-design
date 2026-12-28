@@ -188,7 +188,7 @@ Run `node build.mjs` in the repo root for plain HTML in `dist/`.
 | --- | --- |
 | 1100px and up | Two-column hero, 3 gallery columns, categories in one row (five cards: three, then two) |
 | 768 to 1099px | Stacked hero, 3 gallery columns, steps become rows, categories 2 by 2, or in rows when the number is odd |
-| Under 768px | Full-width buttons, 2 gallery columns, filter bar scrolls sideways, sticky Upload bar |
+| Under 768px | Full-width buttons, 2 gallery columns, filter bar scrolls sideways (CV Lite: every filter in view, icon over label, no sideways scroll), sticky Upload bar |
 | 380px and under | Smaller logo, heading and hero preview; the header tightens again at 340px |
 
 ## Behavior
