@@ -22,7 +22,16 @@ node serve.mjs   # http://localhost:4810/preview/cv-templates-geo
 | Australia | `resume-templates-australia` | same |
 | Every country, with a section for the US | `resume-templates` | `cv-templates` |
 
-The last row is the page that is live today. It keeps its live text and adds "Applying in the US?".
+The last row is the page that is live today on Resumedone, CV Elevator and Elegant CV. It keeps its live text and adds "Applying in the US?". CV Lite has no template page online yet (checked 28 Dec 2026).
+
+**CV Lite, page for all countries** (28 Dec 2026): the prototype file is `cv-lite/resume-templates-global.html`, the live address is `cv-lite.com/resume-templates`. This is the page to build first on CV Lite.
+
+- It follows the live [resumedone.co/resume-templates](https://resumedone.co/resume-templates) section by section, in the look of CV Lite: hero, filters, all 24 templates, categories, three cards each for ATS, Word and photo, article with a comparison table and a side card, FAQ, closing band. New is "Pick your country" before the FAQ, with links to the US, UK, UAE and Australian pages. Leave out a link until its page is online.
+- It has no advice for one country. The CV Lite page with the US section (`cv-lite/resume-templates.html`, "Every country" in the table) is meant for `/resume-templates-us`. Do not put both at the same address.
+- Filters sort in place and write `#photo`, `#word` or `#ats` in the address. They have no pages of their own here.
+- The photo is optional in all 24 templates. The 20 with the tag "With photo" are the ones shown with one.
+- Code: `src/global.mjs`, copy in `src/cv-lite-global.json`, styles under "Page for all countries" in `cv-lite.css`. Update date: `OVERVIEW` in `page.mjs`.
+- The share image is still the one of the US page, `og/cv-lite/resume-templates-us.jpg`.
 
 Every filter is a page under its country, for example `cv-templates-uk/ats`:
 

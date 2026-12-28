@@ -1,0 +1,69 @@
+{
+ "title": "Resume Templates: 24 Layouts for PDF and Word",
+ "description": "See all 24 CV Lite resume templates on one page. Filter by photo, Word or ATS, compare them in a table, then fill one in and save it as a PDF.",
+ "h1": ["24", "Resume Templates", "to Choose From"],
+ "lead": "Pick one, fill in your details once and save a PDF. Sixteen of them also save as a Word file.",
+ "ctaUpload": "Upload my resume",
+ "galH": "All 24 templates",
+ "galP": "Like more than one? Start with either. Your text comes along when you switch.",
+ "filters": [
+  ["photo", "With photo", "filterPhoto", "resume templates with photo", "Shown with a headshot. The photo is optional in every template."],
+  ["word", "Word", "filterWord", "Word resume templates", "These save as a DOCX file and as a PDF."],
+  ["ats", "ATS", "filterAts", "ATS resume templates", "All four have one column and usual headings."]
+ ],
+ "finder": ["Still looking?", "Start with what you need", "Resume template categories"],
+ "groups": [
+  ["ats", "ATS resume templates", "One column and usual headings, which makes the file easier to read for the software behind a job portal.", ["Tokyo", "Oslo", "Gibraltar"], "Show all 4 ATS templates"],
+  ["word", "Word resume templates", "Save a DOCX file and keep editing on your own computer. Each one also saves as a PDF.", ["Riga", "Prague", "Brunei"], "Show all 16 Word templates"],
+  ["photo", "Resume templates with photo", "Your headshot sits next to your name or at the top of the side column. You can leave it out.", ["Vienna", "Berlin", "Kiev"], "Show all 20 with photo"]
+ ],
+ "takeawaysH": "In a hurry?",
+ "takeaways": [
+  "Online form: Tokyo, Oslo, Gibraltar or Napoli. They have one column.",
+  "Someone else edits your resume: one of the 16 that save as Word.",
+  "A lot to fit on one page: a template with two columns.",
+  "The photo is optional in all 24."
+ ],
+ "blocks": [
+  ["p", "A resume template sets the layout, the type and the color. You bring the words. CV Lite keeps the two apart, so you can change the template after you have written everything."],
+  ["h2", "How to choose a resume template"],
+  ["p", "Go down this list and stop at the first yes."],
+  ["ol", [
+   "Do you apply through an online form? Choose one column: Tokyo, Oslo, Gibraltar or Napoli.",
+   "Will a recruiter or a colleague edit the file? Choose one of the 16 Word templates.",
+   "Do you have many skills, languages or certificates? Choose two columns, such as Budapest or Madrid.",
+   "None of these? Take the one you like best."
+  ]],
+  ["table", "Compare all 24 resume templates"],
+  ["h2", "Should a resume have one column or two?"],
+  ["p", "One column for online forms, two when space is tight. Software reads one column in order, but it can mix up the left and right side of a page with two. A person has no trouble with either."],
+  ["h2", "Should you put a photo on your resume?"],
+  ["p", "That depends on where the job is. Leave it out in the US, the UK and Australia. In the UAE and parts of Europe a photo is common. If the job ad mentions it, do what the ad says."],
+  ["h2", "Is PDF or Word better for a resume?"],
+  ["p", "Send a PDF unless the employer asks for Word, because a PDF looks the same on every screen. Eight templates save as PDF only: Vienna, Cannes, Madrid, Oslo, Gibraltar, Napoli, Berlin and Boston."]
+ ],
+ "tableHeads": ["Template", "Columns", "Style", "Saves as"],
+ "side": ["Have a resume already?", "Upload it. Your text moves into the template you pick."],
+ "countriesH": "Pick your country",
+ "countriesP": "Length, photo and paper size are not the same everywhere.",
+ "countries": [
+  ["/resume-templates-us", "US resume templates", "One page for most people, no photo"],
+  ["/cv-templates-uk", "UK CV templates", "Two sides of A4 at most, no photo"],
+  ["/cv-templates-uae", "UAE CV templates", "Visa status near the top, photo optional"],
+  ["/resume-templates-australia", "Australian resume templates", "Two or three A4 pages, referees at the end"]
+ ],
+ "faqH": "Questions about these templates",
+ "faq": [
+  ["Which resume template is best for an ATS?", "Tokyo, Oslo, Gibraltar or Napoli. They have one column and usual headings. No template can promise a perfect result, so copy the text out of your PDF once and check that it is in the right order."],
+  ["Can I switch to another template later?", "Yes. Your text moves into the new template. Look at the page breaks afterwards, because some layouts hold more text than others."],
+  ["Can I edit my resume in Word?", "Yes, with 16 of the 24. Use the Word filter above the templates to see them. The other eight save as a PDF."],
+  ["Can I leave out the photo?", "Yes, in every template. The photo is a separate step and you can skip it."],
+  ["Can I change the color?", "Yes, in most templates. Vienna, Budapest, Tokyo, Oslo and Gibraltar each come in six colors."],
+  ["Can I use the resume I already have?", "Yes. Upload it, check each section, then choose a template."],
+  ["What do I pay for?", "For the files. PDF and Word downloads are part of a subscription, and you see the price before you pay."]
+ ],
+ "contact": ["Did we miss your question?", "Contact us"],
+ "samples": "See resume examples by job",
+ "ctaH": "Old resume or blank page?",
+ "ctaP": "Both are fine. Choose a template now and change it whenever you like."
+}

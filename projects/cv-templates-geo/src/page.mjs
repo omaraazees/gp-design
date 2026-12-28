@@ -2,11 +2,13 @@
 // Copy: content.json and filters.json (Resumedone), <brand>.json (the others), live.json (the articles that are already on the live pages). Styles: ../assets.
 import { sectionIcon } from "./section-icons.mjs";
 import { portrait, drawing as smallPage } from "./drawings.mjs";
+import { globalPage } from "./global.mjs";
 import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const { templates, templatesByCountry, countries, compareRows } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
 const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
+const overview = read("cv-lite-global.json"); // the page for all countries of CV Lite, built in global.mjs
 const blocks = read("blocks.json"); // the block that only one brand has: employers and licences (Resumedone), lines (CV Elevator), checks (CV Lite), portrait and layout (Elegant CV)
 const footers = read("footers.json"); // plans, links and company of each live footer (seen 26 Dec 2026). They are four different companies
 const notes = read("notes.json"); // small notes of LOOK in the words of one country
@@ -20,6 +22,7 @@ const locales = read("locales.json"); // languages of the live /resume-templates
 
 const ASSETS = "/cv-templates-geo/assets";
 const UPDATED = { iso: "2026-12-24", us: "December 24, 2026", other: "24 December 2026" };
+const OVERVIEW = { id: "global", brand: "cv-lite", updated: { iso: "2026-12-28", us: "December 28, 2026" } };
 const bySlug = Object.fromEntries(templates.map((t) => [t.name, t]));
 const ALL = templates.map((t) => t.name);
 
@@ -125,6 +128,7 @@ const MATCH = {
   creative: (t) => t.style === "creative",
   "with-photo": (t) => t.photo,
 };
+const OVERVIEW_MATCH = { ...MATCH, photo: MATCH["with-photo"] }; // the address there is #photo
 const PER_VIEW = 12; // cards before "See all"
 const GEOS = Object.keys(PAGES);
 
@@ -135,11 +139,11 @@ const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" s
 
 const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-AU": "au", en: "us" };
 // Each page lists the pages that list it back. The page for all countries is the live one, so it keeps every language that page already has.
-function alternates(geo, brand, filter) {
+function alternates(geo, brand, filter, overall) {
   const end = filter ? `/${filter}` : "", exists = (id) => !filter || filters[filter].geos.includes(id);
   const country = Object.entries(HREFLANG).filter(([, id]) => exists(id)).map(([lang, id]) => [lang, routeOf(id, brand) + end]);
   const other = geo === "us" ? Object.entries(locales[brand.slug + end] || {}).filter(([lang]) => !(lang in HREFLANG)) : [];
-  return [...country, ...other, ...(exists("us") ? [["x-default", brand.hub + end]] : [])].map(([lang, route]) => `<link rel="alternate" hreflang="${lang}" href="${brand.site}${route}">`).join("\n");
+  return [...country, ...(overall ? [["en-US", "/resume-templates-us"]] : []), ...other, ...(exists("us") ? [["x-default", brand.hub + end]] : [])].map(([lang, route]) => `<link rel="alternate" hreflang="${lang}" href="${brand.site}${route}">`).join("\n");
 }
 
 // The @id values of Organization and WebSite match the ones the live site already uses.
@@ -148,7 +152,7 @@ function jsonLd(g, p, order, about, brand, title, description, crumbs) {
   return { "@context": "https://schema.org", "@graph": [
     { "@type": "Organization", ...org, name: brand.name, url: SITE + "/" },
     { "@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/", name: brand.name, publisher: org },
-    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description, inLanguage: g.lang, dateModified: UPDATED.iso,
+    { "@type": "CollectionPage", "@id": url + "#webpage", url, name: title, description, inLanguage: g.lang, dateModified: (g.updated || UPDATED).iso,
       isPartOf: { "@id": SITE + "/#website" }, publisher: org, primaryImageOfPage: { "@type": "ImageObject", url: `${SITE}/og/${p.og}`, width: 2400, height: 1260 },
       breadcrumb: { "@id": url + "#breadcrumb" }, mainEntity: { "@id": url + "#templates" } },
     { "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: crumbs.map(([name, item], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + item })) },
@@ -176,10 +180,12 @@ const layoutMock = {
 
 // The page for all countries has another address per brand, so it is listed once per address.
 const HUBS = [["/resume-templates", ["resumedone", "cv-lite"]], ["/cv-templates", ["cv-elevator", "elegant-cv"]]];
-export const pages = GEOS.flatMap((geo) => (PAGES[geo].route ? [[PAGES[geo].route, Object.keys(LOOK)]] : HUBS).flatMap(([route, group]) => [
+// The live address is brand.hub. The file has another name here, because "resume-templates" is the page with the US section, which goes live as /resume-templates-us.
+const overviewPage = { id: OVERVIEW.id, route: "/resume-templates-global", label: "Global", og: PAGES.us.og, brands: [OVERVIEW.brand] };
+export const pages = [overviewPage, ...GEOS.flatMap((geo) => (PAGES[geo].route ? [[PAGES[geo].route, Object.keys(LOOK)]] : HUBS).flatMap(([route, group]) => [
   { id: geo, route, label: LABELS[geo], og: PAGES[geo].og, brands: group },
   ...Object.entries(filters).filter(([, f]) => f.geos.includes(geo)).map(([id, f]) => ({ id: `${geo}/${id}`, route: `${route}/${id}`, label: `${LABELS[geo]} - ${f.label}`, og: PAGES[geo].og, brands: group.filter((b) => !f.brands || f.brands.includes(b)), parent: route })).filter((x) => x.brands.length),
-]));
+]))];
 
 const table = (caption, head, rows, cls = "", rowAttrs = () => "") => `<div class="rd-table${cls}" role="region" aria-label="${esc(caption)}" tabindex="0"><table>
           <caption>${esc(caption)}</caption>
@@ -190,7 +196,7 @@ ${each(rows, ([first, ...rest], i) => `            <tr${rowAttrs(i)}><th scope="
         </table></div>`;
 
 export function render(id, brand) {
-  const [geo, filter] = id.split("/"), look = { ...LOOK[brand.slug], ...notes[brand.slug][geo] }, isUS = geo === "us";
+  const overall = id === OVERVIEW.id, [geo, filter] = overall ? ["us"] : id.split("/"), look = { ...LOOK[brand.slug], ...notes[brand.slug][geo] }, isUS = geo === "us";
   const own = OWN_COPY[brand.slug], shared = countries[geo], ownMain = own?.countries[geo];
   const liveText = isUS ? live[brand.slug]?.[filter || "main"] : null;
   const main = { ...shared, ...ownMain, ...(isUS && { lang: "en" }) };
@@ -199,6 +205,7 @@ export function render(id, brand) {
   const g = { ...main, ...(filter && { ...filterCopy(filter) }) };
   g.faq = (liveText?.faq || (filter ? filterCopy(filter).faq : main.faq)).concat((!filter && (own ? ownMain.moreFaq : main.moreFaq)) || []);
   if (!filter && !own) g.faq = [...g.faq, blocks.employers[geo].faq];
+  if (overall) Object.assign(g, overview, { h1a: overview.h1.slice(0, 2).join(" "), h1b: overview.h1[2], updated: OVERVIEW.updated });
   const article = isUS ? liveText || (!filter && g.article) : null;
   // What a layout means for a reader of this country. A template without a line for the country keeps the general one.
   const byCountry = (own || { templatesByCountry }).templatesByCountry?.[geo] || {};
@@ -504,6 +511,17 @@ ${each(x.cards, ([field, pic, ...values]) => `          <li>${portrait(pic)}<div
   };
   const LOOKS = { look: (level) => glance(level, g.applyH || g.glanceH, "rd-advice"), choose, start: startBlock, five, employers, moving };
 
+  const faqItem = ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${linked(a)}</p></details>`;
+  const band = (x) => `<div class="rd-band">
+        <div class="rd-band-copy">
+          <p id="rd-close" class="rd-band-title">${esc(x.ctaH)}</p>
+          <p class="rd-band-text">${esc(x.ctaP)}</p>
+          <div class="rd-ctas">
+            ${ctas(g, brand, "footer")}
+          </div>
+        </div>
+        <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>
+      </div>`;
   const SECTIONS = {
     choose: () => ["rd-choose", choose(2)],
     look: () => ["rd-advice", glance(2, g.glanceH, "rd-advice")],
@@ -544,20 +562,11 @@ ${each(article.blocks, block)}
 ${article.tableH ? ownTable() : ""}
         </div>
       </div>`],
-    band: () => ["rd-close", `<div class="rd-band">
-        <div class="rd-band-copy">
-          <p id="rd-close" class="rd-band-title">${esc(main.ctaH)}</p>
-          <p class="rd-band-text">${esc(main.ctaP)}</p>
-          <div class="rd-ctas">
-            ${ctas(g, brand, "footer")}
-          </div>
-        </div>
-        <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>
-      </div>`],
+    band: () => ["rd-close", band(main)],
     faq: () => ["rd-faqs", `<div class="rd-faq">
         <h2 id="rd-faqs">${filter ? (own ? say(look.faq, { x: grid(filter) }) : `${filters[filter].label} ${doc} template FAQ`) : g.faqH || `${doc === "CV" ? "CV" : "Resume"} questions`}</h2>
         <div class="rd-faq-list">
-${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-item"${i ? "" : " open"}><summary class="rd-sum"><h3>${esc(q)}</h3><span class="rd-pm" aria-hidden="true">${icon("faqCaret")}</span></summary><p class="rd-ans">${linked(a)}</p></details>`)}
+${each(g.faq, faqItem)}
         </div>
         ${links}
       </div>`],
@@ -613,7 +622,9 @@ ${each(g.faq, ([q, a], i) => `          <details name="rd-faq" class="rd-faq-ite
         </div>
       </div>`;
   };
-  const body = `    <section class="rd-hero${filter ? " rd-hero-page" : ""}" aria-labelledby="rd-h1">
+  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, esc, each, faqItem, match: OVERVIEW_MATCH, band: band(overview), uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
+    // In the category sections a template repeats, so there it has no id, and a template of the hero list shows its second color.
+    card: (n, again) => { const html = card(n, 0).replaceAll("Photo slot", "With photo"); return again ? html.replace(/<li [^>]*>/, "<li>").replace(img(n), hero.includes(n) ? paint(n, first(n)) : img(n)).replace("gallery_use", "category_use") : html.replace(/data-kinds="[^"]*"/, `data-kinds="${overview.filters.map(([k]) => k).filter((k) => OVERVIEW_MATCH[k](bySlug[n])).join(" ")}"`); } }) : `    <section class="rd-hero${filter ? " rd-hero-page" : ""}" aria-labelledby="rd-h1">
       ${copy}${filter ? "" : `
       ${heroArt()}
       ${proof}`}
@@ -647,7 +658,7 @@ ${sections}`;
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="${url}">
-${alternates(geo, brand, filter)}
+${alternates(geo, brand, filter, overall)}
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
@@ -660,7 +671,7 @@ ${alternates(geo, brand, filter)}
 <meta property="og:image:alt" content="${esc(`A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}/og/${p.og}">
-${filter ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
+${filter || overall ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
 <link rel="preload" as="font" type="font/otf" href="/shared/fonts/gilroy-700.otf" crossorigin>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
