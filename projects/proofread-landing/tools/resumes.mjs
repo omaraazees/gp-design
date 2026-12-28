@@ -26,16 +26,16 @@ const PEOPLE = {
     hobbies: "Hiking, Baking, Photography, Pub quizzes", pub: ["Planning a site in the rainy season", "Texas Builders Weekly", "01 May 2021"],
   },
   lite: {
-    accent: "rgb(44, 46, 129)", boxes: [[424, 236, 270, 190], [424, 236, 270, 190], [424, 346, 270, 190]], city: "Seattle", first: "Sarah", last: "Mitchell", title: "Customer Support Lead",
-    address: "Seattle, WA 98103", phone: "+1 206-555-0182", site: "sarah-mitchell",
-    sum: "Support lead who turns long queues into short ones. Seven years in software and telecom, with a customer rating of 4.8 out of 5 and a help center that people really use.",
+    accent: null, boxes: [[0, 222, 254, 148], [262, 340, 440, 126], [394, 238, 352, 110]], city: "San Diego", first: "Grace", last: "Park", title: "Marketing Manager",
+    address: "San Diego, CA 92104", phone: "+1 619-555-0136", site: "grace-park",
+    sum: "Marketing manager who [[turn|turns]] small budgets into steady sales. Seven years in food and retail, with [[an|a]] newsletter that 40,000 people open and launches that finish on time.",
     jobs: [
-      ["Pinecone Software", "Mar 2022 - Present", "Customer Support Lead", ["Lead a team of 12 and [[answers|answer]] 60 calls a day.", "Cut the average [[responce|response]] time from 9 hours to 2.", "Write articles for the help center."]],
-      ["Harbor Telecom", "Jun 2019 - Feb 2022", "Support Specialist", ["Solved most [[customers|customer]] questions on the first call.", "Tested new chat tools with a group of 200 users.", "Reported bugs to the product team every Friday."]],
-      ["Green Lake Books", "Jul 2016 - Apr 2019", "Sales Assistant", ["Helped readers find and order books.", "Ran the front desk on weekends."]]],
-    edu: [["University of Washington", "2016", "Bachelor of Arts in Communication", ["Wrote for the student paper for two years.", "Final project on phone calls in crisis lines."]], ["Seattle Central College", "2014", "Certificate in Customer Service", ["Evening classes next to a job in a cafe."]]],
-    skills: ["Zendesk", "Live chat", "Phone support", "Coaching", "Writing", "Excel"], langs: ["English", "Spanish", "Korean"],
-    hobbies: "Podcasts, Climbing, Board games, Cooking", pub: ["What a good reply looks like", "Support Stories", "14 Sep 2023"],
+      ["Tidewell Coffee", "Mar 2022 - Present", "Marketing Manager", ["Lead a team of 5 and plan 12 launches a year.", "Grew the newsletter [[audiance|audience]] from 9,000 to 40,000.", "Write the brand guide for new products."]],
+      ["Marlow Outdoor", "Jun 2019 - Feb 2022", "Marketing Specialist", ["Raised sales in the online shop by 18%.", "Tested new ads with a group of 200 customers.", "[[Report|Reported]] results to the sales team every Friday."]],
+      ["North Park Prints", "Jul 2016 - Apr 2019", "Marketing Assistant", ["Wrote product texts for 300 prints.", "Packed press kits and answered the phone."]]],
+    edu: [["San Diego State University", "2016", "Bachelor of Arts in Marketing", ["Ran the student film festival for two years.", "Final project on how small shops advertise."]], ["San Diego City College", "2014", "Certificate in Graphic Design", ["Evening classes next to a job in a bakery."]]],
+    skills: ["Email", "Google Ads", "Copywriting", "Analytics", "Budgeting", "Figma"], langs: ["English", "Korean", "Spanish"],
+    hobbies: "Surfing, Pottery, Film, Trail running", pub: ["A launch plan on one page", "Small Brand Weekly", "14 Sep 2023"],
   },
   elevator: {
     accent: "rgb(44, 58, 75)", boxes: [[410, 24, 384, 165], [0, 178, 384, 165], [394, 236, 384, 165]], order: [1, 0, 2], city: "Manchester", first: "Hannah", last: "Whitfield", title: "Operations Manager",
@@ -116,7 +116,7 @@ for (const name of names) {
     both.push(await tab.evaluate(places));
     const shot = async (id, clip, size) => { const png = path.join(tmp, `${id}-${right}.png`); await tab.screenshot({ path: png, clip }); save(png, `${id}-${right}`, size); };
     const clip = ([x, y, width, height]) => ({ x, y, width, height });
-    if (!(name === "lite" && !right)) await shot(`${name}-page`, { x: 0, y: 0, width: 794, height: 1123 }, [1300, 1839]);
+    await shot(`${name}-page`, { x: 0, y: 0, width: 794, height: 1123 }, [1300, 1839]);
     for (const [i, b] of PEOPLE[name].boxes.entries()) await shot(PEOPLE[name].together ? `${name}-lines` : `${name}-line-${i}`, clip(b), [b[2] * 3, b[3] * 3]);
     if (process.env.KEEP) await tab.screenshot({ path: `/tmp/bp-${name}-${right}.png` });
     await tab.close();

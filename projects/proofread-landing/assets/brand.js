@@ -1,4 +1,4 @@
-// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop (Dream Resume).
+// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop (Dream Resume and CV Lite).
 // Everything can be read without this file. With reduced motion the corrections appear without moving.
 const OUT = "cubic-bezier(0.23, 1, 0.32, 1)", INOUT = "cubic-bezier(0.77, 0, 0.175, 1)";
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, back = document.documentElement.classList.contains("is-back");
@@ -6,9 +6,10 @@ const $ = (s, root = document) => root.querySelector(s), $$ = (s, root = documen
 const move = (el, from, to, o) => el && (calm ? el.animate([{ opacity: 0 }, {}], { duration: 150 }) : el.animate([from, to], { duration: 600, easing: OUT, fill: "backwards", ...o }));
 
 // The corrections of one part, one after the other.
-const runs = new WeakMap();
+const runs = new WeakMap(), steppers = new WeakMap();
 function reset(root, soft) {
   clearTimeout(runs.get(root));
+  steppers.get(root)?.clear();
   $$(".rs-fix", root).forEach((el) => { const [t, , b, l] = el.dataset.clip.split(" "), from = getComputedStyle(el).clipPath; el.getAnimations().forEach((a) => a.cancel()); el.style.clipPath = `inset(${t}% ${100 - l}% ${b}% ${l}%)`; if (soft) el.animate([{ clipPath: from }, { clipPath: el.style.clipPath }], { duration: 300, easing: OUT }); });
   $$(".is-done, .is-on, .is-fixed", root).forEach((el) => el.classList.remove("is-done", "is-on", "is-fixed"));
   count(root);
@@ -53,11 +54,42 @@ $$("[data-approve]").forEach((list) => {
   list.addEventListener("focusout", () => look());
 });
 function play(root, wait = 900, gap = 650) {
+  if (steppers.has(root)) { steppers.get(root).play(wait); return; }
   const all = [...new Set($$("[data-k]", root).map((el) => el.dataset.k))];
   if ($("[data-approve]", root)) all.length = 1; // the visitor approves the rest
   const next = () => { if (!all.length) return; correct(root, all.shift()); runs.set(root, setTimeout(next, gap)); };
   runs.set(root, setTimeout(next, wait));
 }
+// CV Lite hero: one card that goes through the mistakes. It shows each one, then corrects it. The run waits while the mouse or the focus is on the card and in a hidden tab, then goes on from there. The button does the same by hand and ends the run.
+$$("[data-steps-through]").forEach((card) => {
+  const root = card.closest("[data-proof]"), list = JSON.parse(card.dataset.stepsThrough), t = card.dataset, part = (name) => $(`[data-${name}]`, card), button = part("go");
+  let now = 0, queue = [], timer = 0, due = 0; const done = new Set(), holds = new Set();
+  const run = () => { if (timer || holds.size || !queue.length) return; due = performance.now() + queue[0][0]; timer = setTimeout(() => { timer = 0; queue.shift()[1](); run(); }, queue[0][0]); };
+  const hold = (why, on) => { if (!on) { holds.delete(why); run(); return; } holds.add(why); if (timer) { clearTimeout(timer); timer = 0; queue[0][0] = Math.max(300, due - performance.now()); } };
+  const stop = () => { clearTimeout(timer); timer = 0; queue = []; };
+  const word = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
+  const draw = (from) => {
+    const [kind, [before, was, is, after], rule] = list[now], ok = done.has(now), all = done.size === list.length, text = part("line");
+    part("kind").textContent = kind; part("rule").textContent = rule;
+    text.replaceChildren(before, word(ok ? "b" : "s", ok ? is : was), after);
+    part("count").textContent = t.count.replace("{n}", done.size);
+    $$(".k-dots i", card).forEach((el, i) => el.classList.toggle("is-full", i < done.size));
+    button.classList.toggle("is-ok", ok); button.textContent = !ok ? t.apply : all ? t.again : t.next;
+    if (from !== undefined) move(text, { opacity: 0, transform: `translateY(${from}px)` }, {}, { duration: 250 });
+  };
+  const fix = () => { done.add(now); correct(root, now); draw(0); }, show = (i) => { now = i; draw(8); };
+  const clear = () => { stop(); done.clear(); now = 0; draw(); };
+  steppers.set(root, { clear, play(wait) { clear(); queue = list.flatMap((_, i) => (i ? [[1100, () => show(i)], [1200, fix]] : [[wait + 1500, fix]])); run(); } });
+  card.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && hold("mouse", true));
+  card.addEventListener("pointerleave", () => hold("mouse", false));
+  card.addEventListener("focusin", ({ target }) => target.matches(":focus-visible") && hold("focus", true));
+  card.addEventListener("focusout", () => hold("focus", false));
+  document.addEventListener("visibilitychange", () => hold("tab", document.hidden));
+  button.addEventListener("click", () => {
+    stop(); part("line").setAttribute("aria-live", "polite"); // not while it runs by itself
+    if (!done.has(now)) fix(); else if (done.size === list.length) reset(root, true); else show(list.findIndex((_, i) => !done.has(i)));
+  });
+});
 const seen = new Set();
 const proofs = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting, intersectionRatio, intersectionRect }) => {
   if (!isIntersecting) { if (seen.delete(target)) reset(target); } else if (!seen.has(target) && (intersectionRatio >= 0.55 || intersectionRect.height > innerHeight * 0.55)) { seen.add(target); play(target, target.matches(".hx") ? 1200 : 700 + (+target.dataset.wait || 0)); }
@@ -124,36 +156,6 @@ if (!back) {
   const turn = (el) => (getComputedStyle(el).transform === "none" ? "" : getComputedStyle(el).transform);
   $$("[data-in]", hero).forEach((el, i) => { const [x, y, r = 0] = el.dataset.in.split(" "); move(el, { opacity: 0, transform: `translate(${x}, ${y}) ${turn(el)} rotate(${r}deg)` }, { opacity: 1, transform: turn(el) || "none" }, { duration: 800, delay: 80 + i * 80 }); });
   move(q(".fc"), { opacity: 0, transform: "translateY(10px) scale(0.95)" }, {}, { duration: 400, delay: 750 });
-}
-// The phone of the CV Lite hero: two of the three cards are corrected.
-const phone = $(".lp-s");
-if (phone) $$(".lp-c", phone).slice(0, 2).forEach((el, i) => setTimeout(() => { el.classList.add("is-fixed"); $(".lp-bar i", phone).style.transform = `scaleX(${(i + 1) / 3})`; $("header span", phone).textContent = phone.dataset.left.replace("{n}", 2 - i); }, calm ? 0 : 1300 + i * 900));
-
-// Buttons that choose one of a set: [data-pick] holds the number, the group keeps it in data-now for the style sheet.
-$$("[data-set]").forEach((set) => {
-  const buttons = $$("[data-pick]", set), pick = (b) => { set.dataset.now = b.dataset.pick; buttons.forEach((x) => x.setAttribute("aria-pressed", x === b)); };
-  buttons.forEach((b) => {
-    b.addEventListener("click", () => pick(b));
-    if (set.dataset.set === "hover") b.addEventListener("pointermove", (e) => e.pointerType === "mouse" && (e.movementX || e.movementY) && b.ariaPressed !== "true" && pick(b)); // not when the page scrolls under a still mouse
-  });
-});
-
-// CV Lite: a pile of corrections to try.
-const deck = $("[data-deck]");
-if (deck) {
-  const cards = $$("[data-deck-card]", deck), count = $("[data-deck-count]", deck); let at = 0;
-  const show = () => { cards.forEach((el, i) => { el.dataset.at = i < at ? "gone" : Math.min(i - at, 3); el.inert = i !== at; }); count.textContent = at < cards.length - 1 ? count.dataset.text.replace("{n}", at + 1) : count.dataset.end; };
-  deck.addEventListener("click", ({ target }) => {
-    const b = target.closest("button"); if (!b) return;
-    const card = cards[at], again = b.matches("[data-again]");
-    if (again) { at = 0; cards.forEach((el) => el.classList.remove("is-applied")); show(); return; }
-    if (card.matches(".is-applied")) return;
-    card.classList.toggle("is-applied", b.matches("[data-yes]"));
-    const go = () => { if (cards[at] !== card) return; at++; show(); cards[at].querySelector("button").focus({ preventScroll: true }); };
-    if (b.matches("[data-yes]")) setTimeout(go, 700); else go();
-  });
-  deck.classList.add("is-live");
-  show();
 }
 // CV Lite: how many boxes are ticked.
 const tally = $("[data-tally]");

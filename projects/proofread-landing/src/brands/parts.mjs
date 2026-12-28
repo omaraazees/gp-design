@@ -21,6 +21,8 @@ function view(name, [x, y, w, h], marks, size, alt, cls) {
 export const page = (who, alt, cls = "") => view(`${who}-page`, [0, 0, 794, 1123], PEOPLE[who].marks, [1300, 1839], alt, cls);
 const close = (who, name, marks, i, alt, cls) => { const b = PEOPLE[who].boxes[i]; return view(name, b, marks, [b[2] * 3, b[3] * 3], alt, cls); };
 export const line = (who, i, alt, cls = "") => close(who, `${who}-line-${i}`, [PEOPLE[who].marks[i]], i, alt, cls);
+// A close-up with the mistakes of your choice.
+export const part = (who, i, marks, alt, cls = "") => close(who, `${who}-line-${i}`, marks.map((k) => PEOPLE[who].marks[k]), i, alt, cls);
 export const lines = (who, alt, cls = "") => close(who, `${who}-lines`, PEOPLE[who].marks, 0, alt, cls);
 // The corrected page, without marks.
 export const clean = (who, alt = "", cls = "") => `<div class="rs ${cls}" style="aspect-ratio:794/1123"><div class="rs-in"><img src="${PHOTO}/${who}-page-1.webp" width="1300" height="1839" alt="${esc(alt)}" loading="lazy"></div></div>`;

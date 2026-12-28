@@ -1,56 +1,66 @@
-// CV Lite: everything on a phone. Cards to tap, big blue surfaces, short rows.
-import { clean, esc, hero, line, photo, questions, sec, tick, ticks, top } from "./parts.mjs";
+// CV Lite: Silk. White cards on framed pictures of folded blue and coral light, the same in every section.
+import { arrow, clean, esc, hero, page, part, photo, questions, sec, stroke, tick, ticks, top } from "./parts.mjs";
 
-const was = ([a, x, y, z]) => `${esc(a)}<s>${esc(x)}</s> <b>${esc(y)}</b>${esc(z)}`;
-const now = ([a, b, c]) => `${esc(a)}<b>${esc(b)}</b>${esc(c)}`;
+const words = (x, mark) => x.map((v, i) => (i === 1 ? mark(esc(v)) : esc(v))).join("");
+const silk = (name, h, first) => photo(name, name.match(/tall|coral/) ? 1300 : 2400, h, "", "k-silk", first);
+// The icon and the arrow of the Proofread card in the builder, from LiveAiSuperpowers in the design system. The tick can be drawn.
+const live = (w, h, width, paths) => `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths.map((d) => `<path pathLength="1" d="${d}"/>`).join("")}</svg>`;
+const spark = `<span class="k-spark">${live(24, 24, 2, ["M6 16L12 4L18 16", "M8 12H16", "M16 20L18 22L22 18"])}</span>`;
+const dots = (n) => `<span class="k-dots" aria-hidden="true">${"<i></i>".repeat(n)}</span>`;
+// Stops and starts every loop of the page. brand.js shows it, so it is not there without motion.
+const pause = ([stop, go]) => `<button class="k-pause" type="button" data-pause data-stop="${esc(stop)}" data-go="${esc(go)}" hidden>${stroke("M88 56v144M168 56v144", 18, 24)}${stroke("M80 48l128 80-128 80z", 18, 24)}<span>${esc(stop)}</span></button>`;
 
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
-  hero: (p = c.phone) => hero("lp", c, ctas("hero"), `<div class="lp-bg"></div>${clean("lite").replace("<div", '<div data-in="-60px 0 -6"')}<div class="lp-hand" data-in="0 80px">${photo("lite-phone", 1100, 1774, c.alt.phone, "", true)}<div class="lp-s" data-left="${esc(p.left)}" aria-hidden="true"><header>${esc(p.name)}<span>${esc(p.left.replace("{n}", 3))}</span></header><div class="lp-bar"><i></i></div>${c.issues.map(([, l]) => `<div class="lp-c"><small>${esc(p.place)}<b>${esc(p.fixed)}</b></small><p>${was(l)}</p><em><span>${esc(p.apply)}</span><span>${esc(p.fixed)}</span></em></div>`).join("")}</div></div>`, crumbs),
+  hero: (t = c.card, [kind, line, rule] = c.issues[0], count = t.count.replace("{all}", c.issues.length)) => hero("k-hero", c, ctas("hero"), `<div class="k-frame" data-in="0 60px">${silk("silk", 1350, true)}
+        <div class="k-page">${page("lite", c.alt.page, "is-hero")}</div>
+        <div class="k-card" data-steps-through="${esc(JSON.stringify(c.issues))}" data-count="${esc(count)}" data-apply="${esc(t.apply)}" data-next="${esc(t.next)}" data-again="${esc(t.again)}"><p class="k-top">${spark}<b>${esc(t.title)}</b><span data-count>${esc(count.replace("{n}", 0))}</span></p>${dots(c.issues.length)}<p class="k-kind" data-kind>${esc(kind)}</p><p class="k-line" data-line>${esc(line[0])}<s>${esc(line[1])}</s>${esc(line[3])}</p><p class="k-rule" data-rule>${esc(rule)}</p><button type="button" data-go>${esc(t.apply)}</button></div>
+      </div>`, crumbs),
 
-  answer: (t = c.answer) => sec("l-answer", "pr-what", `<div><h2 id="pr-what">${esc(t.h2)}</h2><p class="pr-text">${esc(t.text)}</p><p class="b-note">${esc(t.note)}</p></div>
-      <div class="l-deck" data-deck><p class="l-deck-top"><b>${esc(t.try_)}</b><span data-deck-count data-text="${esc(t.count)}" data-end="${esc(t.end)}" aria-live="polite"></span></p>
-        <div class="l-pile">${c.issues.map(([kind, l, rule]) => `<div class="l-card" data-deck-card><p class="l-kind">${esc(kind)}</p><p class="l-line">${was(l)}</p><p class="l-rule">${esc(rule)}</p><div class="l-two"><button type="button" data-yes><span>${esc(t.yes)}</span><span aria-hidden="true">${tick(20)}</span></button><button type="button">${esc(t.no)}</button></div></div>`).join("")}<div class="l-card is-end" data-deck-card><span class="l-big">${tick(40)}</span><h3>${esc(t.done[0])}</h3><p>${esc(t.done[1])}</p><button type="button" data-again>${esc(t.again)}</button></div></div></div>`),
+  // The card goes down the resume, part by part.
+  answer: (t = c.answer, s = c.answer.scan) => sec("k-answer", "pr-what", `<div><h2 id="pr-what">${esc(t.h2)}</h2><p class="pr-text">${esc(t.text)}</p><p class="b-note">${esc(t.note)}</p></div>
+      <div><div class="k-frame">${silk("silk-coral", 1626)}<div class="k-card" data-play data-loop="5200"><p class="k-top">${spark}<b>${esc(s.title)}</b></p><ul>${s.rows.map(([name, n]) => `<li><b>${esc(name)}</b><span class="${n ? "is-bad" : "is-ok"}">${n ? "" : tick(14)}${esc(n ? s.found.replace("{n}", n) : s.clean)}</span></li>`).join("")}</ul></div></div>${pause(c.motion)}</div>`),
 
-  own: (t = c.own) => sec("l-own", "pr-own", `${top("pr-own", t, "is-mid")}
-      <div class="l-job"><div class="l-seg" role="group" aria-label="${esc(t.h2)}">${t.buttons.map((b, i) => `<button type="button" data-pick="${i}" aria-pressed="${!i}">${esc(b)}</button>`).join("")}<i></i></div>
-        <div class="l-role"><h3>${esc(t.job)}</h3><p>${esc(t.company)}</p><p>${t.dates.map((d, i) => `<span class="v-${i}">${esc(d)}</span>`).join("")}</p></div>
-        <ul>${t.lines.map(([a, b, z]) => `<li><b class="v-0">${esc(a)}</b><b class="v-1">${esc(b)}</b> ${esc(z)}</li>`).join("")}</ul></div>
-      <div class="l-cases"><h3>${esc(t.table.title)}</h3><table><thead><tr>${t.table.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${t.table.rows.map(([a, b, x]) => `<tr><th scope="row">${esc(a)}</th><td><span>${esc(b)}</span></td><td>${now(x)}</td></tr>`).join("")}</tbody></table><p class="b-note">${esc(t.note)}</p></div>`, ' data-set data-now="0"'),
+  // Grammar over the full width, spelling and repeats below it.
+  checks: (t = c.checks, [a, b, r] = c.checks.items, text = ([h, d]) => `<div class="k-text"><h3>${esc(h)}</h3><p class="k-small">${esc(d)}</p></div>`) => sec("k-checks", "pr-checks", `${top("pr-checks", t)}
+      <ul><li class="is-wide" data-proof data-loop="3800">${text(a)}<div class="k-frame">${silk("silk-fan", 1028)}${part("lite", 0, [0, 1], a[2][0])}${part("lite", 1, [3], a[2][1])}</div></li>
+        <li data-proof data-loop><div class="k-frame">${silk("silk-tall", 1626)}${part("lite", 2, [2], b[2][0])}</div>${text(b)}</li>
+        <li data-play data-loop="3400"><div class="k-frame">${silk("silk-coral", 1626)}<p class="k-chips" aria-hidden="true">${r[2].map((x, i) => `<span${r[2].indexOf(x) < i ? ' class="is-twice"' : ""}>${esc(x)}</span>`).join("")}</p></div>${text(r)}</li></ul>${pause(c.motion)}`),
 
-  checks: (t = c.checks) => sec("l-checks", "pr-checks", `${top("pr-checks", t)}
-      <ol>${t.items.map(([h, d, alt], i) => `<li data-proof><h3>${esc(h)}</h3><p>${esc(d)}</p>${line("lite", i, alt)}</li>`).join("")}</ol>
+  // One picture runs through the four steps.
+  steps: (t = c.steps, a = c.steps.art) => sec("k-steps", "pr-steps", `${top("pr-steps", t, "is-mid")}
+      <ol>${[
+        `<span class="k-card k-rows"><span>${icon("file-pdf", 22)}<b>${esc(a.file)}</b><i class="k-yes">${tick(12)}</i></span><span>${icon("camera", 22)}<b>${esc(a.photo)}</b></span></span>`,
+        `<span class="k-run">${spark}<span><b>${esc(a.run)}</b><small>${esc(a.about)}</small></span>${live(12, 10, 1.5, ["M1 5H11M11 5L7 1M11 5L7 9"])}</span>`,
+        `<span class="k-card k-mini"><small>${esc(a.kind)}</small><span class="k-swap"><s>${esc(a.was)}</s>${arrow(14)}<b>${esc(a.now)}</b></span><small>${esc(a.rule)}</small><span class="k-two"><em>${esc(a.apply)}</em><em>${esc(a.dismiss)}</em></span></span>`,
+        `<span class="k-card k-rows">${a.formats.map((f) => `<span>${icon(f === "PDF" ? "file-pdf" : "file-doc", 22)}<b>${esc(f)}</b>${icon("download-simple", 18)}</span>`).join("")}</span>`,
+      ].map((art, i) => `<li data-play data-loop="2600"><div class="k-win" aria-hidden="true">${art}</div>${dots(4)}<h3>${esc(t.items[i][0])}</h3><p class="k-small">${esc(t.items[i][1])}</p></li>`).join("")}</ol>${pause(c.motion)}`),
+
+  // One bullet on top, what each kind of check does with it below.
+  compare: (t = c.compare, mark = [(v) => `<b class="w-ok">${v}</b>`, (v) => v, (v) => `<b class="w-new">${v}</b>`, (v) => `<b class="w-pen">${v}</b>`]) => sec("k-compare", "pr-compare", `${top("pr-compare", t)}
+      <div class="k-frame">${silk("silk-wide", 1029)}<p class="k-card"><small>${esc(t.context)}</small><span>${words(t.line, (v) => `<s>${v}</s>`)}</span></p></div>
+      <ul>${t.items.map(([name, line, d, ...facts], i) => `<li><h3>${i ? "" : spark}${esc(name)}</h3><p class="k-result">${words(line, mark[i])}</p><p class="k-small">${esc(d)}</p><dl>${facts.map((x, n) => `<div><dt>${esc(t.labels[n])}</dt><dd>${esc(x)}</dd></div>`).join("")}</dl></li>`).join("")}</ul>
       <p class="b-note">${esc(t.note)}</p>`),
 
-  hand: (t = c.hand) => sec("l-hand", "pr-hand", `<div class="l-hand-photo" data-open>${photo("lite-pen", 1400, 1050, t.alt)}</div>
-      <div>${top("pr-hand", t)}<ol>${t.items.map(([h, d, [pen, l]]) => `<li><h3>${esc(h)}</h3><p>${esc(d)}</p><p class="l-pen">${pen ? `<i>${esc(pen)}</i>` : ""}<span>${l}</span></p></li>`).join("")}</ol></div>`),
+  // The checker and the template have ticked their boxes, the count waits for the rest.
+  checklist: (t = c.checklist, n = t.groups.flatMap(([, x]) => x).length, own = t.groups[0][1].length + t.groups[1][1].length) => sec("k-list", "pr-list", `<div class="k-frame">${silk("silk-tall", 1626)}<div class="k-card"><p class="k-tally" data-tally-text data-text="${esc(t.count)}">${esc(t.count.replace("{n}", own))}</p><span class="k-ten"><i data-tally-bar style="transform:scaleX(${own / n})"></i></span></div></div>
+      <div>${top("pr-list", t)}${ticks(t, undefined, 2)}<p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p></div>`, " data-tally"),
 
-  steps: (t = c.steps, a = c.steps.art) => sec("l-steps", "pr-steps", `${top("pr-steps", t, "is-mid")}
-      <ol tabindex="0" aria-labelledby="pr-steps">${[
-        `<b class="l-t">${esc(a.add)}</b>${a.ways.map((w, i) => `<span class="l-way${i ? "" : " is-now"}">${icon(["file-text", "camera", "plus"][i], 18)}${esc(w)}</span>`).join("")}`,
-        `<b class="l-t">${esc(a.finish)}</b>${clean("lite", "", "l-mini")}<span class="l-tools">${a.tools.map((w, i) => `<span class="l-way${i ? "" : " is-now"}">${icon(["magic-wand", "target", "download-simple"][i], 18)}${esc(w)}</span>`).join("")}</span>`,
-        `<b class="l-t">${esc(c.phone.name)}</b><span class="l-prog"><i></i></span><span class="l-shot is-done">${was(c.issues[0][1])}</span><span class="l-shot">${was(c.issues[1][1])}<em>${esc(c.phone.apply)}</em></span>`,
-        `<span class="l-big">${tick(34)}</span><b class="l-t">${esc(a.ready)}</b>${a.formats.map((f, i) => `<span class="l-way${i ? "" : " is-now"}">${icon(i ? "file-doc" : "file-pdf", 18)}${esc(f)}</span>`).join("")}`,
-      ].map((art, i) => `<li><div class="l-ph" aria-hidden="true"><div class="s-${i}">${art}</div></div><h3>${esc(t.items[i][0])}</h3><p>${esc(t.items[i][1])}</p></li>`).join("")}</ol>`),
+  hand: (t = c.hand, w = c.hand.words) => sec("k-hand", "pr-hand", `<div class="k-habits"><div>${top("pr-hand", t)}<ol>${t.items.map(([h, d]) => `<li><h3>${esc(h)}</h3><p class="k-small">${esc(d)}</p></li>`).join("")}</ol></div>
+        <div class="k-frame" data-open>${photo("lite-grace", 1200, 1604, c.alt.person, "k-silk")}</div></div>
+      <div class="k-words"><div><h3 id="pr-words">${esc(w.h3)}</h3><p class="k-small">${esc(w.text)}</p></div>
+        <table aria-labelledby="pr-words"><thead><tr>${w.cols.map((x) => `<th scope="col">${esc(x)}</th>`).join("")}</tr></thead><tbody>${w.rows.map(([was, now]) => `<tr><td>${words(was, (v) => `<s>${v}</s>`)}</td><td>${esc(now)}</td></tr>`).join("")}</tbody></table></div>`),
 
-  compare: (t = c.compare) => sec("l-compare", "pr-compare", `${top("pr-compare", t)}
-      <p class="l-ask">${esc(t.line)}</p>
-      <table role="table"><thead role="rowgroup"><tr role="row"><td role="cell"></td>${t.cols.map((x) => `<th scope="col" role="columnheader">${esc(x)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${t.rows.map(([n, l, k, u]) => `<tr role="row"><th scope="row" role="rowheader">${esc(n)}</th><td role="cell" class="l-says"><span>${now(l)}</span></td><td role="cell">${esc(k)}</td><td role="cell"><small>${esc(t.cols[2])}: </small>${esc(u)}</td></tr>`).join("")}</tbody></table>
-      <p class="b-note">${esc(t.note)}</p>`),
+  // The words of a job ad on the silk: white is on the resume, an outline is missing.
+  ats: (t = c.ats) => sec("k-ats", "pr-ats", `${top("pr-ats", t, "is-mid")}
+      <div class="k-frame">${silk("silk", 1350)}<div class="k-ad"><p><b>${esc(t.ad)}</b></p><ul>${t.words.map(([w, ok]) => `<li class="${ok ? "is-in" : "is-out"}">${ok ? tick(18) : ""}${esc(w)}<span class="sr-only">: ${esc(t.legend[ok ? 0 : 1])}</span></li>`).join("")}</ul><p class="k-legend" aria-hidden="true"><span class="is-in">${esc(t.legend[0])}</span><span class="is-out">${esc(t.legend[1])}</span></p></div></div>
+      <div class="k-next">${t.items.map(([h, d]) => `<div><h3>${esc(h)}</h3><p class="k-small">${esc(d)}</p></div>`).join("")}<div>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div></div>`),
 
-  checklist: (t = c.checklist) => sec("l-list", "pr-list", `<div>${top("pr-list", t)}<p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p></div>
-      <div class="l-tick" data-tally><p class="l-tally"><b data-tally-text data-text="${esc(t.count)}">${esc(t.count.replace("{n}", 0))}</b><span class="l-prog"><i data-tally-bar></i></span></p>${ticks(t)}</div>`),
-
-  // The words of a job ad as chips: blue is in the resume, a dashed line is missing.
-  ats: (t = c.ats) => sec("l-ats", "pr-ats", `${top("pr-ats", t, "is-mid")}
-      <div class="l-ad"><p><b>${esc(t.ad)}</b></p><ul>${t.words.map(([w, ok]) => `<li class="${ok ? "is-in" : "is-out"}">${ok ? tick(18) : ""}${esc(w)}<span class="sr-only">: ${esc(t.legend[ok ? 0 : 1])}</span></li>`).join("")}</ul><p class="l-legend" aria-hidden="true"><span class="is-in">${esc(t.legend[0])}</span><span class="is-out">${esc(t.legend[1])}</span></p></div>
-      <div class="l-next">${t.items.map(([h, d]) => `<div><h3>${esc(h)}</h3><p>${esc(d)}</p></div>`).join("")}<div>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div></div>`),
-
-  faq: () => sec("b-faq l-faq", "pr-faq", `<h2 id="pr-faq">${esc(c.ui.faq)}</h2>
+  faq: () => sec("b-faq k-faq", "pr-faq", `<h2 id="pr-faq">${esc(c.ui.faq)}</h2>
       <div>${questions(c, more, caret)}</div>
       ${updated}`),
 
-  band: () => `<section class="l-band" aria-labelledby="pr-band">
-      <div><p class="pr-band-title" id="pr-band">${esc(c.band.title)}</p><p class="pr-text">${esc(c.band.text)}</p>${ctas("footer")}</div>
-      ${photo("lite-sarah", 960, 1129, c.alt.person)}
-    </section>`,
+  band: (t = c.band) => `<section class="k-band" aria-labelledby="pr-band"><div class="k-frame">${silk("silk-end", 1350)}
+      <div class="k-end"><p class="pr-band-title" id="pr-band">${esc(t.title)}</p><p class="pr-text">${esc(t.text)}</p>${ctas("footer")}</div>
+      <div class="k-done" data-play aria-hidden="true"><div>${clean("lite")}</div><p class="k-card">${spark}<b>${esc(t.done)}</b><i class="k-yes">${tick(12)}</i></p></div>
+    </div></section>`,
 });
