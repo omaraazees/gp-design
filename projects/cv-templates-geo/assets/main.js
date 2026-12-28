@@ -77,7 +77,7 @@
       cards.forEach((li, i) => { li.hidden = key ? !li.dataset.kinds.split(" ").includes(key) : !open[i]; });
       if (!key) open = null;
       picked = key;
-      more.hidden = Boolean(key);
+      if (more) more.hidden = Boolean(key);
       [title.textContent, hint.textContent] = key ? [chip.dataset.title, chip.dataset.hint] : text;
       chips.forEach((c) => (c === chip ? c.setAttribute("aria-current", "page") : c.removeAttribute("aria-current")));
       chip.prepend(pill);
@@ -103,7 +103,7 @@
       e.preventDefault();
       const key = link.dataset.filter;
       if (key !== picked) history.pushState(null, "", key ? `#${key}` : location.pathname + location.search);
-      pick(key, link.classList.contains("rd-kind"));
+      pick(key, !link.classList.contains("rd-chip"));
       chips.find((c) => c.dataset.filter === key).focus({ preventScroll: true });
     });
     addEventListener("popstate", () => { if (!location.hash.startsWith("#t-")) pick(fromHash()); });
