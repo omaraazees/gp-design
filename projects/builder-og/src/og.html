@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Builder share images</title>
+<link rel="stylesheet" href="../../../design-system/tokens.css"><link rel="stylesheet" href="og.css"></head><body>
+<script type="module">
+const icon = async (n) => (await (await fetch(`../../../design-system/icons/resumedone-builder/${n}.svg`)).text()).trim();
+const [check, caret, arrow, ai, pencil, ...tools] = await Promise.all(["check", "caret-down", "arrow-right", "ai-improve", "pencil", "bold", "italic", "underline", "strikethrough", "list-numbered", "list-bulleted", "link"].map(icon));
+const wheel = await (await fetch("../../../shared/brands/dream-resume.svg")).text();
+const f = (label, value, state = "ok") => `<div class="f ${state}"><i>${label}</i>${value}${state === "ok" ? `<span class="ok">${check}</span>` : state === "sel" ? `<span class="car">${caret}</span>` : ""}</div>`;
+const STEPS = ["Contact", "Experience", "Education", "Skills", "Summary", "Finish"];
+const steps = (n) => `<div class="steps">${STEPS.map((s, i) => `<span class="${i < n ? "on" : ""}">${s}</span>`).join("")}</div>`;
+const page = (n) => `<img class="page" src="resume/${n}.webp" alt="">`;
+const next = (t) => `<span class="next">${t} ${arrow}</span>`;
+const bar = `<div class="bar">${tools.join("")}</div>`;
+const ed = (label, text) => `<div class="ed"><div class="f lab"><i>${label}</i></div>${text}${bar}</div>`;
+const aiButton = `<span class="ai lift">${ai} Improve with AI</span>`;
+const sw = (on) => `<div class="sw">${["var(--resume-accent-1)", "var(--resume-accent-2)", "var(--resume-accent-3)", "var(--resume-accent-4)", "var(--resume-accent-5)", "var(--resume-accent-6)"].map((c, i) => `<u class="${i + 1 === on ? "on" : ""}" style="background:${c}">${i + 1 === on ? check : ""}</u>`).join("")}</div>`;
+const photo = (n) => `<div class="photo ui lift"><img src="portraits/${n}.webp" alt=""><span>${pencil}</span></div>`;
+const cursor = `<svg class="cursor" viewBox="0 0 24 24" width="44" height="44"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3.1-1.4-2.9-6.4h6.4z" fill="rgb(29 44 67)" stroke="white" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+// Only the product, no logo, no brand name, no headline.
+const OG = {
+  resumedone: `<div class="t"></div><div class="t y"></div><div class="t p"></div><div class="t k"></div>
+    <div class="win ui lift"><div class="form">${steps(2)}
+      <div class="two">${f("Job title", "Senior Brand Designer")}${f("Employer", "Northbeam Studio")}${f("Start date", "Mar 2022")}${f("City", "New Yor", "now")}</div>
+      ${ed("Description", "Directed the relaunch across digital, print and packaging.<br>Mentor two junior designers every season.<br>Led identity work for 14 clients in three years.")}${next("Next: Education")}</div>
+      <div class="pane">${page("done")}</div></div>`,
+  "dream-resume": `<div class="wheel">${wheel.replace('width="64" height="64"', 'width="1180" height="1180"')}</div>
+    <div class="cv lift">${page("dream")}</div>
+    ${photo("dream")}
+    <div class="chip tools ui lift">${bar}</div>
+    <div class="chip ui lift">${sw(3)}</div>
+    ${aiButton}`,
+  "cv-elevator": `<div class="shaft"></div><div class="shaft s2"></div><div class="shaft s3"></div>
+    <div class="fl a ui lift">${f("First name", "Hannah")}${f("Last name", "Whitfield")}${f("City", "Manchester")}</div>
+    <div class="fl b ui lift">${f("Job title", "Operations Manager")}${f("Employer", "Northgate Logistics")}${f("Start date", "Mar 2022")}${next("Next: Education")}</div>
+    <div class="fl c ui lift">${page("elevator")}</div>`,
+  "elegant-cv": `<div class="cv l lift">${page("elegantViolet")}</div><div class="cv r lift">${page("elegantGreen")}</div><div class="cv m lift">${page("elegant")}</div>
+    <div class="chip ui lift">${sw(2)}${cursor}</div>`,
+  "cv-lite": `<div class="board">
+    <div class="col">${page("liteRed")}<div class="card ui">${f("Employer", "Tidewell Coffee")}${f("Start date", "Mar 2022")}</div><div class="card ui">${f("Skill", "Copywriting")}${f("Skill", "Analytics")}</div></div>
+    <div class="col">${photo("lite")}<div class="card ui">${f("Job title", "Marketing Manager")}${f("City", "San Die", "now")}</div><div class="card ui">${sw(1)}</div><div class="card ui">${f("Template", "Budapest", "sel")}</div></div>
+    <div class="col">${page("lite")}<div class="card ui">${f("First name", "Grace")}${f("Last name", "Park")}</div></div>
+    <div class="col">${aiButton}<div class="card ui">${ed("Description", "Lead a team of 5 and plan 12 launches a year.")}</div>${page("liteRed")}</div>
+    </div>`,
+};
+document.body.innerHTML = Object.entries(OG).map(([id, html]) => `<section class="og" id="${id}" data-brand="${id}">${html}</section>`).join("");
+await document.fonts.ready;
+await Promise.all([...document.images].map((i) => i.decode()));
+document.documentElement.dataset.ready = "";
+</script></body></html>

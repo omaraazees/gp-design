@@ -30,6 +30,7 @@ What changes per brand is listed in `brands.md`: mark, wordmark, accent, hero ty
 | [Resumedone Canva Alternative - Landing](https://claude.ai/artifact/MwvKwgbiT2F2vyLYYeJqgh) | Resumedone | Comparison landing at the full viewport set, OG image, SEO and GEO handoff |
 | [Resumedone CV and Resume Templates - Geo landings](https://claude.ai/artifact/324mALtpU8gz9EXdvbw7D8) | Resumedone | UK, UAE and US template landings at the full viewport set, OG image per country |
 | [GP Design](https://github.com/omaraazees/gp-design) | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite | Landing pages in code, and the home of this folder: [CV templates by country](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf), [Resume proofreader](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) and [Resume samples](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
+| [Builder share images](https://claude.ai/artifact/SeHNKd8odEmJ4fvTgH6hZ2) | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV-Lite | One Open Graph image of the builder per brand, 2400 x 1260. Only the product in the image: no logo, brand name, headline or phone mockup. Code: `projects/builder-og` |
 
 ## How to use it
 
