@@ -9,18 +9,12 @@ body{font:600 15px/24px Gilroy,sans-serif;font-synthesis:none;-webkit-font-smoot
 svg{display:block;flex:none}
 .og{position:relative;width:1200px;height:630px;overflow:hidden;isolation:isolate}
 .og>*{position:absolute}
-.name{display:flex;align-items:center;gap:18px;font-weight:700;font-size:46px;line-height:56px;letter-spacing:-.02em;color:var(--wordmark);white-space:nowrap}
-.name svg{height:56px;width:auto}
-.name .tile{display:grid;place-items:center;width:72px;height:72px;border-radius:18px;background:white}
-.name .tile svg{height:44px}
 .page{display:block;width:100%;aspect-ratio:794/1123;background:white}
 .lift{box-shadow:0 0 0 1px rgb(29 44 67/.05),0 8px 16px rgb(29 44 67/.08),0 32px 64px -12px rgb(29 44 67/.34)}
 
 /* Builder parts */
 .ui{background:var(--bg-secondary);overflow:hidden}
 .pane{background:rgb(229 228 234)}
-.ui h2{font-weight:700;font-size:34px;line-height:40px;letter-spacing:-.01em;color:var(--text-primary);white-space:nowrap}
-.ui h2 b,.blue{color:var(--bg-brand-solid)}
 .steps{position:relative;display:flex;justify-content:space-between;font-weight:500;font-size:12px;line-height:16px;text-transform:uppercase;color:var(--text-secondary)}
 .steps span{position:relative;flex:1;text-align:center;padding-bottom:20px}
 .steps span::before{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--border-tertiary)}
@@ -37,61 +31,65 @@ svg{display:block;flex:none}
 .next{display:inline-flex;align-items:center;gap:16px;height:48px;padding:0 20px;border-radius:4px;background:var(--bg-brand-solid);color:white;font-weight:700;font-size:16px;white-space:nowrap}
 .ed{position:relative;border:1px solid var(--field-border);border-radius:8px;background:white;color:var(--field-text)}
 .ed .bar{display:flex;align-items:center;gap:8px;color:var(--text-body-strong)}
-.sw{display:flex;gap:12px}.sw u{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;color:white}
+.sw{display:flex;gap:16px}.sw u{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:white}
+.sw .on{box-shadow:0 0 0 4px white,0 0 0 7px var(--bg-brand-solid)}
+.f.lab{display:block;position:absolute;inset:0;border:0;background:none;height:0}
+.ai{display:flex;align-items:center;justify-content:center;gap:12px;height:72px;padding:0 28px;border-radius:12px;background:white;color:var(--bg-brand-solid);font-weight:700;font-size:25px;white-space:nowrap}
+.chip{padding:20px 24px;border-radius:20px;background:white;overflow:visible}
+.photo{padding:12px;border-radius:20px;background:white;overflow:visible}
+.photo img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;outline:1px solid rgb(0 0 0/.1);outline-offset:-1px}
+.photo span{position:absolute;right:-16px;bottom:-16px;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--bg-brand-solid);color:white;box-shadow:0 0 0 4px white}
+.photo span svg{width:24px;height:24px}
 
-/* Resumedone: the four tiles of the mark, with the builder on top */
+/* Resumedone: the four tiles of the mark, with the whole builder window on top */
 #resumedone{background:white}
 #resumedone .t{background:var(--logo-coral);left:0;top:0;width:716px;height:366px}
 #resumedone .t.y{background:var(--logo-yellow);top:390px;height:240px}
 #resumedone .t.p{background:var(--logo-purple);left:740px;width:460px;border-radius:0 183px 183px 0}
 #resumedone .t.k{background:var(--logo-pink);left:740px;top:390px;width:460px;height:440px;border-radius:0 220px 0 0}
-#resumedone .name{left:96px;top:36px}
-#resumedone .win{left:96px;top:140px;width:1008px;height:560px;border-radius:16px;display:grid;grid-template-columns:548px 1fr}
-#resumedone .form{padding:22px 32px}
-#resumedone .form h2{margin:24px 0 30px}
-#resumedone .ed{margin-top:26px;padding:16px 16px 14px;height:260px}
-#resumedone .ed .bar{margin-top:12px}
-#resumedone .pane{padding:28px 32px 0}
+#resumedone .win{left:80px;top:64px;width:1040px;height:640px;border-radius:16px;display:grid;grid-template-columns:560px 1fr}
+#resumedone .form{padding:32px 32px 0}
+#resumedone .two{margin-top:36px}
+#resumedone .ed{margin-top:26px;padding:20px 16px 18px;font-size:17px;line-height:30px}
+#resumedone .ed .bar{margin-top:20px}
+#resumedone .next{float:right;margin-top:24px}
+#resumedone .pane{padding:32px 36px 0}
 
-/* Dream Resume: the pinwheel, with the summary step */
+/* Dream Resume: the finished page in the hub of the pinwheel, the tools of the builder on its petals */
 #dream-resume{background:rgb(255 246 233)}
-#dream-resume .wheel{left:470px;top:-150px;width:900px;height:900px}
-#dream-resume .name{left:64px;top:48px}
-#dream-resume .cv{left:664px;top:64px;width:440px;border-radius:6px;overflow:hidden}
-#dream-resume .win{left:64px;top:204px;width:700px;height:520px;border-radius:16px;padding:36px 40px}
-#dream-resume .ed{margin-top:28px;padding:26px 24px 14px;font-size:22px;line-height:36px}
-#dream-resume .ed .bar{margin-top:22px;height:44px}
-.f.lab{display:block;position:absolute;inset:0;border:0;background:none;height:0}
-.ai{position:absolute;display:flex;align-items:center;gap:12px;right:-26px;bottom:-22px;height:72px;padding:0 28px;border-radius:12px;background:white;color:var(--bg-brand-solid);font-weight:700;font-size:25px;white-space:nowrap}
+#dream-resume .wheel{left:10px;top:-275px}
+#dream-resume .cv{left:398px;top:44px;width:404px;border-radius:6px;overflow:hidden}
+#dream-resume .photo{left:150px;top:84px;width:196px}
+#dream-resume .tools{left:20px;top:416px}
+#dream-resume .bar{display:flex;gap:18px;color:var(--text-body-strong)}
+#dream-resume .bar svg{width:28px;height:28px}
+#dream-resume .chip:not(.tools){left:830px;top:132px}
+#dream-resume .sw{gap:12px}#dream-resume .sw u{width:40px;height:40px}
+#dream-resume .ai{left:856px;top:420px}
 
-/* CV Elevator: each step stands one floor higher */
+/* CV Elevator: each step stands one floor higher in its shaft */
 #cv-elevator{background:var(--cvelevator-mark-orange)}
-#cv-elevator .name{left:56px;top:48px}
-#cv-elevator .fl{width:332px;height:640px;border-radius:16px 16px 0 0;padding:32px 28px}
-#cv-elevator .fl h2{font-size:29px;line-height:34px;white-space:normal;margin-bottom:32px}
-#cv-elevator .a{left:40px;top:344px}#cv-elevator .b{left:396px;top:204px}#cv-elevator .c{left:752px;top:64px;width:400px;border-radius:12px 12px 0 0;padding:0;background:white}
-#cv-elevator .fl .f{margin-bottom:26px}
+#cv-elevator .fl{width:344px;height:640px;border-radius:16px 16px 0 0;padding:36px 28px}
+#cv-elevator .fl .f{margin-bottom:28px}
+#cv-elevator .shaft{left:32px;top:0;width:344px;height:630px;background:rgb(255 255 255/.2)}#cv-elevator .s2{left:400px}#cv-elevator .s3{left:768px;width:408px}
+#cv-elevator .a{left:32px;top:350px}#cv-elevator .b{left:400px;top:200px}#cv-elevator .c{left:768px;top:52px;width:408px;padding:0;background:white}
 
-/* Elegant CV: two calm halves, one choice */
+/* Elegant CV: one page, three colours, one choice */
 #elegant-cv{background:var(--elegantcv-canvas)}
-#elegant-cv .half{left:600px;top:0;width:600px;height:630px;background:var(--elegantcv-link)}
-#elegant-cv .name{left:72px;top:64px;color:var(--elegantcv-wordmark)}
-#elegant-cv .cv{left:640px;top:56px;width:488px;border-radius:4px;overflow:hidden}
-#elegant-cv .win{left:72px;top:196px;width:500px;height:370px;border-radius:16px;padding:32px}
-#elegant-cv h3{display:flex;gap:14px;align-items:center;font-size:24px;line-height:30px;font-weight:600;color:var(--text-heading);margin-bottom:32px}
+#elegant-cv .cv{border-radius:4px;overflow:hidden}
+#elegant-cv .m{left:380px;top:48px;width:440px}
+#elegant-cv .l,#elegant-cv .r{top:112px;width:380px}
+#elegant-cv .l{left:-52px}#elegant-cv .r{right:-52px}
+#elegant-cv .chip{left:50%;top:484px;transform:translateX(-50%);padding:24px 32px;border-radius:48px}
+.cursor{position:absolute;left:122px;top:56px;filter:drop-shadow(0 4px 6px rgb(29 44 67/.3))}
 
-/* CV Lite: the builder on a phone */
-#cv-lite{background:linear-gradient(rgb(255 255 255/.1) 1px,transparent 1px) 0 -1px/40px 40px,linear-gradient(90deg,rgb(255 255 255/.1) 1px,transparent 1px) -1px 0/40px 40px,var(--bg-brand-solid)}
-#cv-lite .name{left:72px;top:270px;color:white;font-size:64px;gap:24px}
-#cv-lite .name .tile{width:96px;height:96px;border-radius:24px}#cv-lite .name .tile svg{height:64px}
-.ph{width:324px;height:700px;border-radius:52px;padding:10px;background:var(--text-body-strong)}
-.ph>div{height:100%;border-radius:42px;overflow:hidden;background:var(--bg-secondary)}
-.mh{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;height:76px;padding-top:14px;font-size:18px;color:var(--text-primary)}
-.mh>svg:first-child{position:absolute;left:22px;width:14px;transform:rotate(90deg);color:var(--text-body-strong)}
-.mh em{position:absolute;right:20px;width:34px;height:34px;border:2px solid;border-radius:50%;font:700 12px/30px Gilroy;text-align:center;color:var(--bg-brand-solid)}
-.mh.dark{justify-content:space-between;height:84px;padding:14px 18px 0 24px;background:rgb(16 19 28);color:rgb(169 172 182)}
-.mh.dark svg{position:static;width:16px;height:16px;transform:none;color:inherit}
-.mh.dark span{padding:0 20px;border-radius:4px;background:var(--bg-brand-solid);color:white;font:700 15px/42px Gilroy}
-#cv-lite .p1 h2{font-size:26px;line-height:32px;white-space:normal;margin-bottom:30px}
-#cv-lite .p1 .ed{height:200px;padding:16px;font-size:15px}
-#cv-lite .p1{left:488px;top:56px}#cv-lite .p2{left:836px;top:136px}
+/* CV Lite: a tilted board of desktop builder parts, on the grid of the site */
+#cv-lite{background:var(--bg-brand-solid)}
+#cv-lite .board{left:-110px;top:-230px;width:1440px;height:1160px;padding:0 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;transform:rotate(-12deg);background:linear-gradient(rgb(255 255 255/.12) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgb(255 255 255/.12) 1px,transparent 1px) 0 0/40px 40px}
+#cv-lite .col{display:flex;flex-direction:column;gap:32px}
+#cv-lite .col:nth-child(1){margin-top:-60px}#cv-lite .col:nth-child(2){margin-top:140px}#cv-lite .col:nth-child(3){margin-top:310px}#cv-lite .col:nth-child(4){margin-top:270px}
+#cv-lite .col>*{flex:none;border-radius:12px;box-shadow:0 0 0 1px rgb(29 44 67/.05),0 24px 48px -12px rgb(8 40 84/.45)}
+#cv-lite .card{padding:32px 24px;display:grid;gap:28px}
+#cv-lite .photo{position:relative;margin-right:16px}
+#cv-lite .ed{padding:20px 16px 16px;font-size:18px;line-height:30px}#cv-lite .ed .bar{margin-top:16px}
+#cv-lite .sw{gap:9px}#cv-lite .sw u{width:40px;height:40px}

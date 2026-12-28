@@ -1,5 +1,5 @@
 // Draws the sample resume of each brand in the Budapest template of the design system, in one of the template's own accent colours.
-// Writes src/resume/<name>.webp. Run after a change here: NODE_PATH=$(npm root -g) node projects/builder-og/tools/resumes.mjs   (needs Playwright, and Python with Pillow)
+// Writes src/resume/<name>.webp. Run after a change here: NODE_PATH=$(npm root -g) node projects/builder-og/tools/resumes.mjs [name ...]   (needs Playwright, and Python with Pillow)
 import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
@@ -74,6 +74,14 @@ const PEOPLE = {
   },
 };
 
+// The same page in other accent colours of the template, for the colour choice of Elegant CV and the board of CV Lite.
+Object.assign(PEOPLE, {
+  elegantViolet: { ...PEOPLE.elegant, accent: "rgb(88, 49, 147)", photo: "elegant" },
+  elegantGreen: { ...PEOPLE.elegant, accent: "rgb(99, 161, 67)", photo: "elegant" },
+  liteRed: { ...PEOPLE.lite, accent: "rgb(192, 32, 43)", photo: "lite" },
+});
+const only = process.argv.slice(2);
+
 function html(name) {
   const p = PEOPLE[name], f = { "{first}": p.first, "{last}": p.last, "{title}": p.title, "{address}": p.address, "{phone}": p.phone, "{email}": `${p.site.replace("-", ".")}@example.com`, "{sum}": p.sum, "{hob}": p.hobbies, "{pub.t}": p.pub[0], "{pub.c}": p.pub[1], "{pub.d}": p.pub[2], "{e.0.l}": p.city, "{d.0.l}": p.city, "{w.0.n}:": "LinkedIn:", "{w.0.u}": `linkedin.com/in/${p.site}`, "{w.1.n}:": "Website:", "{w.1.u}": `${p.site}.example.com` };
   for (const [key, h] of Object.entries({ summary: "Summary", links: "Links", langs: "Languages", hobbies: "Hobbies", pubs: "Publications", work: "Work experience", edu: "Education", skills: "Skills" })) f[`{^h.${key}}`] = h;
@@ -84,7 +92,7 @@ function html(name) {
   p.jobs.forEach((x, i) => entry("e", i, x, "d"));
   p.edu.forEach((x, i) => entry("d", i, x, "y"));
   const colour = p.accent ? `.bp .t21,.bp .t58 :is(.t6,.t82){color:${p.accent}}.bp .t62 path.t10,.bp :is(.t77,.t29) circle{fill:${p.accent}}.bp :is(.t18,.t87,.t40){border-bottom-color:${p.accent}}` : "";
-  return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:white;-webkit-font-smoothing:antialiased}${css(null, false, p.accent)}${colour}</style>${sheet({ fields: f, mark: () => "", photo: name })}`;
+  return `<!doctype html><meta charset="utf-8"><style>body{margin:0;background:white;-webkit-font-smoothing:antialiased}${css(null, false, p.accent)}${colour}</style>${sheet({ fields: f, mark: () => "", photo: p.photo ?? name })}`;
 }
 
 // The bullets: one element for each, copied from the second one of the entry.
@@ -106,6 +114,7 @@ const server = http.createServer((req, res) => {
 }).listen(0);
 const browser = await chromium.launch();
 for (const name of Object.keys(PEOPLE)) {
+  if (only.length && !only.includes(name)) continue;
   const tab = await browser.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 2 });
   await tab.goto(`http://localhost:${server.address().port}/page/${name}`);
   await tab.evaluate(bullets); await tab.evaluate(() => document.fonts.ready); await tab.waitForTimeout(200);

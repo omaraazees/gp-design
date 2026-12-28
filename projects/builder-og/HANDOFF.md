@@ -4,11 +4,11 @@ One Open Graph image per brand, 1200 x 630. Asked for on 28 Dec 2026, because al
 
 | Brand | File | What it shows |
 | --- | --- | --- |
-| Resumedone | `images/resumedone/og-image.jpg` | Experience step and live preview, on the four tiles of the mark |
-| Dream Resume | `images/dream-resume/og-image.jpg` | Summary step with Improve with AI, on the pinwheel |
-| CV Elevator | `images/cv-elevator/og-image.jpg` | Contact, Experience and the finished CV, each one floor higher |
-| Elegant CV | `images/elegant-cv/og-image.jpg` | Finish step: template, accent colour, fonts |
-| CV Lite | `images/cv-lite/og-image.jpg` | Mobile builder and mobile preview |
+| Resumedone | `images/resumedone/og-image.jpg` | Desktop builder window: Experience step and live preview, on the four shapes of the mark |
+| Dream Resume | `images/dream-resume/og-image.jpg` | Finished resume on the pinwheel, with photo, editor tools, accent colours and Improve with AI around it |
+| CV Elevator | `images/cv-elevator/og-image.jpg` | Contact, Experience and the finished CV, each one floor higher in its shaft |
+| Elegant CV | `images/elegant-cv/og-image.jpg` | One resume in three accent colours, with the colour choice of the Finish step |
+| CV Lite | `images/cv-lite/og-image.jpg` | Tilted board of desktop builder parts, on the grid of the site |
 
 ## Putting them live
 
@@ -18,9 +18,9 @@ One Open Graph image per brand, 1200 x 630. Asked for on 28 Dec 2026, because al
 
 ## Rules
 
-- No headline in the image: one file serves every language of a site (`/fr` uses the same one). Only the interface is in English.
+- Only the product: no logo, no brand name, no headline, no phone mockup. The brand shows in its colours and shapes, the name is in the link title next to the image. One file serves every language of a site (`/fr` uses the same one). Only the interface is in English.
 - Builder parts follow the Live cards of the design system. Budapest on every brand, each in one of its own accent colours. People, companies and numbers are invented, portraits are AI pictures.
-- A square crop cuts the brand name. The builder and the resume stay readable.
+- A square crop from the centre still shows builder parts and a resume.
 
 ## Changing them
 
