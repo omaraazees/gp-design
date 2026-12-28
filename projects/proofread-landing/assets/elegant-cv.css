@@ -77,7 +77,6 @@
 @media (max-width: 899.98px) { .g-list { margin-top: 12px; line-height: 1.16; } .g-two { margin-top: 28px; grid-template-columns: minmax(0, 1fr); gap: 16px; } .g-two .pr-text { font-size: 18px; line-height: 28px; } }
 
 /* Four words, one character each */
-.g-checks { padding-top: 0; }
 .g-checks ol { margin-top: 40px; }
 .g-checks li { padding: 40px 0; display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 20px 56px; align-items: center; border-top: 1px solid var(--line); }
 .g-checks li:last-child { border-bottom: 1px solid var(--line); }
