@@ -5,8 +5,9 @@ Design prototypes for the Great Ponton brands, in plain HTML, CSS and JavaScript
 | Project | Brands | Handoff | Artifact |
 | --- | --- | --- | --- |
 | [CV templates by country](projects/cv-templates-geo/) | Resumedone, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/cv-templates-geo/HANDOFF.md) | [CV templates working preview](https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf) |
-| [Resume proofreader](projects/proofread-landing/) | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Resume proofreader landing](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
-| [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | |
+| [Resume proofreader](projects/proofread-landing/) | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Proofreader landing, five brands](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
+| [Resume samples](projects/resume-samples/) | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | [Resume samples, live screens](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
+| [Best resume layout](projects/best-resume-layout/), builder screen, waiting for review | Elegant CV | [HANDOFF.md](projects/best-resume-layout/HANDOFF.md) | [Best resume layout](https://claude.ai/artifact/UBviVS1pBgk7VDrETB3M9g) (private) |
 
 ## Run
 
@@ -17,7 +18,9 @@ node serve.mjs   # http://localhost:4810, plus an address to open on a phone on 
 node build.mjs   # only checks and writes the static pages into dist/
 ```
 
-`node artifact.mjs <project>` writes `dist-artifact/`, the preview of that project for people without this repo. Each project has its own Artifact, a copy that changes only when it is published again. This repo is the reference. The Artifact of CV templates by country is not made with this command, see its HANDOFF.md.
+Each project has one review Artifact, for people without this repo. It is a copy that changes only when it is published again, and this repo is the reference. The Artifact shows the pages themselves, without a dashboard or iframe, so a comment stays on its element. `node artifact.mjs <project>` writes the older kind to `dist-artifact/`, with the dashboard as its first page: do not publish that as it is.
+
+Best resume layout is one screen of the product and has no `project.mjs`, so the commands above leave it out. Its HANDOFF.md says how to open it.
 
 `serve.mjs` builds again when a file changes. Refresh the page to see it.
 

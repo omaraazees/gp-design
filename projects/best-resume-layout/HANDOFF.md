@@ -2,9 +2,18 @@
 
 A fourth AI superpower on the Finish step of the Elegant CV builder. The user picks page count, column layout and paper size, gets three layouts of their own CV, and applies one. For subscribers. Design and clickable prototype, not final: waiting for review.
 
+## Get this project
+
+This clones only this project and the design system it needs. Python 3 is the only requirement.
+
 ```bash
-python3 -m http.server 4820   # from the repo root, then /projects/best-resume-layout/index.html
+git clone --filter=blob:none --sparse https://github.com/omaraazees/gp-design.git best-resume-layout
+cd best-resume-layout
+git sparse-checkout set projects/best-resume-layout design-system
+python3 -m http.server 4820   # http://localhost:4820/projects/best-resume-layout/index.html
 ```
+
+**Review preview**: https://claude.ai/artifact/UBviVS1pBgk7VDrETB3M9g (private, it opens for others once its owner shares it).
 
 The bar at the top is for reviewers only. Each state also has a link: `#closed`, `#options`, `#loading`, `#results`, `#two-pages`, `#no-fit`, `#error`, `#applied`, `#over-limit`, `#free`.
 
