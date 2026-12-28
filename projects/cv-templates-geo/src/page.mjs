@@ -136,6 +136,8 @@ const GEOS = Object.keys(PAGES);
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const each = (list, fn) => list.map(fn).join("\n");
 const icon = (name, size = 20, cls = "") => `<svg${cls ? ` class="${cls}"` : ""} width="${size}" height="${size}" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${icons[name]}"/></svg>`;
+// "templates" is hidden on a phone where the filters share one row (CV Lite)
+const chipLabel = (label) => `<span>${label.replace(/ templates$/, `<span class="rd-chip-rest"> templates</span>`)}</span>`;
 const bones = (...w) => w.map((x, i) => (x === "h" ? `<i class="rd-sk rd-sk-h" style="--n:${i}"></i>` : x[0] === "n" ? `<i class="rd-sk rd-sk-n" style="--n:${i};width:${x.slice(1)}%"></i>` : `<i class="rd-sk" style="--n:${i};width:${x}%"></i>`)).join("");
 
 const HREFLANG = { "en-GB": "uk", "en-AE": "ae", "en-AU": "au", en: "us" };
@@ -182,7 +184,7 @@ const layoutMock = {
 // The page for all countries has another address per brand, so it is listed once per address.
 const HUBS = [["/resume-templates", ["resumedone", "cv-lite"]], ["/cv-templates", ["cv-elevator", "elegant-cv"]]];
 // The live address is brand.hub. The file has another name here, because "resume-templates" is the page with the US section, which goes live as /resume-templates-us.
-const overviewPages = [["/resume-templates-global", ["resumedone", "cv-lite", "dream-resume"]], ["/cv-templates-global", ["cv-elevator", "elegant-cv"]]].map(([route, brands]) => ({ id: OVERVIEW.id, route, label: "Global", og: PAGES.us.og, brands }));
+const overviewPages = [["/resume-templates-global", ["resumedone", "cv-lite", "dream-resume"]], ["/cv-templates-global", ["cv-elevator", "elegant-cv"]]].map(([route, brands]) => ({ id: OVERVIEW.id, route, label: "Global", og: `${route.slice(1)}.jpg`, brands }));
 export const pages = [...overviewPages, ...GEOS.flatMap((geo) => (PAGES[geo].route ? [[PAGES[geo].route, Object.keys(LOOK)]] : HUBS).flatMap(([route, group]) => [
   { id: geo, route, label: LABELS[geo], og: PAGES[geo].og, brands: group },
   ...Object.entries(filters).filter(([, f]) => f.geos.includes(geo)).map(([id, f]) => ({ id: `${geo}/${id}`, route: `${route}/${id}`, label: `${LABELS[geo]} - ${f.label}`, og: PAGES[geo].og, brands: group.filter((b) => !f.brands || f.brands.includes(b)), parent: route })).filter((x) => x.brands.length),
@@ -212,7 +214,7 @@ export function render(id, brand) {
   // What a layout means for a reader of this country. A template without a line for the country keeps the general one.
   const byCountry = (own || { templatesByCountry }).templatesByCountry?.[geo] || {};
   const about = (n) => { const text = overview?.templates?.[n] || byCountry[n] || own?.templates[n] || bySlug[n].description; return isUS ? text : text.replace(/\b([Cc])olor/g, "$1olour").replace(/\b([Cc])entered\b/g, "$1entred"); };
-  const hub = routeOf(geo, brand), p = { ...PAGES[geo], og: brand.slug === "dream-resume" ? "/dreamresume/og/templates.png" : `/og/${PAGES[geo].og}`, route: filter ? `${hub}/${filter}` : hub };
+  const hub = routeOf(geo, brand), p = { ...PAGES[geo], og: overall ? `/og${hub}-global.jpg` : `/og/${PAGES[geo].og}`, route: filter ? `${hub}/${filter}` : hub };
   const SITE = brand.site, url = SITE + p.route, doc = g.doc;
   const say = (text, words = {}) => Object.entries({ doc, Doc: doc === "CV" ? "CV" : "Resume", ...words }).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, v), text); // fills {doc}, {n} and the like in the words of LOOK
   const title = `${g.title} | ${brand.name}`, description = g.description;
@@ -354,7 +356,7 @@ export function render(id, brand) {
 
   const gallery = `    <section id="templates" class="rd-section rd-gallery" aria-labelledby="rd-gal">
       <nav class="rd-filters" aria-label="Template filters"><ul>
-${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc((filterCopy(key).card || [, filterCopy(key).hint])[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${f.label}<span class="rd-tnum">${count}</span></span></a></li>`; })}
+${each(bar, ([key, f, count]) => { const on = key === (filter || ""); return `        <li><a ${key ? kindLink(key) : `href="${SITE}${hub}"${filter ? "" : ` data-filter=""`}`}${!key || hasPage(key) || filter ? "" : ` data-title="${count} ${grid(key)}" data-hint="${esc((filterCopy(key).card || [, filterCopy(key).hint])[1])}"`} class="rd-chip"${on ? ` aria-current="page"` : ""} data-cta="filter_${key || "all"}">${on ? `<span class="rd-chip-on"></span>` : ""}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(f.icon)}${chipLabel(f.label)}<span class="rd-tnum">${count}</span></span></a></li>`; })}
       </ul></nav>
       <div class="rd-gal-head">
         <h2 id="rd-gal">${filter ? `${order.length} ${grid(filter)}` : g.galH}</h2>
@@ -624,7 +626,7 @@ ${each(g.faq, faqItem)}
         </div>
       </div>`;
   };
-  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, esc, each, faqItem, match: OVERVIEW_MATCH, band: brand.slug === "cv-lite" && band(overview), wall: ALL.map((n) => `${ASSETS}/wall/${bySlug[n].slug}.webp`), slug: brand.slug, alt, uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
+  const body = overall ? globalPage({ g, SITE, ALL, bySlug, updated: OVERVIEW.updated, order: ALL, crumbNav, block, table, icon, chipLabel, esc, each, faqItem, match: OVERVIEW_MATCH, band: brand.slug === "cv-lite" && band(overview), wall: ALL.map((n) => `${ASSETS}/wall/${bySlug[n].slug}.webp`), slug: brand.slug, alt, uploadIcon: ctaIcon.upload, ctas: (where) => ctas(g, brand, where), picture: (n) => `<img src="${paint(n, first(n))}" alt="" ${SIZE} loading="lazy" decoding="async">`,
     // In the category sections a template repeats, so there it has no id, and a template of the hero list shows its second color.
     card: (n, again) => { const html = card(n, 0).replaceAll("Photo slot", "With photo"); return again ? html.replace(/<li [^>]*>/, "<li>").replace(img(n), hero.includes(n) ? paint(n, first(n)) : img(n)).replace("gallery_use", "category_use") : html.replace(/data-kinds="[^"]*"/, `data-kinds="${overview.filters.map(([k]) => k).filter((k) => OVERVIEW_MATCH[k](bySlug[n])).join(" ")}"`); } }) : `    <section class="rd-hero${filter ? " rd-hero-page" : ""}" aria-labelledby="rd-h1">
       ${copy}${filter ? "" : `
@@ -674,7 +676,7 @@ ${alternates(geo, brand, filter, overall)}
 <meta property="og:image" content="${SITE}${p.og}">
 <meta property="og:image:width" content="2400">
 <meta property="og:image:height" content="1260">
-<meta property="og:image:alt" content="${esc(`A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
+<meta property="og:image:alt" content="${esc(overall ? `A collection of ${doc} templates from ${brand.name}` : `A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}${p.og}">
 ${filter || overall ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}

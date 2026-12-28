@@ -3,9 +3,9 @@
 // Copy: <brand>-global.json. Look: ../assets/global.css. What a brand shows in its hero and at the end is in global-art.mjs.
 import { heroArt, ending } from "./global-art.mjs";
 
-export function globalPage({ g, SITE, slug, alt, ALL, bySlug, updated, order, card, picture, crumbNav, ctas, uploadIcon, block, table, band, wall, faqItem, icon, esc, each, match }) {
+export function globalPage({ g, SITE, slug, alt, ALL, bySlug, updated, order, card, picture, crumbNav, ctas, uploadIcon, block, table, band, wall, faqItem, icon, chipLabel, esc, each, match }) {
   const count = (key) => ALL.filter((n) => match[key](bySlug[n])).length;
-  const chip = ([key, label, pic, title, hint], i) => `        <li><a href="${key ? `#${key}` : "#templates"}" data-filter="${key}"${key ? ` data-title="${count(key)} ${title}" data-hint="${esc(hint)}"` : ""} class="rd-chip"${i ? "" : ` aria-current="page"`} data-cta="filter_${key || "all"}">${i ? "" : `<span class="rd-chip-on"></span>`}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(pic)}${label}<span class="rd-tnum">${key ? count(key) : ALL.length}</span></span></a></li>`;
+  const chip = ([key, label, pic, title, hint], i) => `        <li><a href="${key ? `#${key}` : "#templates"}" data-filter="${key}"${key ? ` data-title="${count(key)} ${title}" data-hint="${esc(hint)}"` : ""} class="rd-chip"${i ? "" : ` aria-current="page"`} data-cta="filter_${key || "all"}">${i ? "" : `<span class="rd-chip-on"></span>`}<span class="rd-chip-in" style="--vt:rd-f-${key || "all"}">${icon(pic)}${chipLabel(label)}<span class="rd-tnum">${key ? count(key) : ALL.length}</span></span></a></li>`;
   const CELL = { columns: (t) => (t.columns === 1 ? "One" : "Two"), style: (t) => t.style[0].toUpperCase() + t.style.slice(1), photo: (t) => (t.photo ? "Yes" : "No"), files: (t) => (t.word ? "PDF, Word" : "PDF") };
   const compare = (h) => `<h2>${esc(h)}</h2>${table(h, g.tableHeads, ALL.map((n) => { const t = bySlug[n]; return [`<a href="#t-${t.slug}">${n}</a>`, ...g.cells.map((c) => CELL[c](t))]; }))}`;
   const section = (cls, id, html) => `    <section class="rd-section ${cls}" aria-labelledby="${id}">
