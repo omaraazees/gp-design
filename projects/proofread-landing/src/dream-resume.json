@@ -400,7 +400,10 @@
  "band": {
   "title": "Send the version without typos.",
   "text": "Upload your resume, approve the fixes and apply.",
-  "alt": "Maya in a blue blazer, smiling on a phone call"
+  "files": [
+   "resume-maya.pdf",
+   "resume-maya.docx"
+  ]
  },
  "ui": {
   "skip": "Skip to content",

@@ -68,8 +68,13 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
       <div class="d-win">${questions(c, more, caret)}</div>
       ${updated}`),
 
-  band: () => `<section class="d-band" aria-labelledby="pr-band">
-      <div><p class="pr-band-title" id="pr-band">${esc(c.band.title)}</p><p class="pr-text">${esc(c.band.text)}</p>${ctas("footer")}</div>
-      <div class="d-band-art">${photo("dream-call", 1000, 1333, c.band.alt)}<p aria-hidden="true"><span class="fc-ok">${tick(16)}</span>${esc(c.panel.done)}</p></div>
+  // The window of the hero again, at the end of the work: everything checked, the files ready.
+  band: (t = c.band) => `<section class="d-band" aria-labelledby="pr-band">
+      <p class="pr-band-title" id="pr-band">${esc(t.title)}</p><p class="pr-text">${esc(t.text)}</p>${ctas("footer")}
+      <div class="d-end" data-play aria-hidden="true">
+        <div class="dw-bar">${photo("dream-face", 96, 96, "")}<b>${esc(c.panel.person)}</b><span>${esc(c.panel.template)}</span></div>
+        <div class="d-end-main"><div class="dw-page">${clean("dream")}</div>
+          <div class="d-end-done"><p><span>${tick(32)}</span><b>${esc(c.panel.done)}</b></p><ul>${t.files.map((f) => `<li>${icon(f.endsWith("pdf") ? "file-pdf" : "file-doc", 24)}<b>${esc(f)}</b></li>`).join("")}</ul></div></div>
+      </div>
     </section>`,
 });
