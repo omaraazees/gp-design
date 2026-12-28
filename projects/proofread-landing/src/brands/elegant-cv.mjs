@@ -39,7 +39,7 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon, art = (na
         `<span class="g-run">${spark}<span><b>${esc(a.run)}</b><small>${esc(a.about)}</small></span>${next}</span>`,
         `<span class="g-ask"><small>${esc(a.kind)}</small><span class="g-swap"><s>${esc(a.was)}</s>${arrow}<b>${esc(a.now)}</b></span><span class="g-duo"><em>${esc(a.yes)}</em><em>${esc(a.no)}</em></span></span>`,
         `<span class="g-sheet">${clean("elegant")}</span><span class="g-get">${a.formats.map((f) => `<span>${esc(f)}${art("download-simple", 18)}</span>`).join("")}</span>`,
-      ].map((scene, i) => `<li data-play data-loop="2600"><div class="g-shot${i === 3 ? " is-last" : ""}" aria-hidden="true">${i === 3 ? stop() : comma()}${scene}</div><h3>${esc(t.items[i][0])}</h3><p class="g-small">${esc(t.items[i][1])}</p></li>`).join("")}</ol>${pause(c.motion)}`),
+      ].map((scene, i) => `<li data-play data-loop="2600"><div class="g-shot" aria-hidden="true">${i === 3 ? stop() : comma()}${scene}</div><h3>${esc(t.items[i][0])}</h3><p class="g-small">${esc(t.items[i][1])}</p></li>`).join("")}</ol>${pause(c.motion)}`),
 
   // The same line, as each of the four gives it back.
   compare: (t = c.compare, [a, x, y, z] = c.compare.line.map(esc)) => sec("g-compare", "pr-compare", `${top("pr-compare", t)}
