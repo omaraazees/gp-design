@@ -74,12 +74,15 @@ $$("[data-steps-through]").forEach((card) => {
     text.replaceChildren(before, word(ok ? "b" : "s", ok ? is : was), after);
     part("count").textContent = t.count.replace("{n}", done.size);
     $$(".k-dots i", card).forEach((el, i) => el.classList.toggle("is-full", i < done.size));
+    card.classList.toggle("is-open", !ok && !calm); // the tick of the icon is drawn with each correction
     button.classList.toggle("is-ok", ok); button.textContent = !ok ? t.apply : all ? t.again : t.next;
-    if (from !== undefined) move(text, { opacity: 0, transform: `translateY(${from}px)` }, {}, { duration: 250 });
+    if (from === 0) move($("b", text), { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)" }, { duration: 350, easing: INOUT });
+    else if (from) move(text, { opacity: 0, transform: `translateY(${from}px)` }, {}, { duration: 250 });
   };
   const fix = () => { done.add(now); correct(root, now); draw(0); }, show = (i) => { now = i; draw(8); };
+  const press = () => { if (!calm) button.animate([{ scale: 0.97 }, {}], { duration: 250, easing: OUT }); fix(); }; // the run presses the button too
   const clear = () => { stop(); done.clear(); now = 0; draw(); };
-  steppers.set(root, { clear, play(wait) { clear(); queue = list.flatMap((_, i) => (i ? [[1100, () => show(i)], [1200, fix]] : [[wait + 1500, fix]])); run(); } });
+  steppers.set(root, { clear, play(wait) { clear(); queue = list.flatMap((_, i) => (i ? [[1100, () => show(i)], [1200, press]] : [[wait + 1500, press]])); run(); } });
   card.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && hold("mouse", true));
   card.addEventListener("pointerleave", () => hold("mouse", false));
   card.addEventListener("focusin", ({ target }) => target.matches(":focus-visible") && hold("focus", true));

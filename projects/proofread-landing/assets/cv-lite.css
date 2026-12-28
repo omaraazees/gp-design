@@ -19,12 +19,13 @@
 .k-yes { flex: none; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 50%; background: var(--ok); color: var(--text-white); }
 :is(.k-line, .k-compare, .k-swap, .k-words) s { padding: 0 0.16em; border-radius: 0.2em; background: var(--bad-bg); color: var(--bad); text-decoration-thickness: 0.08em; }
 .k-line b, .k-swap b, .w-ok { padding: 0 0.16em; border-radius: 0.2em; background: var(--ok-bg); color: var(--ok); font-weight: 600; }
-.k-pause { min-height: 44px; margin: 12px 0 -20px; padding: 0 14px 0 10px; display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 6px; background: none; color: var(--link-muted); font: 500 15px/22px var(--font-page); cursor: pointer; transition: color 150ms ease, scale 150ms var(--ease-out); }
+.k-pause { min-height: 44px; margin: 12px 0 -20px; padding: 0 14px 0 10px; display: inline-grid; grid-template-columns: auto auto; align-items: center; gap: 8px; border: 0; border-radius: 6px; background: none; color: var(--link-muted); font: 500 15px/22px var(--font-page); cursor: pointer; transition: color 150ms ease, scale 150ms var(--ease-out); }
 .k-pause[hidden] { display: none; }
 .k-pause:active { scale: 0.97; }
-.k-pause svg:nth-child(2), .k-pause.is-off svg:first-child { display: none; }
-.k-pause.is-off svg:nth-child(2) { display: block; }
-.k-steps .k-pause { margin-inline: auto; display: flex; }
+.k-pause svg { grid-area: 1 / 1; transition: opacity 200ms ease, scale 200ms var(--ease-out); }
+.k-pause svg:nth-child(2), .k-pause.is-off svg:first-child { opacity: 0; scale: 0.25; }
+.k-pause.is-off svg:nth-child(2) { opacity: 1; scale: 1; }
+.k-steps .k-pause { width: max-content; margin-inline: auto; display: grid; }
 .k-steps .k-pause[hidden] { display: none; }
 @media (hover: hover) and (pointer: fine) { .k-pause:hover { color: var(--wordmark); } }
 
@@ -77,14 +78,14 @@
 .k-answer li + li { border-top: 1px solid var(--line); }
 .k-answer ul { margin-top: 12px; border-top: 1px solid var(--line); }
 .k-answer li b { font-weight: 500; }
-.k-answer li span { padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px; border-radius: 6px; font-size: 14px; line-height: 20px; font-weight: 600; white-space: nowrap; transition: opacity 250ms ease, transform 350ms var(--ease-out); }
+.k-answer li span { padding: 3px 10px; display: inline-flex; align-items: center; gap: 6px; border-radius: 6px; font-size: 14px; line-height: 20px; font-weight: 600; white-space: nowrap; transition: opacity 250ms ease var(--d), transform 350ms var(--ease-out) var(--d); }
 .k-answer .is-ok { background: var(--ok-bg); color: var(--ok); }
 .k-answer .is-bad { background: var(--bad-bg); color: var(--bad); }
-.k-answer li:nth-child(1) span { transition-delay: 200ms; }
-.k-answer li:nth-child(2) span { transition-delay: 650ms; }
-.k-answer li:nth-child(3) span { transition-delay: 1050ms; }
-.k-answer li:nth-child(4) span { transition-delay: 1350ms; }
-.k-answer li:nth-child(5) span { transition-delay: 1600ms; }
+.k-answer li:nth-child(1) { --d: 200ms; }
+.k-answer li:nth-child(2) { --d: 650ms; }
+.k-answer li:nth-child(3) { --d: 1050ms; }
+.k-answer li:nth-child(4) { --d: 1350ms; }
+.k-answer li:nth-child(5) { --d: 1600ms; }
 .k-answer .is-wait li span { opacity: 0; transform: translateX(8px); transition-delay: 0ms; }
 @media (max-width: 1099.98px) { .k-answer { gap: 48px; } .k-answer .k-frame { padding: 48px 24px; } }
 @media (max-width: 899.98px) { .k-answer { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
@@ -136,7 +137,7 @@
 .k-rows > span + span { border-top: 1px solid var(--line); }
 .k-rows > span > svg:first-child { color: var(--blue); }
 .k-rows > span > :last-child:not(b) { margin-inline-start: auto; }
-.k-rows > span > svg:last-child { color: var(--link-muted); transition: transform 400ms var(--ease-out); }
+.k-rows > span > svg:last-child { color: var(--link-muted); }
 .k-rows b { white-space: nowrap; }
 /* The Proofread card of the builder, with the sizes of the live one. */
 .k-run { width: 279px; max-width: 100%; min-height: 92px; padding: 12px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--border-primary); border-radius: 8px; background: var(--bg-primary); color: var(--blue); }
@@ -154,13 +155,9 @@
 /* One move for each step */
 .k-win .k-yes { transition: transform 350ms var(--ease-out) 500ms, opacity 200ms ease 500ms; }
 .is-wait .k-yes { opacity: 0; transform: scale(0.8); transition-delay: 0ms; }
-.k-win .k-spark path { stroke-dasharray: 1; transition: stroke-dashoffset 500ms var(--in-out) 300ms; }
-.k-win .k-spark path:last-child { transition-delay: 750ms; }
-.is-wait .k-win .k-spark path { stroke-dashoffset: 1; transition-delay: 0ms; }
-.k-swap > svg, .k-swap b { transition: opacity 250ms ease 500ms, transform 350ms var(--ease-out) 500ms; }
-.is-wait .k-swap > svg, .is-wait .k-swap b { opacity: 0; transform: translateX(-6px); transition-delay: 0ms; }
+.k-swap b { transition: opacity 250ms ease 550ms, transform 350ms var(--ease-out) 550ms; }
+.is-wait .k-swap b { opacity: 0; transform: translateX(-6px); transition-delay: 0ms; }
 .is-wait .k-two em:first-child { scale: 0.96; transition-delay: 0ms; }
-.is-wait .k-rows > span > svg:last-child { transform: translateY(-6px); }
 @media (max-width: 1239.98px) {
   .k-steps ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; }
   .k-steps li .k-win, .k-steps li:first-child .k-win, .k-steps li:last-child .k-win { border-radius: 24px; background-size: 260% auto; }
@@ -271,4 +268,73 @@
   .k-done { height: 300px; margin: 0; }
   .k-done .rs { width: 250px; }
   .k-done .k-card { bottom: 40px; }
+}
+
+/* Moving icons and marks. Lines are drawn, parts move on their own box. The last look is the static one, so nothing is missing without motion. */
+:is(.k-type, .k-sheet, .k-lens, .k-drop) { transform-box: fill-box; transform-origin: center; }
+:is(.k-compare .k-card, .k-words) s, .k-result .w-ok { background: linear-gradient(var(--bad-bg) 0 0) 0 0 / 100% 100% no-repeat; }
+.k-result .w-ok { background-image: linear-gradient(var(--ok-bg) 0 0); }
+.w-pen { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .k-ink { stroke-dasharray: 1 1.1; transition: stroke-dashoffset 350ms var(--in-out) var(--at, 0ms); }
+  .is-wait .k-ink, .is-open .k-spark .k-ink:last-child, .t-group input:not(:checked) + i .k-ink { stroke-dashoffset: 1.05; transition-duration: 150ms; transition-delay: 0ms; }
+  .t-group input:not(:checked) + i .k-ink { transition-duration: 0ms; }
+  /* The mark of Proofread: the letter, its bar, then the tick. The tick waits for what the scene shows. */
+  .k-spark .k-ink:nth-child(2) { --at: 250ms; }
+  .k-spark .k-ink:last-child { --at: var(--end, 450ms); }
+  .k-hero .k-spark { --end: 0ms; }
+  .k-answer .k-spark { --end: 1950ms; }
+  .k-answer li .k-ink { --at: calc(var(--d) + 150ms); }
+  .k-done .k-spark .k-ink { --at: 700ms; }
+  .k-done .k-spark .k-ink:last-child { --at: 950ms; }
+
+  /* Steps: the sheet lands and its type is stamped, the lens opens, the arrow is drawn, the files drop in their trays. */
+  .k-sheet { transition: transform 400ms var(--ease-out); }
+  .k-type { transition: opacity 150ms ease 200ms, transform 300ms var(--ease-out) 200ms; }
+  .k-win .k-yes .k-ink { --at: 600ms; }
+  .k-lens { transition: transform 450ms var(--ease-out) 750ms; }
+  .k-run > svg .k-ink { --at: 700ms; }
+  .k-run > svg .k-ink:last-child { --at: 900ms; }
+  .k-swap .k-ink { --at: 250ms; }
+  .k-swap .k-ink:last-child { --at: 430ms; }
+  .k-drop { transition: opacity 200ms ease 350ms, transform 450ms var(--ease-out) 350ms; }
+  .k-rows > span + span :is(.k-sheet, .k-type, .k-drop) { transition-delay: 130ms; }
+  .k-rows > span + span .k-type { transition-delay: 330ms; }
+  .k-rows > span + span .k-drop { transition-delay: 520ms; }
+  .is-wait .k-sheet { transform: translateY(-14%); }
+  .is-wait .k-type { opacity: 0; transform: scale(1.25); }
+  .is-wait .k-lens { transform: scale(0.45); }
+  .is-wait .k-drop { opacity: 0; transform: translateY(-45%); }
+  .is-wait .k-rows > span :is(.k-sheet, .k-type, .k-lens, .k-drop) { transition-duration: 200ms; transition-delay: 0ms; }
+
+  /* The same bullet in four hands: a mark is swept over the word, new words get their color, a pen writes. */
+  .k-compare .k-card s, .k-words s, .k-result .w-ok { transition: background-size 450ms var(--in-out) var(--at, 200ms); }
+  .k-result .w-ok { --at: 500ms; }
+  .w-new { transition: color 400ms ease 500ms; }
+  .w-pen { transition: clip-path 600ms var(--in-out) 700ms; clip-path: inset(-20% -10% -20% -10%); }
+  .is-wait :is(s, .w-ok) { background-size: 0 100%; }
+  .is-wait .w-new { color: inherit; }
+  .is-wait .w-pen { clip-path: inset(-20% 100% -20% -10%); }
+  .k-words tr:nth-child(2) { --at: 380ms; }
+  .k-words tr:nth-child(3) { --at: 510ms; }
+  .k-words tr:nth-child(4) { --at: 600ms; }
+
+  /* The ad is read word by word, not in a straight line. */
+  .k-ad .k-ink { --at: 100ms; }
+  .k-ad li:nth-child(2) .k-ink { --at: 420ms; }
+  .k-ad li:nth-child(3) .k-ink { --at: 240ms; }
+  .k-ad li:nth-child(4) .k-ink { --at: 610ms; }
+  .k-ad li:nth-child(6) .k-ink { --at: 520ms; }
+  .k-ad li:nth-child(7) .k-ink { --at: 330ms; }
+  .k-ad li:nth-child(9) .k-ink { --at: 730ms; }
+
+  /* The end: the tick comes last. */
+  .k-done .k-yes { transition: opacity 200ms ease 1150ms, transform 350ms var(--ease-out) 1150ms; }
+  .k-done .k-yes .k-ink { --at: 1250ms; }
+  .is-wait.k-done .k-yes { transition-delay: 0ms; }
+}
+.k-faq summary svg { transition: rotate 200ms var(--ease-out), translate 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .k-faq summary:hover svg { translate: 0 2px; }
+  .k-faq [open] summary:hover svg { translate: 0 -2px; }
 }
