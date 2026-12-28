@@ -22,7 +22,7 @@
  "ctaCreate": "Create new resume",
  "ctaHeader": "Create my resume",
  "title": "Resume Grammar Checker: Tenses and Bullets | CV Lite",
- "description": "Check the grammar of your resume, bullet by bullet. CV Lite finds verbs that don't match, wrong tenses and misspelled words, and tells you the rule behind each fix.",
+ "description": "Check the grammar of your resume, bullet by bullet. CV Lite finds verbs that don't match, wrong tenses and typos, and gives the rule behind each fix.",
  "lead": "Upload a PDF, a Word file or a photo. In about 10 seconds you see each mistake with the rule behind it. Nothing changes without you.",
  "alt": {
   "page": "Four marked mistakes on Grace's marketing resume, Budapest template",

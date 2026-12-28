@@ -241,7 +241,7 @@ Upload is coral and create is blue, in every place, and the bar on phones has up
 - The preview server sends `noindex` (`vercel.json`). The live page must not.
 - `shared/brands` and `design-system/brands.css` got an entry for Dream Resume, because this page is its first in the repo. Check its colors against the live site.
 - The favicon comes from the site itself, the page does not set one.
-- All links of the page were checked on 25 Dec 2026 and answer with 200.
+- The links of all five pages were checked on 28 Dec 2026 and answer with 200, except `cv-lite.com/resume-templates`, which returned a 404. That page has to be live before the CV Lite proofreader page goes live, because this page links to it.
 
 ## Decided
 
