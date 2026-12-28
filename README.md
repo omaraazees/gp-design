@@ -6,7 +6,7 @@ Latest design change first. A change to the documents alone does not count.
 
 | Project | Updated | Brands | Handoff | Artifact |
 | --- | --- | --- | --- | --- |
-| [Builder share images](projects/builder-og/), Open Graph images, waiting for review | 28 Dec 2026 | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV Lite | [HANDOFF.md](projects/builder-og/HANDOFF.md) | [Builder share images](https://claude.ai/artifact/SeHNKd8odEmJ4fvTgH6hZ2) (private) |
+| [Builder share images](projects/builder-og/), Open Graph images, design approved, not live yet | 28 Dec 2026 | Resumedone, Dream Resume, CV Elevator, Elegant CV, CV Lite | [HANDOFF.md](projects/builder-og/HANDOFF.md) | [Builder share images](https://claude.ai/artifact/SeHNKd8odEmJ4fvTgH6hZ2) |
 | [Resume samples](projects/resume-samples/) | 28 Dec 2026 | Resumedone | [HANDOFF.md](projects/resume-samples/HANDOFF.md) | [Resume samples, live screens](https://claude.ai/artifact/SFQ6pN3sMrmF68Ld11Xm2v) |
 | [Resume proofreader](projects/proofread-landing/) | 27 Dec 2026 | Resumedone, Dream Resume, CV Lite, CV Elevator, Elegant CV | [HANDOFF.md](projects/proofread-landing/HANDOFF.md) | [Proofreader landing, five brands](https://claude.ai/artifact/2cJ9SDfezvWM5cwf7WMNNU) |
 | [Best resume layout](projects/best-resume-layout/), builder screen, waiting for review | 27 Dec 2026 | Elegant CV | [HANDOFF.md](projects/best-resume-layout/HANDOFF.md) | [Best resume layout](https://claude.ai/artifact/UBviVS1pBgk7VDrETB3M9g) (private) |
