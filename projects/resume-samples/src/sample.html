@@ -32,6 +32,23 @@ body{margin:0}
 .cta-band-btns a{height:52px;box-sizing:border-box;padding:0 20px;border-radius:12px;background:var(--bg-brand-solid);color:var(--text-white);font-size:18px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;transition:background-color 150ms cubic-bezier(.23,1,.32,1),transform 160ms cubic-bezier(.23,1,.32,1)}
 @media (max-width:720px){.cta-band-btns{max-width:400px;grid-template-columns:minmax(0,1fr)}.cta-band-btns a{white-space:normal}}
 @media (max-width:600px){.cta-band{padding:24px 16px}}
+/* Banner icons act out their button on hover, as on the CV templates pages: the pencil leans in and draws a line, the page tips and its plus grows.
+   Transitions only, so leaving halfway turns the movement around. The plus never turns: halfway it would read as a cross. */
+.ci{flex:none;overflow:visible}
+.ci,.ci *{transition:260ms var(--ease-out);transition-property:translate,rotate,scale,opacity}
+.ci-pen,.ci-line,.ci-file,.ci-plus{transform-box:view-box;transform-origin:128px 128px}
+.ci-pen{transform-origin:40px 216px}
+.ci-line{transform-origin:136px 216px;scale:0 1;opacity:0}
+.ci-plus{transform-origin:128px 152px}
+@media (hover:hover) and (pointer:fine){
+.cta-band-btns a:hover :is(.ci,.ci *){transition-duration:550ms;transition-timing-function:var(--spring-soft)}
+.cta-band-btns a:hover .ci{translate:0 -1px}
+.cta-band-btns a:hover .ci-pen{rotate:-8deg}
+.cta-band-btns a:hover .ci-line{scale:1;opacity:1;transition-duration:320ms,320ms,320ms,80ms;transition-timing-function:var(--ease-out)}
+.cta-band-btns a:hover .ci-file{rotate:-6deg}
+.cta-band-btns a:hover .ci-plus{scale:1.3}
+}
+@media (prefers-reduced-motion:reduce){.ci,.ci *{transition:none!important;translate:none!important;rotate:none!important}.cta-band-btns .ci-plus{scale:none!important}.cta-band-btns .ci-line{scale:1!important}}
 /* Header CTA: primary button (Ruben, 24 Dec 2026: make Get started more visible) */
 a.site-cta{height:40px;box-sizing:border-box;display:inline-flex;align-items:center;padding:0 20px;border-radius:4px;background:var(--bg-brand-solid);color:var(--text-white);font-size:16px;font-weight:600;white-space:nowrap;transition:background-color 150ms cubic-bezier(.23,1,.32,1),transform 160ms cubic-bezier(.23,1,.32,1)}
 @media (hover:hover) and (pointer:fine){a.site-cta:hover{background:var(--button-primary-bg_hover);color:var(--text-white)}}
@@ -40,7 +57,7 @@ a.site-cta:active{background:var(--button-primary-bg_active);transform:scale(.97
 a{color:var(--text-brand-primary);text-decoration:none}@media (hover:hover) and (pointer:fine){a:hover{color:var(--link-hover)}}
 .chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:4px;background:var(--bg-brand-subtle);font-size:16px;font-weight:500;color:var(--wordmark)}
 .step{width:40px;height:40px;border-radius:8px;background:var(--samples-step-bg);color:var(--text-white);display:flex;align-items:center;justify-content:center;font-weight:700}
-:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
+:root{--ease-out:cubic-bezier(0.23,1,0.32,1);--spring-soft: linear(0,0.022,0.079,0.156,0.244,0.335,0.425,0.511,0.589,0.659,0.722,0.775,0.821,0.86,0.892,0.919,0.94,0.957,0.97,0.98,0.988,0.994,0.998,1.001,1.003,1.004,1.005,1.005,1.005,1.005,1.004,1.004,1.003,1.003,1.003,1.002,1);--ease-in-out:cubic-bezier(0.77,0,0.175,1)}
 .press{transition:transform 160ms var(--ease-out)}.press:active{transform:scale(0.97)}
 @media (prefers-reduced-motion:reduce){.press:active,.fchip:active{transform:none!important}.caret{transition:none!important}}
 .faq{margin:0;padding:0;list-style:none;border-top:1px solid var(--border-primary)}
@@ -201,8 +218,8 @@ opacity:0;transform:scale(.96);transition:opacity 150ms var(--ease-out),transfor
 <p class="cta-band-s">{{ctaSub}}</p>
 </div>
 <div class="cta-band-btns">
-<a href="#" class="btn-secondary" data-track="sample_cta_use_template">{{ctaUse}}</a>
-<a href="{{site}}/onboard/start" class="btn-primary" data-track="sample_cta_create_resume">{{aiLabel}}</a>
+<a href="#" class="btn-secondary" data-track="sample_cta_use_template"><svg class="ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="ci-pen" d="M92.7 216H48a8 8 0 0 1-8-8v-44.7a8 8 0 0 1 2.3-5.6L165.7 34.3a8 8 0 0 1 11.3 0L221.7 79a8 8 0 0 1 0 11.3L98.3 213.7a8 8 0 0 1-5.6 2.3ZM136 64l56 56"/><path class="ci-line" d="M136 216h80"/></svg>{{ctaUse}}</a>
+<a href="{{site}}/onboard/start" class="btn-primary" data-track="sample_cta_create_resume"><svg class="ci" width="20" height="20" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="ci-file"><path d="M200 224H56a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8h96l56 56v128a8 8 0 0 1-8 8ZM152 32v56h56"/><path class="ci-plus" d="M104 152h48M128 128v48"/></g></svg>{{aiLabel}}</a>
 </div>
 </div>
 </div>
