@@ -405,6 +405,10 @@
    "resume-maya.docx"
   ]
  },
+ "motion": [
+  "Pause animations",
+  "Play animations"
+ ],
  "ui": {
   "skip": "Skip to content",
   "home": "Home",

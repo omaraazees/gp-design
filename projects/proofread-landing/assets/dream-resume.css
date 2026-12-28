@@ -225,6 +225,10 @@
 .is-wait .h-wave > i { clip-path: inset(0 100% 0 0); }
 .h-play mark { background: none; box-shadow: inset 0 0 0 1.5px var(--link-hover); transition: opacity 250ms ease 1400ms; }
 .is-wait .h-play mark { opacity: 0; }
+/* The recording plays, then stops at the word that was heard. */
+.h-play span svg { grid-area: 1 / 1; transition: opacity 150ms ease 1600ms, scale 200ms var(--ease-out) 1600ms; }
+.h-play span svg:first-child, .is-wait .h-play span svg:last-child { opacity: 0; scale: 0.8; }
+.is-wait .h-play span svg:first-child { opacity: 1; scale: 1; }
 .h-talk > p { padding: 14px 20px; border-bottom: 1px solid var(--hairline); }
 .h-talk div { padding: 12px 20px 0; display: flex; gap: 12px; transition: opacity 300ms ease 250ms, transform 400ms var(--ease-out) 250ms; }
 .h-talk div:last-child { padding-bottom: 16px; transition-delay: 950ms; }
@@ -298,3 +302,65 @@
   .d-end-done > p svg { width: 18px; }
   .d-end-done li:last-child { display: none; }
 }
+
+/* Loops: a scene goes back to its start quickly, and the button under a window stops them all. */
+.is-wait :is(.h-rule > i, .h-turn, .h-wave > i, .h-play mark, .h-play span svg, .h-talk div) { transition-duration: 350ms; transition-delay: 0ms; }
+.is-wait .h-turn { transition-duration: 600ms; }
+.d-pause { min-height: 44px; margin: 8px 0 -8px auto; padding: 0 12px; display: flex; align-items: center; gap: 8px; border: 0; border-radius: 8px; background: none; color: var(--link-muted); font: 500 15px/24px var(--font-page); cursor: pointer; touch-action: manipulation; transition: color 150ms ease, scale 150ms var(--ease-out); }
+.d-pause[hidden], .d-pause svg + svg, .d-pause.is-off svg:first-child { display: none; }
+.d-pause.is-off svg + svg { display: block; }
+.d-pause:active { scale: 0.97; }
+.d-pause:focus-visible { outline: 2px solid var(--wordmark); outline-offset: -2px; }
+@media (hover: hover) and (pointer: fine) { .d-pause:hover { color: var(--wordmark); } }
+
+/* Moving icons. Parts of an icon are measured on their own box. */
+:is(.i-row, .i-star, .i-wand, .i-name) { transform-box: fill-box; transform-origin: center; }
+.i-row { transform-origin: 0 50%; }
+.i-wand { transform-origin: 0 100%; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Ticks are drawn when a correction or a box is accepted. */
+  .i-tick { stroke-dasharray: 1 1.1; transition: stroke-dashoffset 350ms var(--ease-out) 80ms; }
+  [data-card]:not(.is-fixed) .fc-ok .i-tick, .t-group input:not(:checked) + i .i-tick, .is-wait .i-tick { stroke-dashoffset: 1.05; transition-duration: 0ms; transition-delay: 0ms; }
+
+  /* Steps: the file arrives, the wand is used, the word is replaced, the files are written. */
+  .d-plate .d-file, .d-plate .d-out { transition: opacity 250ms ease, transform 450ms var(--ease-out); }
+  .d-plate .d-out + .d-out { transition-delay: 120ms; }
+  .d-yes { transition: opacity 200ms ease 650ms, scale 300ms var(--ease-out) 650ms; }
+  .d-yes .i-tick { transition-delay: 750ms; }
+  .i-row { transition: transform 400ms var(--ease-out) 250ms; }
+  .i-row + .i-row { transition-delay: 370ms; }
+  .i-wand { transition: transform 600ms var(--ease-in-out); }
+  .i-star { transition: opacity 200ms ease 450ms, transform 400ms var(--ease-out) 450ms; }
+  .i-star + .i-star { transition-delay: 540ms; }
+  .i-star + .i-star + .i-star { transition-delay: 610ms; }
+  .i-name { transition: opacity 200ms ease 300ms, transform 400ms var(--ease-out) 300ms; }
+  .d-out + .d-out .i-name, li + li .i-name { transition-delay: 420ms; }
+  .d-swap b, .d-swap > svg { transition: opacity 250ms ease 300ms, transform 400ms var(--ease-out) 300ms; }
+  .is-wait .d-file, .is-wait .d-out { opacity: 0; transform: translateY(12px); }
+  .is-wait .d-yes { opacity: 0; scale: 0.9; }
+  .is-wait .i-row { transform: scaleX(0.1); }
+  .is-wait .i-wand { transform: rotate(-24deg); }
+  .is-wait .i-star { opacity: 0; transform: scale(0.6); }
+  .is-wait .i-name { opacity: 0; transform: translateY(-30%); }
+  .is-wait :is(.d-swap b, .d-swap > svg) { opacity: 0; transform: translateX(-8px); }
+  .is-wait .d-plate :is(.d-file, .d-out, .d-yes, .d-swap b, .d-swap > svg, .i-row, .i-star, .i-wand, .i-name) { transition-duration: 250ms; transition-delay: 0ms; }
+}
+.d-faq summary svg { transition: rotate 200ms var(--ease-out), translate 200ms var(--ease-out); }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .d-steps li:hover .i-row { animation: i-row 450ms var(--ease-out) backwards; }
+  .d-steps li:hover .i-row + .i-row { animation-delay: 100ms; }
+  .d-steps li:hover .i-wand { animation: i-wand 600ms var(--ease-in-out); }
+  .d-steps li:hover .i-star { animation: i-star 400ms var(--ease-out) 200ms backwards; }
+  .d-steps li:hover .i-star + .i-star { animation-delay: 280ms; }
+  .d-steps li:hover .i-star + .i-star + .i-star { animation-delay: 340ms; }
+  :is(.d-steps li, .d-end-done li):hover .i-name { animation: i-name 400ms var(--ease-out); }
+  .d-steps li:hover .d-out + .d-out .i-name { animation-delay: 80ms; animation-fill-mode: backwards; }
+  :is(.d-steps li:hover .d-yes, .d-checks li:hover .is-fixed .fc-ok, .dw-panel li:not(.is-fixed) button:hover) .i-tick { animation: i-tick 400ms var(--ease-out); }
+  .d-faq summary:hover svg { translate: 0 3px; }
+  .d-faq [open] summary:hover svg { translate: 0 -3px; }
+}
+@keyframes i-row { from { transform: scaleX(0.1); } }
+@keyframes i-wand { 40% { transform: rotate(-20deg); } }
+@keyframes i-star { from { opacity: 0; transform: scale(0.6); } }
+@keyframes i-name { from { opacity: 0; transform: translateY(-30%); } }
+@keyframes i-tick { from { stroke-dashoffset: 1.05; } }

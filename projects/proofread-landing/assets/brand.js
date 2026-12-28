@@ -1,4 +1,4 @@
-// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Nothing loops.
+// The four brand pages. Marks a mistake in the picture of a resume and wipes the correction over it when it comes into view, again each time it comes back. Only parts with data-loop loop (Dream Resume).
 // Everything can be read without this file. With reduced motion the corrections appear without moving.
 const OUT = "cubic-bezier(0.23, 1, 0.32, 1)", INOUT = "cubic-bezier(0.77, 0, 0.175, 1)";
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, back = document.documentElement.classList.contains("is-back");
@@ -7,9 +7,9 @@ const move = (el, from, to, o) => el && (calm ? el.animate([{ opacity: 0 }, {}],
 
 // The corrections of one part, one after the other.
 const runs = new WeakMap();
-function reset(root) {
+function reset(root, soft) {
   clearTimeout(runs.get(root));
-  $$(".rs-fix", root).forEach((el) => { const [t, , b, l] = el.dataset.clip.split(" "); el.getAnimations().forEach((a) => a.cancel()); el.style.clipPath = `inset(${t}% ${100 - l}% ${b}% ${l}%)`; });
+  $$(".rs-fix", root).forEach((el) => { const [t, , b, l] = el.dataset.clip.split(" "), from = getComputedStyle(el).clipPath; el.getAnimations().forEach((a) => a.cancel()); el.style.clipPath = `inset(${t}% ${100 - l}% ${b}% ${l}%)`; if (soft) el.animate([{ clipPath: from }, { clipPath: el.style.clipPath }], { duration: 300, easing: OUT }); });
   $$(".is-done, .is-on, .is-fixed", root).forEach((el) => el.classList.remove("is-done", "is-on", "is-fixed"));
   count(root);
 }
@@ -56,6 +56,41 @@ if (!calm) {
     if (!isIntersecting) target.classList.add("is-wait"); else if (intersectionRatio >= 0.6) target.classList.remove("is-wait");
   }), { threshold: [0, 0.6] });
   $$("[data-play]").forEach((el) => scenes.observe(el));
+}
+
+// Loops: the parts with data-loop that are in view play again, one at a time across the page, with a rest in between. data-loop is the time until the next one.
+// They stop off screen, in a hidden tab, and with the pause button. A run that has started always ends with the corrected text.
+const loops = calm ? [] : $$("[data-loop]");
+if (loops.length) {
+  const inView = new Set(), buttons = $$("[data-pause]"); let last = -1, timer = 0, paused = false;
+  const again = (el) => {
+    if (el.matches("[data-proof]")) { reset(el, true); play(el, 900); return; }
+    el.classList.add("is-wait");
+    setTimeout(() => { const r = el.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) el.classList.remove("is-wait"); }, 700);
+  };
+  const plan = (ms) => { if (!timer && !paused && !document.hidden && inView.size) timer = setTimeout(turn, ms); };
+  const stop = () => { clearTimeout(timer); timer = 0; };
+  function turn() {
+    timer = 0;
+    const next = loops.findIndex((el, i) => i > last && inView.has(el));
+    last = next < 0 ? loops.findIndex((el) => inView.has(el)) : next;
+    if (last < 0) return;
+    again(loops[last]);
+    plan(+loops[last].dataset.loop || 3000);
+  }
+  const near = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, intersectionRatio, intersectionRect }) => inView[intersectionRatio >= 0.6 || intersectionRect.height > innerHeight * 0.6 ? "add" : "delete"](target));
+    if (inView.size) plan(4500); else stop(); // the first run belongs to the scroll
+  }, { threshold: [0, 0.3, 0.6, 0.9] });
+  loops.forEach((el) => near.observe(el));
+  document.addEventListener("visibilitychange", () => { stop(); plan(1500); });
+  buttons.forEach((b) => {
+    b.hidden = false;
+    b.addEventListener("click", () => {
+      paused = !paused; stop(); plan(400);
+      buttons.forEach((x) => { x.classList.toggle("is-off", paused); $("span", x).textContent = paused ? x.dataset.go : x.dataset.stop; });
+    });
+  });
 }
 
 // A photo opens once, from its lower edge.

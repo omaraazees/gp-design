@@ -141,7 +141,11 @@ The four brands were written separately, so that they are not duplicate pages. B
 
 ## Motion
 
-The four other brands follow the same rules: each motion shows something about the feature, plays again when its section comes back, and never loops. With reduced motion nothing moves. The table is about Resumedone.
+The four other brands follow the same rules: each motion shows something about the feature, plays again when its section comes back, and does not loop, except on Dream Resume. With reduced motion nothing moves. The table is about Resumedone.
+
+Loops on Dream Resume, asked on 28 Dec 2026: the correction up close, the three typos, the four steps and the four scenes without a tool. Only parts with `data-loop` loop. One part plays at a time on the whole page, then rests for a few seconds with the finished result on screen. Loops stop off screen and in a hidden tab, and "Pause animations" under each of these windows stops all of them, because motion of more than 5 seconds needs a way to stop it (WCAG 2.2.2). The hero does not loop, the visitor approves the corrections there. The closing window does not loop either, it is the end of the work.
+
+Icons on Dream Resume move in parts (`PARTS` in `src/brands/dream-resume.mjs`): the lines of the file are written, the wand sweeps and its stars appear, PDF and DOC drop into the file, ticks are drawn. They move with the loop, so touch screens show it too, and when a mouse points at the row.
 
 Every section has one, and each shows something about the feature. Titles and paragraphs do not fade in, only the hero lead does.
 
