@@ -36,9 +36,21 @@
   "done": "All checked",
   "approve": "Approve {word}",
   "items": [
-   ["Repeated word", "Austin, Austin", "Austin"],
-   ["Tense", "save", "saved"],
-   ["Spelling", "managment", "management"]
+   [
+    "Repeated word",
+    "Austin, Austin",
+    "Austin"
+   ],
+   [
+    "Tense",
+    "save",
+    "saved"
+   ],
+   [
+    "Spelling",
+    "managment",
+    "management"
+   ]
   ]
  },
  "card": [
@@ -51,7 +63,11 @@
   "text": "It's an AI proofreader inside the resume editor. It goes from your contact details to your last skill and looks for misspelled words, grammar that slipped, stray punctuation and details you entered twice. Every find becomes a card with your words, the suggested words and the reason in one sentence. Say yes, and your resume is corrected right there. The design stays put.",
   "note": "Bring a PDF, DOC, DOCX, ODT, RTF, TXT or HTML file, or take a photo of the page. Downloading the finished resume needs a subscription.",
   "alt": "A line of Maya's resume with the misspelled word managment",
-  "labels": ["Your word", "Suggested word", "Reason"],
+  "labels": [
+   "Your word",
+   "Suggested word",
+   "Reason"
+  ],
   "reason": "There's an e missing after the g."
  },
  "checks": {
@@ -238,30 +254,61 @@
   "intro": "A familiar page lets your brain fill in the gaps. So make the page look strange.",
   "items": [
    [
-    "dream-ruler",
     "Go line by line",
-    "Lay a ruler under the line you're on. Your eyes can't run ahead.",
-    "Two hands holding a wooden ruler under a line of text"
+    "Lay a ruler under the line you're on. Your eyes can't run ahead."
    ],
    [
-    "dream-turn",
     "Turn it around",
-    "Flip the page and start at the end. Out of order, words are just words.",
-    "A printed resume lying upside down next to a pair of glasses"
+    "Flip the page and start at the end. Out of order, words are just words."
    ],
    [
-    "dream-listen",
     "Have it read to you",
-    "Text to speech says what's there, not what you meant. A missing word sticks out.",
-    "Maya on the sofa, listening to her resume with earbuds"
+    "Text to speech says what's there, not what you meant. A missing word sticks out."
    ],
    [
-    "dream-swap",
     "Trade with a friend",
-    "You read theirs, they read yours. Coffee is a fair price.",
-    "Maya and a friend reading each other's resumes in a cafe"
+    "You read theirs, they read yours. Coffee is a fair price."
    ]
-  ]
+  ],
+  "art": {
+   "title": "Project Manager",
+   "lines": [
+    [
+     "Set up a risk ",
+     "managment",
+     " plan."
+    ],
+    [
+     "Wrote weekly reports for clients."
+    ],
+    [
+     "Trained four coordinators."
+    ]
+   ],
+   "heard": [
+    "Wrote weekly reports ",
+    "for",
+    " clients."
+   ],
+   "time": "0:14",
+   "shared": [
+    "Set up a risk ",
+    "managment",
+    " plan."
+   ],
+   "comments": [
+    [
+     "dream-sam",
+     "Sam",
+     "Isn't there an e in that?"
+    ],
+    [
+     "dream-face",
+     "Maya",
+     "Good catch. Now yours."
+    ]
+   ]
+  }
  },
  "ats": {
   "h2": "No typos left. Does it match the job?",

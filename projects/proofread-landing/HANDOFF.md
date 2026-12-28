@@ -48,7 +48,7 @@ Rebuilt on 27 Dec 2026, because the first versions looked too much like Resumedo
 
 | Brand | Idea | Hero | Sections of its own kind |
 | --- | --- | --- | --- |
-| Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, a list that shows one part of the resume, ours large next to three other kinds of help, a checklist that starts half done, a job ad with marked words, Maya on a call |
+| Dream Resume | The app window | Workspace: the resume in a window, with corrections to approve | One correction up close, three corrections in one window, steps as rows, a list that shows one part of the resume, ours large next to three other kinds of help, a checklist that starts half done, four small screen scenes for proofreading by hand, a job ad with marked words, Maya on a call |
 | CV Lite | On the phone | In hand: the corrections on a phone | A pile of correction cards to tap, a switch between current and past job, close-ups in three panels, steps as phone screens, a checklist that counts, the words of a job ad as chips |
 | CV Elevator | The day of the interview | Lobby: Hannah on her way in | Three large numbers, a CV that stays in view and changes with the steps, UK and US words over two cities, piles of work that is left, checks by hand on a departure board, advert next to CV |
 | Elegant CV | A quiet desk | Desk: the CV on linen | Steps as still lifes, one page with notes a, b and c, punctuation as large signs, a ruled comparison, the words of the advert as the index of a book, every answer open |

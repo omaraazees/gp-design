@@ -50,6 +50,14 @@ const proofs = new IntersectionObserver((entries) => entries.forEach(({ target, 
 }), { threshold: [0, 0.3, 0.55, 0.8] });
 $$("[data-proof]").forEach((el) => proofs.observe(el));
 
+// Small scenes drawn by the style sheet: .is-wait is their start, it goes when most of the scene is in view and comes back off screen.
+if (!calm) {
+  const scenes = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting, intersectionRatio }) => {
+    if (!isIntersecting) target.classList.add("is-wait"); else if (intersectionRatio >= 0.6) target.classList.remove("is-wait");
+  }), { threshold: [0, 0.6] });
+  $$("[data-play]").forEach((el) => scenes.observe(el));
+}
+
 // A photo opens once, from its lower edge.
 if (!calm && !back) {
   const open = new IntersectionObserver((entries) => entries.forEach(({ target, isIntersecting }) => {

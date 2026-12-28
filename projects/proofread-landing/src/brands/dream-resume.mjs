@@ -1,7 +1,10 @@
 // Dream Resume: the corrections in a clean app window, then Maya and her resume. White and pale blue grounds.
-import { arrow, clean, esc, fix, hero, line, page, photo, questions, sec, tick, ticks, top } from "./parts.mjs";
+import { arrow, clean, esc, fix, hero, line, page, photo, questions, sec, stroke, tick, ticks, top } from "./parts.mjs";
 
 const card = (art, h, d) => `<li><div class="d-art" aria-hidden="true">${art}</div><div><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div></li>`;
+
+// The sound of a voice, one bar for each number.
+const WAVE = `<svg viewBox="0 0 236 40" preserveAspectRatio="none">${[8, 14, 24, 34, 20, 12, 28, 38, 30, 16, 8, 6, 18, 32, 26, 14, 22, 36, 24, 10, 6, 16, 30, 38, 22, 12, 26, 18, 10, 6].map((h, i) => `<rect x="${i * 8}" y="${20 - h / 2}" width="4" height="${h}" rx="2"/>`).join("")}</svg>`;
 
 export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
   // The window shows the resume and the list of corrections. The first one is approved by itself, the visitor can approve the others.
@@ -49,8 +52,14 @@ export default (c, { ctas, upload, more, caret, crumbs, updated, icon }) => ({
       <div class="d-win">${ticks(t, undefined, 2)}</div>
       <p class="b-link">${esc(t.link[0])}${more(t.link.slice(1))}</p>`),
 
-  hand: (t = c.hand) => sec("d-hand", "pr-hand", `${top("pr-hand", t)}
-      <ul>${t.items.map(([img, h, d, alt]) => `<li>${photo(img, img === "dream-turn" ? 660 : 900, img === "dream-turn" ? 660 : 900, alt)}<h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></li>`).join("")}</ul>`),
+  // Four ways without a tool, each drawn as something to do on the screen. brand.js holds them at their start until they are in view.
+  hand: (t = c.hand, a = c.hand.art, part = (x, mark) => x.map((w, i) => (i === 1 ? mark(esc(w)) : esc(w))).join("")) => sec("d-hand", "pr-hand", `${top("pr-hand", t)}
+      <ul class="d-win">${[
+        `<div class="h-sheet h-rule"><b>${esc(a.title)}</b>${a.lines.map((x) => `<p>${part(x, (w) => `<span class="d-wave">${w}</span>`)}</p>`).join("")}<i></i></div>`,
+        `<div class="h-turn">${clean("dream")}</div>`,
+        `<div class="h-sheet h-play"><p><span>${stroke("M88 56v144M168 56v144", 20, 26)}</span><i class="h-wave">${WAVE}<i>${WAVE}</i></i><small>${esc(a.time)}</small></p><p>${part(a.heard, (w) => `<mark>${w}</mark>`)}</p></div>`,
+        `<div class="h-sheet h-talk"><p>${part(a.shared, (w) => `<mark>${w}</mark>`)}</p>${a.comments.map(([img, who, x]) => `<div>${photo(img, 96, 96, "")}<p><b>${esc(who)}</b>${esc(x)}</p></div>`).join("")}</div>`,
+      ].map((art, i) => { const [h, d] = t.items[i]; return `<li data-play><div class="h-art" aria-hidden="true">${art}</div><div class="h-text"><h3>${esc(h)}</h3><p class="d-small">${esc(d)}</p></div></li>`; }).join("")}</ul>`),
 
   ats: (t = c.ats) => sec("d-ats", "pr-ats", `<div class="d-win d-post" aria-hidden="true"><p class="d-post-title">${esc(t.post[0])}</p><p class="d-post-text">${t.post[1].map((x) => (Array.isArray(x) ? `<mark class="${x[1] ? "is-in" : "is-out"}">${x[1] ? tick(14) : ""}${esc(x[0])}</mark>` : esc(x))).join("")}</p><p class="d-legend"><span class="is-in">${esc(t.legend[0])}</span><span class="is-out">${esc(t.legend[1])}</span></p></div>
       <div>${top("pr-ats", t)}<dl>${t.items.map(([h, d]) => `<div><dt>${esc(h)}</dt><dd>${esc(d)}</dd></div>`).join("")}</dl>${upload("ats")}<p class="b-note">${esc(t.note)}</p></div>`),

@@ -26,7 +26,7 @@ export const lines = (who, alt, cls = "") => close(who, `${who}-lines`, PEOPLE[w
 export const clean = (who, alt = "", cls = "") => `<div class="rs ${cls}" style="aspect-ratio:794/1123"><div class="rs-in"><img src="${PHOTO}/${who}-page-1.webp" width="1300" height="1839" alt="${esc(alt)}" loading="lazy"></div></div>`;
 export const photo = (name, w, h, alt, cls = "", first) => `<img${cls && ` class="${cls}"`} src="${PHOTO}/${name}.webp" width="${w}" height="${h}" alt="${esc(alt)}"${first ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
 
-const stroke = (d, size, w) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+export const stroke = (d, size, w) => `<svg width="${size}" height="${size}" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 export const tick = (size = 14) => stroke("M40 144l56 56L224 72", size, 26);
 export const arrow = (size = 16) => stroke("M40 128h176M144 56l72 72-72 72", size, 20);
 // One correction in a card: the kind, the old word and the new one.
