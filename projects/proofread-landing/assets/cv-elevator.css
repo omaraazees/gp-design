@@ -58,6 +58,8 @@
 /* The answer: five parts of the CV on the way of the checker */
 .e-answer .pr-text { margin-bottom: 16px; }
 .e-path { position: relative; isolation: isolate; height: 480px; margin: 24px calc(50% - 50vw) 0; }
+.e-answer { background: var(--cvelevator-sky); }
+.e-answer :is(.pr-text, .b-note) { color: var(--link-muted); }
 .e-path .e-sky { object-position: 50% 100%; mask-image: linear-gradient(transparent, rgb(0 0 0 / 0.5) 22%, black 48%, black 78%, transparent); }
 .e-path ul, .e-way { position: absolute; inset: 40px calc(50% - min(50% - var(--gutter), 620px)); }
 .e-way { width: auto; height: 400px; width: calc(100% - 2 * (50% - min(50% - var(--gutter), 620px))); color: var(--blue); }

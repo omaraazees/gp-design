@@ -184,7 +184,7 @@ Every section has one, and each shows something about the feature. Titles and pa
 The page follows the Great Ponton Design System in `design-system/`.
 
 - **Type** uses "Landing type steps" (H1 64, 52, 36). The `landing-display` token has the same desktop size since 25 Dec 2026.
-- **Spacing** is 96, 80, 64 on white and 80, 64, 64 on `dashboard-bg`. White and tinted sections alternate.
+- **Spacing** is 96, 80, 64 on white and 80, 64, 64 on `dashboard-bg`. White and tinted sections alternate. In CV Elevator a sky counts as the tint. "By hand" and its table of words are one section of the brief, so both stay white in CV Elevator and Elegant CV.
 - **Components:** SiteHeader, Breadcrumb, CtaButtons, NumberedSteps, Faq, SiteFooter. The demo copies the live Proofread panel and keeps its own sizes.
 - **Text** is `text-secondary` on white. The hero and the tinted sections use `link-muted`, because `text-secondary` is below 4.5:1 there.
 

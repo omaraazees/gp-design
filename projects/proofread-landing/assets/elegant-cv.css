@@ -97,6 +97,8 @@
 @media (max-width: 899.98px) { .g-checks ol { margin-top: 24px; } .g-checks li { padding: 26px 0; grid-template-columns: minmax(0, 1fr); gap: 12px; } .g-checks .g-word { font-size: clamp(36px, 11.6vw, 88px); } .g-strip { max-width: 520px; } }
 
 /* Steps: three commas and a full stop */
+:is(.g-answer, .g-band) { background: var(--pale); }
+:is(.g-answer, .g-band) :is(.pr-text, .b-note) { color: var(--link-muted); }
 .g-steps { background: var(--pale); }
 .g-steps ol { margin-top: 56px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 28px; }
 .g-shot { position: relative; height: 330px; margin-bottom: 24px; color: var(--wordmark); }
