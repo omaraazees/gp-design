@@ -41,7 +41,7 @@ Requested: a way to start with AI in three places on every sample page. **This s
 | Sidebar, above the sample details | Create my resume with AI, Use this template | filled, outlined |
 | Resume image | Create my resume, opens the popup | touch: outlined button. Mouse: the pointer carries the label |
 | Popup | Create my resume with AI, Use this content to create my resume | filled, outlined |
-| Banner under the resume | Use this template, Create my resume with AI | outlined, filled |
+| Banner under the resume | Create my resume with AI, Use this template | filled, outlined |
 | Bottom bar, up to 1100 px | Create my resume with AI (was Use this sample) | filled |
 
 | Text | EN | FR (draft, needs a native check) |
@@ -62,7 +62,7 @@ Requested: a way to start with AI in three places on every sample page. **This s
 - **Bottom bar.** Slides away while the banner buttons are on screen, so the same button is not shown twice.
 - **Reduced motion.** The popup only fades, the pointer label appears without scaling; the bar switches without sliding.
 - **Banner layout.** Button row max 640 px; below 720 px the buttons stack, max 400 px.
-- **Banner order.** Secondary (Use this template) on the left, primary (Create my resume with AI) on the right. Stacked on phones in the same order.
+- **Banner order.** Primary (Create my resume with AI) on the left, secondary (Use this template) on the right. Stacked on phones with the primary on top.
 - **Banner icons** (28 Dec 2026), Phosphor strokes, 20 px, 10 px before the label. Create my resume with AI has the `file-plus` from the CV templates pages: on hover the page tips 6 degrees and its plus grows to 1.3. Use this template has `pencil-simple`: on hover the pencil leans 8 degrees and draws a line under itself. Both use `--spring-soft` for 550 ms in and 260 ms ease-out back, as transitions, so leaving early turns them around. With reduced motion nothing moves; the line only appears. Touch has no hover, so the icons are still.
 - **What to include.** The number tile and its text are centred on each other (28 Dec 2026), at every width.
 - **Tracking** (`data-track`): `sample_sidebar_create_ai`, `sample_sidebar_use_template`, `sample_preview_open`, `sample_popup_create_ai`, `sample_popup_use_content`, `sample_bar_create_ai`. The banner keeps `sample_cta_use_template` and `sample_cta_create_resume`.
