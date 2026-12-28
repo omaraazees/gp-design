@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Builder share images</title>
+<link rel="stylesheet" href="../../../design-system/tokens.css"><link rel="stylesheet" href="og.css"></head><body>
+<script type="module">
+const icon = async (n) => (await (await fetch(`../../../design-system/icons/resumedone-builder/${n}.svg`)).text()).trim();
+const mark = async (n) => (await (await fetch(`../../../shared/brands/${n}.svg`)).text()).trim();
+const [check, caret, arrow, ai, close, ...tools] = await Promise.all(["check", "caret-down", "arrow-right", "ai-improve", "close", "bold", "italic", "underline", "strikethrough", "list-numbered", "list-bulleted", "link"].map(icon));
+const M = Object.fromEntries(await Promise.all(["resumedone", "dream-resume", "cv-elevator", "elegant-cv", "cv-lite"].map(async (b) => [b, await mark(b)])));
+const f = (label, value, state = "ok") => `<div class="f ${state}"><i>${label}</i>${value}${state === "ok" ? `<span class="ok">${check}</span>` : state === "sel" ? `<span class="car">${caret}</span>` : ""}</div>`;
+const STEPS = ["Contact", "Experience", "Education", "Skills", "Summary", "Finish"];
+const steps = (n) => `<div class="steps">${STEPS.map((s, i) => `<span class="${i < n ? "on" : ""}">${s}</span>`).join("")}</div>`;
+const page = (n) => `<img class="page" src="resume/${n}.webp" alt="">`;
+const next = (t) => `<span class="next">${t} ${arrow}</span>`;
+const sw = (on) => `<div class="sw">${["#282b32", "#2c3a4b", "#583193", "#2c2e81", "#63a143", "#c0202b"].map((c) => `<u style="background:${c}">${c === on ? check : ""}</u>`).join("")}</div>`;
+const OG = {
+  resumedone: `<div class="t"></div><div class="t y"></div><div class="t p"></div><div class="t k"></div>
+    <div class="name"><span class="tile">${M.resumedone}</span>Resumedone</div>
+    <div class="win ui lift"><div class="form">${steps(2)}<h2><b>Tell us</b> about your experience</h2>
+      <div class="two">${f("Job title", "Senior Brand Designer")}${f("Employer", "Northbeam Studio")}${f("Start date", "Mar 2022")}${f("City", "New Yor", "now")}</div><div class="ed"><div class="f lab"><i>Description</i></div>Directed the relaunch across digital, print and packaging.<br>Mentor two junior designers every season.<br>Led identity work for 14 clients in three years.<div class="bar">${tools.join("")}</div></div></div>
+      <div class="pane">${page("done")}</div></div>`,
+  "dream-resume": `<div class="wheel">${M["dream-resume"].replace('width="64" height="64"', 'width="900" height="900"')}</div>
+    <div class="name">${M["dream-resume"]}Dream Resume</div>
+    <div class="cv lift">${page("dream")}</div>
+    <div class="win ui lift"><h2><b>Write</b> your professional summary</h2>
+      <div class="ed"><div class="f lab"><i>Summary</i></div>Project manager for construction and energy teams. Known for calm planning, clear reports and budgets that hold from kick-off to handover. Certified PMP with nine years on site.
+      <div class="bar">${tools.join("")}</div><span class="ai lift">${ai} Improve with AI</span></div></div>`,
+  "cv-elevator": `<div class="name"><span class="tile">${M["cv-elevator"]}</span>CV Elevator</div>
+    <div class="fl a ui lift"><h2>Please enter your <b>contact</b> info</h2>${f("First name", "Hannah")}${f("Last name", "Whitfield")}</div>
+    <div class="fl b ui lift"><h2><b>Tell us</b> about your experience</h2>${f("Job title", "Operations Manager")}${f("Employer", "Northgate Logistics")}${f("Start date", "Mar 2022")}${next("Next: Education")}</div>
+    <div class="fl c ui lift">${page("elevator")}</div>`,
+  "elegant-cv": `<div class="half"></div><div class="name">${M["elegant-cv"]}Elegant CV</div><div class="cv lift">${page("elegant")}</div>
+    <div class="win ui lift"><h3>Resume formatting</h3><div class="two">${f("Template", "Budapest", "sel")}${f("Resume language", "English", "sel")}</div>
+      <p style="margin:26px 0 12px;font-size:11px;line-height:20px;letter-spacing:.02em;text-transform:uppercase;color:#46466b">Accent color</p>${sw("#2c3a4b")}
+      <div class="two" style="margin-top:30px">${f("Title font", '<span style="font:20px Bebas">Bebas Neue</span>', "sel")}${f("Body font", '<span style="font:16px Lato">Lato</span>', "sel")}</div></div>`,
+  "cv-lite": `<div class="name"><span class="tile">${M["cv-lite"]}</span>CV Lite</div>
+    <div class="ph p1 lift"><div class="ui"><div class="mh">${caret}Experience ${caret}<em>2/6</em></div><div style="padding:16px 20px"><h2><b>Tell us</b> about your experience</h2>
+      <div style="display:grid;gap:26px">${f("Job title", "Marketing Manager")}${f("Employer", "Tidewell Coffee")}${f("Start date", "Mar 2022")}${f("City", "San Die", "now")}<div class="ed"><div class="f lab"><i>Description</i></div>Lead a team of 5 and plan 12 launches a year.</div></div></div></div></div>
+    <div class="ph p2 lift"><div class="pane" style="background:#e5e4ea"><div class="mh dark">${close}<span>DOWNLOAD</span></div><div style="padding:18px 16px">${page("lite")}</div></div></div>`,
+};
+document.body.innerHTML = Object.entries(OG).map(([id, html]) => `<section class="og" id="${id}" data-brand="${id}">${html}</section>`).join("");
+await document.fonts.ready;
+await Promise.all([...document.images].map((i) => i.decode()));
+document.documentElement.dataset.ready = "";
+</script></body></html>

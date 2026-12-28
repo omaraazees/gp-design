@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Builder share images</title>
+<meta name="claude:search" content="Review page for the Open Graph share images of five resume builders: Resumedone, Dream Resume, CV Elevator, Elegant CV and CV Lite. Shows the five images side by side, then each one in full size, in a chat link preview and in a square crop.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:Gilroy;src:url(../../design-system/fonts/Gilroy-Medium.otf);font-weight:500}
+@font-face{font-family:Gilroy;src:url(../../design-system/fonts/Gilroy-SemiBold.otf);font-weight:600}
+@font-face{font-family:Gilroy;src:url(../../design-system/fonts/Gilroy-Bold.otf);font-weight:700}
+:root{color-scheme:light}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-padding-top:64px}
+body{font:500 16px/1.5 Gilroy,"Plus Jakarta Sans",sans-serif;font-synthesis:none;-webkit-font-smoothing:antialiased;color:#1d2c43;background:white}
+.w{width:min(1240px,100% - 32px);margin:auto}
+nav{position:sticky;top:0;z-index:1;background:white;box-shadow:0 1px 0 rgb(29 44 67/.1)}
+nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:0 14px;font-weight:600;font-size:15px;line-height:48px;color:#4d515d;text-decoration:none}
+nav a:first-child{padding-left:0}
+nav a:hover{color:#1d2c43}
+a:focus-visible{outline:2px solid #1d2c43;outline-offset:-4px;border-radius:8px}
+img{display:block;width:100%;height:auto}
+.im{border-radius:12px;box-shadow:0 0 0 1px rgb(0 0 0/.08)}
+h1{font-size:40px;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:32px;line-height:1.15;letter-spacing:-.02em}
+p{color:#4d515d;max-width:62ch;text-wrap:pretty}
+header{padding:40px 0 32px}header p{margin-top:12px}
+.all{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-bottom:80px}
+figcaption{margin-top:10px;font-weight:600;font-size:15px}
+.old figcaption{color:#4d515d}
+section{padding:64px 0;background:#f4f5f9}section:nth-of-type(even){background:white}
+section h2+p{margin:8px 0 24px}
+.use{display:grid;grid-template-columns:minmax(0,480px) 200px;gap:48px;align-items:start;margin-top:40px}
+h3{font-size:15px;line-height:20px;margin-bottom:12px;font-weight:600}
+.chat{padding:16px;border-radius:12px;background:#1f2329}
+.chat div{padding-left:12px;border-left:2px solid #4a5260}
+.chat b{display:block;color:#6cb2ff;font-weight:600;font-size:15px;line-height:20px}
+.chat span{display:block;margin:4px 0 12px;color:#b5bac4;font-size:14px;line-height:20px}
+.chat img{border-radius:6px}
+.sq img{aspect-ratio:1;object-fit:cover;border-radius:12px}
+@media(max-width:800px){.all{grid-template-columns:1fr 1fr;gap:16px}h1{font-size:32px}h2{font-size:28px}.use{grid-template-columns:1fr;gap:32px}.sq img{width:160px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<nav aria-label="Brands"><div class="w"><a href="#all">All</a><a href="#resumedone">Resumedone</a><a href="#dream-resume">Dream Resume</a><a href="#cv-elevator">CV Elevator</a><a href="#elegant-cv">Elegant CV</a><a href="#cv-lite">CV Lite</a></div></nav>
+<main>
+<div class="w" id="all"><header><h1>One share image per builder</h1><p>Today all five sites send the same picture. Each brand now shows its own logo, its own colors and its own view of the builder. There is no headline inside, because one file serves every language of the site.</p></header>
+<div class="all" id="grid"></div></div>
+</main>
+<script>
+{
+const B = [
+ ["resumedone","Resumedone","Best Online CV/Resume Builder - Resumedone","Create your amazing resume with Resumedone, the best online CV/resume builder on the market.","The Experience step beside the live preview, on the four tiles of the logo."],
+ ["dream-resume","Dream Resume","Dream Resume | Create Your Professional CV in Minutes","Create a professional resume effortlessly with Dream Resume's AI-powered builder.","The Summary step with Improve with AI, in front of the logo's pinwheel."],
+ ["cv-elevator","CV Elevator","CV Elevator - AI Resume Builder for Crafting Professional CVs","Elevate your job prospects with CV Elevator, the AI-powered resume builder.","Contact, Experience, finished CV. Every step stands one floor higher."],
+ ["elegant-cv","Elegant CV","Best Online CV/Resume Builder - Elegantcv","Create your amazing resume with Elegantcv, the best online CV/resume builder on the market.","The Finish step: template, accent color and fonts, with the chosen color on the page."],
+ ["cv-lite","CV Lite","CV Lite - The #1 CV Builder Online","Create a Professional Resume in Minutes! Stand out from the competition with CV-Lite.","The mobile builder: fill in on one screen, download on the next."]];
+const src = (b) => `images/${b}/og-image.jpg`, img = (b, n, c = "") => `<img class="${c}" src="${src(b)}" width="1200" height="630" alt="${n} share image">`;
+document.getElementById("grid").innerHTML = B.map(([b, n]) => `<figure>${img(b, n, "im")}<figcaption>${n}</figcaption></figure>`).join("") + `<figure class="old"><img class="im" src="images/today.jpg" width="1200" height="630" alt="The current share image"><figcaption>Today, on all five sites</figcaption></figure>`;
+document.querySelector("main").insertAdjacentHTML("beforeend", B.map(([b, n, t, x, why]) => `<section id="${b}"><div class="w"><h2>${n}</h2><p>${why}</p>${img(b, n, "im")}
+<div class="use"><div><h3>Link preview in a chat, with the live title</h3><div class="chat"><div><b>${t}</b><span>${x}</span>${img(b, n)}</div></div></div><div class="sq"><h3>Square crop</h3>${img(b, n)}</div></div></div></section>`).join(""));
+}
+</script>
+</body>
+</html>
