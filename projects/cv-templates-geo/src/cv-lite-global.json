@@ -1,11 +1,11 @@
 {
  "title": "Resume Templates: 24 Layouts for PDF and Word",
  "description": "See all 24 CV Lite resume templates on one page. Filter by photo, Word or ATS, compare them in a table, then fill one in and save it as a PDF.",
- "h1": ["24", "Resume Templates", "to Choose From"],
- "lead": "Pick one, fill in your details once and save a PDF. Sixteen of them also save as a Word file.",
+ "h1": ["24", "Resume Templates", "to Try On"],
+ "lead": "Type your details once and see them in any layout. Save your pick as a PDF. Sixteen also save as Word.",
  "ctaUpload": "Upload my resume",
  "galH": "All 24 templates",
- "galP": "Like more than one? Start with either. Your text comes along when you switch.",
+ "galP": "Choose one to start writing. The tags show its columns and the files it saves as.",
  "filters": [
   ["photo", "With photo", "filterPhoto", "resume templates with photo", "Shown with a headshot. The photo is optional in every template."],
   ["word", "Word", "filterWord", "Word resume templates", "These save as a DOCX file and as a PDF."],
