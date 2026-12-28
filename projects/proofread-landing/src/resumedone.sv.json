@@ -1,7 +1,7 @@
 {
   "lang": "sv",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Granska CV med AI: Stavning och Grammatik",
   "description": "Granska ditt CV med AI. Hitta fel i stavning, grammatik och skiljetecken, se varje rättning före och efter och inför den direkt i ditt CV.",
   "crumb": "CV granskning",
@@ -13,6 +13,11 @@
   "ctaUpload": "Ladda upp mitt CV",
   "ctaCreate": "Skapa nytt CV",
   "ctaHeader": "Kom igång",
+  "facts": [
+    "Cirka 10 sekunder",
+    "PDF, Word eller ett foto",
+    "Inget ändras förrän du godkänner det"
+  ],
   "answer": {
     "h2": "Vad gör Resumedones CV-granskning?",
     "text": "Resumedones CV-granskning är ett AI-verktyg som går igenom hela CV:t efter fel i stavning, grammatik, skiljetecken och upprepade uppgifter, och för in rättningarna i själva CV:t. För varje fel ser du vilken del det står i, vad som är fel och hur texten ser ut före och efter. Du inför rättningarna en i taget eller alla på en gång, och du kan ångra dem.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV-granskning, stavningskontroll eller AI-chatt?",
-    "intro": "Alla tre hittar skrivfel. Skillnaden är vad de vet om ditt CV och hur mycket arbete du själv har kvar.",
+    "h2": "CV-granskning, stavningskontroll, AI-chatt eller en människa?",
+    "intro": "Alla fyra hittar skrivfel. Skillnaden är farten, vad de vet om dig och hur mycket arbete du själv har kvar.",
     "cols": [
       "Resumedones granskning",
       "Stavningskontroll",
-      "AI-chatt"
+      "AI-chatt",
+      "Mänsklig korrekturläsare"
     ],
     "rows": [
       [
         "Var rättningen hamnar",
         "I ditt CV, layouten behålls",
         "I texten du skriver",
-        "I ett svar du kopierar"
+        "I ett svar du kopierar",
+        "I kommentarer eller en rättad fil"
       ],
       [
         "Upprepade färdigheter eller adress",
         "Kontrolleras alltid",
         "Oftast inte",
-        "Om du ber om det"
+        "Om du ber om det",
+        "Upptäcks oftast"
       ],
       [
         "Visar delen där felet finns",
         "Ja",
         "Stryker under ordet",
-        "Om du ber om det"
+        "Om du ber om det",
+        "Ja"
+      ],
+      [
+        "Tid",
+        "Cirka 10 sekunder",
+        "Medan du skriver",
+        "Sekunder, plus att kopiera tillbaka",
+        "Oftast timmar eller dagar"
       ],
       [
         "Bäst för",
         "Ett helt CV innan du skickar det",
         "Skrivande i alla appar",
-        "Att formulera om en mening"
+        "Att formulera om en mening",
+        "Ton, innebörd och karriärråd"
+      ]
+    ],
+    "note": "Är det en viktig ansökan? Kör granskningen först och be sedan någon du litar på att läsa."
+  },
+  "checklist": {
+    "h2": "Checklista: 10 saker att kontrollera i ditt CV",
+    "intro": "Granskningen och din mall tar hand om de fem första. De andra fem behöver dig.",
+    "groups": [
+      [
+        "Granskningen kontrollerar",
+        [
+          "Stavning, även i rubriker och jobbtitlar.",
+          "Grammatik och skiljetecken.",
+          "Kompetenser eller adressuppgifter som står två gånger."
+        ]
+      ],
+      [
+        "Din mall tar hand om",
+        [
+          "Ett typsnitt och en sorts punkter på varje sida.",
+          "Jämna avstånd mellan avsnitten."
+        ]
+      ],
+      [
+        "Du kontrollerar",
+        [
+          "Varje rad säger vad du gjorde, inte vilka uppgifter du hade.",
+          "Alla datum stämmer och har samma format: ”mars 2022” eller ”03/2022”, inte båda.",
+          "Tomma ord är borta. Byt ut ”driven” eller ”framgångsrikt” mot ett resultat.",
+          "Ditt telefonnummer och din e-post fungerar. Testa båda.",
+          "Namn, jobbtitlar och siffror är sanna."
+        ]
+      ]
+    ],
+    "link": [
+      "Behöver du idéer till dina rader?",
+      "Se CV-exempel",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Så korrekturläser du ditt CV själv",
+    "intro": "Du vet vad du ville skriva, så ögat hoppar över felen. De här fyra vanorna hjälper dig att se dem.",
+    "items": [
+      [
+        "Vänta innan du läser",
+        "Lägg undan ditt CV några timmar eller till nästa dag. Då läser du det mer som en främling."
+      ],
+      [
+        "Börja från slutet",
+        "Läs sista raden först och jobba dig uppåt. Då står varje rad för sig själv."
+      ],
+      [
+        "Leta efter en sak i taget",
+        "Läs bara datumen. Sedan bara namnen. Sedan bara första ordet på varje rad."
+      ],
+      [
+        "Kontrollera den färdiga filen",
+        "Öppna PDF- eller Word-filen som du ska skicka och läs den en gång till. Gör det efter varje ändring."
       ]
     ]
   },
-  "yours": {
-    "h2": "Det här måste du fortfarande kontrollera själv",
-    "intro": "En granskning ser texten, inte din karriär. Den kan inte veta om det här är fel:",
+  "ats": {
+    "h2": "Inga skrivfel kvar? Anpassa nu ditt CV till jobbet",
+    "intro": "Ett felfritt CV kan ändå vara fel för jobbet. Ta de här två stegen för varje ansökan.",
     "items": [
       [
-        "Fakta",
-        "Datum, jobbtitlar, siffror och företagsnamn.",
-        [
-          "mar 2022 - Pågående",
-          "UI/UX Designer"
-        ]
+        "Se dina ATS-poäng",
+        "Se hur väl ditt CV passar jobbet och vad som saknas."
       ],
       [
-        "Kontaktuppgifter",
-        "Ring numret och mejla dig själv.",
-        [
-          "+46 70 123 0000",
-          "astridlindqvist@example.com"
-        ]
-      ],
-      [
-        "Namn som liknar skrivfel",
-        "Avvisa en rättning som ändrar en produkt, ett program eller ett efternamn.",
-        [
-          "Studio Norrsken",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Jobbannonsen",
-        "Använd orden i annonsen. Ett CV utan fel kan ändå vara fel för jobbet.",
-        [
-          "Art Director"
-        ],
-        [
-          "Se CV-exempel",
-          "/resume-samples"
-        ]
+        "Anpassa det till jobbet",
+        "Gör en kopia av ditt CV för varje jobbtitel med rätt nyckelord. Behåll bara det som är sant. Originalet förblir som det är."
       ]
-    ]
+    ],
+    "note": "Kör granskningen igen när du har anpassat texten."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Ja. AI är bra på stavning, singular och plural, saknade ord och uppgifter som står två gånger. Den vet inte om datum, siffror och jobbtitlar stämmer, så läs ditt CV själv innan du skickar det."
     ],
     [
-      "Vilka är vanliga fel i ett CV?",
-      "Skrivfel, grammatikfel, datum som inte stämmer, uppgifter som står två gånger och gamla kontaktuppgifter. Ett annat fel är att skicka samma CV till alla jobb. Resumedones granskning hittar fel i stavning, grammatik och skiljetecken samt upprepade uppgifter. Kontrollera själv datum, kontaktuppgifter och om ditt CV passar jobbannonsen."
+      "Hur lång tid tar granskningen?",
+      "Cirka 10 sekunder. Inget ändras förrän du godkänner det."
+    ],
+    [
+      "Är AI bättre än en mänsklig korrekturläsare?",
+      "AI är snabbare och kontrollerar varje avsnitt på samma sätt. En människa är bättre på att bedöma ton, innebörd och om din erfarenhet passar jobbet. Använd båda för en viktig ansökan."
+    ],
+    [
+      "Kan jag använda ChatGPT för mitt CV?",
+      "Ja, men du måste klistra in texten, be om varje typ av kontroll och kopiera tillbaka rättningarna. I Resumedone görs de i själva CV:t, så layouten är densamma."
     ],
     [
       "Skrivs mitt CV om?",
@@ -167,16 +225,8 @@
       "Ja. Du kan ångra en rättning eller alla, och avvisa ett förslag du inte håller med om."
     ],
     [
-      "Kan jag använda ChatGPT för mitt CV?",
-      "Ja, men du måste klistra in texten, be om varje typ av kontroll och kopiera tillbaka rättningarna. I Resumedone görs de i själva CV:t, så layouten är densamma."
-    ],
-    [
-      "Vilka filer kan jag ladda upp?",
-      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- och HTML-filer, eller ett foto av ditt CV som JPG, PNG eller HEIC.",
-      [
-        "Inget CV än? Börja med en mall",
-        "/resume-templates"
-      ]
+      "Vilka är vanliga fel i ett CV?",
+      "Skrivfel, grammatikfel, datum som inte stämmer, uppgifter som står två gånger och gamla kontaktuppgifter. Ett annat fel är att skicka samma CV till alla jobb. Resumedones granskning hittar fel i stavning, grammatik och skiljetecken samt upprepade uppgifter. Kontrollera själv datum, kontaktuppgifter och om ditt CV passar jobbannonsen."
     ],
     [
       "Spelar stavfel i ett CV någon roll?",
@@ -188,7 +238,23 @@
     ],
     [
       "Är det samma sak som en ATS-kontroll?",
-      "Nej. En ATS-kontroll ger poäng för hur väl rekryteringssystem kan läsa ditt CV eller hur väl det passar en annons. Den här granskningen rättar språket: stavning, grammatik, skiljetecken och upprepningar. Du får inga ATS-poäng."
+      "Nej. En ATS-kontroll ger poäng för hur väl rekryteringssystem kan läsa ditt CV eller hur väl det passar en annons. Den här granskningen rättar språket: stavning, grammatik, skiljetecken och upprepningar. Du får inga ATS-poäng. För det har Resumedone separata ATS-poäng."
+    ],
+    [
+      "Är ett CV samma sak som en resume?",
+      "I Sverige säger man CV. I USA är en resume ett kort CV. Båda granskas på samma sätt, avsnitt för avsnitt."
+    ],
+    [
+      "Vilka filer kan jag ladda upp?",
+      "PDF-, Word- (DOC eller DOCX), ODT-, TXT-, RTF- och HTML-filer, eller ett foto av ditt CV som JPG, PNG eller HEIC.",
+      [
+        "Inget CV än? Börja med en mall",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Vad gör jag om jag hittar ett skrivfel efter att jag skickat mitt CV?",
+      "Är det litet, rätta filen inför nästa ansökan och gå vidare. Sitter det i telefonnumret, e-posten eller ett datum, skicka den rättade versionen med en kort mening."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Juridiskt meddelande"
       ]
     ],
-    "address": "Adress:"
+    "address": "Adress:",
+    "prices": "Exempelpriser. Sidfoten på webbplatsen visar dem för varje land."
   },
   "ui": {
     "skip": "Hoppa till innehållet",
@@ -435,8 +502,7 @@
           "Utvecklade och genomförde marknadsföringskampanjer över ",
           "digitala kanaler",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

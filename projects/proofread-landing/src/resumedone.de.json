@@ -1,7 +1,7 @@
 {
   "lang": "de",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Lebenslauf mit KI prüfen: Rechtschreibung & Grammatik | Resumedone",
   "description": "Lebenslauf mit KI prüfen: Rechtschreib-, Grammatik- und Kommafehler finden, jede Korrektur vorher und nachher sehen und direkt im Lebenslauf übernehmen.",
   "crumb": "Lebenslauf prüfen",
@@ -13,6 +13,11 @@
   "ctaUpload": "Lebenslauf hochladen",
   "ctaCreate": "Lebenslauf erstellen",
   "ctaHeader": "Loslegen",
+  "facts": [
+    "Rund 10 Sekunden",
+    "PDF, Word oder ein Foto",
+    "Nichts ändert sich, bevor Sie zustimmen"
+  ],
   "answer": {
     "h2": "Was macht die Lebenslauf-Korrektur von Resumedone?",
     "text": "Die Lebenslauf-Korrektur von Resumedone ist ein KI-Werkzeug, das den ganzen Lebenslauf auf Rechtschreibung, Grammatik, Zeichensetzung und doppelte Angaben prüft und die Korrekturen direkt im Dokument übernimmt. Jeder Hinweis nennt den Abschnitt, erklärt den Fehler und zeigt den Text vorher und nachher. Sie übernehmen die Korrekturen einzeln oder alle auf einmal und können sie rückgängig machen.",
@@ -70,81 +75,167 @@
     ]
   },
   "compare": {
-    "h2": "Lebenslauf-Korrektur, Rechtschreibprüfung oder KI-Chat?",
-    "intro": "Alle drei finden Tippfehler. Sie unterscheiden sich darin, was sie über Ihren Lebenslauf wissen und wie viel Arbeit bei Ihnen bleibt.",
+    "h2": "Lebenslauf-Korrektur, Rechtschreibprüfung, KI-Chat oder ein Mensch?",
+    "intro": "Alle vier finden Tippfehler. Sie unterscheiden sich im Tempo, darin, was sie über Sie wissen, und wie viel Arbeit bei Ihnen bleibt.",
     "cols": [
       "Resumedone Korrektur",
       "Rechtschreibprüfung",
-      "KI-Chat"
+      "KI-Chat",
+      "Menschliches Lektorat"
     ],
     "rows": [
       [
         "Wo die Korrektur landet",
         "In Ihrem Lebenslauf, das Layout bleibt",
         "In dem Text, den Sie tippen",
-        "In einer Antwort zum Kopieren"
+        "In einer Antwort zum Kopieren",
+        "In Kommentaren oder einer korrigierten Datei"
       ],
       [
         "Doppelte Fähigkeiten oder Adressangaben",
         "Jedes Mal geprüft",
         "Meist nicht geprüft",
-        "Wenn Sie danach fragen"
+        "Wenn Sie danach fragen",
+        "Fallen meist auf"
       ],
       [
         "Zeigt den betroffenen Abschnitt",
         "Ja",
         "Unterstreicht das Wort",
-        "Wenn Sie danach fragen"
+        "Wenn Sie danach fragen",
+        "Ja"
+      ],
+      [
+        "Dauer",
+        "Rund 10 Sekunden",
+        "Während Sie tippen",
+        "Sekunden, dazu das Zurückkopieren",
+        "Meist Stunden oder Tage"
       ],
       [
         "Am besten für",
         "Den fertigen Lebenslauf vor dem Versand",
         "Schreiben in jedem Programm",
-        "Das Umformulieren eines Satzes"
+        "Das Umformulieren eines Satzes",
+        "Ton, Aussage und Karrieretipps"
       ]
+    ],
+    "note": "Es geht um eine wichtige Bewerbung? Starten Sie zuerst die Prüfung und bitten Sie dann jemanden, dem Sie vertrauen, um einen zweiten Blick."
+  },
+  "checklist": {
+    "h2": "Checkliste: 10 Punkte für einen fehlerfreien Lebenslauf",
+    "intro": "Um die ersten fünf kümmern sich die Korrektur und Ihre Vorlage. Die anderen fünf brauchen Sie.",
+    "groups": [
+      [
+        "Das prüft die Korrektur",
+        [
+          "Rechtschreibung, auch in Überschriften und Positionen.",
+          "Grammatik und Zeichensetzung.",
+          "Fähigkeiten oder Adressangaben, die doppelt vorkommen."
+        ]
+      ],
+      [
+        "Das übernimmt Ihre Vorlage",
+        [
+          "Eine Schrift und ein Aufzählungszeichen auf jeder Seite.",
+          "Gleichmäßige Abstände zwischen den Abschnitten."
+        ]
+      ],
+      [
+        "Das prüfen Sie",
+        [
+          "Jede Zeile sagt, was Sie erreicht haben, nicht nur, wofür Sie zuständig waren.",
+          "Alle Daten stimmen und haben ein Format: „März 2022“ oder „03/2022“, nicht beides.",
+          "Leere Wörter sind weg. Ersetzen Sie „engagiert“ oder „erfolgreich“ durch ein Ergebnis.",
+          "Telefonnummer und E-Mail funktionieren. Probieren Sie beide aus.",
+          "Namen, Positionen und Zahlen sind wahr."
+        ]
+      ]
+    ],
+    "link": [
+      "Ihnen fehlen Ideen für die Formulierung?",
+      "Lebenslauf-Beispiele ansehen",
+      "/resume-samples"
     ]
   },
-  "yours": {
-    "h2": "Was Sie selbst prüfen müssen",
-    "intro": "Eine Korrektur sieht den Text, nicht Ihren Werdegang. Ob diese Angaben stimmen, kann sie nicht wissen:",
+  "hand": {
+    "h2": "So lesen Sie Ihren Lebenslauf selbst Korrektur",
+    "intro": "Sie wissen, was da stehen soll, deshalb überspringt das Auge die Fehler. Diese vier Gewohnheiten helfen.",
     "items": [
       [
-        "Fakten",
-        "Daten, Positionen, Zahlen und Firmennamen.",
-        [
-          "März 2022 - heute",
-          "14 Kunden",
-          "20 % mehr"
-        ]
+        "Vor dem Lesen warten",
+        "Lassen Sie den Lebenslauf ein paar Stunden oder bis zum nächsten Tag liegen. Danach lesen Sie ihn eher wie eine fremde Person."
       ],
       [
-        "Kontaktdaten",
-        "Rufen Sie die Nummer an und schicken Sie sich selbst eine E-Mail.",
-        [
-          "+49 30 23125 193",
-          "hannah.vogel@example.com"
-        ]
+        "Hinten anfangen",
+        "Lesen Sie die letzte Zeile zuerst und arbeiten Sie sich nach oben. So steht jede Zeile für sich."
       ],
       [
-        "Namen, die wie Tippfehler aussehen",
-        "Verwerfen Sie eine Korrektur, die ein Produkt, ein Werkzeug oder einen Nachnamen ändert.",
-        [
-          "Studio Nordbalken",
-          "Halden Rohe"
-        ]
+        "Auf eine Sache achten",
+        "Lesen Sie nur die Daten. Dann nur die Namen. Dann nur das erste Wort jeder Zeile."
       ],
       [
-        "Die Stellenanzeige",
-        "Verwenden Sie die Begriffe der Anzeige. Auch ein fehlerfreier Lebenslauf kann der falsche für die Stelle sein.",
+        "Die fertige Datei prüfen",
+        "Öffnen Sie die PDF- oder Word-Datei, die Sie verschicken, und lesen Sie sie noch einmal. Tun Sie das nach jeder Änderung."
+      ]
+    ],
+    "words": {
+      "h3": "Tippfehler, die echte Wörter sind",
+      "text": "Eine einfache Rechtschreibprüfung kann sie übersehen, weil jedes davon in einem anderen Satz richtig wäre.",
+      "cols": [
+        "Geschrieben",
+        "Gemeint"
+      ],
+      "rows": [
         [
-          "Senior Brand Designerin"
+          [
+            "",
+            "Seid",
+            " 2021 im Vertrieb"
+          ],
+          "Seit 2021 im Vertrieb"
         ],
         [
-          "Lebenslauf-Beispiele ansehen",
-          "/resume-samples"
+          [
+            "Ansprechpartner ",
+            "führ",
+            " Kunden"
+          ],
+          "Ansprechpartner für Kunden"
+        ],
+        [
+          [
+            "Team von acht Personen ",
+            "gleitet",
+            ""
+          ],
+          "Team von acht Personen geleitet"
+        ],
+        [
+          [
+            "Messe ",
+            "ihn",
+            " Köln organisiert"
+          ],
+          "Messe in Köln organisiert"
         ]
       ]
-    ]
+    }
+  },
+  "ats": {
+    "h2": "Keine Tippfehler mehr? Jetzt zur Stelle passend machen",
+    "intro": "Auch ein fehlerfreier Lebenslauf kann der falsche für die Stelle sein. Gehen Sie diese zwei Schritte bei jeder Bewerbung.",
+    "items": [
+      [
+        "ATS-Score prüfen",
+        "Sehen Sie, wie gut Ihr Lebenslauf zur Stelle passt und was fehlt."
+      ],
+      [
+        "An die Stelle anpassen",
+        "Legen Sie für jede Position eine Kopie mit den passenden Begriffen an. Behalten Sie nur, was stimmt. Das Original bleibt unverändert."
+      ]
+    ],
+    "note": "Starten Sie die Korrektur noch einmal, wenn Sie den Text angepasst haben."
   },
   "faq": [
     [
@@ -156,8 +247,16 @@
       "Ja. KI erkennt Rechtschreibfehler, falsche Fälle und doppelte Angaben gut. Ob Ihre Daten, Zahlen und Positionen stimmen, kann sie nicht wissen. Lesen Sie den Lebenslauf deshalb vor dem Versand einmal selbst."
     ],
     [
-      "Was sind häufige Fehler im Lebenslauf?",
-      "Tippfehler, Grammatikfehler, Daten, die nicht zusammenpassen, doppelte Angaben und alte Kontaktdaten. Ein weiterer Fehler ist, für jede Stelle denselben Lebenslauf zu schicken. Die Prüfung von Resumedone findet Fehler in Rechtschreibung, Grammatik und Zeichensetzung sowie doppelte Angaben. Prüfen Sie Daten, Kontaktdaten und den Bezug zur Stellenanzeige selbst."
+      "Wie lange dauert die Prüfung?",
+      "Rund 10 Sekunden. Nichts ändert sich, bevor Sie zustimmen."
+    ],
+    [
+      "Ist KI besser als ein menschliches Lektorat?",
+      "Sie ist schneller und prüft jeden Abschnitt gleich. Ein Mensch beurteilt besser, ob Ton und Aussage stimmen und ob Ihre Erfahrung zur Stelle passt. Nutzen Sie bei einer wichtigen Bewerbung beides."
+    ],
+    [
+      "Kann ich meinen Lebenslauf mit ChatGPT prüfen?",
+      "Ja, aber Sie müssen den Text einfügen, nach jeder Fehlerart fragen und die Korrekturen in Ihre Datei zurückkopieren. Bei Resumedone werden sie direkt im Lebenslauf übernommen, und das Layout bleibt gleich."
     ],
     [
       "Schreibt die Korrektur meinen Lebenslauf um?",
@@ -168,16 +267,8 @@
       "Ja. Sie können einzelne oder alle Korrekturen rückgängig machen und Vorschläge verwerfen, die Ihnen nicht passen."
     ],
     [
-      "Kann ich meinen Lebenslauf mit ChatGPT prüfen?",
-      "Ja, aber Sie müssen den Text einfügen, nach jeder Fehlerart fragen und die Korrekturen in Ihre Datei zurückkopieren. Bei Resumedone werden sie direkt im Lebenslauf übernommen, und das Layout bleibt gleich."
-    ],
-    [
-      "Welche Dateien kann ich hochladen?",
-      "PDF, Word (DOC oder DOCX), ODT, TXT, RTF und HTML oder ein Foto Ihres Lebenslaufs als JPG, PNG oder HEIC.",
-      [
-        "Noch kein Lebenslauf? Mit einer Vorlage beginnen",
-        "/resume-templates"
-      ]
+      "Was sind häufige Fehler im Lebenslauf?",
+      "Tippfehler, Grammatikfehler, Daten, die nicht zusammenpassen, doppelte Angaben und alte Kontaktdaten. Ein weiterer Fehler ist, für jede Stelle denselben Lebenslauf zu schicken. Die Prüfung von Resumedone findet Fehler in Rechtschreibung, Grammatik und Zeichensetzung sowie doppelte Angaben. Prüfen Sie Daten, Kontaktdaten und den Bezug zur Stellenanzeige selbst."
     ],
     [
       "Sind Rechtschreibfehler im Lebenslauf schlimm?",
@@ -189,7 +280,23 @@
     ],
     [
       "Ist das dasselbe wie ein ATS-Check?",
-      "Nein. Ein ATS-Check bewertet, wie gut eine Bewerbungssoftware den Lebenslauf lesen kann oder wie genau er zu einer Anzeige passt. Die Lebenslauf-Korrektur kümmert sich um die Sprache: Rechtschreibung, Grammatik, Zeichensetzung und doppelte Angaben. Resumedone vergibt dabei keine ATS-Punkte."
+      "Nein. Ein ATS-Check bewertet, wie gut eine Bewerbungssoftware den Lebenslauf lesen kann oder wie genau er zu einer Anzeige passt. Die Lebenslauf-Korrektur kümmert sich um die Sprache: Rechtschreibung, Grammatik, Zeichensetzung und doppelte Angaben. Resumedone vergibt dabei keine ATS-Punkte. Dafür hat Resumedone einen eigenen ATS-Score."
+    ],
+    [
+      "Ist ein CV dasselbe wie ein Lebenslauf?",
+      "Im deutschen Sprachraum ja. Beide werden auf dieselbe Weise geprüft, Abschnitt für Abschnitt."
+    ],
+    [
+      "Welche Dateien kann ich hochladen?",
+      "PDF, Word (DOC oder DOCX), ODT, TXT, RTF und HTML oder ein Foto Ihres Lebenslaufs als JPG, PNG oder HEIC.",
+      [
+        "Noch kein Lebenslauf? Mit einer Vorlage beginnen",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Was tun, wenn ich nach dem Absenden einen Tippfehler finde?",
+      "Ist er klein, korrigieren Sie die Datei für die nächste Bewerbung und haken Sie es ab. Steckt er in der Telefonnummer, der E-Mail oder einem Datum, schicken Sie die korrigierte Version mit einem kurzen Satz nach."
     ]
   ],
   "band": {
@@ -228,7 +335,8 @@
         "Impressum"
       ]
     ],
-    "address": "Adresse:"
+    "address": "Adresse:",
+    "prices": "Beispielpreise. In der Fußzeile der Website stehen die Preise für Ihr Land."
   },
   "ui": {
     "skip": "Zum Inhalt springen",
@@ -437,8 +545,7 @@
           "Onboarding animiert, mit ",
           "einem Rückgang",
           " der Absprungrate um 18 %."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

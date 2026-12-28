@@ -1,7 +1,7 @@
 {
   "lang": "lt",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "CV Tikrinimas su DI: Rašyba ir Gramatika",
   "description": "Patikrinkite CV su dirbtiniu intelektu. Raskite rašybos, gramatikos ir skyrybos klaidas ir pritaikykite taisymus tiesiai savo CV.",
   "crumb": "CV tikrinimas",
@@ -13,6 +13,11 @@
   "ctaUpload": "Įkelti savo CV",
   "ctaCreate": "Sukurti naują CV",
   "ctaHeader": "Pradėti",
+  "facts": [
+    "Apie 10 sekundžių",
+    "PDF, Word arba nuotrauka",
+    "Niekas nesikeičia, kol nepatvirtinate"
+  ],
   "answer": {
     "h2": "Ką daro Resumedone CV tikrinimas?",
     "text": "Resumedone CV tikrinimas yra dirbtinio intelekto įrankis, kuris patikrina visą CV: rašybą, gramatiką, skyrybą ir pasikartojančią informaciją. Taisymai atliekami pačiame CV. Prie kiekvienos klaidos matote, kurioje skiltyje ji yra, kas negerai ir kaip tekstas atrodo prieš ir po. Taisymus galite pritaikyti po vieną arba visus iš karto, taip pat atšaukti.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV tikrinimas, rašybos tikrintuvė ar DI pokalbis?",
-    "intro": "Visi trys randa rašybos klaidų. Skiriasi tai, ką jie žino apie jūsų CV ir kiek darbo lieka jums.",
+    "h2": "CV tikrinimas, rašybos tikrintuvė, DI pokalbis ar žmogus?",
+    "intro": "Visi keturi randa rašybos klaidų. Skiriasi greitis, tai, ką jie žino apie jus, ir kiek darbo lieka jums.",
     "cols": [
       "Resumedone tikrinimas",
       "Rašybos tikrintuvė",
-      "DI pokalbis"
+      "DI pokalbis",
+      "Korektorius (žmogus)"
     ],
     "rows": [
       [
         "Kur atliekamas taisymas",
         "Jūsų CV, dizainas nesikeičia",
         "Tekste, kurį rašote",
-        "Atsakyme, kurį kopijuojate"
+        "Atsakyme, kurį kopijuojate",
+        "Komentaruose arba pataisytame faile"
       ],
       [
         "Pasikartojantys įgūdžiai ar adresas",
         "Tikrinama visada",
         "Paprastai ne",
-        "Jei paprašote"
+        "Jei paprašote",
+        "Paprastai pastebimi"
       ],
       [
         "Rodo skiltį, kurioje yra klaida",
         "Taip",
         "Pabraukia žodį",
-        "Jei paprašote"
+        "Jei paprašote",
+        "Taip"
+      ],
+      [
+        "Laikas",
+        "Apie 10 sekundžių",
+        "Rašant",
+        "Kelios sekundės ir kopijavimas atgal",
+        "Paprastai valandos arba dienos"
       ],
       [
         "Labiausiai tinka",
         "Visam CV prieš siunčiant",
         "Rašyti bet kurioje programėlėje",
-        "Sakiniui perfrazuoti"
+        "Sakiniui perfrazuoti",
+        "Tonas, prasmė ir karjeros patarimai"
+      ]
+    ],
+    "note": "Ar ši paraiška svarbi? Pirmiausia paleiskite tikrinimą, tada paprašykite perskaityti žmogaus, kuriuo pasitikite."
+  },
+  "checklist": {
+    "h2": "CV tikrinimo sąrašas: 10 dalykų",
+    "intro": "Pirmais penkiais pasirūpina tikrinimas ir šablonas. Kitiems penkiems reikia jūsų.",
+    "groups": [
+      [
+        "Tikrinimas peržiūri",
+        [
+          "Rašybą, taip pat antraštėse ir pareigų pavadinimuose.",
+          "Gramatiką ir skyrybą.",
+          "Įgūdžius ar adreso duomenis, įrašytus du kartus."
+        ]
+      ],
+      [
+        "Šablonas pasirūpina",
+        [
+          "Vienu šriftu ir vienu sąrašo ženklu kiekviename puslapyje.",
+          "Vienodais tarpais tarp skilčių."
+        ]
+      ],
+      [
+        "Jūs patikrinate",
+        [
+          "Kiekviena eilutė sako, ką padarėte, o ne kokios buvo jūsų pareigos.",
+          "Visos datos teisingos ir vieno formato: „2022 m. kovas“ arba „2022-03“, ne abi.",
+          "Tuščių žodžių neliko. Vietoj „atsakingas“ ar „sėkmingai“ parašykite rezultatą.",
+          "Telefonas ir el. paštas veikia. Išbandykite abu.",
+          "Vardai, pareigos ir skaičiai yra tikri."
+        ]
+      ]
+    ],
+    "link": [
+      "Reikia idėjų savo eilutėms?",
+      "Žiūrėti CV pavyzdžius",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Kaip pačiam patikrinti savo CV",
+    "intro": "Žinote, ką norėjote parašyti, todėl akis peršoka klaidas. Šie keturi įpročiai padeda jas pamatyti.",
+    "items": [
+      [
+        "Prieš skaitydami palaukite",
+        "Atidėkite CV kelioms valandoms arba iki kitos dienos. Tada jį skaitysite labiau kaip nepažįstamasis."
+      ],
+      [
+        "Pradėkite nuo galo",
+        "Pirmiausia perskaitykite paskutinę eilutę ir kilkite aukštyn. Taip kiekviena eilutė suprantama atskirai."
+      ],
+      [
+        "Vienu metu ieškokite vieno dalyko",
+        "Skaitykite tik datas. Tada tik vardus. Tada tik pirmą kiekvienos eilutės žodį."
+      ],
+      [
+        "Patikrinkite galutinį failą",
+        "Atidarykite PDF ar Word failą, kurį siųsite, ir perskaitykite dar kartą. Darykite tai po kiekvieno pakeitimo."
       ]
     ]
   },
-  "yours": {
-    "h2": "Ką vis tiek turite patikrinti patys",
-    "intro": "Tikrinimas mato tekstą, o ne jūsų karjerą. Jis negali žinoti, ar tai klaidinga:",
+  "ats": {
+    "h2": "Klaidų nebeliko? Dabar pritaikykite CV darbui",
+    "intro": "Ir CV be klaidų gali netikti konkrečiam darbui. Kiekvienai paraiškai atlikite šiuos du žingsnius.",
     "items": [
       [
-        "Faktai",
-        "Datos, pareigos, skaičiai ir įmonių pavadinimai.",
-        [
-          "2022 kov - Dabar",
-          "UI/UX dizainerė"
-        ]
+        "Pažiūrėkite ATS balą",
+        "Sužinokite, kiek CV atitinka darbą ir ko trūksta."
       ],
       [
-        "Kontaktai",
-        "Paskambinkite numeriu ir išsiųskite sau laišką.",
-        [
-          "+370 612 30000",
-          "greta.kazlauskaite@example.com"
-        ]
-      ],
-      [
-        "Vardai, panašūs į klaidas",
-        "Atmeskite taisymą, kuris keičia produkto, programos pavadinimą ar pavardę.",
-        [
-          "Studija Šiaurė",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Darbo skelbimas",
-        "Vartokite skelbimo žodžius. Net CV be klaidų gali netikti tam darbui.",
-        [
-          "Meno vadovė"
-        ],
-        [
-          "Žiūrėti CV pavyzdžius",
-          "/resume-samples"
-        ]
+        "Pritaikykite jį darbui",
+        "Kiekvienoms pareigoms pasidarykite CV kopiją su tinkamais raktažodžiais. Palikite tik tai, kas tiesa. Originalas nesikeičia."
       ]
-    ]
+    ],
+    "note": "Pritaikę tekstą, paleiskite tikrinimą dar kartą."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Taip. DI gerai randa rašybos klaidas, vienaskaitos ir daugiskaitos klaidas, praleistus žodžius ir du kartus pateiktą informaciją. Jis nežino, ar datos, skaičiai ir pareigos teisingi, todėl prieš siųsdami perskaitykite CV patys."
     ],
     [
-      "Kokios yra dažnos CV klaidos?",
-      "Rašybos ir gramatikos klaidos, nesutampančios datos, du kartus įrašyta informacija ir seni kontaktiniai duomenys. Dar viena klaida: siųsti tą patį CV į visas darbo vietas. Resumedone tikrinimas randa rašybos, gramatikos ir skyrybos klaidas bei pasikartojančią informaciją. Datas, kontaktinius duomenis ir atitikimą darbo skelbimui patikrinkite patys."
+      "Kiek trunka tikrinimas?",
+      "Apie 10 sekundžių. Niekas nesikeičia, kol nepatvirtinate."
+    ],
+    [
+      "Ar DI geresnis už korektorių žmogų?",
+      "Jis greitesnis ir kiekvieną skiltį tikrina vienodai. Žmogus geriau įvertina toną, prasmę ir tai, ar jūsų patirtis tinka darbui. Svarbiai paraiškai naudokite abu."
+    ],
+    [
+      "Ar galiu patikrinti CV su ChatGPT?",
+      "Taip, bet reikia įklijuoti tekstą, paprašyti kiekvieno patikrinimo ir nukopijuoti taisymus atgal. Resumedone jie atliekami pačiame CV, todėl dizainas nesikeičia."
     ],
     [
       "Ar tikrinimas perrašys mano CV?",
@@ -167,16 +225,8 @@
       "Taip. Galite atšaukti vieną taisymą arba visus ir atmesti pasiūlymą, su kuriuo nesutinkate."
     ],
     [
-      "Ar galiu patikrinti CV su ChatGPT?",
-      "Taip, bet reikia įklijuoti tekstą, paprašyti kiekvieno patikrinimo ir nukopijuoti taisymus atgal. Resumedone jie atliekami pačiame CV, todėl dizainas nesikeičia."
-    ],
-    [
-      "Kokius failus galiu įkelti?",
-      "PDF, Word (DOC arba DOCX), ODT, TXT, RTF ir HTML failus arba CV nuotrauką JPG, PNG ar HEIC formatu.",
-      [
-        "Dar neturite CV? Pradėkite nuo šablono",
-        "/resume-templates"
-      ]
+      "Kokios yra dažnos CV klaidos?",
+      "Rašybos ir gramatikos klaidos, nesutampančios datos, du kartus įrašyta informacija ir seni kontaktiniai duomenys. Dar viena klaida: siųsti tą patį CV į visas darbo vietas. Resumedone tikrinimas randa rašybos, gramatikos ir skyrybos klaidas bei pasikartojančią informaciją. Datas, kontaktinius duomenis ir atitikimą darbo skelbimui patikrinkite patys."
     ],
     [
       "Ar rašybos klaidos CV svarbios?",
@@ -188,7 +238,23 @@
     ],
     [
       "Ar tai tas pats, kas ATS tikrinimas?",
-      "Ne. ATS tikrinimas vertina, kaip gerai atrankos programa nuskaito CV arba kiek jis atitinka skelbimą. Šis tikrinimas taiso kalbą: rašybą, gramatiką, skyrybą ir pasikartojimus. ATS balo jis neteikia."
+      "Ne. ATS tikrinimas vertina, kaip gerai atrankos programa nuskaito CV arba kiek jis atitinka skelbimą. Šis tikrinimas taiso kalbą: rašybą, gramatiką, skyrybą ir pasikartojimus. ATS balo jis neteikia. Tam Resumedone turi atskirą ATS balą."
+    ],
+    [
+      "Ar CV ir gyvenimo aprašymas yra tas pats?",
+      "Taip. Abu tikrinami vienodai, skiltis po skilties."
+    ],
+    [
+      "Kokius failus galiu įkelti?",
+      "PDF, Word (DOC arba DOCX), ODT, TXT, RTF ir HTML failus arba CV nuotrauką JPG, PNG ar HEIC formatu.",
+      [
+        "Dar neturite CV? Pradėkite nuo šablono",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Ką daryti, jei klaidą radau jau išsiuntęs CV?",
+      "Jei ji nedidelė, pataisykite failą kitai paraiškai ir judėkite toliau. Jei ji telefono numeryje, el. pašte ar datoje, nusiųskite pataisytą versiją su vienu trumpu sakiniu."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Teisinis pranešimas"
       ]
     ],
-    "address": "Adresas:"
+    "address": "Adresas:",
+    "prices": "Kainos pateiktos kaip pavyzdys. Svetainės poraštėje jos rodomos pagal šalį."
   },
   "ui": {
     "skip": "Pereiti prie turinio",
@@ -435,8 +502,7 @@
           "Rinkodaros kampanijų kūrimas ir vykdymas ",
           "skaitmeniniais kanalais",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

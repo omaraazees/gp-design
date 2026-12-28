@@ -1,7 +1,7 @@
 {
   "lang": "nl",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Cv nakijken met AI: Spelling en Grammatica",
   "description": "Laat je cv nakijken door AI. Vind fouten in spelling, grammatica en leestekens, zie elke verbetering ervoor en erna, en pas die toe in je cv.",
   "crumb": "Cv nakijken",
@@ -13,6 +13,11 @@
   "ctaUpload": "Mijn cv uploaden",
   "ctaCreate": "Nieuw cv maken",
   "ctaHeader": "Aan de slag",
+  "facts": [
+    "Ongeveer 10 seconden",
+    "PDF, Word of een foto",
+    "Er verandert niets zonder jouw akkoord"
+  ],
   "answer": {
     "h2": "Wat doet de cv-controle van Resumedone?",
     "text": "De cv-controle van Resumedone is een AI-tool die een heel cv nakijkt op spelling, grammatica, leestekens en dubbele gegevens, en de verbeteringen in het cv zelf doorvoert. Bij elke fout zie je in welk onderdeel die staat, wat er mis is en hoe de tekst ervoor en erna luidt. Je past verbeteringen één voor één of allemaal tegelijk toe en kunt ze ongedaan maken.",
@@ -70,80 +75,167 @@
     ]
   },
   "compare": {
-    "h2": "Cv-controle, spellingcontrole of AI-chat?",
-    "intro": "Alle drie vinden typefouten. Het verschil zit in wat ze van je cv weten en hoeveel werk jij nog hebt.",
+    "h2": "Cv-controle, spellingcontrole, AI-chat of een mens?",
+    "intro": "Alle vier vinden typefouten. Het verschil zit in de snelheid, in wat ze van je weten en in hoeveel werk jij nog hebt.",
     "cols": [
       "Resumedone-controle",
       "Spellingcontrole",
-      "AI-chat"
+      "AI-chat",
+      "Menselijke corrector"
     ],
     "rows": [
       [
         "Waar de verbetering komt",
         "In je cv, de opmaak blijft",
         "In de tekst die je typt",
-        "In een antwoord dat je kopieert"
+        "In een antwoord dat je kopieert",
+        "In opmerkingen of een verbeterd bestand"
       ],
       [
         "Dubbele vaardigheden of adres",
         "Altijd gecontroleerd",
         "Meestal niet",
-        "Als je erom vraagt"
+        "Als je erom vraagt",
+        "Vallen meestal op"
       ],
       [
         "Toont het onderdeel met de fout",
         "Ja",
         "Onderstreept het woord",
-        "Als je erom vraagt"
+        "Als je erom vraagt",
+        "Ja"
+      ],
+      [
+        "Tijd",
+        "Ongeveer 10 seconden",
+        "Terwijl je typt",
+        "Seconden, plus terugkopiëren",
+        "Meestal uren of dagen"
       ],
       [
         "Geschikt voor",
         "Een heel cv voor je het verstuurt",
         "Typen in elke app",
-        "Een zin anders schrijven"
+        "Een zin anders schrijven",
+        "Toon, betekenis en loopbaanadvies"
       ]
+    ],
+    "note": "Gaat het om een belangrijke sollicitatie? Doe eerst de controle en vraag daarna iemand die je vertrouwt om mee te lezen."
+  },
+  "checklist": {
+    "h2": "Checklist: 10 punten om je cv na te kijken",
+    "intro": "De controle en je sjabloon regelen de eerste vijf. Voor de andere vijf ben jij nodig.",
+    "groups": [
+      [
+        "De controle kijkt naar",
+        [
+          "Spelling, ook in koppen en functietitels.",
+          "Grammatica en leestekens.",
+          "Vaardigheden of adresgegevens die dubbel staan."
+        ]
+      ],
+      [
+        "Je sjabloon regelt",
+        [
+          "Eén lettertype en één soort opsommingsteken op elke pagina.",
+          "Gelijke ruimte tussen de onderdelen."
+        ]
+      ],
+      [
+        "Jij controleert",
+        [
+          "Elke regel zegt wat je hebt gedaan, niet wat je taken waren.",
+          "Alle datums kloppen en hebben één notatie: ‘mrt 2022’ of ‘03/2022’, niet allebei.",
+          "Lege woorden zijn weg. Vervang ‘gedreven’ of ‘succesvol’ door een resultaat.",
+          "Je telefoonnummer en e-mailadres werken. Probeer ze allebei.",
+          "Namen, functietitels en cijfers zijn waar."
+        ]
+      ]
+    ],
+    "link": [
+      "Ideeën nodig voor je zinnen?",
+      "Bekijk cv-voorbeelden",
+      "/resume-samples"
     ]
   },
-  "yours": {
-    "h2": "Wat je zelf moet nakijken",
-    "intro": "Een controle ziet de tekst, niet je loopbaan. Of dit klopt, weet alleen jij:",
+  "hand": {
+    "h2": "Zo kijk je je cv zelf na",
+    "intro": "Je weet wat je wilde schrijven, dus je oog slaat de fouten over. Met deze vier gewoontes zie je ze wel.",
     "items": [
       [
-        "Feiten",
-        "Datums, functietitels, cijfers en bedrijfsnamen.",
-        [
-          "mrt 2022 - tot heden",
-          "UI/UX Designer"
-        ]
+        "Wacht voor je leest",
+        "Leg je cv een paar uur weg, of tot de volgende dag. Dan lees je het meer zoals een vreemde."
       ],
       [
-        "Contactgegevens",
-        "Bel het nummer en stuur jezelf een e-mail.",
-        [
-          "+31 20 1230000",
-          "emma.devries@example.com"
-        ]
+        "Begin achteraan",
+        "Lees eerst de laatste regel en werk naar boven. Zo staat elke regel op zichzelf."
       ],
       [
-        "Namen die op typefouten lijken",
-        "Negeer een verbetering die een product, programma of achternaam verandert.",
-        [
-          "Studio Noorderlicht",
-          "Halden Rowe"
-        ]
+        "Let op één ding tegelijk",
+        "Lees alleen de datums. Dan alleen de namen. Dan alleen het eerste woord van elke regel."
       ],
       [
-        "De vacature",
-        "Gebruik de woorden uit de vacature. Een cv zonder fouten kan nog steeds niet bij de baan passen.",
+        "Controleer het eindbestand",
+        "Open de pdf of het Word-bestand dat je verstuurt en lees het nog eens. Doe dit na elke wijziging."
+      ]
+    ],
+    "words": {
+      "h3": "Typefouten die echte woorden zijn",
+      "text": "Een simpele spellingcontrole kan ze goedkeuren, omdat elk woord in een andere zin klopt.",
+      "cols": [
+        "Je schreef",
+        "Je bedoelde"
+      ],
+      "rows": [
         [
-          "Art Director"
+          [
+            "Werkte met grote ",
+            "kanten",
+            ""
+          ],
+          "Werkte met grote klanten"
         ],
         [
-          "Bekijk cv-voorbeelden",
-          "/resume-samples"
+          [
+            "Team van acht mensen ",
+            "geleidt",
+            ""
+          ],
+          "Team van acht mensen geleid"
+        ],
+        [
+          [
+            "",
+            "Hart",
+            " gewerkt aan de webshop"
+          ],
+          "Hard gewerkt aan de webshop"
+        ],
+        [
+          [
+            "Contact ",
+            "mat",
+            " leveranciers"
+          ],
+          "Contact met leveranciers"
         ]
       ]
-    ]
+    }
+  },
+  "ats": {
+    "h2": "Geen typefouten meer? Stem je cv nu af op de baan",
+    "intro": "Een foutloos cv kan toch het verkeerde zijn voor de baan. Doe deze twee stappen bij elke sollicitatie.",
+    "items": [
+      [
+        "Bekijk je ATS-score",
+        "Zie hoe goed je cv bij de vacature past en wat er ontbreekt."
+      ],
+      [
+        "Pas het aan de baan aan",
+        "Maak voor elke functie een kopie van je cv met de juiste trefwoorden. Laat alleen staan wat waar is. Je origineel blijft hetzelfde."
+      ]
+    ],
+    "note": "Doe de controle opnieuw nadat je de tekst hebt aangepast."
   },
   "faq": [
     [
@@ -155,8 +247,16 @@
       "Ja. AI is goed in spelling, enkelvoud en meervoud, ontbrekende woorden en gegevens die dubbel staan. Of je datums, cijfers en functietitels kloppen weet AI niet, dus lees je cv zelf nog eens voor je het verstuurt."
     ],
     [
-      "Wat zijn veelgemaakte fouten in een cv?",
-      "Typefouten, grammaticafouten, datums die niet kloppen, gegevens die er twee keer staan en oude contactgegevens. Nog een fout: hetzelfde cv naar elke vacature sturen. De controle van Resumedone vindt fouten in spelling, grammatica en leestekens en dubbele gegevens. Controleer zelf de datums, je contactgegevens en of je cv bij de vacature past."
+      "Hoe lang duurt de controle?",
+      "Ongeveer 10 seconden. Er verandert niets zonder jouw akkoord."
+    ],
+    [
+      "Is AI beter dan een menselijke corrector?",
+      "AI is sneller en controleert elk onderdeel op dezelfde manier. Een mens beoordeelt beter of de toon en de betekenis kloppen en of je ervaring bij de baan past. Gebruik ze allebei voor een belangrijke sollicitatie."
+    ],
+    [
+      "Kan ik mijn cv nakijken met ChatGPT?",
+      "Dat kan, maar je plakt de tekst erin, vraagt om elke soort controle en kopieert de verbeteringen terug. In Resumedone gebeurt dat in het cv zelf, dus de opmaak blijft hetzelfde."
     ],
     [
       "Wordt mijn cv herschreven?",
@@ -167,16 +267,8 @@
       "Ja. Dat kan met één verbetering of met alle, en een voorstel waar je het niet mee eens bent kun je negeren."
     ],
     [
-      "Kan ik mijn cv nakijken met ChatGPT?",
-      "Dat kan, maar je plakt de tekst erin, vraagt om elke soort controle en kopieert de verbeteringen terug. In Resumedone gebeurt dat in het cv zelf, dus de opmaak blijft hetzelfde."
-    ],
-    [
-      "Welke bestanden kan ik uploaden?",
-      "PDF-, Word- (DOC of DOCX), ODT-, TXT-, RTF- en HTML-bestanden, of een foto van je cv als JPG, PNG of HEIC.",
-      [
-        "Nog geen cv? Begin met een sjabloon",
-        "/resume-templates"
-      ]
+      "Wat zijn veelgemaakte fouten in een cv?",
+      "Typefouten, grammaticafouten, datums die niet kloppen, gegevens die er twee keer staan en oude contactgegevens. Nog een fout: hetzelfde cv naar elke vacature sturen. De controle van Resumedone vindt fouten in spelling, grammatica en leestekens en dubbele gegevens. Controleer zelf de datums, je contactgegevens en of je cv bij de vacature past."
     ],
     [
       "Zijn spelfouten in een cv erg?",
@@ -188,7 +280,23 @@
     ],
     [
       "Is dit hetzelfde als een ATS-check?",
-      "Nee. Een ATS-check geeft een score voor hoe goed wervingssoftware je cv leest of hoe goed het bij een vacature past. Deze controle verbetert de taal: spelling, grammatica, leestekens en herhalingen. Je krijgt geen ATS-score."
+      "Nee. Een ATS-check geeft een score voor hoe goed wervingssoftware je cv leest of hoe goed het bij een vacature past. Deze controle verbetert de taal: spelling, grammatica, leestekens en herhalingen. Je krijgt geen ATS-score. Daarvoor heeft Resumedone een aparte ATS-score."
+    ],
+    [
+      "Is een cv hetzelfde als een resume?",
+      "In Nederland en België wel. In Amerika is een resume een kort cv. Beide worden op dezelfde manier gecontroleerd, onderdeel voor onderdeel."
+    ],
+    [
+      "Welke bestanden kan ik uploaden?",
+      "PDF-, Word- (DOC of DOCX), ODT-, TXT-, RTF- en HTML-bestanden, of een foto van je cv als JPG, PNG of HEIC.",
+      [
+        "Nog geen cv? Begin met een sjabloon",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Wat als ik na het versturen een typefout vind?",
+      "Is het een kleine, verbeter dan je bestand voor de volgende sollicitatie en laat het los. Staat de fout in je telefoonnummer, e-mailadres of een datum, stuur dan de verbeterde versie met één korte zin."
     ]
   ],
   "band": {
@@ -227,7 +335,8 @@
         "Juridische informatie"
       ]
     ],
-    "address": "Adres:"
+    "address": "Adres:",
+    "prices": "Voorbeeldprijzen. In de voettekst van de site staan ze per land."
   },
   "ui": {
     "skip": "Naar de inhoud",
@@ -435,8 +544,7 @@
           "Ontwikkeling en uitvoering van marketingcampagnes via ",
           "digitale kanalen",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

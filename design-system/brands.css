@@ -51,3 +51,14 @@
   --badge-bg: var(--elegantcv-canvas);
   --badge-text: var(--elegantcv-link-hover);
 }
+/* Dream Resume: blue and orange as in the live hero. Text on the orange is dark, because white on it is 2.1:1. */
+[data-brand="dream-resume"] {
+  --cta-radius: 6px;
+  --headline-accent: var(--dreamresume-accent);
+  --cta-bg: var(--start-cta);
+  --cta-2-bg: var(--dreamresume-accent);
+  --cta-2-bg-hover: color-mix(in oklch, var(--dreamresume-accent) 94%, black);
+  --cta-2-text: var(--wordmark);
+  --badge-bg: var(--chip-active);
+  --badge-text: var(--start-cta);
+}

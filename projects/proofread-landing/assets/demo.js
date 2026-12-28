@@ -234,13 +234,15 @@ const crops = () => document.querySelectorAll("[data-crop]").forEach((crop) => {
   const y = Math.min(c.top - p.top, (c.top + n.top) / 2 - (m.top + m.bottom) / 2);
   page.style.translate = `${x / zoom}px ${y / zoom}px`;
 });
-// The same for the resume in the comparison, where only the side can be wrong.
+// The same for the resume in the comparison. The word stays in the upper half, above the note.
 const compared = () => document.querySelectorAll(".c-cv").forEach((frame) => {
   const page = frame.querySelector(".bp"), zoom = +getComputedStyle(page).zoom || 1;
   page.style.translate = "";
   const c = frame.getBoundingClientRect(), m = frame.querySelector(".c-word").getBoundingClientRect(), p = page.getBoundingClientRect();
-  if (m.left >= c.left + 24 && m.right <= c.right - 24) return;
-  page.style.translate = `${Math.max(c.right - p.right, Math.min(c.left - p.left, (c.left + c.right) / 2 - (m.left + m.right) / 2)) / zoom}px 0`;
+  const side = m.left < c.left + 24 || m.right > c.right - 24, y = m.top < c.top + 48 || m.bottom > c.top + c.height / 2 ? c.top + 110 - m.top : 0;
+  if (!side && !y) return;
+  const x = side ? Math.max(c.right - p.right, Math.min(c.left - p.left, (c.left + c.right) / 2 - (m.left + m.right) / 2)) : 0;
+  page.style.translate = `${x / zoom}px ${y / zoom}px`;
 });
 const fit = () => { crops(); compared(); };
 addEventListener("resize", fit);

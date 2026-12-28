@@ -1,7 +1,9 @@
 {
   "lang": "en",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
+  "order": ["answer", "checks", "steps", "compare", "checklist", "hand", "ats", "faq"],
+  "icons": ["clock", "arrow-up", "magnifying-glass", "file-text"],
   "title": "AI Resume Proofreader & Grammar Checker | Resumedone",
   "description": "Proofread your resume with AI. Find spelling, grammar and punctuation mistakes, see each fix before and after, and apply it in the resume itself.",
   "crumb": "Resume proofreader",
@@ -10,6 +12,7 @@
   "ctaUpload": "Upload my resume",
   "ctaCreate": "Create new resume",
   "ctaHeader": "Get started",
+  "facts": ["About 10 seconds", "PDF, Word or a photo", "Nothing changes until you approve it"],
   "answer": {
     "h2": "What does the Resumedone resume proofreader do?",
     "text": "The Resumedone resume proofreader is an AI tool that checks a whole resume for spelling, grammar, punctuation and repeated details, then applies the corrections inside the resume. Every issue names the section it is in, says what is wrong and shows the text before and after. You apply fixes one by one or all at once, and you can undo them.",
@@ -30,7 +33,7 @@
       {
         "type": "grammar",
         "title": "Grammar that breaks in bullet points",
-        "text": "Resume lines are fragments, so articles and plurals go missing. Each fix says why the text changes.",
+        "text": "Resume lines are short, so a missing plural or a wrong verb tense is easy to overlook. Each fix says why the text changes.",
         "issue": 3
       },
       {
@@ -51,36 +54,101 @@
     ]
   },
   "compare": {
-    "h2": "Resume proofreader, spell checker or AI chat?",
-    "intro": "All three find typos. They differ in what they know about your resume and in how much work is left for you.",
-    "cols": ["Resumedone proofreader", "Spell checker", "AI chat"],
+    "h2": "Resume proofreader, spell checker, AI chat or a human?",
+    "intro": "All four can find typos. They differ in speed, in what they know about you and in how much work is left for you.",
+    "cols": ["Resumedone proofreader", "Spell checker", "AI chat", "Human proofreader"],
     "rows": [
-      ["Where the fix goes", "Into your resume, the layout stays", "Into the text you typed", "Into a reply you copy back"],
-      ["Repeated skills or address details", "Checked every time", "Usually not checked", "If you ask for it"],
-      ["Shows which section has the issue", "Yes", "Underlines the word", "If you ask for it"],
-      ["Best for", "A full resume before you send it", "Typing in any app", "Rewording a sentence"]
-    ]
+      ["Where the fix goes", "Into your resume, the layout stays", "Into the text you typed", "Into a reply you copy back", "Into comments or a corrected file"],
+      ["Repeated skills or address details", "Checked every time", "Usually not checked", "If you ask for it", "Usually noticed"],
+      ["Shows which section has the issue", "Yes", "Underlines the word", "If you ask for it", "Yes"],
+      ["Time", "About 10 seconds", "As you type", "Seconds, plus copying it back", "Usually hours or days"],
+      ["Best for", "A full resume before you send it", "Typing in any app", "Rewording a sentence", "Tone, meaning and career advice"]
+    ],
+    "note": "Applying for an important job? Run the check first, then ask someone you trust to read it."
   },
-  "yours": {
-    "h2": "What you still need to check yourself",
-    "intro": "A proofreader sees the text, not your career. It cannot know that these are wrong:",
+  "checklist": {
+    "h2": "Resume proofreading checklist: 10 things to check",
+    "intro": "The proofreader and your template take care of the first five. The other five need you.",
+    "groups": [
+      [
+        "The proofreader checks",
+        ["Spelling, including headings and job titles.", "Grammar and punctuation.", "Skills or address details listed twice."]
+      ],
+      [
+        "Your template takes care of",
+        ["One font and one bullet style on every page.", "Even spacing between sections."]
+      ],
+      [
+        "You check",
+        ["Each line says what you did, not what your duties were.", "All dates are correct and use one format: “Mar 2022” or “03/2022”, not both.", "Empty words are gone. Replace “diligently” or “successfully” with a result.", "Your phone number and email work. Try both.", "Names, job titles and figures are true."]
+      ]
+    ],
+    "link": ["Need ideas for your lines?", "See resume samples", "/resume-samples"]
+  },
+  "hand": {
+    "h2": "How to proofread your resume by hand",
+    "intro": "You know what you wanted to write, so your eye skips the mistakes. These four habits help you see them.",
     "items": [
-      ["Facts", "Dates, job titles, figures and company names.", ["Mar 2022 - Present", "14 clients", "20% lift"]],
-      ["Contact details", "Call the number and send yourself an email.", ["+1 (212) 555-0193", "emily.carter@example.com"]],
-      ["Names that look like typos", "Dismiss a fix that changes a product, tool or surname.", ["Northbeam Studio", "Halden Rowe"]],
-      ["The job ad", "Match your wording to the ad. A clean resume can still be the wrong one for the job.", ["Senior Brand Designer"], ["See resume samples", "/resume-samples"]]
-    ]
+      ["Wait before you read", "Leave the resume for a few hours, or until the next day. You will read it more like a stranger."],
+      ["Start at the end", "Read the last line first and work your way up. Each line then stands on its own."],
+      ["Look for one thing at a time", "Read only the dates. Then only the names. Then only the first word of each line."],
+      ["Check the final file", "Open the PDF or Word file you will send and read it once more. Do this after every change."]
+    ],
+    "words": {
+      "h3": "Typos that are real words",
+      "text": "A basic spell checker can accept these, because each one is a correct word in another sentence.",
+      "cols": ["You wrote", "You meant"],
+      "rows": [
+        [
+          ["Account ", "manger", ""],
+          "Account manager"
+        ],
+        [
+          ["", "Lead", " a team in 2023"],
+          "Led a team in 2023"
+        ],
+        [
+          ["My ", "roll", " in the project"],
+          "My role in the project"
+        ],
+        [
+          ["Helped the team not to ", "loose", " clients"],
+          "Helped the team not to lose clients"
+        ]
+      ]
+    }
+  },
+  "ats": {
+    "h2": "No more typos? Now match it to the job",
+    "intro": "A correct resume can still be the wrong one for the job. Do these two steps for each application.",
+    "items": [
+      ["Check your ATS score", "See how well your resume matches the job and what is missing."],
+      ["Adapt it to the job", "Make a copy of your resume for each job title, with the right keywords. Keep only what is true. Your original stays the same."]
+    ],
+    "note": "Run the proofreader again after you adapt the text."
   },
   "faq": [
     ["How do I proofread my resume?", "Finish the content first, then come back to it after a break. Read for one type of mistake at a time: spelling, then verb tenses, then dates. Run an automatic check for what you missed, and read names, numbers and contact details yourself. Check again each time you change the text for a new job."],
-    ["Can AI proofread my resume?", "Yes. AI is good at spelling, missing articles, singular and plural, and details that appear twice. It cannot check whether your dates, figures and job titles are true, so read the resume once yourself before you send it."],
-    ["What are common resume mistakes?", "Typos, grammar errors, dates that do not match, details listed twice and old contact details. Another one is sending the same resume to every job. The Resumedone proofreader finds errors in spelling, grammar and punctuation, and repeated details. Check the dates, the contact details and the fit with the job ad yourself."],
+    ["Can AI proofread my resume?", "Yes. AI is good at spelling, verb tenses, singular and plural, and details that appear twice. It cannot check whether your dates, figures and job titles are true, so read the resume once yourself before you send it."],
+    ["How long does the check take?", "About 10 seconds. Nothing changes until you approve it."],
+    ["Is AI better than a human proofreader?", "It is faster, and it checks every section the same way. A human is better at judging tone, meaning and whether your experience fits the job. For an important application, use both."],
+    ["Can I use ChatGPT to proofread my resume?", "You can, but you paste the text in, ask for each type of check and copy the corrections back into your file. In Resumedone the fixes are applied in the resume itself, so the layout stays as it is."],
     ["Will the proofreader rewrite my resume?", "No. It corrects mistakes and removes repeated details. You see the text before and after each fix, and nothing changes until you apply it."],
     ["Can I undo a fix?", "Yes. You can undo a single fix or all of them, and you can dismiss a suggestion you do not agree with."],
-    ["Can I use ChatGPT to proofread my resume?", "You can, but you paste the text in, ask for each type of check and copy the corrections back into your file. In Resumedone the fixes are applied in the resume itself, so the layout stays as it is."],
-    ["Which files can I upload?", "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC.", ["No resume yet? Start with a template", "/resume-templates"]],
-    ["Do spelling mistakes on a resume matter?", "Yes. In a study published in 2023, 445 recruiters in Belgium rated fictional resumes. With five spelling errors the chance of an interview was 18.5 percentage points lower than with none, and with two errors it was 7.3 points lower.", ["Source: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]],
-    ["Is a resume proofreader the same as an ATS resume checker?", "No. An ATS resume checker scores how well hiring software can read a resume or how closely it matches a job ad. A resume proofreader corrects the language: spelling, grammar, punctuation and repeated details. The Resumedone proofreader does not give an ATS score."]
+    ["What are common resume mistakes?", "Typos, grammar errors, dates that do not match, details listed twice and old contact details. Another one is sending the same resume to every job. The Resumedone proofreader finds errors in spelling, grammar and punctuation, and repeated details. Check the dates, the contact details and the fit with the job ad yourself."],
+    [
+      "Do spelling mistakes on a resume matter?",
+      "Yes. In a study published in 2023, 445 recruiters in Belgium rated fictional resumes. With five spelling errors the chance of an interview was 18.5 percentage points lower than with none, and with two errors it was 7.3 points lower.",
+      ["Source: Sterkens et al., PLOS ONE, 2023", "https://doi.org/10.1371/journal.pone.0283280"]
+    ],
+    ["Is a resume proofreader the same as an ATS resume checker?", "No. An ATS resume checker scores how well hiring software can read a resume or how closely it matches a job ad. A resume proofreader corrects the language: spelling, grammar, punctuation and repeated details. The proofreader does not give an ATS score. Resumedone has a separate ATS score for that."],
+    ["Can I proofread a CV too?", "Yes. A CV and a resume are checked in the same way, section by section."],
+    [
+      "Which files can I upload?",
+      "PDF, Word (DOC or DOCX), ODT, TXT, RTF and HTML files, or a photo of your resume as JPG, PNG or HEIC.",
+      ["No resume yet? Start with a template", "/resume-templates"]
+    ],
+    ["What if I find a typo after I send my resume?", "If it is small, correct your file for the next application and move on. If it is in your phone number, your email or a date, send the corrected version with one short sentence."]
   ],
   "band": {
     "title": "Fix it before a recruiter sees it.",
@@ -95,8 +163,12 @@
     ],
     "pay": "We accept these payments:",
     "navs": ["Footer", "Footer, continued"],
-    "links": [["Login", "Contact Us", "Cancel Subscription"], ["Terms & Conditions", "Terms and Conditions of Sale", "Privacy Policy", "Cookie Policy", "Legal Notice"]],
-    "address": "Address:"
+    "links": [
+      ["Login", "Contact Us", "Cancel Subscription"],
+      ["Terms & Conditions", "Terms and Conditions of Sale", "Privacy Policy", "Cookie Policy", "Legal Notice"]
+    ],
+    "address": "Address:",
+    "prices": "Example prices. The live footer shows them by country."
   },
   "ui": {
     "skip": "Skip to content",
@@ -195,13 +267,13 @@
       "{e.0.c}": "Northbeam Studio",
       "{e.0.l}#0": "New York",
       "{e.0.d}": "Mar 2022 - Present",
-      "{e.0.b.0}": "Led identity work for 14 clients, achieving a 20% lift in recall.",
+      "{e.0.b.0}": ["Led identity work for ", 3, ", achieving a 20% lift in recall."],
       "{e.0.b.1}": ["Directed the ", 0, " across digital, print and packaging."],
       "{e.1.c}": "Halden Rowe",
       "{e.0.l}#1": "New York",
       "{e.1.d}": "Jun 2019 - Feb 2022",
       "{e.1.t}": "Digital Designer",
-      "{e.1.b.0}": ["Created onboarding motion, ", 3, " in bounce."],
+      "{e.1.b.0}": "Created onboarding motion, driving an 18% drop in bounce.",
       "{e.1.b.1}": "Ran an iterative A/B test on landing pages and emails.",
       "{e.2.c}": "Fieldhouse",
       "{e.0.l}#2": "Chicago",
@@ -264,15 +336,12 @@
       {
         "type": "grammar",
         "section": "employment",
-        "place": "Halden Rowe",
-        "title": "Missing article",
-        "why": "The singular noun “drop” needs an article.",
-        "before": "driving 18% drop",
-        "after": "driving an 18% drop",
-        "context": ["Created onboarding motion, driving ", "an", " 18% drop in bounce."],
-        "old": "",
-        "new": "an",
-        "demo": false
+        "place": "Northbeam Studio",
+        "title": "Missing plural",
+        "why": "“14” needs a plural noun.",
+        "before": "14 client",
+        "after": "14 clients",
+        "context": ["Led identity work for ", "14 clients", ", achieving a 20% lift in recall."]
       }
     ]
   }

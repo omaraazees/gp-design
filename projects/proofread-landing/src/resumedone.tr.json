@@ -1,7 +1,7 @@
 {
   "lang": "tr",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Yapay Zeka ile CV Kontrol: Yazım ve Dil Bilgisi",
   "description": "CV'nizi yapay zeka ile kontrol edin. Yazım, dil bilgisi ve noktalama hatalarını bulun, her düzeltmeyi karşılaştırın ve doğrudan CV'nize uygulayın.",
   "crumb": "CV kontrol",
@@ -13,6 +13,11 @@
   "ctaUpload": "CV'mi yükle",
   "ctaCreate": "Yeni CV oluştur",
   "ctaHeader": "Hemen başlayın",
+  "facts": [
+    "Yaklaşık 10 saniye",
+    "PDF, Word veya fotoğraf",
+    "Siz onaylamadan hiçbir şey değişmez"
+  ],
   "answer": {
     "h2": "Resumedone CV kontrolü ne yapar?",
     "text": "Resumedone CV kontrolü, CV'nin tamamını yazım, dil bilgisi, noktalama ve tekrar eden bilgiler açısından inceleyen bir yapay zeka aracıdır. Düzeltmeler doğrudan CV'nin içinde yapılır. Her hatada hangi bölümde olduğunu, neyin yanlış olduğunu ve metnin önceki ve sonraki halini görürsünüz. Düzeltmeleri tek tek veya hepsini birden uygulayabilir, geri alabilirsiniz.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "CV kontrolü mü, yazım denetimi mi, yapay zeka sohbeti mi?",
-    "intro": "Üçü de yazım hatalarını bulur. Fark, CV'niz hakkında ne bildikleri ve size ne kadar iş bıraktıklarıdır.",
+    "h2": "CV kontrolü mü, yazım denetimi mi, yapay zeka sohbeti mi, insan mı?",
+    "intro": "Dördü de yazım hatalarını bulur. Fark; hızları, sizin hakkınızda ne bildikleri ve size ne kadar iş bıraktıklarıdır.",
     "cols": [
       "Resumedone kontrolü",
       "Yazım denetimi",
-      "Yapay zeka sohbeti"
+      "Yapay zeka sohbeti",
+      "Düzeltmen (insan)"
     ],
     "rows": [
       [
         "Düzeltme nereye yazılır",
         "CV'nize, tasarım aynı kalır",
         "Yazdığınız metne",
-        "Kopyaladığınız bir yanıta"
+        "Kopyaladığınız bir yanıta",
+        "Yorumlara veya düzeltilmiş bir dosyaya"
       ],
       [
         "Tekrar eden beceri veya adres",
         "Her zaman kontrol edilir",
         "Genelde hayır",
-        "İsterseniz"
+        "İsterseniz",
+        "Genellikle fark edilir"
       ],
       [
         "Hatanın bölümünü gösterir",
         "Evet",
         "Kelimenin altını çizer",
-        "İsterseniz"
+        "İsterseniz",
+        "Evet"
+      ],
+      [
+        "Süre",
+        "Yaklaşık 10 saniye",
+        "Siz yazarken",
+        "Saniyeler, ardından geri kopyalama",
+        "Genellikle saatler veya günler"
       ],
       [
         "En uygun olduğu iş",
         "Göndermeden önce tüm CV",
         "Her uygulamada yazı yazmak",
-        "Bir cümleyi değiştirmek"
+        "Bir cümleyi değiştirmek",
+        "Üslup, anlam ve kariyer tavsiyesi"
+      ]
+    ],
+    "note": "Önemli bir başvuru mu? Önce kontrolü çalıştırın, sonra güvendiğiniz birinden okumasını isteyin."
+  },
+  "checklist": {
+    "h2": "CV kontrol listesi: bakılacak 10 nokta",
+    "intro": "İlk beşini kontrol ve şablonunuz halleder. Diğer beşi size kalır.",
+    "groups": [
+      [
+        "Kontrolün baktıkları",
+        [
+          "Başlıklar ve pozisyon adları dahil yazım.",
+          "Dil bilgisi ve noktalama.",
+          "İki kez yazılmış beceriler veya adres bilgileri."
+        ]
+      ],
+      [
+        "Şablonunuzun sağladıkları",
+        [
+          "Her sayfada tek yazı tipi ve tek madde işareti.",
+          "Bölümler arasında eşit boşluk."
+        ]
+      ],
+      [
+        "Sizin baktıklarınız",
+        [
+          "Her satır görevinizi değil, ne yaptığınızı söylüyor.",
+          "Tüm tarihler doğru ve tek biçimde: “Mart 2022” veya “03/2022”, ikisi birden değil.",
+          "Boş sözler yok. “Özveriyle” veya “başarıyla” yerine bir sonuç yazın.",
+          "Telefonunuz ve e-postanız çalışıyor. İkisini de deneyin.",
+          "Adlar, pozisyonlar ve rakamlar doğru."
+        ]
+      ]
+    ],
+    "link": [
+      "Satırlarınız için fikir mi arıyorsunuz?",
+      "CV örneklerine bakın",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "CV'nizi kendiniz nasıl kontrol edersiniz?",
+    "intro": "Ne yazmak istediğinizi bildiğiniz için gözünüz hataları atlar. Bu dört alışkanlık onları görmenize yardımcı olur.",
+    "items": [
+      [
+        "Okumadan önce bekleyin",
+        "CV'yi birkaç saat veya ertesi güne kadar bırakın. O zaman daha çok bir yabancı gibi okursunuz."
+      ],
+      [
+        "Sondan başlayın",
+        "Önce son satırı okuyun ve yukarı doğru ilerleyin. Böylece her satır tek başına değerlendirilir."
+      ],
+      [
+        "Her seferinde tek şeye bakın",
+        "Yalnızca tarihleri okuyun. Sonra yalnızca adları. Sonra yalnızca her satırın ilk kelimesini."
+      ],
+      [
+        "Son dosyayı kontrol edin",
+        "Göndereceğiniz PDF veya Word dosyasını açıp bir kez daha okuyun. Bunu her değişiklikten sonra yapın."
       ]
     ]
   },
-  "yours": {
-    "h2": "Yine de sizin kontrol etmeniz gerekenler",
-    "intro": "Araç metni görür, kariyerinizi değil. Bunların yanlış olup olmadığını bilemez:",
+  "ats": {
+    "h2": "Yazım hatası kalmadı mı? Şimdi ilana uyarlayın",
+    "intro": "Hatasız bir CV de iş için yanlış olabilir. Her başvuruda bu iki adımı izleyin.",
     "items": [
       [
-        "Bilgiler",
-        "Tarihler, unvanlar, sayılar ve şirket adları.",
-        [
-          "Mar 2022 - Devam ediyor",
-          "UI/UX Tasarımcısı"
-        ]
+        "ATS puanınıza bakın",
+        "CV'nizin işe ne kadar uyduğunu ve neyin eksik olduğunu görün."
       ],
       [
-        "İletişim bilgileri",
-        "Numarayı arayın ve kendinize bir e-posta gönderin.",
-        [
-          "+90 531 123 00 00",
-          "elif.yilmaz@example.com"
-        ]
-      ],
-      [
-        "Hataya benzeyen isimler",
-        "Bir ürünü, programı veya soyadını değiştiren düzeltmeyi yok sayın.",
-        [
-          "Stüdyo Poyraz",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "İş ilanı",
-        "İlandaki kelimeleri kullanın. Hatasız bir CV de o iş için yanlış olabilir.",
-        [
-          "Sanat Yönetmeni"
-        ],
-        [
-          "CV örneklerine bakın",
-          "/resume-samples"
-        ]
+        "İşe göre uyarlayın",
+        "Her pozisyon için CV'nizin bir kopyasını doğru anahtar kelimelerle hazırlayın. Yalnızca doğru olanı bırakın. Aslı değişmez."
       ]
-    ]
+    ],
+    "note": "Metni uyarladıktan sonra kontrolü yeniden çalıştırın."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Evet. Yapay zeka yazım hatalarını, düşen ekleri, eksik kelimeleri ve iki kez yazılmış bilgileri iyi bulur. Tarihlerin, sayıların ve unvanların doğru olup olmadığını bilmez, bu yüzden göndermeden önce CV'nizi okuyun."
     ],
     [
-      "Bir CV'de sık yapılan hatalar nelerdir?",
-      "Yazım hataları, dil bilgisi hataları, birbirini tutmayan tarihler, iki kez yazılan bilgiler ve eski iletişim bilgileri. Bir diğer hata, her işe aynı CV'yi göndermektir. Resumedone kontrolü yazım, dil bilgisi ve noktalama hatalarını ve tekrar eden bilgileri bulur. Tarihleri, iletişim bilgilerini ve CV'nin ilana uygunluğunu kendiniz kontrol edin."
+      "Kontrol ne kadar sürer?",
+      "Yaklaşık 10 saniye. Siz onaylamadan hiçbir şey değişmez."
+    ],
+    [
+      "Yapay zeka bir düzeltmenden daha mı iyi?",
+      "Daha hızlıdır ve her bölümü aynı şekilde kontrol eder. Bir insan üslubu, anlamı ve deneyiminizin işe uyup uymadığını daha iyi değerlendirir. Önemli bir başvuruda ikisini de kullanın."
+    ],
+    [
+      "CV'mi ChatGPT ile kontrol edebilir miyim?",
+      "Evet, ama metni yapıştırmanız, her kontrolü ayrı istemeniz ve düzeltmeleri dosyaya geri kopyalamanız gerekir. Resumedone'da CV'nin içinde yapılır, tasarım aynı kalır."
     ],
     [
       "Kontrol CV'mi yeniden yazar mı?",
@@ -167,16 +225,8 @@
       "Evet. Tek bir düzeltmeyi veya hepsini geri alabilir, katılmadığınız öneriyi yok sayabilirsiniz."
     ],
     [
-      "CV'mi ChatGPT ile kontrol edebilir miyim?",
-      "Evet, ama metni yapıştırmanız, her kontrolü ayrı istemeniz ve düzeltmeleri dosyaya geri kopyalamanız gerekir. Resumedone'da CV'nin içinde yapılır, tasarım aynı kalır."
-    ],
-    [
-      "Hangi dosyaları yükleyebilirim?",
-      "PDF, Word (DOC veya DOCX), ODT, TXT, RTF ve HTML dosyaları ya da CV'nizin JPG, PNG veya HEIC fotoğrafı.",
-      [
-        "Henüz CV'niz yok mu? Bir şablonla başlayın",
-        "/resume-templates"
-      ]
+      "Bir CV'de sık yapılan hatalar nelerdir?",
+      "Yazım hataları, dil bilgisi hataları, birbirini tutmayan tarihler, iki kez yazılan bilgiler ve eski iletişim bilgileri. Bir diğer hata, her işe aynı CV'yi göndermektir. Resumedone kontrolü yazım, dil bilgisi ve noktalama hatalarını ve tekrar eden bilgileri bulur. Tarihleri, iletişim bilgilerini ve CV'nin ilana uygunluğunu kendiniz kontrol edin."
     ],
     [
       "CV'deki yazım hataları önemli mi?",
@@ -188,7 +238,23 @@
     ],
     [
       "Bu, ATS kontrolüyle aynı şey mi?",
-      "Hayır. ATS kontrolü, işe alım yazılımının CV'yi ne kadar iyi okuduğunu veya CV'nin ilana ne kadar uyduğunu puanlar. Bu kontrol dili düzeltir: yazım, dil bilgisi, noktalama ve tekrarlar. ATS puanı vermez."
+      "Hayır. ATS kontrolü, işe alım yazılımının CV'yi ne kadar iyi okuduğunu veya CV'nin ilana ne kadar uyduğunu puanlar. Bu kontrol dili düzeltir: yazım, dil bilgisi, noktalama ve tekrarlar. ATS puanı vermez. Bunun için Resumedone'da ayrı bir ATS puanı vardır."
+    ],
+    [
+      "CV ile özgeçmiş aynı şey mi?",
+      "Evet. İkisi de aynı şekilde, bölüm bölüm kontrol edilir."
+    ],
+    [
+      "Hangi dosyaları yükleyebilirim?",
+      "PDF, Word (DOC veya DOCX), ODT, TXT, RTF ve HTML dosyaları ya da CV'nizin JPG, PNG veya HEIC fotoğrafı.",
+      [
+        "Henüz CV'niz yok mu? Bir şablonla başlayın",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Gönderdikten sonra hata bulursam ne yapmalıyım?",
+      "Küçükse dosyayı bir sonraki başvuru için düzeltin ve yolunuza devam edin. Telefon, e-posta veya tarihteyse düzeltilmiş sürümü kısa bir cümleyle gönderin."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Yasal uyarı"
       ]
     ],
-    "address": "Adres:"
+    "address": "Adres:",
+    "prices": "Örnek fiyatlar. Sitenin alt bölümü fiyatları ülkeye göre gösterir."
   },
   "ui": {
     "skip": "İçeriğe geç",
@@ -434,8 +501,7 @@
           "",
           "Projelerin zamanında",
           " teslimi için tasarımcı ve geliştiricilerle koordinasyon sağladım."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

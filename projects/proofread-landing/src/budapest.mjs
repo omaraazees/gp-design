@@ -18,7 +18,8 @@ const logical = (css) => css.replace(/direction: ?ltr/g, "direction:rtl").replac
 const own = (name, file, range, weight) => `@font-face{font-family:"${name}";src:url(/proofread-landing/assets/fonts/${file}.woff2) format("woff2");font-weight:${weight};font-display:swap;unicode-range:${range}}`;
 const withScript = (css, { name, title }) => css.replace(/font-family: ?("Lato Bold"|Lato|BebasNeue);/g, (all, font) => (font === "BebasNeue" && title ? "font-family:Oswald, BebasNeue, sans-serif;font-weight:500;" : name ? `font-family:${font}, "${name}", sans-serif;${font === "Lato" ? "" : "font-weight:700;"}` : all));
 
-export const css = (script, rtl) => `
+// tone: the colour of the sidebar, another one per brand.
+export const css = (script, rtl, tone) => `
 ${face("Lato", "resume-latin", LATIN)}
 ${face("Lato", "Lato-a75407", REST)}
 ${face("Lato Bold", "resume-bold-latin", LATIN)}
@@ -31,7 +32,7 @@ ${script?.first ? `html[lang]{--font-page:"${script.name}",Gilroy,sans-serif}` :
 ${[src.match(/<style>([\s\S]*?)<\/style>/)[1].split("\n")
   .filter((l) => /^\.(sheet\{|t\d)/.test(l))
   .map((l) => l.replace(/^[^{]+/, (sel) => sel.split(",").map((s) => (s.startsWith(".sheet") ? ".bp" : `.bp ${s.trim()}`)).join(",")))
-  .join("\n")].map((x) => (rtl ? logical(x) : x)).map((x) => (script ? withScript(x, script) : x))[0]}${script && !script.first && !script.title ? "\n.bp :is(div,span){letter-spacing:0!important}" : ""}
+  .join("\n")].map((x) => (tone ? x.replace("background-color: rgb(67, 66, 68)", `background-color: ${tone}`) : x)).map((x) => (rtl ? logical(x) : x)).map((x) => (script ? withScript(x, script) : x))[0]}${script && !script.first && !script.title ? "\n.bp :is(div,span){letter-spacing:0!important}" : ""}
 .bp *{font-variant-ligatures:none;box-sizing:border-box}`;
 
 const body = src.slice(src.indexOf('<section'), src.lastIndexOf("</section>") + 10)

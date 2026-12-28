@@ -1,7 +1,7 @@
 {
   "lang": "pt-BR",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Corretor de currículo com IA: ortografia e gramática | Resumedone",
   "description": "Corrija seu currículo com IA. Encontre erros de ortografia, gramática e pontuação, compare cada correção e aplique direto no currículo.",
   "crumb": "Corretor de currículo",
@@ -13,6 +13,11 @@
   "ctaUpload": "Enviar meu currículo",
   "ctaCreate": "Criar novo currículo",
   "ctaHeader": "Começar",
+  "facts": [
+    "Cerca de 10 segundos",
+    "PDF, Word ou uma foto",
+    "Nada muda até você aprovar"
+  ],
   "answer": {
     "h2": "O que faz o corretor de currículo da Resumedone?",
     "text": "O corretor de currículo da Resumedone é uma ferramenta de IA que revisa o currículo inteiro em busca de erros de ortografia, gramática, pontuação e informações repetidas, e aplica as correções no próprio documento. Cada aviso mostra a seção, explica o problema e traz o texto antes e depois. Você aplica as correções uma por uma ou todas de uma vez, e pode desfazer.",
@@ -70,81 +75,167 @@
     ]
   },
   "compare": {
-    "h2": "Corretor de currículo, corretor ortográfico ou chat de IA?",
-    "intro": "Os três encontram erros. A diferença está no que eles sabem do seu currículo e no trabalho que sobra para você.",
+    "h2": "Corretor de currículo, corretor ortográfico, chat de IA ou uma pessoa?",
+    "intro": "Os quatro encontram erros. A diferença está na rapidez, no que sabem sobre você e no trabalho que sobra.",
     "cols": [
       "Corretor da Resumedone",
       "Corretor ortográfico",
-      "Chat de IA"
+      "Chat de IA",
+      "Revisor humano"
     ],
     "rows": [
       [
         "Onde fica a correção",
         "No seu currículo, com o mesmo layout",
         "No texto que você digita",
-        "Em uma resposta para copiar"
+        "Em uma resposta para copiar",
+        "Em comentários ou em um arquivo corrigido"
       ],
       [
         "Habilidades ou endereços repetidos",
         "Verificados sempre",
         "Em geral, não",
-        "Se você pedir"
+        "Se você pedir",
+        "Em geral percebidos"
       ],
       [
         "Mostra a seção com o erro",
         "Sim",
         "Sublinha a palavra",
-        "Se você pedir"
+        "Se você pedir",
+        "Sim"
+      ],
+      [
+        "Tempo",
+        "Cerca de 10 segundos",
+        "Enquanto você digita",
+        "Segundos, mais o copiar e colar",
+        "Em geral, horas ou dias"
       ],
       [
         "Ideal para",
         "Um currículo completo antes do envio",
         "Escrever em qualquer programa",
-        "Reescrever uma frase"
+        "Reescrever uma frase",
+        "Tom, sentido e conselhos de carreira"
       ]
+    ],
+    "note": "É uma vaga importante? Faça primeiro a correção e depois peça a alguém de confiança para ler."
+  },
+  "checklist": {
+    "h2": "Revisão de currículo: 10 pontos para conferir",
+    "intro": "O corretor e o seu modelo cuidam dos cinco primeiros. Os outros cinco dependem de você.",
+    "groups": [
+      [
+        "O corretor verifica",
+        [
+          "Ortografia, inclusive em títulos e cargos.",
+          "Gramática e pontuação.",
+          "Habilidades ou dados do endereço repetidos."
+        ]
+      ],
+      [
+        "O seu modelo cuida de",
+        [
+          "Uma única fonte e um único marcador em todas as páginas.",
+          "Espaços iguais entre as seções."
+        ]
+      ],
+      [
+        "Você confere",
+        [
+          "Cada linha diz o que você fez, não quais eram as suas funções.",
+          "Todas as datas estão certas e usam um só formato: “mar. 2022” ou “03/2022”, não os dois.",
+          "As palavras vazias saíram. Troque “proativo” ou “com sucesso” por um resultado.",
+          "O telefone e o e-mail funcionam. Teste os dois.",
+          "Nomes, cargos e números são verdadeiros."
+        ]
+      ]
+    ],
+    "link": [
+      "Quer ideias para as suas frases?",
+      "Ver exemplos de currículo",
+      "/resume-samples"
     ]
   },
-  "yours": {
-    "h2": "O que você precisa conferir",
-    "intro": "Um corretor vê o texto, não a sua trajetória. Ele não tem como saber se isto está errado:",
+  "hand": {
+    "h2": "Como revisar o currículo por conta própria",
+    "intro": "Você sabe o que queria escrever, então o olho pula os erros. Estes quatro hábitos ajudam a enxergá-los.",
     "items": [
       [
-        "Os fatos",
-        "Datas, cargos, números e nomes de empresas.",
-        [
-          "Mar 2022 - Atual",
-          "14 clientes",
-          "20% mais"
-        ]
+        "Espere antes de ler",
+        "Deixe o currículo de lado por algumas horas ou até o dia seguinte. Você vai ler mais como um desconhecido leria."
       ],
       [
-        "Os dados de contato",
-        "Ligue para o número e mande um e-mail para você.",
-        [
-          "+55 41 90000-0000",
-          "mariana.azevedo@example.com"
-        ]
+        "Comece pelo fim",
+        "Leia primeiro a última linha e vá subindo. Assim, cada linha se sustenta sozinha."
       ],
       [
-        "Nomes que parecem erros",
-        "Descarte uma correção que mude um produto, uma ferramenta ou um sobrenome.",
-        [
-          "Estúdio Nortela",
-          "Halden Rocha"
-        ]
+        "Procure uma coisa por vez",
+        "Leia só as datas. Depois só os nomes. Depois só a primeira palavra de cada linha."
       ],
       [
-        "A vaga",
-        "Use as palavras do anúncio. Um currículo sem erros ainda pode ser o errado para a vaga.",
+        "Confira o arquivo final",
+        "Abra o PDF ou o Word que você vai enviar e leia mais uma vez. Faça isso depois de cada mudança."
+      ]
+    ],
+    "words": {
+      "h3": "Erros que são palavras de verdade",
+      "text": "Um corretor ortográfico simples pode aceitar, porque cada uma é uma palavra correta em outra frase.",
+      "cols": [
+        "Você escreveu",
+        "Você queria dizer"
+      ],
+      "rows": [
         [
-          "Designer de marca sênior"
+          [
+            "Gerente de ",
+            "contos",
+            ""
+          ],
+          "Gerente de contas"
         ],
         [
-          "Ver exemplos de currículo",
-          "/resume-samples"
+          [
+            "",
+            "Mas",
+            " de 30 projetos entregues"
+          ],
+          "Mais de 30 projetos entregues"
+        ],
+        [
+          [
+            "Atendimento ",
+            "há",
+            " clientes"
+          ],
+          "Atendimento a clientes"
+        ],
+        [
+          [
+            "Redução de ",
+            "custas",
+            " em 12%"
+          ],
+          "Redução de custos em 12%"
         ]
       ]
-    ]
+    }
+  },
+  "ats": {
+    "h2": "Sem erros? Agora adapte à vaga",
+    "intro": "Um currículo correto ainda pode não ser o certo para a vaga. Siga estes dois passos em cada candidatura.",
+    "items": [
+      [
+        "Veja a sua nota ATS",
+        "Descubra o quanto o currículo combina com a vaga e o que falta."
+      ],
+      [
+        "Adapte à vaga",
+        "Faça uma cópia do currículo para cada cargo, com as palavras-chave certas. Mantenha só o que é verdade. O original não muda."
+      ]
+    ],
+    "note": "Passe o corretor de novo depois de adaptar o texto."
   },
   "faq": [
     [
@@ -156,8 +247,16 @@
       "Sim. A IA é boa em achar erros de ortografia, de concordância e informações repetidas. Ela não tem como saber se datas, números e cargos são verdadeiros, então leia o currículo uma vez antes de enviar."
     ],
     [
-      "Quais são os erros comuns no currículo?",
-      "Erros de digitação, erros de gramática, datas que não batem, informações repetidas e contatos antigos. Outro erro é enviar o mesmo currículo para todas as vagas. O corretor da Resumedone encontra erros de ortografia, gramática e pontuação e informações repetidas. Confira você mesmo as datas, os contatos e se o currículo combina com a vaga."
+      "Quanto tempo leva a correção?",
+      "Cerca de 10 segundos. Nada muda até você aprovar."
+    ],
+    [
+      "A IA é melhor do que um revisor humano?",
+      "Ela é mais rápida e verifica todas as seções do mesmo jeito. Uma pessoa avalia melhor o tom, o sentido e se a sua experiência combina com a vaga. Em uma candidatura importante, use os dois."
+    ],
+    [
+      "Posso corrigir meu currículo no ChatGPT?",
+      "Pode, mas você precisa colar o texto, pedir cada tipo de revisão e copiar as correções de volta para o arquivo. Na Resumedone, elas são aplicadas no próprio currículo e o layout continua igual."
     ],
     [
       "O corretor vai reescrever meu currículo?",
@@ -168,16 +267,8 @@
       "Sim. Você pode desfazer uma correção ou todas, e descartar qualquer sugestão que não sirva."
     ],
     [
-      "Posso corrigir meu currículo no ChatGPT?",
-      "Pode, mas você precisa colar o texto, pedir cada tipo de revisão e copiar as correções de volta para o arquivo. Na Resumedone, elas são aplicadas no próprio currículo e o layout continua igual."
-    ],
-    [
-      "Quais arquivos posso enviar?",
-      "Arquivos PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma foto do currículo em JPG, PNG ou HEIC.",
-      [
-        "Ainda não tem currículo? Comece por um modelo",
-        "/resume-templates"
-      ]
+      "Quais são os erros comuns no currículo?",
+      "Erros de digitação, erros de gramática, datas que não batem, informações repetidas e contatos antigos. Outro erro é enviar o mesmo currículo para todas as vagas. O corretor da Resumedone encontra erros de ortografia, gramática e pontuação e informações repetidas. Confira você mesmo as datas, os contatos e se o currículo combina com a vaga."
     ],
     [
       "Erros de português no currículo fazem diferença?",
@@ -189,7 +280,23 @@
     ],
     [
       "Corretor de currículo é o mesmo que analisador ATS?",
-      "Não. Um analisador ATS dá uma nota para a leitura do currículo por um sistema de seleção ou para a semelhança com uma vaga. O corretor de currículo cuida do idioma: ortografia, gramática, pontuação e informações repetidas. O corretor da Resumedone não dá nota ATS."
+      "Não. Um analisador ATS dá uma nota para a leitura do currículo por um sistema de seleção ou para a semelhança com uma vaga. O corretor de currículo cuida do idioma: ortografia, gramática, pontuação e informações repetidas. O corretor da Resumedone não dá nota ATS. Para isso, a Resumedone tem uma nota ATS separada."
+    ],
+    [
+      "CV e currículo são a mesma coisa?",
+      "Sim. “CV” é a abreviação de “curriculum vitae”. A verificação é a mesma, seção por seção."
+    ],
+    [
+      "Quais arquivos posso enviar?",
+      "Arquivos PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma foto do currículo em JPG, PNG ou HEIC.",
+      [
+        "Ainda não tem currículo? Comece por um modelo",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "E se eu achar um erro depois de enviar?",
+      "Se for pequeno, corrija o arquivo para a próxima vaga e siga em frente. Se estiver no telefone, no e-mail ou em uma data, envie a versão corrigida com uma frase curta."
     ]
   ],
   "band": {
@@ -228,7 +335,8 @@
         "Aviso legal"
       ]
     ],
-    "address": "Endereço:"
+    "address": "Endereço:",
+    "prices": "Preços de exemplo. O rodapé do site mostra os valores por país."
   },
   "ui": {
     "skip": "Ir para o conteúdo",
@@ -437,8 +545,7 @@
           "Animações de boas-vindas ",
           "refeitas",
           " do zero, com 18% menos rejeição."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

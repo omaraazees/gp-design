@@ -1,7 +1,7 @@
 {
   "lang": "pl",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Sprawdzenie CV z AI: Ortografia i Gramatyka",
   "description": "Sprawdź CV z pomocą AI. Znajdź błędy w ortografii, gramatyce i interpunkcji, porównaj każdą poprawkę i zastosuj ją od razu w swoim CV.",
   "crumb": "Sprawdzenie CV",
@@ -13,6 +13,11 @@
   "ctaUpload": "Prześlij moje CV",
   "ctaCreate": "Utwórz nowe CV",
   "ctaHeader": "Zacznij",
+  "facts": [
+    "Około 10 sekund",
+    "PDF, Word lub zdjęcie",
+    "Nic się nie zmieni bez Twojej zgody"
+  ],
   "answer": {
     "h2": "Co robi sprawdzanie CV w Resumedone?",
     "text": "Sprawdzanie CV w Resumedone to narzędzie AI, które przegląda całe CV: ortografię, gramatykę, interpunkcję i powtórzone dane, a poprawki wprowadza w samym CV. Przy każdym błędzie widzisz, w której sekcji się znajduje, co jest nie tak i jak wygląda tekst przed i po. Poprawki stosujesz po kolei albo wszystkie naraz i możesz je cofnąć.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Sprawdzanie CV, korektor pisowni czy czat AI?",
-    "intro": "Wszystkie trzy znajdują literówki. Różnią się tym, co wiedzą o Twoim CV i ile pracy zostaje dla Ciebie.",
+    "h2": "Sprawdzanie CV, korektor pisowni, czat AI czy człowiek?",
+    "intro": "Wszystkie cztery sposoby pozwalają znaleźć literówki. Różnią się szybkością, tym, co wiedzą o Tobie, i ile pracy zostaje dla Ciebie.",
     "cols": [
       "Sprawdzanie Resumedone",
       "Korektor pisowni",
-      "Czat AI"
+      "Czat AI",
+      "Korekta przez człowieka"
     ],
     "rows": [
       [
         "Gdzie trafia poprawka",
         "Do CV, układ się nie zmienia",
         "Do tekstu, który piszesz",
-        "Do odpowiedzi, którą kopiujesz"
+        "Do odpowiedzi, którą kopiujesz",
+        "Do komentarzy lub poprawionego pliku"
       ],
       [
         "Powtórzone umiejętności lub adres",
         "Sprawdzane zawsze",
         "Zwykle nie",
-        "Jeśli o to poprosisz"
+        "Jeśli o to poprosisz",
+        "Zwykle zauważone"
       ],
       [
         "Pokazuje sekcję z błędem",
         "Tak",
         "Podkreśla słowo",
-        "Jeśli o to poprosisz"
+        "Jeśli o to poprosisz",
+        "Tak"
+      ],
+      [
+        "Czas",
+        "Około 10 sekund",
+        "Podczas pisania",
+        "Kilka sekund i kopiowanie z powrotem",
+        "Zwykle godziny lub dni"
       ],
       [
         "Najlepsze do",
         "Całego CV przed wysłaniem",
         "Pisania w dowolnej aplikacji",
-        "Przeredagowania zdania"
+        "Przeredagowania zdania",
+        "Ton, sens i porady zawodowe"
+      ]
+    ],
+    "note": "Zależy Ci na tej ofercie? Najpierw uruchom sprawdzanie, a potem poproś o przeczytanie kogoś, komu ufasz."
+  },
+  "checklist": {
+    "h2": "Lista kontrolna CV: 10 rzeczy do sprawdzenia",
+    "intro": "O pierwsze pięć dba sprawdzanie i Twój szablon. Pozostałe pięć zależy od Ciebie.",
+    "groups": [
+      [
+        "Sprawdzanie obejmuje",
+        [
+          "Pisownię, także w nagłówkach i nazwach stanowisk.",
+          "Gramatykę i interpunkcję.",
+          "Umiejętności lub dane adresowe podane dwa razy."
+        ]
+      ],
+      [
+        "Szablon dba o",
+        [
+          "Jedną czcionkę i jeden rodzaj wypunktowania na każdej stronie.",
+          "Równe odstępy między sekcjami."
+        ]
+      ],
+      [
+        "Ty sprawdzasz",
+        [
+          "Każda linia mówi o Twoich osiągnięciach, a nie o obowiązkach.",
+          "Wszystkie daty są poprawne i mają jeden format: „marzec 2022” lub „03/2022”, nie oba.",
+          "Puste słowa zniknęły. Zamiast „dynamicznie” lub „z sukcesem” wpisz wynik.",
+          "Telefon i e-mail działają. Wypróbuj oba.",
+          "Nazwiska, stanowiska i liczby są prawdziwe."
+        ]
+      ]
+    ],
+    "link": [
+      "Szukasz pomysłów na swoje zdania?",
+      "Zobacz przykłady CV",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Jak samodzielnie sprawdzić CV",
+    "intro": "Wiesz, co chcesz przekazać, więc wzrok przeskakuje błędy. Te cztery nawyki pomogą Ci je zauważyć.",
+    "items": [
+      [
+        "Odczekaj przed czytaniem",
+        "Odłóż CV na kilka godzin lub do następnego dnia. Przeczytasz je wtedy bardziej jak ktoś obcy."
+      ],
+      [
+        "Zacznij od końca",
+        "Przeczytaj najpierw ostatnią linię i idź w górę. Każda linia broni się wtedy sama."
+      ],
+      [
+        "Szukaj jednej rzeczy naraz",
+        "Czytaj tylko daty. Potem tylko nazwy. Potem tylko pierwsze słowo każdej linii."
+      ],
+      [
+        "Sprawdź gotowy plik",
+        "Otwórz plik PDF lub Word, który wyślesz, i przeczytaj go jeszcze raz. Rób to po każdej zmianie."
       ]
     ]
   },
-  "yours": {
-    "h2": "Co nadal musisz sprawdzić samodzielnie",
-    "intro": "Narzędzie widzi tekst, a nie Twoją karierę. Nie wie, czy błędne są:",
+  "ats": {
+    "h2": "Koniec literówek? Teraz dopasuj CV do oferty",
+    "intro": "CV bez błędów wciąż może nie pasować do stanowiska. Zrób te dwa kroki przy każdej aplikacji.",
     "items": [
       [
-        "Fakty",
-        "Daty, stanowiska, liczby i nazwy firm.",
-        [
-          "mar 2022 - Obecnie",
-          "Projektantka UI/UX"
-        ]
+        "Sprawdź wynik ATS",
+        "Zobacz, jak dobrze CV pasuje do oferty i czego brakuje."
       ],
       [
-        "Dane kontaktowe",
-        "Zadzwoń pod numer i wyślij do siebie e-mail.",
-        [
-          "+48 123 450 000",
-          "anna.kowalska@example.com"
-        ]
-      ],
-      [
-        "Nazwy podobne do literówek",
-        "Odrzuć poprawkę, która zmienia produkt, program lub nazwisko.",
-        [
-          "Studio Północ",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Oferta pracy",
-        "Używaj słów z ogłoszenia. Nawet CV bez błędów może nie pasować do tej pracy.",
-        [
-          "Dyrektorka Artystyczna"
-        ],
-        [
-          "Zobacz przykłady CV",
-          "/resume-samples"
-        ]
+        "Dopasuj je do oferty",
+        "Zrób kopię CV na każde stanowisko, z odpowiednimi słowami kluczowymi. Zostaw tylko to, co jest prawdą. Oryginał się nie zmieni."
       ]
-    ]
+    ],
+    "note": "Po zmianie tekstu uruchom sprawdzanie jeszcze raz."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Tak. AI dobrze znajduje literówki, błędy w przypadkach i liczbie, brakujące słowa i dane wpisane dwa razy. Nie wie, czy daty, liczby i stanowiska są prawdziwe, więc przeczytaj CV przed wysłaniem."
     ],
     [
-      "Jakie są częste błędy w CV?",
-      "Literówki, błędy gramatyczne, daty, które się nie zgadzają, dane podane dwa razy i stare dane kontaktowe. Kolejny błąd to wysyłanie tego samego CV na każde stanowisko. Narzędzie Resumedone znajduje błędy w pisowni, gramatyce i interpunkcji oraz powtórzone dane. Daty, dane kontaktowe i dopasowanie do ogłoszenia sprawdź samodzielnie."
+      "Ile trwa sprawdzanie?",
+      "Około 10 sekund. Nic się nie zmieni bez Twojej zgody."
+    ],
+    [
+      "Czy AI jest lepsze niż korektor człowiek?",
+      "Jest szybsze i sprawdza każdą sekcję tak samo. Człowiek lepiej oceni ton, sens i to, czy Twoje doświadczenie pasuje do stanowiska. Przy ważnej aplikacji skorzystaj z obu."
+    ],
+    [
+      "Czy mogę sprawdzić CV w ChatGPT?",
+      "Tak, ale trzeba wkleić tekst, poprosić o każdy rodzaj kontroli i skopiować poprawki z powrotem. W Resumedone trafiają do samego CV, więc układ pozostaje taki sam."
     ],
     [
       "Czy narzędzie przepisze moje CV?",
@@ -167,16 +225,8 @@
       "Tak. Możesz cofnąć jedną poprawkę lub wszystkie oraz odrzucić sugestię, z którą się nie zgadzasz."
     ],
     [
-      "Czy mogę sprawdzić CV w ChatGPT?",
-      "Tak, ale trzeba wkleić tekst, poprosić o każdy rodzaj kontroli i skopiować poprawki z powrotem. W Resumedone trafiają do samego CV, więc układ pozostaje taki sam."
-    ],
-    [
-      "Jakie pliki mogę przesłać?",
-      "Pliki PDF, Word (DOC lub DOCX), ODT, TXT, RTF i HTML albo zdjęcie CV w formacie JPG, PNG lub HEIC.",
-      [
-        "Nie masz jeszcze CV? Zacznij od szablonu",
-        "/resume-templates"
-      ]
+      "Jakie są częste błędy w CV?",
+      "Literówki, błędy gramatyczne, daty, które się nie zgadzają, dane podane dwa razy i stare dane kontaktowe. Kolejny błąd to wysyłanie tego samego CV na każde stanowisko. Narzędzie Resumedone znajduje błędy w pisowni, gramatyce i interpunkcji oraz powtórzone dane. Daty, dane kontaktowe i dopasowanie do ogłoszenia sprawdź samodzielnie."
     ],
     [
       "Czy błędy ortograficzne w CV mają znaczenie?",
@@ -188,7 +238,23 @@
     ],
     [
       "Czy to to samo co test ATS?",
-      "Nie. Test ATS ocenia, jak dobrze program rekrutacyjny odczytuje CV lub jak pasuje ono do oferty. To narzędzie poprawia język: ortografię, gramatykę, interpunkcję i powtórzenia. Nie podaje wyniku ATS."
+      "Nie. Test ATS ocenia, jak dobrze program rekrutacyjny odczytuje CV lub jak pasuje ono do oferty. To narzędzie poprawia język: ortografię, gramatykę, interpunkcję i powtórzenia. Nie podaje wyniku ATS. Do tego Resumedone ma osobny wynik ATS."
+    ],
+    [
+      "Czy CV i życiorys to to samo?",
+      "Na co dzień tak się mówi. CV jest w punktach, a życiorys bywa pisany pełnym tekstem. Punkty i zdania sprawdzamy tak samo, sekcja po sekcji."
+    ],
+    [
+      "Jakie pliki mogę przesłać?",
+      "Pliki PDF, Word (DOC lub DOCX), ODT, TXT, RTF i HTML albo zdjęcie CV w formacie JPG, PNG lub HEIC.",
+      [
+        "Nie masz jeszcze CV? Zacznij od szablonu",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Co zrobić, gdy znajdę literówkę po wysłaniu CV?",
+      "Jeśli jest drobna, popraw plik na następny raz i idź dalej. Jeśli jest w numerze telefonu, adresie e-mail lub dacie, wyślij poprawioną wersję z jednym krótkim zdaniem."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Nota prawna"
       ]
     ],
-    "address": "Adres:"
+    "address": "Adres:",
+    "prices": "Przykładowe ceny. Stopka strony pokazuje je dla każdego kraju."
   },
   "ui": {
     "skip": "Przejdź do treści",
@@ -435,8 +502,7 @@
           "Opracowywała i realizowała kampanie marketingowe ",
           "w kanałach cyfrowych",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "lang": "mt",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Iċċekkja s-CV bl-AI: Ortografija u Grammatika",
   "description": "Iċċekkja s-CV tiegħek bl-AI. Sib żbalji tal-ortografija, tal-grammatika u tal-punteġġjatura, ara kull korrezzjoni u applikaha direttament fis-CV.",
   "crumb": "Iċċekkjar tas-CV",
@@ -13,6 +13,11 @@
   "ctaUpload": "Tella' s-CV tiegħi",
   "ctaCreate": "Oħloq CV ġdid",
   "ctaHeader": "Ibda",
+  "facts": [
+    "Madwar 10 sekondi",
+    "PDF, Word jew ritratt",
+    "Xejn ma jinbidel qabel tapprova int"
+  ],
   "answer": {
     "h2": "X'jagħmel l-iċċekkjar tas-CV ta' Resumedone?",
     "text": "L-iċċekkjar tas-CV ta' Resumedone huwa għodda tal-AI li taqra s-CV kollu: ortografija, grammatika, punteġġjatura u dettalji ripetuti. Il-korrezzjonijiet isiru fis-CV innifsu. Għal kull żball tara f'liema taqsima jinsab, x'inhu ħażin u kif ikun it-test qabel u wara. Tista' tapplika l-korrezzjonijiet waħda waħda jew kollha f'daqqa, u tħassarhom jekk tbiddel fehmtek.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Iċċekkjar tas-CV, spell checker jew chat tal-AI?",
-    "intro": "It-tlieta jsibu żbalji. Id-differenza hi x'jafu dwar is-CV tiegħek u kemm jibqagħlek xogħol.",
+    "h2": "Iċċekkjar tas-CV, spell checker, chat tal-AI jew persuna?",
+    "intro": "L-erbgħa jsibu żbalji. Id-differenza hi l-ħeffa, x'jafu dwarek u kemm jibqagħlek xogħol.",
     "cols": [
       "Iċċekkjar Resumedone",
       "Spell checker",
-      "Chat tal-AI"
+      "Chat tal-AI",
+      "Qarrej tal-provi"
     ],
     "rows": [
       [
         "Fejn tmur il-korrezzjoni",
         "Fis-CV, id-disinn jibqa'",
         "Fit-test li qed tikteb",
-        "F'risposta li tikkopja"
+        "F'risposta li tikkopja",
+        "F'kummenti jew f'fajl ikkoreġut"
       ],
       [
         "Ħiliet jew indirizz ripetuti",
         "Dejjem jiġu ċċekkjati",
         "Normalment le",
-        "Jekk titlob"
+        "Jekk titlob",
+        "Is-soltu jinnotahom"
       ],
       [
         "Juri t-taqsima bl-iżball",
         "Iva",
         "Jagħmel sing taħt il-kelma",
-        "Jekk titlob"
+        "Jekk titlob",
+        "Iva"
+      ],
+      [
+        "Ħin",
+        "Madwar 10 sekondi",
+        "Waqt li tikteb",
+        "Sekondi, flimkien mal-ikkupjar lura",
+        "Is-soltu sigħat jew jiem"
       ],
       [
         "L-aħjar għal",
         "CV sħiħ qabel tibagħtu",
         "Kitba fi kwalunkwe app",
-        "Biex tibdel sentenza"
+        "Biex tibdel sentenza",
+        "Ton, tifsira u pariri dwar il-karriera"
+      ]
+    ],
+    "note": "L-applikazzjoni hi importanti? L-ewwel agħmel iċ-ċekk, imbagħad itlob lil xi ħadd li tafda jaqraha."
+  },
+  "checklist": {
+    "h2": "Lista biex tiċċekkja s-CV: 10 affarijiet",
+    "intro": "Tal-ewwel ħamsa jieħdu ħsieb iċ-ċekk u l-mudell. Il-ħamsa l-oħra jiddependu minnek.",
+    "groups": [
+      [
+        "Iċ-ċekk iħares lejn",
+        [
+          "L-ortografija, anke fit-titli u fl-irwoli.",
+          "Il-grammatika u l-punteġġjatura.",
+          "Ħiliet jew dettalji tal-indirizz miktuba darbtejn."
+        ]
+      ],
+      [
+        "Il-mudell jieħu ħsieb",
+        [
+          "Tipa waħda u stil wieħed ta' punti f'kull paġna.",
+          "Spazji ndaqs bejn it-taqsimiet."
+        ]
+      ],
+      [
+        "Int tiċċekkja",
+        [
+          "Kull linja tgħid x'għamilt, mhux x'kienu d-dmirijiet tiegħek.",
+          "Id-dati kollha huma tajbin u f'format wieħed: “Marzu 2022” jew “03/2022”, mhux it-tnejn.",
+          "Ma baqax kliem vojt. Minflok “bid-dedikazzjoni” jew “b'suċċess” ikteb riżultat.",
+          "In-numru tat-telefon u l-email jaħdmu. Ipprova t-tnejn.",
+          "L-ismijiet, l-irwoli u ċ-ċifri huma veri."
+        ]
+      ]
+    ],
+    "link": [
+      "Trid ideat għal-linji tiegħek?",
+      "Ara eżempji ta' CV",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Kif tiċċekkja s-CV waħdek",
+    "intro": "Int taf x'ridt tikteb, għalhekk l-għajn taqbeż l-iżbalji. Dawn l-erba' drawwiet jgħinuk tarahom.",
+    "items": [
+      [
+        "Stenna qabel taqra",
+        "Ħalli s-CV għal ftit sigħat jew sal-għada. Taqrah aktar bħal persuna barranija."
+      ],
+      [
+        "Ibda mit-tmiem",
+        "Aqra l-aħħar linja l-ewwel u itla' 'l fuq. Hekk kull linja tinqara waħedha."
+      ],
+      [
+        "Fittex ħaġa waħda kull darba",
+        "Aqra d-dati biss. Imbagħad l-ismijiet biss. Imbagħad l-ewwel kelma ta' kull linja biss."
+      ],
+      [
+        "Iċċekkja l-fajl finali",
+        "Iftaħ il-PDF jew il-Word li se tibgħat u erġa' aqrah. Agħmel dan wara kull bidla."
       ]
     ]
   },
-  "yours": {
-    "h2": "X'għad trid tiċċekkja int",
-    "intro": "L-iċċekkjar jara t-test, mhux il-karriera tiegħek. Ma jistax ikun jaf jekk dawn humiex ħżiena:",
+  "ats": {
+    "h2": "M'għadx hemm żbalji? Issa qabblu max-xogħol",
+    "intro": "CV mingħajr żbalji xorta jista' ma jkunx tajjeb għax-xogħol. Agħmel dawn iż-żewġ passi għal kull applikazzjoni.",
     "items": [
       [
-        "Fatti",
-        "Dati, titli tax-xogħol, numri u ismijiet ta' kumpaniji.",
-        [
-          "Mar 2022 - Preżenti",
-          "Disinjatur UI/UX"
-        ]
+        "Ara l-punteġġ ATS",
+        "Ara kemm is-CV jaqbel max-xogħol u x'hemm nieqes."
       ],
       [
-        "Dettalji ta' kuntatt",
-        "Ċempel in-numru u ibgħat email lilek innifsek.",
-        [
-          "+356 2123 0000",
-          "maria.borg@example.com"
-        ]
-      ],
-      [
-        "Ismijiet li jixbhu żbalji",
-        "Injora korrezzjoni li tibdel prodott, programm jew kunjom.",
-        [
-          "Studio Majjistral",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Ir-reklam tax-xogħol",
-        "Uża l-kliem tar-reklam. CV mingħajr żbalji xorta jista' ma jkunx tajjeb għax-xogħol.",
-        [
-          "Direttur Artistiku"
-        ],
-        [
-          "Ara eżempji ta' CV",
-          "/resume-samples"
-        ]
+        "Addattah għax-xogħol",
+        "Agħmel kopja tas-CV għal kull rwol bil-kliem ewlieni tajjeb. Ħalli biss dak li hu minnu. L-oriġinal ma jinbidilx."
       ]
-    ]
+    ],
+    "note": "Erġa' agħmel iċ-ċekk wara li taddatta t-test."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Iva. L-AI tajba biex issib żbalji tal-ortografija, singular u plural imħalltin, kliem nieqes u dettalji miktuba darbtejn. Ma tafx jekk id-dati, in-numri u t-titli humiex veri, għalhekk aqra s-CV qabel tibagħtu."
     ],
     [
-      "X'inhuma l-iżbalji komuni f'CV?",
-      "Żbalji tat-tajpjar, żbalji tal-grammatika, dati li ma jaqblux, dettalji miktuba darbtejn u dettalji ta' kuntatt antiki. Żball ieħor huwa li tibgħat l-istess CV għal kull xogħol. L-iċċekkjar ta' Resumedone jsib żbalji fl-ortografija, fil-grammatika u fil-punteġġjatura, u dettalji ripetuti. Iċċekkja int id-dati, id-dettalji ta' kuntatt u jekk is-CV jaqbilx mar-reklam tax-xogħol."
+      "Kemm idum iċ-ċekk?",
+      "Madwar 10 sekondi. Xejn ma jinbidel qabel tapprova int."
+    ],
+    [
+      "L-AI hi aħjar minn qarrej tal-provi?",
+      "Hi aktar mgħaġġla u tiċċekkja kull taqsima bl-istess mod. Persuna tiġġudika aħjar it-ton, it-tifsira u jekk l-esperjenza tiegħek taqbilx max-xogħol. Għal applikazzjoni importanti uża t-tnejn."
+    ],
+    [
+      "Nista' niċċekkja s-CV b'ChatGPT?",
+      "Iva, imma trid tippejstja t-test, titlob kull tip ta' ċċekkjar u tikkopja l-korrezzjonijiet lura. F'Resumedone jsiru fis-CV innifsu, għalhekk id-disinn jibqa' l-istess."
     ],
     [
       "Is-CV tiegħi jinkiteb mill-ġdid?",
@@ -167,16 +225,8 @@
       "Iva. Tista' treġġa' lura korrezzjoni waħda jew kollha, u tinjora suġġeriment li ma taqbilx miegħu."
     ],
     [
-      "Nista' niċċekkja s-CV b'ChatGPT?",
-      "Iva, imma trid tippejstja t-test, titlob kull tip ta' ċċekkjar u tikkopja l-korrezzjonijiet lura. F'Resumedone jsiru fis-CV innifsu, għalhekk id-disinn jibqa' l-istess."
-    ],
-    [
-      "Liema fajls nista' ntella'?",
-      "Fajls PDF, Word (DOC jew DOCX), ODT, TXT, RTF u HTML, jew ritratt tas-CV bħala JPG, PNG jew HEIC.",
-      [
-        "Għad m'għandekx CV? Ibda b'mudell",
-        "/resume-templates"
-      ]
+      "X'inhuma l-iżbalji komuni f'CV?",
+      "Żbalji tat-tajpjar, żbalji tal-grammatika, dati li ma jaqblux, dettalji miktuba darbtejn u dettalji ta' kuntatt antiki. Żball ieħor huwa li tibgħat l-istess CV għal kull xogħol. L-iċċekkjar ta' Resumedone jsib żbalji fl-ortografija, fil-grammatika u fil-punteġġjatura, u dettalji ripetuti. Iċċekkja int id-dati, id-dettalji ta' kuntatt u jekk is-CV jaqbilx mar-reklam tax-xogħol."
     ],
     [
       "L-iżbalji tal-ortografija fis-CV jimpurtaw?",
@@ -188,7 +238,23 @@
     ],
     [
       "Huwa l-istess bħal ċekk ATS?",
-      "Le. Ċekk ATS jagħti punteġġ skont kemm is-softwer tar-reklutaġġ jaqra tajjeb is-CV jew kemm jaqbel ma' xogħol. Dan l-iċċekkjar jirranġa l-lingwa: ortografija, grammatika, punteġġjatura u ripetizzjonijiet. Ma jagħtix punteġġ ATS."
+      "Le. Ċekk ATS jagħti punteġġ skont kemm is-softwer tar-reklutaġġ jaqra tajjeb is-CV jew kemm jaqbel ma' xogħol. Dan l-iċċekkjar jirranġa l-lingwa: ortografija, grammatika, punteġġjatura u ripetizzjonijiet. Ma jagħtix punteġġ ATS. Għal dan, Resumedone għandu punteġġ ATS separat."
+    ],
+    [
+      "CV u resume huma l-istess ħaġa?",
+      "F'Malta ngħidu CV. Fl-Istati Uniti resume hu CV qasir. It-tnejn jiġu ċċekkjati bl-istess mod, taqsima taqsima."
+    ],
+    [
+      "Liema fajls nista' ntella'?",
+      "Fajls PDF, Word (DOC jew DOCX), ODT, TXT, RTF u HTML, jew ritratt tas-CV bħala JPG, PNG jew HEIC.",
+      [
+        "Għad m'għandekx CV? Ibda b'mudell",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "X'nagħmel jekk insib żball wara li nibgħatu?",
+      "Jekk hu żgħir, irranġa l-fajl għall-applikazzjoni li jmiss u kompli. Jekk hu fin-numru tat-telefon, fl-email jew f'data, ibgħat il-verżjoni kkoreġuta b'sentenza qasira."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Avviż legali"
       ]
     ],
-    "address": "Indirizz:"
+    "address": "Indirizz:",
+    "prices": "Prezzijiet ta' eżempju. Il-qiegħ tas-sit jurihom skont il-pajjiż."
   },
   "ui": {
     "skip": "Mur għall-kontenut",
@@ -435,8 +502,7 @@
           "Żviluppajt u implimentajt kampanji ta' marketing ",
           "fuq kanali diġitali",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

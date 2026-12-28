@@ -1,7 +1,7 @@
 {
   "lang": "hu",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Önéletrajz Ellenőrzés MI-vel: Helyesírás és Nyelvtan",
   "description": "Ellenőriztesse önéletrajzát MI-vel. Találja meg a helyesírási, nyelvtani és központozási hibákat, és javítsa ki őket közvetlenül az önéletrajzban.",
   "crumb": "Önéletrajz ellenőrzés",
@@ -13,6 +13,11 @@
   "ctaUpload": "Önéletrajzom feltöltése",
   "ctaCreate": "Új önéletrajz létrehozása",
   "ctaHeader": "Kezdés",
+  "facts": [
+    "Körülbelül 10 másodperc",
+    "PDF, Word vagy fotó",
+    "Jóváhagyása nélkül semmi sem változik"
+  ],
   "answer": {
     "h2": "Mit csinál a Resumedone önéletrajz-ellenőrzője?",
     "text": "A Resumedone önéletrajz-ellenőrzője olyan MI-eszköz, amely a teljes önéletrajzot átnézi: a helyesírást, a nyelvtant, a központozást és az ismétlődő adatokat. A javítások magába az önéletrajzba kerülnek. Minden hibánál látja, melyik szakaszban van, mi a gond, és milyen a szöveg előtte és utána. A javításokat egyenként vagy egyszerre alkalmazhatja, és vissza is vonhatja.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Önéletrajz-ellenőrző, helyesírás-ellenőrző vagy MI-csevegő?",
-    "intro": "Mindhárom megtalálja az elírásokat. Abban különböznek, mit tudnak az önéletrajzáról, és mennyi munka marad Önre.",
+    "h2": "Önéletrajz-ellenőrző, helyesírás-ellenőrző, MI-csevegő vagy ember?",
+    "intro": "Mind a négy megtalálja az elírásokat. Különbözik a sebességük, az, hogy mit tudnak Önről, és mennyi munka marad Önre.",
     "cols": [
       "Resumedone ellenőrző",
       "Helyesírás-ellenőrző",
-      "MI-csevegő"
+      "MI-csevegő",
+      "Emberi lektor"
     ],
     "rows": [
       [
         "Hová kerül a javítás",
         "Az önéletrajzba, a dizájn marad",
         "A szövegbe, amelyet ír",
-        "A válaszba, amelyet kimásol"
+        "A válaszba, amelyet kimásol",
+        "Megjegyzésekbe vagy javított fájlba"
       ],
       [
         "Ismétlődő készségek vagy cím",
         "Mindig ellenőrzi",
         "Általában nem",
-        "Ha kéri"
+        "Ha kéri",
+        "Általában észreveszi"
       ],
       [
         "Megmutatja a hibás szakaszt",
         "Igen",
         "Aláhúzza a szót",
-        "Ha kéri"
+        "Ha kéri",
+        "Igen"
+      ],
+      [
+        "Idő",
+        "Körülbelül 10 másodperc",
+        "Gépelés közben",
+        "Másodpercek, plusz a visszamásolás",
+        "Általában órák vagy napok"
       ],
       [
         "Mire a legjobb",
         "Teljes önéletrajz küldés előtt",
         "Írás bármely alkalmazásban",
-        "Egy mondat átfogalmazása"
+        "Egy mondat átfogalmazása",
+        "Hangnem, jelentés és karriertanács"
+      ]
+    ],
+    "note": "Fontos állásra jelentkezik? Először futtassa le az ellenőrzést, majd kérjen meg valakit, akiben megbízik, hogy olvassa el."
+  },
+  "checklist": {
+    "h2": "Önéletrajz ellenőrzőlista: 10 pont",
+    "intro": "Az első öttel az ellenőrző és a sablon foglalkozik. A másik öthöz Önre van szükség.",
+    "groups": [
+      [
+        "Az ellenőrző megnézi",
+        [
+          "A helyesírást, a címsorokban és a munkakörökben is.",
+          "A nyelvtant és a központozást.",
+          "A kétszer szereplő készségeket vagy címadatokat."
+        ]
+      ],
+      [
+        "A sablon gondoskodik erről",
+        [
+          "Egyféle betűtípus és egyféle felsorolásjel minden oldalon.",
+          "Egyenletes térközök a szakaszok között."
+        ]
+      ],
+      [
+        "Ön ellenőrzi",
+        [
+          "Minden sor azt mondja el, mit ért el, nem azt, mi volt a feladata.",
+          "Minden dátum helyes és egyforma: „2022. március” vagy „2022/03”, nem mindkettő.",
+          "Eltűntek az üres szavak. A „dinamikus” vagy a „sikeresen” helyére írjon eredményt.",
+          "A telefonszám és az e-mail működik. Próbálja ki mindkettőt.",
+          "A nevek, a munkakörök és a számok igazak."
+        ]
+      ]
+    ],
+    "link": [
+      "Ötletre van szüksége a soraihoz?",
+      "Önéletrajzminták megtekintése",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Így ellenőrizze saját maga az önéletrajzát",
+    "intro": "Tudja, mit akart leírni, ezért a szeme átugorja a hibákat. Ez a négy szokás segít észrevenni őket.",
+    "items": [
+      [
+        "Várjon az olvasás előtt",
+        "Tegye félre az önéletrajzot néhány órára vagy másnapig. Utána inkább úgy olvassa, mint egy idegen."
+      ],
+      [
+        "Kezdje a végén",
+        "Először az utolsó sort olvassa el, és haladjon felfelé. Így minden sor önmagában áll."
+      ],
+      [
+        "Egyszerre egy dolgot keressen",
+        "Csak a dátumokat olvassa el. Aztán csak a neveket. Aztán csak minden sor első szavát."
+      ],
+      [
+        "Nézze át a végleges fájlt",
+        "Nyissa meg az elküldeni kívánt PDF- vagy Word-fájlt, és olvassa el még egyszer. Tegye ezt minden változtatás után."
       ]
     ]
   },
-  "yours": {
-    "h2": "Amit továbbra is Önnek kell ellenőriznie",
-    "intro": "Az ellenőrző a szöveget látja, nem a pályafutását. Nem tudhatja, hibásak-e ezek:",
+  "ats": {
+    "h2": "Nincs több elírás? Most igazítsa az álláshoz",
+    "intro": "Egy hibátlan önéletrajz is lehet rossz az adott álláshoz. Minden jelentkezésnél tegye meg ezt a két lépést.",
     "items": [
       [
-        "Tények",
-        "Dátumok, munkakörök, számok és cégnevek.",
-        [
-          "2022. márc. - Jelenleg",
-          "UI/UX designer"
-        ]
+        "Nézze meg az ATS-pontszámát",
+        "Megtudja, mennyire illik az önéletrajza az álláshoz, és mi hiányzik."
       ],
       [
-        "Elérhetőségek",
-        "Hívja fel a számot, és küldjön magának e-mailt.",
-        [
-          "+36 30 123 0000",
-          "eszter.nagy@example.com"
-        ]
-      ],
-      [
-        "Elírásnak tűnő nevek",
-        "Vesse el a javítást, ha megváltoztat egy terméket, programot vagy vezetéknevet.",
-        [
-          "Stúdió Észak",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Az álláshirdetés",
-        "Használja a hirdetés szavait. A hibátlan önéletrajz sem biztos, hogy illik az állásra.",
-        [
-          "Művészeti vezető"
-        ],
-        [
-          "Önéletrajzminták megtekintése",
-          "/resume-samples"
-        ]
+        "Igazítsa az álláshoz",
+        "Készítsen minden munkakörhöz másolatot a megfelelő kulcsszavakkal. Csak azt hagyja meg, ami igaz. Az eredeti változatlan marad."
       ]
-    ]
+    ],
+    "note": "A szöveg átírása után futtassa le újra az ellenőrzést."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Igen. Az MI jól megtalálja az elírásokat, a hiányzó ragokat és szavakat, valamint a kétszer szereplő adatokat. Azt nem tudja, igazak-e a dátumok, számok és munkakörök, ezért küldés előtt olvassa el az önéletrajzát."
     ],
     [
-      "Melyek a gyakori hibák az önéletrajzban?",
-      "Elírások, nyelvtani hibák, egymásnak ellentmondó dátumok, kétszer szereplő adatok és régi elérhetőségek. További hiba, ha minden állásra ugyanazt az önéletrajzot küldi el. A Resumedone ellenőrzése megtalálja a helyesírási, nyelvtani és központozási hibákat és az ismétlődő adatokat. A dátumokat, az elérhetőségeket és az álláshirdetéshez való illeszkedést ellenőrizze saját maga."
+      "Mennyi ideig tart az ellenőrzés?",
+      "Körülbelül 10 másodperc. Jóváhagyása nélkül semmi sem változik."
+    ],
+    [
+      "Jobb az MI, mint egy emberi lektor?",
+      "Gyorsabb, és minden szakaszt ugyanúgy ellenőriz. Egy ember jobban megítéli a hangnemet, a jelentést és azt, hogy a tapasztalata illik-e az álláshoz. Fontos jelentkezésnél használja mindkettőt."
+    ],
+    [
+      "Ellenőrizhetem az önéletrajzomat ChatGPT-vel?",
+      "Igen, de be kell illesztenie a szöveget, minden ellenőrzést külön kell kérnie, és vissza kell másolnia a javításokat. A Resumedone magában az önéletrajzban végzi el őket, így a dizájn változatlan marad."
     ],
     [
       "Átírja az ellenőrző az önéletrajzomat?",
@@ -167,16 +225,8 @@
       "Igen. Visszavonhat egy javítást vagy az összeset, és elvetheti azt a javaslatot, amellyel nem ért egyet."
     ],
     [
-      "Ellenőrizhetem az önéletrajzomat ChatGPT-vel?",
-      "Igen, de be kell illesztenie a szöveget, minden ellenőrzést külön kell kérnie, és vissza kell másolnia a javításokat. A Resumedone magában az önéletrajzban végzi el őket, így a dizájn változatlan marad."
-    ],
-    [
-      "Milyen fájlokat tölthetek fel?",
-      "PDF, Word (DOC vagy DOCX), ODT, TXT, RTF és HTML fájlokat, vagy az önéletrajz fotóját JPG, PNG vagy HEIC formátumban.",
-      [
-        "Még nincs önéletrajza? Kezdje egy sablonnal",
-        "/resume-templates"
-      ]
+      "Melyek a gyakori hibák az önéletrajzban?",
+      "Elírások, nyelvtani hibák, egymásnak ellentmondó dátumok, kétszer szereplő adatok és régi elérhetőségek. További hiba, ha minden állásra ugyanazt az önéletrajzot küldi el. A Resumedone ellenőrzése megtalálja a helyesírási, nyelvtani és központozási hibákat és az ismétlődő adatokat. A dátumokat, az elérhetőségeket és az álláshirdetéshez való illeszkedést ellenőrizze saját maga."
     ],
     [
       "Számítanak a helyesírási hibák az önéletrajzban?",
@@ -188,7 +238,23 @@
     ],
     [
       "Ugyanaz ez, mint az ATS-ellenőrzés?",
-      "Nem. Az ATS-ellenőrzés azt pontozza, mennyire olvasható az önéletrajz a toborzószoftver számára, vagy mennyire illik egy hirdetéshez. Ez az eszköz a nyelvet javítja: a helyesírást, a nyelvtant, a központozást és az ismétléseket. ATS-pontszámot nem ad."
+      "Nem. Az ATS-ellenőrzés azt pontozza, mennyire olvasható az önéletrajz a toborzószoftver számára, vagy mennyire illik egy hirdetéshez. Ez az eszköz a nyelvet javítja: a helyesírást, a nyelvtant, a központozást és az ismétléseket. ATS-pontszámot nem ad. Erre a Resumedone külön ATS-pontszámot ad."
+    ],
+    [
+      "Ugyanaz a CV és az önéletrajz?",
+      "Igen. Mindkettőt ugyanúgy ellenőrizzük, szakaszról szakaszra."
+    ],
+    [
+      "Milyen fájlokat tölthetek fel?",
+      "PDF, Word (DOC vagy DOCX), ODT, TXT, RTF és HTML fájlokat, vagy az önéletrajz fotóját JPG, PNG vagy HEIC formátumban.",
+      [
+        "Még nincs önéletrajza? Kezdje egy sablonnal",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Mit tegyek, ha elküldés után veszek észre egy elírást?",
+      "Ha apró, javítsa ki a fájlt a következő jelentkezéshez, és lépjen tovább. Ha a telefonszámban, az e-mail-címben vagy egy dátumban van, küldje el a javított változatot egy rövid mondattal."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Jogi nyilatkozat"
       ]
     ],
-    "address": "Lakcím:"
+    "address": "Lakcím:",
+    "prices": "Példaárak. A webhely lábléce országonként mutatja őket."
   },
   "ui": {
     "skip": "Ugrás a tartalomra",
@@ -435,8 +502,7 @@
           "Marketingkampányok kidolgozása és végrehajtása ",
           "digitális csatornákon",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

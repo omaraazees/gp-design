@@ -1,0 +1,328 @@
+{
+ "lang": "en",
+ "locale": "en-GB",
+ "dir": "ltr",
+ "updated": "2026-12-27",
+ "order": [
+  "steps",
+  "checks",
+  "own",
+  "answer",
+  "checklist",
+  "hand",
+  "compare",
+  "faq"
+ ],
+ "crumb": "CV proofreading",
+ "h1": [
+  "CV ",
+  "proofreading",
+  ", down to the comma"
+ ],
+ "ctaUpload": "Upload my CV",
+ "ctaCreate": "Create new CV",
+ "ctaHeader": "",
+ "title": "CV Proofreading Online, Down to the Comma | Elegant CV",
+ "description": "CV proofreading for people who care about the page. Elegant CV marks spelling, grammar and punctuation, gives the reason and leaves your design untouched.",
+ "lead": "A quiet read of the finished page. Each mark comes with a reason, and nothing changes until you agree.",
+ "alt": {
+  "page": "Isla's printed CV in the Vienna template with three mistakes marked"
+ },
+ "card": [
+  "Apostrophe",
+  "clients",
+  "client’s"
+ ],
+ "steps": {
+  "h2": "Proofreading, in four unhurried steps",
+  "items": [
+   [
+    "Lay it on the table",
+    "Upload the CV you were about to send, or compose a new one here."
+   ],
+   [
+    "Ask for a reading",
+    "In the step called Finish it, choose Proofread resume. It takes some 10 seconds."
+   ],
+   [
+    "Weigh each mark",
+    "Corrections arrive section by section, each with its reason. Accept or decline."
+   ],
+   [
+    "Close the envelope",
+    "Look at the page once more as a page. Then download it for print or for email."
+   ]
+  ],
+  "alt": [
+   "A finished CV on a linen tablecloth",
+   "Three marks on the same CV",
+   "A hand correcting a page with a gold pen",
+   "A sheet of paper sliding into a navy envelope"
+  ]
+ },
+ "checks": {
+  "h2": "Three marks on one page",
+  "intro": "Isla plans events in Edinburgh. She had already read this twice.",
+  "alt": "The work experience of Isla's CV with three mistakes marked",
+  "items": [
+   [
+    "The missing apostrophe",
+    "The needs belong to the client, so the word takes an apostrophe and an s. With several clients it would be clients’."
+   ],
+   [
+    "Two c’s and two m’s",
+    "Accommodation is misspelt so often that the wrong version has begun to look right."
+   ],
+   [
+    "A verb that wandered off",
+    "“Negotiates” is how others would describe Isla. The lines around it use the plain form, and so should this one."
+   ]
+  ],
+  "note": "Places and skills that appear twice are marked too."
+ },
+ "own": {
+  "h2": "Six small signs and how to use them",
+  "intro": "Most are a matter of taste. Changing your mind halfway down the page is what gets noticed.",
+  "labels": [
+   "Uneven",
+   "Tidy"
+  ],
+  "items": [
+   [
+    ".",
+    "Full stop",
+    "After every bullet, or after none.",
+    "Booked venues. / Managed budgets",
+    "Booked venues / Managed budgets"
+   ],
+   [
+    "’",
+    "Apostrophe",
+    "For possession. Never for a plural.",
+    "Wrote KPI’s for two teams",
+    "Wrote KPIs for two teams"
+   ],
+   [
+    "&",
+    "Ampersand",
+    "At home in company names, a guest elsewhere.",
+    "Planning & hosting",
+    "Planning and hosting"
+   ],
+   [
+    "Aa",
+    "Capitals",
+    "For a job title in a heading. Within a sentence, lower case will do.",
+    "Assisted the Marketing Manager",
+    "Assisted the marketing manager"
+   ],
+   [
+    "11",
+    "Figures",
+    "Words up to ten, figures from 11 onwards.",
+    "Led three events and 4 dinners",
+    "Led three events and four dinners"
+   ],
+   [
+    "Jan",
+    "Months",
+    "All short, or all in full.",
+    "Jan 2020, February 2021",
+    "Jan 2020, Feb 2021"
+   ]
+  ]
+ },
+ "answer": {
+  "h2": "What does CV proofreading include?",
+  "text": "Proofreading is the last reading before a CV leaves the house. Elegant CV does it with AI, for spelling, grammar, punctuation and details given twice. It corrects and does not rewrite. You are shown the original, the correction and the reason, and the decision is yours. Type, columns and portrait remain exactly as designed.",
+  "note": "We accept Word, PDF, ODT, RTF, TXT and HTML files, and images. A subscription is required to download the CV.",
+  "alt": "Isla reading a page by the window"
+ },
+ "checklist": {
+  "h2": "The last reading: ten details",
+  "intro": "Pour the tea and read slowly. The first five are taken care of.",
+  "alt": "A teapot and a cup on a linen tablecloth by a tall window",
+  "groups": [
+   [
+    "Read for you",
+    [
+     "Apostrophes, commas and agreement",
+     "Spelling, in captions as well",
+     "Names and skills given once"
+    ]
+   ],
+   [
+    "Held by the design",
+    [
+     "Columns that stay in line",
+     "One style each for titles, dates and text"
+    ]
+   ],
+   [
+    "Yours to read",
+    [
+     "Quotation marks all curly, or all straight",
+     "No heading alone at the foot of a page",
+     "Links that open the right page",
+     "Referees who have said yes",
+     "The latest post at the top"
+    ]
+   ]
+  ],
+  "link": [
+   "Looking for the right words?",
+   "See CVs written for real roles",
+   "/resume-samples"
+  ]
+ },
+ "hand": {
+  "h2": "How a professional proofreads a CV",
+  "intro": "In several slow rounds, with one question for each.",
+  "alt": "A hand in a navy sleeve marking a page with a gold pen",
+  "items": [
+   [
+    "On paper",
+    "Mark first, correct later. Doing both at once invites new errors."
+   ],
+   [
+    "In a whisper",
+    "The ear notices a missing word before the eye does."
+   ],
+   [
+    "At arm’s length",
+    "Held away from you, the page gives up its gaps and crooked indents."
+   ],
+   [
+    "Names last",
+    "Compare every employer, school and person with an official source."
+   ]
+  ]
+ },
+ "compare": {
+  "h2": "Software, chatbot or professional proofreader?",
+  "intro": "It depends on how much of the line you want someone else to touch.",
+  "line": [
+   "Plan 22 events a year around each ",
+   "clients",
+   "client’s",
+   " needs."
+  ],
+  "cols": [
+   "Reader",
+   "How the line tends to come back",
+   "Time",
+   "Suited to"
+  ],
+  "rows": [
+   [
+    "Elegant CV",
+    "Corrected, once you approve",
+    "About 10 seconds",
+    "A CV that is ready to go"
+   ],
+   [
+    "Office software",
+    "Underlined, if it is noticed at all",
+    "As you type",
+    "A first draft"
+   ],
+   [
+    "Chatbot",
+    "Rewritten, often from start to finish",
+    "Seconds, then pasting",
+    "Finding other words"
+   ],
+   [
+    "Professional",
+    "Marked by hand, with a remark on tone",
+    "By appointment",
+    "A senior post"
+   ]
+  ],
+  "chat": "Create bespoke experiences for 22 clients a year.",
+  "note": "For a senior post, do both: corrections here, tone with a professional."
+ },
+ "faq": [
+  [
+   "What is the difference between proofreading and editing a CV?",
+   "Proofreading puts right what is wrong. Editing decides what to say, and in which order. Edit first, since every rewritten line needs proofreading again."
+  ],
+  [
+   "Who can proofread my CV?",
+   "A careers service, a colleague who writes well, a paid proofreader or a tool like this one. Choose one or two who will be candid. Five opinions make a muddle."
+  ],
+  [
+   "How long does it take?",
+   "The reading itself, about 10 seconds. Allow another five or ten minutes to consider the corrections and compare names and dates."
+  ],
+  [
+   "Do bullet points on a CV need full stops?",
+   "Either is acceptable. Short phrases look calmer without them, whole sentences need them. Keep to one rule in every section."
+  ],
+  [
+   "Should job titles have capital letters?",
+   "In a heading, yes: Events Manager. In running text British usage prefers lower case: reported to the events manager."
+  ],
+  [
+   "Will my style survive?",
+   "Yes, unusual phrases included. Decline any correction that takes away something you meant."
+  ],
+  [
+   "Can a CV in another language be proofread?",
+   "Elegant CV is available in many languages. This page describes English, so read the suggestions in yours with a little more care."
+  ],
+  [
+   "Is a proofread CV ready for an ATS?",
+   "Not by itself. Clean language helps every reader, but the software also compares keywords with the advert. Elegant CV has a separate score for that.",
+   [
+    "Choose a CV design",
+    "/cv-templates"
+   ]
+  ]
+ ],
+ "band": {
+  "title": "Beautiful, and correct.",
+  "text": "Have it read before you close the envelope."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "home": "Home",
+  "homeLabel": "{brand} home",
+  "breadcrumb": "Breadcrumb",
+  "account": "Account",
+  "language": "Choose a language and region",
+  "login": "Login",
+  "updated": "Updated",
+  "appName": "{brand} CV proofreading",
+  "faq": "Questions about CV proofreading",
+  "imageAlt": "A printed CV on a linen tablecloth with an apostrophe corrected",
+  "features": [
+   "Spelling check",
+   "Grammar and punctuation check",
+   "Repeated details",
+   "Before and after for every fix",
+   "Apply, dismiss or undo a fix"
+  ]
+ },
+ "footer": {
+  "title": "Advance your career with the best professional CV tool",
+  "note": "Downloading a CV in DOCX or PDF requires a subscription.",
+  "plans": [
+   [
+    "Starter plan:",
+    "During the next 3 days, you will have the option of creating as many CVs as you want from multiple CV templates in our CV builder as part of a subscription. The first 3 days are offered as a discovery offer at $0.60, after which the subscription automatically continues at $29.99 per month."
+   ],
+   [
+    "Advanced savings plan:",
+    "This subscription plan can save you money in the long run. There are multiple advantages to writing a CV with this subscription. The subscription starts with a discovery monthly offer of $9.99, followed by an automatic yearly subscription fee of $89.99."
+   ]
+  ],
+  "pay": "We accept these payments:",
+  "navs": [
+   "Footer",
+   "Footer, continued"
+  ],
+  "address": "Address:",
+  "prices": "Example prices. The live footer shows them by country."
+ }
+}

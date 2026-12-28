@@ -1,7 +1,7 @@
 {
   "lang": "vi",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Kiểm Tra CV bằng AI: Sửa Lỗi Chính Tả và Ngữ Pháp",
   "description": "Kiểm tra CV bằng AI. Tìm lỗi chính tả, ngữ pháp và dấu câu, xem từng chỗ sửa trước và sau, rồi áp dụng ngay trong CV của bạn.",
   "crumb": "Kiểm tra CV",
@@ -13,6 +13,11 @@
   "ctaUpload": "Tải CV của tôi lên",
   "ctaCreate": "Tạo CV mới",
   "ctaHeader": "Bắt đầu",
+  "facts": [
+    "Khoảng 10 giây",
+    "PDF, Word hoặc ảnh chụp",
+    "Không có gì thay đổi khi bạn chưa đồng ý"
+  ],
   "answer": {
     "h2": "Công cụ kiểm tra CV của Resumedone làm gì?",
     "text": "Công cụ kiểm tra CV của Resumedone dùng AI để đọc toàn bộ CV, tìm lỗi chính tả, ngữ pháp, dấu câu và thông tin bị lặp, rồi sửa ngay trong CV. Với mỗi lỗi, bạn thấy lỗi nằm ở phần nào, sai chỗ nào, và câu chữ trước và sau khi sửa. Bạn có thể áp dụng từng chỗ sửa hoặc tất cả cùng lúc, và có thể hoàn tác.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Kiểm tra CV, soát chính tả hay chat AI?",
-    "intro": "Cả ba đều tìm được lỗi gõ. Khác nhau ở chỗ chúng biết gì về CV của bạn và bạn còn phải làm bao nhiêu việc.",
+    "h2": "Kiểm tra CV, soát chính tả, chat AI hay nhờ người đọc?",
+    "intro": "Cả bốn đều tìm được lỗi gõ. Khác nhau ở tốc độ, ở chỗ chúng biết gì về bạn và bạn còn phải làm bao nhiêu việc.",
     "cols": [
       "Resumedone",
       "Soát chính tả",
-      "Chat AI"
+      "Chat AI",
+      "Người soát lỗi"
     ],
     "rows": [
       [
         "Chỗ sửa nằm ở đâu",
         "Trong CV, bố cục giữ nguyên",
         "Trong văn bản bạn đang gõ",
-        "Trong câu trả lời để sao chép"
+        "Trong câu trả lời để sao chép",
+        "Trong nhận xét hoặc một tệp đã sửa"
       ],
       [
         "Kỹ năng hoặc địa chỉ bị lặp",
         "Luôn được kiểm tra",
         "Thường là không",
-        "Nếu bạn yêu cầu"
+        "Nếu bạn yêu cầu",
+        "Thường nhận ra"
       ],
       [
         "Cho biết phần có lỗi",
         "Có",
         "Gạch chân từ",
-        "Nếu bạn yêu cầu"
+        "Nếu bạn yêu cầu",
+        "Có"
+      ],
+      [
+        "Thời gian",
+        "Khoảng 10 giây",
+        "Trong lúc bạn gõ",
+        "Vài giây, cộng với việc chép lại",
+        "Thường vài giờ hoặc vài ngày"
       ],
       [
         "Phù hợp nhất với",
         "Cả CV trước khi gửi",
         "Gõ trong mọi ứng dụng",
-        "Viết lại một câu"
+        "Viết lại một câu",
+        "Giọng văn, ý nghĩa và lời khuyên nghề nghiệp"
+      ]
+    ],
+    "note": "Đây là công việc quan trọng với bạn? Hãy chạy kiểm tra trước, rồi nhờ một người bạn tin tưởng đọc lại."
+  },
+  "checklist": {
+    "h2": "Danh sách kiểm tra CV: 10 điều cần xem",
+    "intro": "Công cụ và mẫu CV lo năm điều đầu. Năm điều còn lại cần bạn.",
+    "groups": [
+      [
+        "Công cụ kiểm tra",
+        [
+          "Chính tả, cả trong tiêu đề và chức danh.",
+          "Ngữ pháp và dấu câu.",
+          "Kỹ năng hoặc chi tiết địa chỉ bị ghi hai lần."
+        ]
+      ],
+      [
+        "Mẫu CV lo phần",
+        [
+          "Một phông chữ và một kiểu dấu đầu dòng trên mọi trang.",
+          "Khoảng cách đều giữa các mục."
+        ]
+      ],
+      [
+        "Bạn kiểm tra",
+        [
+          "Mỗi dòng nói bạn đã làm được gì, không phải nhiệm vụ của bạn là gì.",
+          "Mọi ngày tháng đều đúng và cùng một kiểu: “tháng 3 năm 2022” hoặc “03/2022”, không dùng cả hai.",
+          "Không còn từ sáo rỗng. Thay “chăm chỉ” hoặc “thành công” bằng một kết quả.",
+          "Số điện thoại và email dùng được. Hãy thử cả hai.",
+          "Tên, chức danh và con số đều đúng sự thật."
+        ]
+      ]
+    ],
+    "link": [
+      "Cần ý tưởng cho các dòng của bạn?",
+      "Xem mẫu CV tham khảo",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Cách tự soát lỗi CV",
+    "intro": "Bạn biết mình muốn viết gì, nên mắt lướt qua lỗi. Bốn thói quen này giúp bạn nhìn thấy chúng.",
+    "items": [
+      [
+        "Chờ một lúc rồi hãy đọc",
+        "Để CV sang một bên vài giờ hoặc đến hôm sau. Khi đó bạn sẽ đọc như một người lạ."
+      ],
+      [
+        "Bắt đầu từ cuối",
+        "Đọc dòng cuối trước rồi đi ngược lên. Như vậy mỗi dòng được đọc riêng."
+      ],
+      [
+        "Mỗi lần chỉ tìm một thứ",
+        "Chỉ đọc ngày tháng. Rồi chỉ đọc tên. Rồi chỉ đọc từ đầu tiên của mỗi dòng."
+      ],
+      [
+        "Kiểm tra tệp cuối cùng",
+        "Mở tệp PDF hoặc Word bạn sẽ gửi và đọc lại một lần nữa. Làm vậy sau mỗi lần sửa."
       ]
     ]
   },
-  "yours": {
-    "h2": "Những gì bạn vẫn phải tự kiểm tra",
-    "intro": "Công cụ nhìn thấy câu chữ, không phải sự nghiệp của bạn. Nó không thể biết những điều này có sai không:",
+  "ats": {
+    "h2": "Hết lỗi rồi? Giờ hãy chỉnh cho khớp công việc",
+    "intro": "Một CV không lỗi vẫn có thể chưa hợp với công việc. Làm hai bước này cho mỗi lần ứng tuyển.",
     "items": [
       [
-        "Dữ kiện",
-        "Ngày tháng, chức danh, con số và tên công ty.",
-        [
-          "03/2022 - Hiện tại",
-          "Nhà thiết kế UI/UX"
-        ]
+        "Xem điểm ATS",
+        "Xem CV khớp với công việc đến đâu và còn thiếu gì."
       ],
       [
-        "Thông tin liên hệ",
-        "Gọi thử số điện thoại và tự gửi email cho mình.",
-        [
-          "+84 912 340 000",
-          "tranthuylinh@example.com"
-        ]
-      ],
-      [
-        "Tên riêng trông như lỗi gõ",
-        "Bỏ qua chỗ sửa làm thay đổi tên sản phẩm, phần mềm hoặc họ tên.",
-        [
-          "Studio Gió Bấc",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Tin tuyển dụng",
-        "Dùng đúng từ trong tin tuyển dụng. CV không có lỗi vẫn có thể không hợp với công việc đó.",
-        [
-          "Giám đốc Sáng tạo"
-        ],
-        [
-          "Xem mẫu CV tham khảo",
-          "/resume-samples"
-        ]
+        "Chỉnh theo công việc",
+        "Tạo một bản sao CV cho mỗi chức danh với từ khóa phù hợp. Chỉ giữ những gì đúng sự thật. Bản gốc không đổi."
       ]
-    ]
+    ],
+    "note": "Chạy kiểm tra lại sau khi chỉnh nội dung."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Có. AI tìm tốt lỗi chính tả, từ bị thiếu, từ dùng sai và thông tin bị ghi hai lần. AI không biết ngày tháng, con số và chức danh có đúng không, nên hãy đọc lại CV trước khi gửi."
     ],
     [
-      "Những lỗi thường gặp trong CV là gì?",
-      "Lỗi gõ, lỗi ngữ pháp, ngày tháng không khớp, thông tin ghi hai lần và thông tin liên hệ cũ. Một lỗi khác là gửi cùng một CV cho mọi công việc. Công cụ của Resumedone tìm lỗi chính tả, ngữ pháp, dấu câu và thông tin lặp lại. Bạn hãy tự kiểm tra ngày tháng, thông tin liên hệ và mức độ phù hợp với tin tuyển dụng."
+      "Kiểm tra mất bao lâu?",
+      "Khoảng 10 giây. Không có gì thay đổi khi bạn chưa đồng ý."
+    ],
+    [
+      "AI có tốt hơn người soát lỗi không?",
+      "AI nhanh hơn và kiểm tra mọi mục như nhau. Con người đánh giá giọng văn, ý nghĩa và mức độ hợp với công việc tốt hơn. Với công việc quan trọng, hãy dùng cả hai."
+    ],
+    [
+      "Tôi có thể dùng ChatGPT để kiểm tra CV không?",
+      "Có, nhưng bạn phải dán nội dung, yêu cầu từng loại kiểm tra và chép các chỗ sửa trở lại tệp. Với Resumedone, việc sửa diễn ra ngay trong CV nên bố cục giữ nguyên."
     ],
     [
       "Công cụ có viết lại CV của tôi không?",
@@ -167,16 +225,8 @@
       "Có. Bạn có thể hoàn tác một chỗ sửa hoặc tất cả, và bỏ qua gợi ý mà bạn không đồng ý."
     ],
     [
-      "Tôi có thể dùng ChatGPT để kiểm tra CV không?",
-      "Có, nhưng bạn phải dán nội dung, yêu cầu từng loại kiểm tra và chép các chỗ sửa trở lại tệp. Với Resumedone, việc sửa diễn ra ngay trong CV nên bố cục giữ nguyên."
-    ],
-    [
-      "Tôi có thể tải lên những tệp nào?",
-      "Tệp PDF, Word (DOC hoặc DOCX), ODT, TXT, RTF và HTML, hoặc ảnh chụp CV dạng JPG, PNG hoặc HEIC.",
-      [
-        "Chưa có CV? Bắt đầu với một mẫu",
-        "/resume-templates"
-      ]
+      "Những lỗi thường gặp trong CV là gì?",
+      "Lỗi gõ, lỗi ngữ pháp, ngày tháng không khớp, thông tin ghi hai lần và thông tin liên hệ cũ. Một lỗi khác là gửi cùng một CV cho mọi công việc. Công cụ của Resumedone tìm lỗi chính tả, ngữ pháp, dấu câu và thông tin lặp lại. Bạn hãy tự kiểm tra ngày tháng, thông tin liên hệ và mức độ phù hợp với tin tuyển dụng."
     ],
     [
       "Lỗi chính tả trong CV có quan trọng không?",
@@ -188,7 +238,23 @@
     ],
     [
       "Đây có giống kiểm tra ATS không?",
-      "Không. Kiểm tra ATS chấm điểm phần mềm tuyển dụng đọc CV tốt đến đâu, hoặc CV hợp với tin tuyển dụng thế nào. Công cụ này sửa ngôn ngữ: chính tả, ngữ pháp, dấu câu và phần bị lặp. Nó không cho điểm ATS."
+      "Không. Kiểm tra ATS chấm điểm phần mềm tuyển dụng đọc CV tốt đến đâu, hoặc CV hợp với tin tuyển dụng thế nào. Công cụ này sửa ngôn ngữ: chính tả, ngữ pháp, dấu câu và phần bị lặp. Nó không cho điểm ATS. Để làm việc đó, Resumedone có điểm ATS riêng."
+    ],
+    [
+      "CV và sơ yếu lý lịch có giống nhau không?",
+      "Không hẳn. CV nói về kinh nghiệm và kỹ năng, còn sơ yếu lý lịch thường là mẫu khai thông tin cá nhân và gia đình. Trang này dành cho CV, kiểm tra từng mục."
+    ],
+    [
+      "Tôi có thể tải lên những tệp nào?",
+      "Tệp PDF, Word (DOC hoặc DOCX), ODT, TXT, RTF và HTML, hoặc ảnh chụp CV dạng JPG, PNG hoặc HEIC.",
+      [
+        "Chưa có CV? Bắt đầu với một mẫu",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Nếu gửi CV rồi mới thấy lỗi thì sao?",
+      "Nếu lỗi nhỏ, hãy sửa tệp cho lần sau và bỏ qua. Nếu lỗi ở số điện thoại, email hoặc ngày tháng, hãy gửi lại bản đã sửa kèm một câu ngắn."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Thông báo pháp lý"
       ]
     ],
-    "address": "Địa chỉ:"
+    "address": "Địa chỉ:",
+    "prices": "Giá minh họa. Chân trang web hiển thị giá theo từng quốc gia."
   },
   "ui": {
     "skip": "Chuyển đến nội dung",
@@ -435,8 +502,7 @@
           "Phát triển và thực hiện các chiến dịch tiếp thị ",
           "trên các kênh kỹ thuật số",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

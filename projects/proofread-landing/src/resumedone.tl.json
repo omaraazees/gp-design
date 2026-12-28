@@ -2,7 +2,7 @@
   "lang": "tl",
   "locale": "fil-PH",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "AI Resume Proofreader: Iwasto ang Baybay at Gramatika",
   "description": "Ipasuri ang iyong resume sa AI. Hanapin ang mali sa baybay, gramatika at bantas, tingnan ang bawat pagwawasto, at ilapat ito mismo sa resume.",
   "crumb": "Pagsusuri ng resume",
@@ -14,6 +14,11 @@
   "ctaUpload": "I-upload ang aking resume",
   "ctaCreate": "Gumawa ng bagong resume",
   "ctaHeader": "Magsimula",
+  "facts": [
+    "Mga 10 segundo",
+    "PDF, Word o larawan",
+    "Walang magbabago hangga't hindi mo inaaprubahan"
+  ],
   "answer": {
     "h2": "Ano ang ginagawa ng resume proofreader ng Resumedone?",
     "text": "Ang resume proofreader ng Resumedone ay isang AI tool na sumusuri sa buong resume para sa baybay, gramatika, bantas at inuulit na detalye, at inilalagay ang pagwawasto sa mismong resume. Sa bawat mali, makikita mo kung saang seksyon ito, ano ang problema, at ang teksto bago at pagkatapos. Mailalapat mo ang mga pagwawasto isa-isa o sabay-sabay, at maaari mo itong bawiin.",
@@ -71,80 +76,125 @@
     ]
   },
   "compare": {
-    "h2": "Resume proofreader, spell checker o AI chat?",
-    "intro": "Nakakahanap ng typo ang tatlo. Magkaiba sila sa alam nila tungkol sa resume mo at sa trabahong naiiwan sa iyo.",
+    "h2": "Resume proofreader, spell checker, AI chat o tao?",
+    "intro": "Nakakahanap ng typo ang apat. Magkakaiba sila sa bilis, sa alam nila tungkol sa iyo at sa trabahong naiiwan sa iyo.",
     "cols": [
       "Proofreader ng Resumedone",
       "Spell checker",
-      "AI chat"
+      "AI chat",
+      "Taong proofreader"
     ],
     "rows": [
       [
         "Saan napupunta ang pagwawasto",
         "Sa resume, hindi nagbabago ang layout",
         "Sa tekstong tina-type mo",
-        "Sa sagot na kokopyahin mo"
+        "Sa sagot na kokopyahin mo",
+        "Sa mga komento o itinamang file"
       ],
       [
         "Inuulit na kasanayan o address",
         "Laging sinusuri",
         "Kadalasang hindi",
-        "Kung hihilingin mo"
+        "Kung hihilingin mo",
+        "Karaniwang napapansin"
       ],
       [
         "Ipinapakita ang seksyong may mali",
         "Oo",
         "Sinasalungguhitan ang salita",
-        "Kung hihilingin mo"
+        "Kung hihilingin mo",
+        "Oo"
+      ],
+      [
+        "Oras",
+        "Mga 10 segundo",
+        "Habang nagta-type ka",
+        "Ilang segundo, dagdag ang pagkopya pabalik",
+        "Karaniwang oras o araw"
       ],
       [
         "Pinakabagay sa",
         "Buong resume bago ipadala",
         "Pagta-type sa anumang app",
-        "Pagbago ng isang pangungusap"
+        "Pagbago ng isang pangungusap",
+        "Tono, kahulugan at payo sa karera"
+      ]
+    ],
+    "note": "Mahalaga ba ang application na ito? Patakbuhin muna ang pagsusuri, saka ipabasa sa taong pinagkakatiwalaan mo."
+  },
+  "checklist": {
+    "h2": "Checklist sa pag-proofread ng resume: 10 titingnan",
+    "intro": "Ang proofreader at ang template mo ang bahala sa unang lima. Ikaw ang kailangan sa limang iba pa.",
+    "groups": [
+      [
+        "Tinitingnan ng proofreader",
+        [
+          "Spelling, pati sa mga heading at titulo ng trabaho.",
+          "Grammar at bantas.",
+          "Mga kasanayan o detalye ng address na dalawang beses nakasulat."
+        ]
+      ],
+      [
+        "Ang template mo ang bahala sa",
+        [
+          "Iisang font at iisang estilo ng bullet sa bawat pahina.",
+          "Pantay na agwat sa pagitan ng mga seksyon."
+        ]
+      ],
+      [
+        "Ikaw ang titingin",
+        [
+          "Sinasabi ng bawat linya ang nagawa mo, hindi kung ano ang tungkulin mo.",
+          "Tama ang lahat ng petsa at iisa ang format: “Marso 2022” o “03/2022”, hindi pareho.",
+          "Wala nang salitang walang laman. Palitan ng resulta ang “masipag” o “matagumpay”.",
+          "Gumagana ang numero ng telepono at email mo. Subukan ang dalawa.",
+          "Totoo ang mga pangalan, titulo at numero."
+        ]
+      ]
+    ],
+    "link": [
+      "Kailangan ng ideya para sa mga linya mo?",
+      "Tingnan ang mga halimbawa ng resume",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Paano i-proofread ang resume nang mano-mano",
+    "intro": "Alam mo ang gusto mong isulat, kaya nilalampasan ng mata ang mga mali. Makakatulong ang apat na gawing ito para makita mo sila.",
+    "items": [
+      [
+        "Maghintay bago magbasa",
+        "Iwan ang resume nang ilang oras o hanggang kinabukasan. Mababasa mo ito na parang ibang tao."
+      ],
+      [
+        "Magsimula sa dulo",
+        "Basahin muna ang huling linya at umakyat pataas. Sa ganoon, mag-isang nababasa ang bawat linya."
+      ],
+      [
+        "Isang bagay lang sa bawat basa",
+        "Basahin lang ang mga petsa. Pagkatapos, ang mga pangalan lang. Pagkatapos, ang unang salita lang ng bawat linya."
+      ],
+      [
+        "Tingnan ang huling file",
+        "Buksan ang PDF o Word na ipapadala mo at basahin pa ulit. Gawin ito pagkatapos ng bawat pagbabago."
       ]
     ]
   },
-  "yours": {
-    "h2": "Ano ang kailangan mo pa ring suriin",
-    "intro": "Teksto ang nakikita ng proofreader, hindi ang karera mo. Hindi nito alam kung mali ang mga ito:",
+  "ats": {
+    "h2": "Wala nang typo? Itugma na ito sa trabaho",
+    "intro": "Puwedeng hindi pa rin bagay sa trabaho ang resume na walang mali. Gawin ang dalawang hakbang na ito sa bawat application.",
     "items": [
       [
-        "Mga katotohanan",
-        "Petsa, titulo, numero at pangalan ng kumpanya.",
-        [
-          "Mar 2022 - Kasalukuyan",
-          "UI/UX Designer"
-        ]
+        "Tingnan ang ATS score mo",
+        "Alamin kung gaano katugma ang resume mo sa trabaho at kung ano ang kulang."
       ],
       [
-        "Detalye ng contact",
-        "Tawagan ang numero at padalhan ng email ang sarili mo.",
-        [
-          "+63 917 123 0000",
-          "sofiasantos@example.com"
-        ]
-      ],
-      [
-        "Mga pangalang mukhang typo",
-        "Balewalain ang pagwawastong nagbabago ng produkto, programa o apelyido.",
-        [
-          "Studio Amihan",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Ang job post",
-        "Gamitin ang mga salita sa job post. Kahit walang mali ang resume, maaaring hindi ito bagay sa trabaho.",
-        [
-          "Art Director"
-        ],
-        [
-          "Tingnan ang mga halimbawa ng resume",
-          "/resume-samples"
-        ]
+        "Iangkop ito sa trabaho",
+        "Gumawa ng kopya ng resume para sa bawat titulo ng trabaho, gamit ang tamang keyword. Itira lang ang totoo. Hindi magbabago ang orihinal."
       ]
-    ]
+    ],
+    "note": "Patakbuhin ulit ang proofreader pagkatapos iangkop ang teksto."
   },
   "faq": [
     [
@@ -156,8 +206,16 @@
       "Oo. Mahusay ang AI sa baybay, kulang na salita, maling anyo ng salita at detalyeng dalawang beses nailagay. Hindi nito alam kung totoo ang mga petsa, numero at titulo, kaya basahin ang resume bago ipadala."
     ],
     [
-      "Ano ang mga karaniwang mali sa resume?",
-      "Mga typo, maling gramatika, mga petsang hindi tugma, mga detalyeng dalawang beses nakasulat at lumang contact details. Isa pa ang pagpapadala ng iisang resume sa lahat ng trabaho. Hinahanap ng proofreader ng Resumedone ang mga mali sa baybay, gramatika at bantas, pati ang mga inulit na detalye. Ikaw mismo ang tumingin sa mga petsa, contact details at kung bagay ang resume sa job ad."
+      "Gaano katagal ang pagsusuri?",
+      "Mga 10 segundo. Walang magbabago hangga't hindi mo inaaprubahan."
+    ],
+    [
+      "Mas magaling ba ang AI kaysa sa taong proofreader?",
+      "Mas mabilis ito at pare-pareho ang pagtingin sa bawat seksyon. Mas mahusay ang tao sa paghusga sa tono, kahulugan at kung bagay sa trabaho ang karanasan mo. Sa mahalagang application, gamitin ang dalawa."
+    ],
+    [
+      "Maaari ko bang gamitin ang ChatGPT para dito?",
+      "Oo, pero kailangan mong i-paste ang teksto, hilingin ang bawat uri ng pagsusuri, at kopyahin pabalik ang mga pagwawasto. Sa Resumedone, sa mismong resume ito ginagawa kaya hindi nagbabago ang layout."
     ],
     [
       "Isusulat ba nitong muli ang resume ko?",
@@ -168,16 +226,8 @@
       "Oo. Maaari mong bawiin ang isa o lahat, at balewalain ang mungkahing hindi ka sang-ayon."
     ],
     [
-      "Maaari ko bang gamitin ang ChatGPT para dito?",
-      "Oo, pero kailangan mong i-paste ang teksto, hilingin ang bawat uri ng pagsusuri, at kopyahin pabalik ang mga pagwawasto. Sa Resumedone, sa mismong resume ito ginagawa kaya hindi nagbabago ang layout."
-    ],
-    [
-      "Anong mga file ang puwede kong i-upload?",
-      "Mga file na PDF, Word (DOC o DOCX), ODT, TXT, RTF at HTML, o larawan ng resume bilang JPG, PNG o HEIC.",
-      [
-        "Wala pang resume? Magsimula sa isang template",
-        "/resume-templates"
-      ]
+      "Ano ang mga karaniwang mali sa resume?",
+      "Mga typo, maling gramatika, mga petsang hindi tugma, mga detalyeng dalawang beses nakasulat at lumang contact details. Isa pa ang pagpapadala ng iisang resume sa lahat ng trabaho. Hinahanap ng proofreader ng Resumedone ang mga mali sa baybay, gramatika at bantas, pati ang mga inulit na detalye. Ikaw mismo ang tumingin sa mga petsa, contact details at kung bagay ang resume sa job ad."
     ],
     [
       "Mahalaga ba ang maling baybay sa resume?",
@@ -189,7 +239,23 @@
     ],
     [
       "Pareho ba ito ng ATS checker?",
-      "Hindi. Binibigyan ng ATS checker ng puntos kung gaano kahusay nababasa ng recruiting software ang resume o kung gaano ito tugma sa trabaho. Wika ang itinatama nito: baybay, gramatika, bantas at pag-uulit. Hindi ito nagbibigay ng ATS score."
+      "Hindi. Binibigyan ng ATS checker ng puntos kung gaano kahusay nababasa ng recruiting software ang resume o kung gaano ito tugma sa trabaho. Wika ang itinatama nito: baybay, gramatika, bantas at pag-uulit. Hindi ito nagbibigay ng ATS score. May hiwalay na ATS score ang Resumedone para doon."
+    ],
+    [
+      "Puwede ko rin bang i-proofread ang CV?",
+      "Oo. Pareho ang pagsusuri sa CV at resume, bawat seksyon."
+    ],
+    [
+      "Anong mga file ang puwede kong i-upload?",
+      "Mga file na PDF, Word (DOC o DOCX), ODT, TXT, RTF at HTML, o larawan ng resume bilang JPG, PNG o HEIC.",
+      [
+        "Wala pang resume? Magsimula sa isang template",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Paano kung may makita akong typo matapos kong ipadala ang resume?",
+      "Kung maliit, itama ang file para sa susunod na application at magpatuloy. Kung nasa numero ng telepono, email o petsa, ipadala ang itinamang bersyon na may isang maikling pangungusap."
     ]
   ],
   "band": {
@@ -228,7 +294,8 @@
         "Legal na paunawa"
       ]
     ],
-    "address": "Address:"
+    "address": "Address:",
+    "prices": "Halimbawang presyo. Ipinapakita ang mga ito sa footer ng site ayon sa bansa."
   },
   "ui": {
     "skip": "Lumaktaw sa nilalaman",
@@ -436,8 +503,7 @@
           "Nakipag-ugnayan ",
           "sa mga designer at developer",
           " upang maihatid ang mga proyekto sa takdang oras."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

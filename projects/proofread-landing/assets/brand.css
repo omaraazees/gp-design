@@ -1,0 +1,89 @@
+/* What the four brand pages share: the height of the hero, the picture of a resume with its corrections, and small parts. The look of the sections is in the file of each brand. */
+:root { --head: 80px; --t-radius: 6px; --ok: var(--success-text-strong); --ok-bg: var(--banner-success-bg); --bad: var(--text-error-primary); --bad-bg: var(--banner-error-bg); --soft: 0 0 0 1px rgb(15 30 60 / 0.06), 0 2px 6px rgb(15 30 60 / 0.06), 0 24px 60px -12px rgb(15 30 60 / 0.28); --card: 0 0 0 1px rgb(15 30 60 / 0.06), 0 2px 4px rgb(15 30 60 / 0.06), 0 16px 36px -8px rgb(15 30 60 / 0.22); }
+main { overflow: clip; }
+main img { display: block; }
+.b-head { max-width: 760px; }
+.b-head .pr-text { margin-top: 16px; }
+.b-note { font-size: 15px; line-height: 23px; color: var(--link-muted); text-wrap: pretty; }
+.b-link a { color: inherit; font-weight: 600; text-underline-offset: 0.2em; }
+
+/* The hero is never taller than what is left of the window under the header, so both buttons are on the first screen at every size. */
+.hx { position: relative; isolation: isolate; overflow: hidden; height: calc(100svh - var(--head)); min-height: 400px; max-height: 760px; }
+.hx h1 { font-size: clamp(40px, min(4.1vw, 8.6svh), 64px); line-height: 1.08; letter-spacing: -0.022em; }
+.hx .pr-lead { margin: 16px 0 0; max-width: 29em; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.5; }
+.hx .pr-ctas { margin-top: clamp(20px, 4svh, 36px); }
+.hx .pr-ctas svg { flex: none; }
+.hx img { max-width: none; }
+.hx-t { position: relative; z-index: 3; }
+.hx-v { pointer-events: none; }
+.hx-crumbs { padding: 12px var(--gutter); }
+.hx-crumbs .pr-crumbs { margin: 0; }
+.hx-crumbs .pr-crumbs ol { justify-content: flex-start; }
+@media (min-width: 900px) {
+  .hx-t { height: 100%; width: calc(50% + 8px); padding-inline-start: var(--gutter); display: flex; flex-direction: column; justify-content: center; }
+  .hx .pr-ctas { align-self: flex-start; }
+  .hx-v { position: absolute; inset: 0; }
+}
+@media (min-width: 900px) and (max-width: 1199.98px) { .hx .pr-ctas a { padding-inline: 18px; font-size: 17px; } }
+@media (max-width: 899.98px) {
+  .hx { display: flex; flex-direction: column; }
+  .hx-t { flex: none; padding: clamp(16px, 3svh, 48px) var(--gutter) 0; text-align: center; }
+  .hx h1 { font-size: clamp(30px, min(8.6vw, 6.2svh), 56px); }
+  .hx .pr-lead { margin: 12px auto 0; font-size: clamp(16px, 2.3vw, 20px); text-wrap: balance; }
+  .hx .pr-ctas { width: max-content; max-width: 100%; margin: clamp(14px, 2.6svh, 32px) auto 0; }
+  .hx-v { position: relative; flex: 1; min-height: 0; }
+}
+@media (max-width: 639.98px) {
+  .hx .pr-ctas { width: 100%; gap: 10px; }
+  .hx .pr-ctas a { width: 100%; min-height: 50px; font-size: 17px; }
+}
+@media (max-width: 639.98px) and (max-height: 620px) {
+  .hx .fc { display: none; }
+  .hx .pr-lead { margin-top: 8px; font-size: 15px; line-height: 21px; }
+  .hx .pr-ctas { gap: 8px; }
+  .hx .pr-ctas a { min-height: 46px; }
+}
+
+/* A resume from the design system with its mistakes. */
+.rs { position: relative; overflow: hidden; border-radius: 4px; background: var(--bg-primary); box-shadow: var(--soft); }
+.rs-in { position: absolute; inset: 0; }
+.rs img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rs i { position: absolute; border-radius: 2px; mix-blend-mode: multiply; transition: opacity 250ms ease; }
+.rs-bad { background: rgb(226 60 60 / 0.22); box-shadow: inset 0 -2px 0 rgb(214 48 48); }
+.rs-bad.is-done { opacity: 0; }
+.rs-good { background: rgb(30 170 100 / 0.2); opacity: 0; }
+.rs-good.is-on { opacity: 1; }
+/* On the navy header of a resume the marks have to be lighter than the paper. */
+.is-dark i { mix-blend-mode: screen; }
+.is-dark .rs-bad { background: rgb(255 80 80 / 0.5); box-shadow: inset 0 -2px 0 rgb(255 140 140); }
+.is-dark .rs-good { background: rgb(40 200 120 / 0.5); }
+
+/* One correction */
+.fc { position: absolute; z-index: 4; width: max-content; padding: 12px 14px 12px 16px; display: grid; grid-template-columns: auto auto; gap: 2px 20px; align-items: center; border-radius: 12px; background: var(--bg-primary); color: var(--wordmark); box-shadow: var(--card); font-size: 16px; line-height: 24px; white-space: nowrap; }
+.fc-kind { font-size: 13px; line-height: 18px; font-weight: 600; color: var(--link-muted); }
+.fc p { grid-column: 1; display: flex; align-items: center; gap: 8px; }
+.fc s, .w-no { color: var(--bad); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.fc b, .w-yes { font-weight: 600; color: var(--ok); }
+.fc p svg { flex: none; color: var(--link-muted); }
+.fc-ok { grid-column: 2; grid-row: 1 / 3; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: rgb(29 44 67 / 0.07); color: transparent; transition: background-color 250ms ease, color 250ms ease; }
+.is-fixed .fc-ok { background: var(--ok); color: var(--text-white); }
+@media (max-width: 899.98px) {
+  .fc { padding: 8px 10px 8px 12px; gap: 0 12px; border-radius: 10px; font-size: 14px; line-height: 20px; }
+  .fc p { gap: 6px; }
+  .fc-kind { font-size: 12px; line-height: 16px; }
+  .fc-ok { width: 22px; height: 22px; }
+}
+
+/* Boxes to tick */
+.t-group ol { display: grid; }
+.t-group label { min-height: 44px; padding: 10px 0; display: flex; gap: 12px; font-size: 17px; line-height: 24px; cursor: pointer; }
+.t-group input { position: absolute; opacity: 0; }
+.t-group label i { flex: none; width: 24px; height: 24px; display: grid; place-items: center; border-radius: var(--t-radius); box-shadow: inset 0 0 0 1.5px rgb(29 44 67 / 0.4); color: transparent; transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease, scale 150ms var(--ease-out); }
+.t-group label:active i { scale: 0.9; }
+.t-group input:checked + i { background: var(--act); box-shadow: none; color: var(--text-white); }
+.t-group input:focus-visible + i { outline: 2px solid var(--wordmark); outline-offset: 2px; }
+.t-group input:checked ~ span { color: var(--link-muted); }
+
+.pr-sec.b-faq summary { min-height: 56px; }
+.pr-updated { color: var(--link-muted); }
+@media (prefers-reduced-motion: reduce) { main *, main *::before, main *::after { transition-property: opacity, color, background-color, box-shadow, visibility !important; transition-duration: 150ms !important; } }

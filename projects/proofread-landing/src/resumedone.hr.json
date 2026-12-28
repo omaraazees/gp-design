@@ -1,7 +1,7 @@
 {
   "lang": "hr",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Ispravak Životopisa uz AI: Pravopis i Gramatika",
   "description": "Ispravite životopis uz AI. Pronađite pravopisne, gramatičke i interpunkcijske pogreške, usporedite svaki ispravak i primijenite ga u životopisu.",
   "crumb": "Ispravak životopisa",
@@ -13,6 +13,11 @@
   "ctaUpload": "Učitaj moj životopis",
   "ctaCreate": "Izradite novi životopis",
   "ctaHeader": "Započnite",
+  "facts": [
+    "Oko 10 sekundi",
+    "PDF, Word ili fotografija",
+    "Ništa se ne mijenja dok ne odobrite"
+  ],
   "answer": {
     "h2": "Što radi Resumedone provjera životopisa?",
     "text": "Resumedone provjera životopisa je AI alat koji pregledava cijeli životopis: pravopis, gramatiku, interpunkciju i podatke koji se ponavljaju, a ispravke unosi izravno u životopis. Za svaku pogrešku vidite u kojem je odjeljku, što nije u redu i kako tekst izgleda prije i poslije. Ispravke primjenjujete jedan po jedan ili sve odjednom, a možete ih i poništiti.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Provjera životopisa, provjera pravopisa ili AI chat?",
-    "intro": "Sve troje pronalazi tipfelere. Razlika je u tome što znaju o vašem životopisu i koliko posla ostaje vama.",
+    "h2": "Provjera životopisa, provjera pravopisa, AI chat ili čovjek?",
+    "intro": "Sve četvero pronalazi tipfelere. Razlikuju se po brzini, po tome što znaju o vama i koliko posla ostaje vama.",
     "cols": [
       "Resumedone provjera",
       "Provjera pravopisa",
-      "AI chat"
+      "AI chat",
+      "Lektor"
     ],
     "rows": [
       [
         "Kamo ide ispravak",
         "U životopis, izgled ostaje isti",
         "U tekst koji pišete",
-        "U odgovor koji kopirate"
+        "U odgovor koji kopirate",
+        "U komentare ili ispravljenu datoteku"
       ],
       [
         "Ponovljene vještine ili adresa",
         "Provjerava se uvijek",
         "Obično ne",
-        "Ako to zatražite"
+        "Ako to zatražite",
+        "Obično primijeti"
       ],
       [
         "Pokazuje odjeljak s pogreškom",
         "Da",
         "Podcrtava riječ",
-        "Ako to zatražite"
+        "Ako to zatražite",
+        "Da"
+      ],
+      [
+        "Vrijeme",
+        "Oko 10 sekundi",
+        "Dok tipkate",
+        "Nekoliko sekundi i kopiranje natrag",
+        "Obično sati ili dani"
       ],
       [
         "Najbolje za",
         "Cijeli životopis prije slanja",
         "Pisanje u bilo kojoj aplikaciji",
-        "Preoblikovanje rečenice"
+        "Preoblikovanje rečenice",
+        "Ton, značenje i savjeti za karijeru"
+      ]
+    ],
+    "note": "Prijava vam je važna? Prvo pokrenite provjeru, a zatim zamolite nekoga kome vjerujete da je pročita."
+  },
+  "checklist": {
+    "h2": "Popis za provjeru životopisa: 10 stavki",
+    "intro": "Za prvih pet brinu se provjera i predložak. Drugih pet ovisi o vama.",
+    "groups": [
+      [
+        "Provjera pregledava",
+        [
+          "Pravopis, i u naslovima i nazivima radnih mjesta.",
+          "Gramatiku i interpunkciju.",
+          "Vještine ili podatke o adresi navedene dvaput."
+        ]
+      ],
+      [
+        "Predložak se brine za",
+        [
+          "Jedan font i jednu vrstu grafičkih oznaka na svakoj stranici.",
+          "Jednake razmake između odjeljaka."
+        ]
+      ],
+      [
+        "Vi provjeravate",
+        [
+          "Svaki redak govori što ste postigli, a ne koje su bile vaše dužnosti.",
+          "Svi su datumi točni i u jednom obliku: „ožujak 2022.” ili „03/2022”, ne oboje.",
+          "Praznih riječi više nema. Umjesto „marljivo” ili „uspješno” napišite rezultat.",
+          "Telefon i e-pošta rade. Isprobajte oboje.",
+          "Imena, radna mjesta i brojke su istiniti."
+        ]
+      ]
+    ],
+    "link": [
+      "Trebate ideje za svoje rečenice?",
+      "Pogledajte primjere životopisa",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Kako sami provjeriti životopis",
+    "intro": "Znate što ste htjeli napisati pa oko preskače pogreške. Ove četiri navike pomažu da ih vidite.",
+    "items": [
+      [
+        "Pričekajte prije čitanja",
+        "Ostavite životopis na nekoliko sati ili do sljedećeg dana. Tada ćete ga čitati više kao stranac."
+      ],
+      [
+        "Počnite od kraja",
+        "Prvo pročitajte zadnji redak i idite prema gore. Tako svaki redak stoji sam za sebe."
+      ],
+      [
+        "Tražite jednu po jednu stvar",
+        "Čitajte samo datume. Zatim samo imena. Zatim samo prvu riječ svakog retka."
+      ],
+      [
+        "Provjerite konačnu datoteku",
+        "Otvorite PDF ili Word datoteku koju šaljete i pročitajte je još jednom. Učinite to nakon svake promjene."
       ]
     ]
   },
-  "yours": {
-    "h2": "Što i dalje morate provjeriti sami",
-    "intro": "Provjera vidi tekst, a ne vašu karijeru. Ne može znati je li ovo netočno:",
+  "ats": {
+    "h2": "Nema više tipfelera? Sada ga prilagodite poslu",
+    "intro": "I životopis bez pogrešaka može biti pogrešan za posao. Napravite ova dva koraka za svaku prijavu.",
     "items": [
       [
-        "Činjenice",
-        "Datumi, radna mjesta, brojke i nazivi tvrtki.",
-        [
-          "ožu. 2022 - danas",
-          "UI/UX dizajnerica"
-        ]
+        "Pogledajte ATS ocjenu",
+        "Saznajte koliko životopis odgovara poslu i što nedostaje."
       ],
       [
-        "Podaci za kontakt",
-        "Nazovite broj i pošaljite si e-poruku.",
-        [
-          "+385 91 123 0000",
-          "ana.horvat@example.com"
-        ]
-      ],
-      [
-        "Imena koja sliče pogreškama",
-        "Odbacite ispravak koji mijenja proizvod, program ili prezime.",
-        [
-          "Studio Sjever",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Oglas za posao",
-        "Koristite riječi iz oglasa. I životopis bez pogrešaka može biti pogrešan za taj posao.",
-        [
-          "Art direktorica"
-        ],
-        [
-          "Pogledajte primjere životopisa",
-          "/resume-samples"
-        ]
+        "Prilagodite ga poslu",
+        "Za svako radno mjesto napravite kopiju životopisa s pravim ključnim riječima. Ostavite samo ono što je istina. Izvornik ostaje isti."
       ]
-    ]
+    ],
+    "note": "Nakon prilagodbe teksta ponovno pokrenite provjeru."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Da. AI dobro pronalazi pravopisne pogreške, krive oblike riječi, riječi koje nedostaju i podatke navedene dvaput. Ne zna jesu li datumi, brojke i radna mjesta točni, pa životopis pročitajte sami prije slanja."
     ],
     [
-      "Koje su česte pogreške u životopisu?",
-      "Tipfeleri, gramatičke pogreške, datumi koji se ne slažu, podaci navedeni dvaput i stari kontakt podaci. Još jedna je slanje istog životopisa za svaki posao. Provjera Resumedonea pronalazi pogreške u pravopisu, gramatici i interpunkciji te ponovljene podatke. Datume, kontakt podatke i usklađenost s oglasom provjerite sami."
+      "Koliko traje provjera?",
+      "Oko 10 sekundi. Ništa se ne mijenja dok ne odobrite."
+    ],
+    [
+      "Je li AI bolji od lektora?",
+      "Brži je i svaki odjeljak provjerava jednako. Čovjek bolje procjenjuje ton, značenje i odgovara li vaše iskustvo poslu. Za važnu prijavu koristite oboje."
+    ],
+    [
+      "Mogu li životopis provjeriti ChatGPT-om?",
+      "Da, ali morate zalijepiti tekst, zatražiti svaku provjeru i kopirati ispravke natrag. U Resumedoneu se unose u sam životopis, pa izgled ostaje isti."
     ],
     [
       "Hoće li provjera prepisati moj životopis?",
@@ -167,16 +225,8 @@
       "Da. Možete poništiti jedan ispravak ili sve te odbaciti prijedlog s kojim se ne slažete."
     ],
     [
-      "Mogu li životopis provjeriti ChatGPT-om?",
-      "Da, ali morate zalijepiti tekst, zatražiti svaku provjeru i kopirati ispravke natrag. U Resumedoneu se unose u sam životopis, pa izgled ostaje isti."
-    ],
-    [
-      "Koje datoteke mogu prenijeti?",
-      "Datoteke PDF, Word (DOC ili DOCX), ODT, TXT, RTF i HTML ili fotografiju životopisa u formatu JPG, PNG ili HEIC.",
-      [
-        "Još nemate životopis? Počnite s predloškom",
-        "/resume-templates"
-      ]
+      "Koje su česte pogreške u životopisu?",
+      "Tipfeleri, gramatičke pogreške, datumi koji se ne slažu, podaci navedeni dvaput i stari kontakt podaci. Još jedna je slanje istog životopisa za svaki posao. Provjera Resumedonea pronalazi pogreške u pravopisu, gramatici i interpunkciji te ponovljene podatke. Datume, kontakt podatke i usklađenost s oglasom provjerite sami."
     ],
     [
       "Jesu li pravopisne pogreške u životopisu važne?",
@@ -188,7 +238,23 @@
     ],
     [
       "Je li to isto što i ATS provjera?",
-      "Ne. ATS provjera ocjenjuje koliko dobro softver za zapošljavanje čita životopis ili koliko on odgovara oglasu. Ova provjera ispravlja jezik: pravopis, gramatiku, interpunkciju i ponavljanja. Ne daje ATS ocjenu."
+      "Ne. ATS provjera ocjenjuje koliko dobro softver za zapošljavanje čita životopis ili koliko on odgovara oglasu. Ova provjera ispravlja jezik: pravopis, gramatiku, interpunkciju i ponavljanja. Ne daje ATS ocjenu. Za to Resumedone ima zasebnu ATS ocjenu."
+    ],
+    [
+      "Je li CV isto što i životopis?",
+      "Da. Oboje se provjerava jednako, odjeljak po odjeljak."
+    ],
+    [
+      "Koje datoteke mogu prenijeti?",
+      "Datoteke PDF, Word (DOC ili DOCX), ODT, TXT, RTF i HTML ili fotografiju životopisa u formatu JPG, PNG ili HEIC.",
+      [
+        "Još nemate životopis? Počnite s predloškom",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Što ako pogrešku nađem nakon slanja?",
+      "Ako je mala, ispravite datoteku za sljedeću prijavu i idite dalje. Ako je u broju telefona, e-pošti ili datumu, pošaljite ispravljenu verziju s jednom kratkom rečenicom."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Pravna obavijest"
       ]
     ],
-    "address": "Adresa:"
+    "address": "Adresa:",
+    "prices": "Cijene su primjer. Podnožje web-mjesta prikazuje ih po državi."
   },
   "ui": {
     "skip": "Prijeđi na sadržaj",
@@ -435,8 +502,7 @@
           "Razvoj i provedba marketinških kampanja ",
           "na digitalnim kanalima",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

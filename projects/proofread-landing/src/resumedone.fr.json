@@ -1,7 +1,7 @@
 {
   "lang": "fr",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Correcteur de CV par IA : orthographe et grammaire | Resumedone",
   "description": "Corrigez votre CV avec l'IA. Repérez les fautes d'orthographe, de grammaire et de ponctuation, comparez chaque correction et appliquez-la dans le CV.",
   "crumb": "Correcteur de CV",
@@ -13,6 +13,11 @@
   "ctaUpload": "Importer mon CV",
   "ctaCreate": "Créer un nouveau CV",
   "ctaHeader": "Commencer",
+  "facts": [
+    "Environ 10 secondes",
+    "PDF, Word ou une photo",
+    "Rien ne change sans votre accord"
+  ],
   "answer": {
     "h2": "Que fait le correcteur de CV de Resumedone ?",
     "text": "Le correcteur de CV de Resumedone est un outil d'IA qui relit tout le CV à la recherche de fautes d'orthographe, de grammaire, de ponctuation et d'informations en double, puis applique les corrections dans le document. Chaque alerte indique la rubrique, explique le problème et montre le texte avant et après. Vous appliquez les corrections une par une ou toutes à la fois, et vous pouvez les annuler.",
@@ -70,81 +75,167 @@
     ]
   },
   "compare": {
-    "h2": "Correcteur de CV, correcteur d'orthographe ou chat IA ?",
-    "intro": "Les trois trouvent des fautes. La différence tient à ce qu'ils savent de votre CV et au travail qu'il vous reste.",
+    "h2": "Correcteur de CV, correcteur d'orthographe, chat IA ou relecteur humain ?",
+    "intro": "Les quatre trouvent des fautes. La différence tient à la vitesse, à ce qu'ils savent de vous et au travail qu'il vous reste.",
     "cols": [
       "Correcteur Resumedone",
       "Correcteur d'orthographe",
-      "Chat IA"
+      "Chat IA",
+      "Relecteur humain"
     ],
     "rows": [
       [
         "Où va la correction",
         "Dans votre CV, la mise en page reste",
         "Dans le texte que vous tapez",
-        "Dans une réponse à recopier"
+        "Dans une réponse à recopier",
+        "Dans des commentaires ou un fichier corrigé"
       ],
       [
         "Compétences ou adresses en double",
         "Vérifiées à chaque fois",
         "Rarement vérifiées",
-        "Si vous le demandez"
+        "Si vous le demandez",
+        "Généralement repérées"
       ],
       [
         "Indique la rubrique concernée",
         "Oui",
         "Souligne le mot",
-        "Si vous le demandez"
+        "Si vous le demandez",
+        "Oui"
+      ],
+      [
+        "Délai",
+        "Environ 10 secondes",
+        "Pendant la saisie",
+        "Quelques secondes, plus le copier-coller",
+        "Souvent des heures ou des jours"
       ],
       [
         "Idéal pour",
         "Un CV complet avant l'envoi",
         "Écrire dans n'importe quel logiciel",
-        "Reformuler une phrase"
+        "Reformuler une phrase",
+        "Le ton, le sens et les conseils de carrière"
       ]
+    ],
+    "note": "C'est une candidature importante ? Lancez d'abord la correction, puis demandez à une personne de confiance de relire."
+  },
+  "checklist": {
+    "h2": "Relire son CV : la liste des 10 points à vérifier",
+    "intro": "Le correcteur et votre modèle s'occupent des cinq premiers. Les cinq autres dépendent de vous.",
+    "groups": [
+      [
+        "Le correcteur vérifie",
+        [
+          "L'orthographe, y compris dans les titres et les intitulés de poste.",
+          "La grammaire et la ponctuation.",
+          "Les compétences ou les adresses citées deux fois."
+        ]
+      ],
+      [
+        "Votre modèle s'occupe de",
+        [
+          "Une seule police et un seul style de puces sur chaque page.",
+          "Des espaces réguliers entre les rubriques."
+        ]
+      ],
+      [
+        "Vous vérifiez",
+        [
+          "Chaque ligne dit ce que vous avez fait, pas seulement ce dont vous étiez responsable.",
+          "Toutes les dates sont justes et ont le même format : « mars 2022 » ou « 03/2022 », pas les deux.",
+          "Les mots vides ont disparu. Remplacez « dynamique » ou « avec succès » par un résultat.",
+          "Votre téléphone et votre e-mail fonctionnent. Essayez les deux.",
+          "Les noms, les intitulés de poste et les chiffres sont exacts."
+        ]
+      ]
+    ],
+    "link": [
+      "Besoin d'idées pour vos phrases ?",
+      "Voir des exemples de CV",
+      "/resume-samples"
     ]
   },
-  "yours": {
-    "h2": "Ce que vous devez vérifier vous-même",
-    "intro": "Un correcteur voit le texte, pas votre parcours. Il ne peut pas savoir si ces éléments sont faux :",
+  "hand": {
+    "h2": "Comment relire son CV soi-même",
+    "intro": "Vous savez ce que vous vouliez écrire, alors l'œil saute les fautes. Ces quatre habitudes vous aident à les voir.",
     "items": [
       [
-        "Les faits",
-        "Dates, intitulés de poste, chiffres et noms d'entreprise.",
-        [
-          "Mars 2022 - Aujourd'hui",
-          "14 clients",
-          "20 % de notoriété"
-        ]
+        "Attendez avant de relire",
+        "Laissez le CV de côté quelques heures, ou jusqu'au lendemain. Vous le lirez davantage comme un inconnu."
       ],
       [
-        "Vos coordonnées",
-        "Appelez le numéro et envoyez-vous un e-mail.",
-        [
-          "+33 6 39 98 01 93",
-          "camille.laurent@example.com"
-        ]
+        "Commencez par la fin",
+        "Lisez d'abord la dernière ligne, puis remontez. Chaque ligne se lit alors pour elle-même."
       ],
       [
-        "Les noms qui ressemblent à des fautes",
-        "Ignorez une correction qui modifie un produit, un outil ou un nom de famille.",
-        [
-          "Studio Nordelune",
-          "Halden Rohe"
-        ]
+        "Cherchez une chose à la fois",
+        "Ne lisez que les dates. Puis que les noms. Puis que le premier mot de chaque ligne."
       ],
       [
-        "L'offre d'emploi",
-        "Reprenez les mots de l'offre. Un CV sans faute peut quand même ne pas convenir au poste.",
+        "Vérifiez le fichier final",
+        "Ouvrez le PDF ou le fichier Word que vous allez envoyer et relisez-le. Faites-le après chaque modification."
+      ]
+    ],
+    "words": {
+      "h3": "Les fautes qui sont de vrais mots",
+      "text": "Un correcteur simple peut les laisser passer, car chacun de ces mots est juste dans une autre phrase.",
+      "cols": [
+        "Vous avez écrit",
+        "Vous vouliez dire"
+      ],
+      "rows": [
         [
-          "Designer de marque senior"
+          [
+            "Conseillère de ",
+            "vante",
+            ""
+          ],
+          "Conseillère de vente"
         ],
         [
-          "Voir des exemples de CV",
-          "/resume-samples"
+          [
+            "",
+            "Gérer",
+            " une équipe de cinq personnes en 2023"
+          ],
+          "Géré une équipe de cinq personnes en 2023"
+        ],
+        [
+          [
+            "Responsable du ",
+            "cite",
+            " web"
+          ],
+          "Responsable du site web"
+        ],
+        [
+          [
+            "Suivi des ",
+            "contes",
+            " clients"
+          ],
+          "Suivi des comptes clients"
         ]
       ]
-    ]
+    }
+  },
+  "ats": {
+    "h2": "Plus de fautes ? Adaptez maintenant le CV au poste",
+    "intro": "Un CV sans faute peut quand même ne pas convenir au poste. Suivez ces deux étapes pour chaque candidature.",
+    "items": [
+      [
+        "Vérifiez votre score ATS",
+        "Voyez à quel point votre CV correspond au poste et ce qui manque."
+      ],
+      [
+        "Adaptez-le à l'offre",
+        "Faites une copie de votre CV pour chaque poste, avec les bons mots-clés. Ne gardez que ce qui est vrai. L'original ne change pas."
+      ]
+    ],
+    "note": "Relancez le correcteur après avoir adapté le texte."
   },
   "faq": [
     [
@@ -156,8 +247,16 @@
       "Oui. L'IA repère bien les fautes d'orthographe, les accords manquants et les informations en double. Elle ne peut pas savoir si vos dates, vos chiffres et vos intitulés de poste sont exacts. Relisez donc le CV vous-même avant de l'envoyer."
     ],
     [
-      "Quelles sont les erreurs fréquentes dans un CV ?",
-      "Les fautes de frappe, les fautes de grammaire, les dates qui ne concordent pas, les informations répétées et les coordonnées anciennes. Autre erreur à éviter : envoyer le même CV pour chaque poste. Le correcteur de Resumedone repère les fautes d'orthographe, de grammaire et de ponctuation, ainsi que les répétitions. Vérifiez vous-même les dates, vos coordonnées et l'adéquation avec l'offre d'emploi."
+      "Combien de temps prend la correction ?",
+      "Environ 10 secondes. Rien ne change sans votre accord."
+    ],
+    [
+      "L'IA est-elle meilleure qu'un relecteur humain ?",
+      "Elle est plus rapide et vérifie chaque rubrique de la même façon. Une personne juge mieux le ton, le sens et si votre expérience convient au poste. Pour une candidature importante, utilisez les deux."
+    ],
+    [
+      "Puis-je corriger mon CV avec ChatGPT ?",
+      "Oui, mais vous devez coller le texte, demander chaque type de vérification et recopier les corrections dans votre fichier. Dans Resumedone, les corrections s'appliquent directement dans le CV et la mise en page ne bouge pas."
     ],
     [
       "Le correcteur va-t-il réécrire mon CV ?",
@@ -168,16 +267,8 @@
       "Oui. Vous pouvez annuler une correction ou toutes, et ignorer une suggestion qui ne vous convient pas."
     ],
     [
-      "Puis-je corriger mon CV avec ChatGPT ?",
-      "Oui, mais vous devez coller le texte, demander chaque type de vérification et recopier les corrections dans votre fichier. Dans Resumedone, les corrections s'appliquent directement dans le CV et la mise en page ne bouge pas."
-    ],
-    [
-      "Quels fichiers puis-je importer ?",
-      "Les fichiers PDF, Word (DOC ou DOCX), ODT, TXT, RTF et HTML, ou une photo de votre CV en JPG, PNG ou HEIC.",
-      [
-        "Pas encore de CV ? Partez d'un modèle",
-        "/resume-templates"
-      ]
+      "Quelles sont les erreurs fréquentes dans un CV ?",
+      "Les fautes de frappe, les fautes de grammaire, les dates qui ne concordent pas, les informations répétées et les coordonnées anciennes. Autre erreur à éviter : envoyer le même CV pour chaque poste. Le correcteur de Resumedone repère les fautes d'orthographe, de grammaire et de ponctuation, ainsi que les répétitions. Vérifiez vous-même les dates, vos coordonnées et l'adéquation avec l'offre d'emploi."
     ],
     [
       "Les fautes d'orthographe comptent-elles dans un CV ?",
@@ -189,7 +280,23 @@
     ],
     [
       "Un correcteur de CV est-il la même chose qu'un test ATS ?",
-      "Non. Un test ATS note la façon dont un logiciel de recrutement lit votre CV ou sa proximité avec une offre. Un correcteur de CV s'occupe de la langue : orthographe, grammaire, ponctuation et informations en double. Le correcteur de Resumedone ne donne pas de score ATS."
+      "Non. Un test ATS note la façon dont un logiciel de recrutement lit votre CV ou sa proximité avec une offre. Un correcteur de CV s'occupe de la langue : orthographe, grammaire, ponctuation et informations en double. Le correcteur de Resumedone ne donne pas de score ATS. Resumedone propose un score ATS séparé pour cela."
+    ],
+    [
+      "Quelle est la différence entre un CV et un « resume » ?",
+      "Le « resume » américain est un CV court, d'une ou deux pages. Les deux sont vérifiés de la même façon, rubrique par rubrique."
+    ],
+    [
+      "Quels fichiers puis-je importer ?",
+      "Les fichiers PDF, Word (DOC ou DOCX), ODT, TXT, RTF et HTML, ou une photo de votre CV en JPG, PNG ou HEIC.",
+      [
+        "Pas encore de CV ? Partez d'un modèle",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Que faire si je trouve une faute après l'envoi ?",
+      "Si elle est petite, corrigez le fichier pour la prochaine candidature et passez à autre chose. Si elle touche votre téléphone, votre e-mail ou une date, renvoyez la version corrigée avec une phrase courte."
     ]
   ],
   "band": {
@@ -228,7 +335,8 @@
         "Mentions légales"
       ]
     ],
-    "address": "Adresse :"
+    "address": "Adresse :",
+    "prices": "Prix donnés à titre d'exemple. Le pied de page du site les affiche par pays."
   },
   "ui": {
     "skip": "Aller au contenu",
@@ -437,8 +545,7 @@
           "Animations d'accueil ",
           "créées",
           " et testées, taux de rebond réduit de 18 %."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

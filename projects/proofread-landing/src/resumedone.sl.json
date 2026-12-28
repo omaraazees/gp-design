@@ -1,7 +1,7 @@
 {
   "lang": "sl",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Popravljanje Življenjepisa z UI: Črkovanje in Slovnica",
   "description": "Popravite življenjepis z umetno inteligenco. Poiščite napake v črkovanju, slovnici in ločilih ter popravke uveljavite kar v življenjepisu.",
   "crumb": "Popravljanje življenjepisa",
@@ -13,6 +13,11 @@
   "ctaUpload": "Naloži moj življenjepis",
   "ctaCreate": "Ustvari nov življenjepis",
   "ctaHeader": "Začnite",
+  "facts": [
+    "Približno 10 sekund",
+    "PDF, Word ali fotografija",
+    "Brez vaše potrditve se nič ne spremeni"
+  ],
   "answer": {
     "h2": "Kaj naredi preverjanje življenjepisa Resumedone?",
     "text": "Preverjanje življenjepisa Resumedone je orodje z umetno inteligenco, ki pregleda ves življenjepis: črkovanje, slovnico, ločila in podvojene podatke, popravke pa vnese v sam življenjepis. Pri vsaki napaki vidite, v katerem razdelku je, kaj je narobe ter kakšno je besedilo prej in potem. Popravke uveljavite posamezno ali vse hkrati, lahko pa jih tudi razveljavite.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Preverjanje življenjepisa, črkovalnik ali klepet z UI?",
-    "intro": "Vsi trije najdejo tipkarske napake. Razlikujejo se po tem, kaj vedo o vašem življenjepisu in koliko dela ostane vam.",
+    "h2": "Preverjanje življenjepisa, črkovalnik, klepet z UI ali človek?",
+    "intro": "Vsi štirje najdejo tipkarske napake. Razlikujejo se po hitrosti, po tem, kaj vedo o vas, in koliko dela ostane vam.",
     "cols": [
       "Preverjanje Resumedone",
       "Črkovalnik",
-      "Klepet z UI"
+      "Klepet z UI",
+      "Človeški lektor"
     ],
     "rows": [
       [
         "Kam gre popravek",
         "V življenjepis, videz ostane",
         "V besedilo, ki ga pišete",
-        "V odgovor, ki ga kopirate"
+        "V odgovor, ki ga kopirate",
+        "V komentarje ali popravljeno datoteko"
       ],
       [
         "Podvojene veščine ali naslov",
         "Preveri se vedno",
         "Običajno ne",
-        "Če to zahtevate"
+        "Če to zahtevate",
+        "Običajno opazi"
       ],
       [
         "Pokaže razdelek z napako",
         "Da",
         "Podčrta besedo",
-        "Če to zahtevate"
+        "Če to zahtevate",
+        "Da"
+      ],
+      [
+        "Čas",
+        "Približno 10 sekund",
+        "Med tipkanjem",
+        "Nekaj sekund in kopiranje nazaj",
+        "Običajno ure ali dnevi"
       ],
       [
         "Najbolj primerno za",
         "Cel življenjepis pred pošiljanjem",
         "Pisanje v kateri koli aplikaciji",
-        "Preoblikovanje stavka"
+        "Preoblikovanje stavka",
+        "Ton, pomen in karierni nasveti"
+      ]
+    ],
+    "note": "Je prijava pomembna? Najprej zaženite preverjanje, nato prosite nekoga, ki mu zaupate, da jo prebere."
+  },
+  "checklist": {
+    "h2": "Kontrolni seznam za življenjepis: 10 točk",
+    "intro": "Za prvih pet poskrbita preverjanje in predloga. Drugih pet je na vas.",
+    "groups": [
+      [
+        "Preverjanje pregleda",
+        [
+          "Črkovanje, tudi v naslovih in nazivih delovnih mest.",
+          "Slovnico in ločila.",
+          "Veščine ali podatke o naslovu, ki so navedeni dvakrat."
+        ]
+      ],
+      [
+        "Predloga poskrbi za",
+        [
+          "Eno pisavo in eno vrsto alinej na vsaki strani.",
+          "Enake razmike med razdelki."
+        ]
+      ],
+      [
+        "Vi preverite",
+        [
+          "Vsaka vrstica pove, kaj ste dosegli, ne kakšne so bile vaše naloge.",
+          "Vsi datumi so pravilni in v eni obliki: »marec 2022« ali »03/2022«, ne oboje.",
+          "Praznih besed ni več. Namesto »vestno« ali »uspešno« napišite rezultat.",
+          "Telefon in e-pošta delujeta. Preizkusite oboje.",
+          "Imena, nazivi in številke so resnični."
+        ]
+      ]
+    ],
+    "link": [
+      "Potrebujete ideje za svoje vrstice?",
+      "Oglejte si primere življenjepisov",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Kako sami pregledate življenjepis",
+    "intro": "Veste, kaj ste želeli napisati, zato oko preskoči napake. Te štiri navade vam jih pomagajo opaziti.",
+    "items": [
+      [
+        "Pred branjem počakajte",
+        "Življenjepis odložite za nekaj ur ali do naslednjega dne. Potem ga boste brali bolj kot tujec."
+      ],
+      [
+        "Začnite na koncu",
+        "Najprej preberite zadnjo vrstico in nadaljujte navzgor. Tako vsaka vrstica stoji sama zase."
+      ],
+      [
+        "Iščite eno stvar naenkrat",
+        "Berite samo datume. Nato samo imena. Nato samo prvo besedo v vsaki vrstici."
+      ],
+      [
+        "Preverite končno datoteko",
+        "Odprite datoteko PDF ali Word, ki jo boste poslali, in jo še enkrat preberite. To storite po vsaki spremembi."
       ]
     ]
   },
-  "yours": {
-    "h2": "Kaj morate še vedno preveriti sami",
-    "intro": "Preverjanje vidi besedilo, ne vaše kariere. Ne more vedeti, ali je to napačno:",
+  "ats": {
+    "h2": "Ni več napak? Zdaj ga prilagodite delovnemu mestu",
+    "intro": "Tudi življenjepis brez napak je lahko napačen za delovno mesto. Ta dva koraka naredite pri vsaki prijavi.",
     "items": [
       [
-        "Dejstva",
-        "Datumi, delovna mesta, številke in imena podjetij.",
-        [
-          "mar. 2022 - Trenutno",
-          "UI/UX oblikovalka"
-        ]
+        "Preverite oceno ATS",
+        "Poglejte, kako dobro se življenjepis ujema z delovnim mestom in kaj manjka."
       ],
       [
-        "Kontaktni podatki",
-        "Pokličite številko in si pošljite e-pošto.",
-        [
-          "+386 41 120 000",
-          "ana.novak@example.com"
-        ]
-      ],
-      [
-        "Imena, podobna napakam",
-        "Zavrnite popravek, ki spremeni izdelek, program ali priimek.",
-        [
-          "Studio Sever",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "Oglas za delo",
-        "Uporabite besede iz oglasa. Tudi življenjepis brez napak je lahko napačen za to delo.",
-        [
-          "Umetniška direktorica"
-        ],
-        [
-          "Oglejte si primere življenjepisov",
-          "/resume-samples"
-        ]
+        "Prilagodite ga delu",
+        "Za vsak naziv naredite kopijo življenjepisa s pravimi ključnimi besedami. Obdržite samo, kar je res. Izvirnik ostane enak."
       ]
-    ]
+    ],
+    "note": "Ko prilagodite besedilo, preverjanje zaženite znova."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Da. UI dobro najde črkovne napake, napačne oblike besed, manjkajoče besede in podatke, navedene dvakrat. Ne ve, ali so datumi, številke in delovna mesta pravilni, zato življenjepis pred pošiljanjem preberite sami."
     ],
     [
-      "Katere so pogoste napake v življenjepisu?",
-      "Tipkarske napake, slovnične napake, datumi, ki se ne ujemajo, podatki, navedeni dvakrat, in stari kontaktni podatki. Še ena napaka je pošiljanje istega življenjepisa za vsako delovno mesto. Preverjanje Resumedone najde napake v črkovanju, slovnici in ločilih ter ponovljene podatke. Datume, kontaktne podatke in ujemanje z oglasom preverite sami."
+      "Kako dolgo traja preverjanje?",
+      "Približno 10 sekund. Brez vaše potrditve se nič ne spremeni."
+    ],
+    [
+      "Je UI boljša od človeškega lektorja?",
+      "Je hitrejša in vsak razdelek preveri enako. Človek bolje presodi ton, pomen in ali vaše izkušnje ustrezajo delu. Pri pomembni prijavi uporabite oboje."
+    ],
+    [
+      "Ali lahko življenjepis preverim s ChatGPT?",
+      "Da, vendar morate prilepiti besedilo, zahtevati vsako preverjanje in popravke kopirati nazaj. V Resumedonu se vnesejo v sam življenjepis, zato videz ostane enak."
     ],
     [
       "Ali bo preverjanje prepisalo moj življenjepis?",
@@ -167,16 +225,8 @@
       "Da. Razveljavite lahko en popravek ali vse in zavrnete predlog, s katerim se ne strinjate."
     ],
     [
-      "Ali lahko življenjepis preverim s ChatGPT?",
-      "Da, vendar morate prilepiti besedilo, zahtevati vsako preverjanje in popravke kopirati nazaj. V Resumedonu se vnesejo v sam življenjepis, zato videz ostane enak."
-    ],
-    [
-      "Katere datoteke lahko naložim?",
-      "Datoteke PDF, Word (DOC ali DOCX), ODT, TXT, RTF in HTML ali fotografijo življenjepisa v obliki JPG, PNG ali HEIC.",
-      [
-        "Življenjepisa še nimate? Začnite s predlogo",
-        "/resume-templates"
-      ]
+      "Katere so pogoste napake v življenjepisu?",
+      "Tipkarske napake, slovnične napake, datumi, ki se ne ujemajo, podatki, navedeni dvakrat, in stari kontaktni podatki. Še ena napaka je pošiljanje istega življenjepisa za vsako delovno mesto. Preverjanje Resumedone najde napake v črkovanju, slovnici in ločilih ter ponovljene podatke. Datume, kontaktne podatke in ujemanje z oglasom preverite sami."
     ],
     [
       "Ali so črkovne napake v življenjepisu pomembne?",
@@ -188,7 +238,23 @@
     ],
     [
       "Ali je to isto kot preverjanje ATS?",
-      "Ne. Preverjanje ATS oceni, kako dobro program za zaposlovanje prebere življenjepis ali kako se ta ujema z oglasom. To preverjanje popravi jezik: črkovanje, slovnico, ločila in ponovitve. Ocene ATS ne daje."
+      "Ne. Preverjanje ATS oceni, kako dobro program za zaposlovanje prebere življenjepis ali kako se ta ujema z oglasom. To preverjanje popravi jezik: črkovanje, slovnico, ločila in ponovitve. Ocene ATS ne daje. Za to ima Resumedone ločeno oceno ATS."
+    ],
+    [
+      "Je CV isto kot življenjepis?",
+      "Da. Oboje se preveri enako, razdelek za razdelkom."
+    ],
+    [
+      "Katere datoteke lahko naložim?",
+      "Datoteke PDF, Word (DOC ali DOCX), ODT, TXT, RTF in HTML ali fotografijo življenjepisa v obliki JPG, PNG ali HEIC.",
+      [
+        "Življenjepisa še nimate? Začnite s predlogo",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "Kaj naj storim, če napako najdem po pošiljanju?",
+      "Če je majhna, popravite datoteko za naslednjo prijavo in pojdite naprej. Če je v telefonski številki, e-pošti ali datumu, pošljite popravljeno različico z enim kratkim stavkom."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Pravno obvestilo"
       ]
     ],
-    "address": "Naslov:"
+    "address": "Naslov:",
+    "prices": "Cene so primer. Noga spletnega mesta jih prikaže po državah."
   },
   "ui": {
     "skip": "Skoči na vsebino",
@@ -435,8 +502,7 @@
           "Razvoj in izvedba trženjskih kampanj ",
           "na digitalnih kanalih",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }

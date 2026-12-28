@@ -1,7 +1,7 @@
 {
   "lang": "pt",
   "dir": "ltr",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "title": "Corrigir Currículo com IA: Ortografia e Gramática",
   "description": "Corrija o currículo com IA. Encontre erros de ortografia, gramática e pontuação, compare cada correção e aplique-a diretamente no seu CV.",
   "crumb": "Corretor de currículo",
@@ -13,6 +13,11 @@
   "ctaUpload": "Carregar o meu currículo",
   "ctaCreate": "Criar novo currículo",
   "ctaHeader": "Começar",
+  "facts": [
+    "Cerca de 10 segundos",
+    "PDF, Word ou uma fotografia",
+    "Nada muda até aprovar"
+  ],
   "answer": {
     "h2": "O que faz o corretor de currículo da Resumedone?",
     "text": "O corretor de currículo da Resumedone é uma ferramenta de IA que verifica todo o CV: ortografia, gramática, pontuação e dados repetidos. As correções são feitas no próprio currículo. Em cada erro vê em que secção está, o que está errado e como fica o texto antes e depois. Pode aplicar as correções uma a uma ou todas de uma vez, e anulá-las.",
@@ -70,80 +75,125 @@
     ]
   },
   "compare": {
-    "h2": "Corretor de currículo, corretor ortográfico ou chat de IA?",
-    "intro": "Os três encontram gralhas. A diferença está no que sabem sobre o seu CV e no trabalho que lhe deixam.",
+    "h2": "Corretor de currículo, corretor ortográfico, chat de IA ou uma pessoa?",
+    "intro": "Os quatro encontram gralhas. A diferença está na rapidez, no que sabem sobre si e no trabalho que lhe deixam.",
     "cols": [
       "Corretor Resumedone",
       "Corretor ortográfico",
-      "Chat de IA"
+      "Chat de IA",
+      "Revisor humano"
     ],
     "rows": [
       [
         "Onde fica a correção",
         "No CV, o design mantém-se",
         "No texto que escreve",
-        "Numa resposta que copia"
+        "Numa resposta que copia",
+        "Em comentários ou num ficheiro corrigido"
       ],
       [
         "Competências ou morada repetidas",
         "Sempre verificadas",
         "Normalmente não",
-        "Se pedir"
+        "Se pedir",
+        "Normalmente detetados"
       ],
       [
         "Indica a secção do erro",
         "Sim",
         "Sublinha a palavra",
-        "Se pedir"
+        "Se pedir",
+        "Sim"
+      ],
+      [
+        "Tempo",
+        "Cerca de 10 segundos",
+        "Enquanto escreve",
+        "Segundos, mais copiar de volta",
+        "Normalmente horas ou dias"
       ],
       [
         "Ideal para",
         "Um CV inteiro antes do envio",
         "Escrever em qualquer aplicação",
-        "Reformular uma frase"
+        "Reformular uma frase",
+        "Tom, sentido e conselhos de carreira"
+      ]
+    ],
+    "note": "É uma candidatura importante? Faça primeiro a verificação e depois peça a alguém de confiança que leia."
+  },
+  "checklist": {
+    "h2": "Rever o currículo: 10 pontos a verificar",
+    "intro": "O corretor e o seu modelo tratam dos primeiros cinco. Os outros cinco dependem de si.",
+    "groups": [
+      [
+        "O corretor verifica",
+        [
+          "Ortografia, incluindo títulos e cargos.",
+          "Gramática e pontuação.",
+          "Competências ou dados da morada repetidos."
+        ]
+      ],
+      [
+        "O seu modelo trata de",
+        [
+          "Um só tipo de letra e uma só marca em todas as páginas.",
+          "Espaços iguais entre secções."
+        ]
+      ],
+      [
+        "O que lhe cabe verificar",
+        [
+          "Cada linha diz o que fez, não quais eram as suas funções.",
+          "Todas as datas estão certas e têm um só formato: «mar. 2022» ou «03/2022», não os dois.",
+          "As palavras vazias desapareceram. Troque «dinâmico» ou «com sucesso» por um resultado.",
+          "O telefone e o e-mail funcionam. Experimente os dois.",
+          "Nomes, cargos e números são verdadeiros."
+        ]
+      ]
+    ],
+    "link": [
+      "Precisa de ideias para as suas frases?",
+      "Ver exemplos de currículo",
+      "/resume-samples"
+    ]
+  },
+  "hand": {
+    "h2": "Como rever o currículo à mão",
+    "intro": "Sabe o que queria escrever, por isso o olhar salta os erros. Estes quatro hábitos ajudam a vê-los.",
+    "items": [
+      [
+        "Espere antes de ler",
+        "Deixe o currículo de lado umas horas ou até ao dia seguinte. Vai lê-lo mais como um desconhecido."
+      ],
+      [
+        "Comece pelo fim",
+        "Leia primeiro a última linha e vá subindo. Assim, cada linha vale por si."
+      ],
+      [
+        "Procure uma coisa de cada vez",
+        "Leia só as datas. Depois só os nomes. Depois só a primeira palavra de cada linha."
+      ],
+      [
+        "Verifique o ficheiro final",
+        "Abra o PDF ou o ficheiro Word que vai enviar e leia-o outra vez. Faça-o depois de cada alteração."
       ]
     ]
   },
-  "yours": {
-    "h2": "O que continua a ter de confirmar",
-    "intro": "O corretor vê o texto, não a sua carreira. Não pode saber se isto está errado:",
+  "ats": {
+    "h2": "Sem gralhas? Agora adapte à vaga",
+    "intro": "Um currículo correto pode não ser o certo para a vaga. Siga estes dois passos em cada candidatura.",
     "items": [
       [
-        "Factos",
-        "Datas, cargos, números e nomes de empresas.",
-        [
-          "mar 2022 - Presente",
-          "Designer UI/UX"
-        ]
+        "Veja a sua pontuação ATS",
+        "Descubra até que ponto o currículo corresponde à vaga e o que falta."
       ],
       [
-        "Contactos",
-        "Ligue para o número e envie um email a si mesmo.",
-        [
-          "+351 21 123 0000",
-          "ana.ferreira@example.com"
-        ]
-      ],
-      [
-        "Nomes que parecem gralhas",
-        "Ignore uma correção que altere um produto, um programa ou um apelido.",
-        [
-          "Estúdio Nortada",
-          "Halden Rowe"
-        ]
-      ],
-      [
-        "O anúncio de emprego",
-        "Use as palavras do anúncio. Um CV sem erros pode não ser o certo para a vaga.",
-        [
-          "Diretora de Arte"
-        ],
-        [
-          "Ver exemplos de currículo",
-          "/resume-samples"
-        ]
+        "Adapte-o à vaga",
+        "Faça uma cópia do currículo para cada cargo, com as palavras-chave certas. Mantenha apenas o que é verdade. O original não muda."
       ]
-    ]
+    ],
+    "note": "Volte a usar o corretor depois de adaptar o texto."
   },
   "faq": [
     [
@@ -155,8 +205,16 @@
       "Sim. A IA encontra bem gralhas, falhas de concordância, palavras em falta e dados repetidos. Não sabe se as datas, os números e os cargos são verdadeiros, por isso leia o CV antes de o enviar."
     ],
     [
-      "Quais são os erros comuns num currículo?",
-      "Gralhas, erros gramaticais, datas que não coincidem, dados repetidos e contactos antigos. Outro erro é enviar o mesmo currículo para todas as vagas. O corretor da Resumedone encontra erros de ortografia, gramática e pontuação e dados repetidos. Verifique as datas, os contactos e a adequação ao anúncio de emprego."
+      "Quanto tempo demora a verificação?",
+      "Cerca de 10 segundos. Nada muda até aprovar."
+    ],
+    [
+      "A IA é melhor do que um revisor humano?",
+      "É mais rápida e verifica todas as secções da mesma forma. Uma pessoa avalia melhor o tom, o sentido e se a sua experiência se adequa à vaga. Numa candidatura importante, use os dois."
+    ],
+    [
+      "Posso corrigir o CV com o ChatGPT?",
+      "Sim, mas tem de colar o texto, pedir cada tipo de verificação e copiar as correções para o ficheiro. Na Resumedone são feitas no próprio CV, por isso o design mantém-se."
     ],
     [
       "O corretor reescreve o meu CV?",
@@ -167,16 +225,8 @@
       "Sim. Pode anular uma ou todas, e ignorar uma sugestão com que não concorde."
     ],
     [
-      "Posso corrigir o CV com o ChatGPT?",
-      "Sim, mas tem de colar o texto, pedir cada tipo de verificação e copiar as correções para o ficheiro. Na Resumedone são feitas no próprio CV, por isso o design mantém-se."
-    ],
-    [
-      "Que ficheiros posso carregar?",
-      "Ficheiros PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma fotografia do CV em JPG, PNG ou HEIC.",
-      [
-        "Ainda não tem CV? Comece com um modelo",
-        "/resume-templates"
-      ]
+      "Quais são os erros comuns num currículo?",
+      "Gralhas, erros gramaticais, datas que não coincidem, dados repetidos e contactos antigos. Outro erro é enviar o mesmo currículo para todas as vagas. O corretor da Resumedone encontra erros de ortografia, gramática e pontuação e dados repetidos. Verifique as datas, os contactos e a adequação ao anúncio de emprego."
     ],
     [
       "Os erros de ortografia num CV têm importância?",
@@ -188,7 +238,23 @@
     ],
     [
       "É o mesmo que um verificador ATS?",
-      "Não. Um verificador ATS avalia se o software de recrutamento lê bem o CV ou se este corresponde a uma vaga. Este corretor trata da língua: ortografia, gramática, pontuação e repetições. Não dá uma pontuação ATS."
+      "Não. Um verificador ATS avalia se o software de recrutamento lê bem o CV ou se este corresponde a uma vaga. Este corretor trata da língua: ortografia, gramática, pontuação e repetições. Não dá uma pontuação ATS. Para isso, a Resumedone tem uma pontuação ATS à parte."
+    ],
+    [
+      "CV e currículo são a mesma coisa?",
+      "Sim. «CV» é a abreviatura de «curriculum vitae». A verificação é igual, secção a secção."
+    ],
+    [
+      "Que ficheiros posso carregar?",
+      "Ficheiros PDF, Word (DOC ou DOCX), ODT, TXT, RTF e HTML, ou uma fotografia do CV em JPG, PNG ou HEIC.",
+      [
+        "Ainda não tem CV? Comece com um modelo",
+        "/resume-templates"
+      ]
+    ],
+    [
+      "E se encontrar uma gralha depois de enviar?",
+      "Se for pequena, corrija o ficheiro para a próxima candidatura e siga em frente. Se estiver no telefone, no e-mail ou numa data, envie a versão corrigida com uma frase curta."
     ]
   ],
   "band": {
@@ -227,7 +293,8 @@
         "Aviso legal"
       ]
     ],
-    "address": "Morada:"
+    "address": "Morada:",
+    "prices": "Preços de exemplo. O rodapé do site mostra-os por país."
   },
   "ui": {
     "skip": "Saltar para o conteúdo",
@@ -435,8 +502,7 @@
           "Desenvolvimento e execução de campanhas de marketing ",
           "em canais digitais",
           "."
-        ],
-        "demo": false
+        ]
       }
     ]
   }
