@@ -1,11 +1,11 @@
-// node og/render.mjs [output folder] [part of a name]: draws the share images from og.html and global.html with the installed Chrome.
-// The second argument limits it, for example to "global".
+// node og/render.mjs [output folder] [part of a name] [brand]: draws the share images from og.html and global.html with the installed Chrome.
+// The second argument limits it, for example to "global", the third to one brand.
 import { spawn } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 
-const here = import.meta.dirname, out = process.argv[2] || path.join(here, "../assets/og"), only = process.argv[3] || "";
+const here = import.meta.dirname, out = process.argv[2] || path.join(here, "../assets/og"), only = process.argv[3] || "", owner = process.argv[4] || "";
 const NAMES = { uk: "cv-templates-uk", ae: "cv-templates-uae", us: "resume-templates-us", au: "resume-templates-australia" };
 const CHROME = process.env.CHROME || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 const profile = fs.mkdtempSync(path.join(os.tmpdir(), "og-"));
@@ -18,9 +18,9 @@ ws.onmessage = ({ data }) => { const m = JSON.parse(data); if (m.id) waiting.get
 const send = (method, params = {}) => new Promise((ok) => { waiting.set(++id, ok); ws.send(JSON.stringify({ id, method, params })); });
 await send("Page.enable");
 await send("Emulation.setDeviceMetricsOverride", { width: 1200, height: 630, deviceScaleFactor: 4, mobile: false });
-const jobs = ["resumedone", "cv-lite", "cv-elevator", "elegant-cv"].flatMap((brand) => Object.entries(NAMES).map(([page, name]) => [brand, name, `og.html?page=${page}&brand=${brand}`]));
+const jobs = ["resumedone", "cv-lite", "cv-elevator", "elegant-cv", "dream-resume"].flatMap((brand) => Object.entries(NAMES).map(([page, name]) => [brand, name, `og.html?page=${page}&brand=${brand}`]));
 for (const [brand, doc] of [["resumedone", "resume"], ["cv-lite", "resume"], ["dream-resume", "resume"], ["cv-elevator", "cv"], ["elegant-cv", "cv"]]) jobs.push([brand, `${doc}-templates-global`, `global.html?brand=${brand}`]);
-for (const [brand, name, source] of jobs.filter(([, name]) => name.includes(only))) {
+for (const [brand, name, source] of jobs.filter(([brand, name]) => name.includes(only) && brand.includes(owner))) {
   const done = new Promise((ok) => (loaded = ok));
   await send("Page.navigate", { url: `file://${encodeURI(here)}/${source}` });
   await done;

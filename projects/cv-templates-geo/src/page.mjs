@@ -1,4 +1,4 @@
-// CV templates landing: a page for all countries, one page each for the UK, the UAE and Australia, plus a page per filter. Four brands share this file.
+// CV templates landing: a page for all countries, one page each for the UK, the UAE and Australia, plus a page per filter. Five brands share this file.
 // Copy: content.json and filters.json (Resumedone), <brand>.json (the others), live.json (the articles that are already on the live pages). Styles: ../assets.
 import { sectionIcon } from "./section-icons.mjs";
 import { portrait, drawing as smallPage } from "./drawings.mjs";
@@ -7,10 +7,9 @@ import fs from "node:fs";
 const read = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const { templates, templatesByCountry, countries, compareRows } = read("content.json");
 const filters = read("filters.json"); // one page per filter and country, and the card that links to it
-const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
+const OWN_COPY = Object.fromEntries(["cv-lite", "cv-elevator", "elegant-cv", "dream-resume"].map((b) => [b, read(`${b}.json`)])); // brands with their own text, so two domains do not compete with the same page
 const OVERVIEWS = Object.fromEntries(["resumedone", "cv-lite", "dream-resume", "cv-elevator", "elegant-cv"].map((b) => [b, read(`${b}-global.json`)])); // the page for all countries, built in global.mjs
-OWN_COPY["dream-resume"] = { templates: OVERVIEWS["dream-resume"].templates, countries: { us: { hub: "Resume templates" } }, filters: {} }; // this brand has no country pages yet, only the page for all countries
-const blocks = read("blocks.json"); // the block that only one brand has: employers and licences (Resumedone), lines (CV Elevator), checks (CV Lite), portrait and layout (Elegant CV)
+const blocks = read("blocks.json"); // the block that only one brand has: employers and licences (Resumedone), lines (CV Elevator), checks (CV Lite), portrait and layout (Elegant CV), first experience (Dream Resume)
 const footers = read("footers.json"); // plans, links and company of each live footer (seen 26 Dec 2026). They are four different companies
 const notes = read("notes.json"); // small notes of LOOK in the words of one country
 const live = read("live.json"); // articles and answers of the live pages, kept word for word
@@ -43,6 +42,7 @@ const ORDER = {
   "cv-elevator": ["lines", "look", "five", "start", "choose", "steps", "kinds", "moving", "compare", "faq", "band"],
   "cv-lite": ["steps", "checks", "choose", "look", "five", "compare", "start", "kinds", "moving", "faq", "band"],
   "elegant-cv": ["guide", "kinds", "look", "start", "five", "choose", "moving", "compare", "steps", "faq", "band"],
+  "dream-resume": ["look", "firsts", "choose", "steps", "five", "kinds", "start", "compare", "moving", "faq", "band"],
 };
 // The page for all countries starts with its article. The advice for one country sits together in "Applying in the US?", in the order of the brand, where "look" is above.
 const APPLY = ["look", "choose", "start", "five", "employers", "moving"];
@@ -68,6 +68,11 @@ const LOOK = {
     swap: ["Your present {doc} follows", "to adjust", "May stay", "View the complete table"],
     follow: "Where the advertisement asks for more, let it guide you.", visaNote: "Immigration rules are revised from time to time. Please read the official page first.", parse: "According to {src}, a photograph, a column, a text box or a header can disturb the parsing. Read the plain text of your file once before it leaves.", atsTable: "{Doc} designs an ATS can read", picksTable: "{Doc} designs for {jobs}", habits: "How a {doc} is read in the", allRows: "View all {n} designs side by side", more: "Other styles of {doc} design", faq: "Good to know about {x}",
   },
+  "dream-resume": {
+    top: ["Much better", "Not yet"], place: ["Still at home", "Just moved"], heads: ["Template", "Take this one if", "Columns", "Photo space", "File"], takeaways: "Before you start", line: "Borrow this line",
+    swap: ["Where is your old {doc} from?", "things to change", "Good as it is", "Show everything in one table"],
+    follow: "The job ad has the last word.", visaNote: "Visa rules change a lot, so look them up on the government site.", parse: "Photos, columns, text boxes and headers can make a parser stumble, {src} writes. Copy your {doc} into an empty document and read it once.", atsTable: "One-column {doc} templates for beginners", picksTable: "Easy first {doc} templates for {jobs}", habits: "What is normal on a {doc} in the", allRows: "Open the list of all {n} templates", more: "Looking for something else?", faq: "New to {x}? Ask away",
+  },
 };
 // The page drawn next to "What a UK CV looks like". It shows what the paragraph of that brand says: length, order and photo.
 const PLAN = {
@@ -81,8 +86,9 @@ const PLAN_SIZE = {
   "cv-lite": { uk: "Two sides of A4 at most", ae: "One or two pages is normal", us: "One page, two with a long record", au: "Two pages, three for long experience" },
   "cv-elevator": { uk: "Up to two A4 pages", ae: "One to two pages is usual", us: "One page is the usual length", au: "Two pages, sometimes three" },
   "elegant-cv": { uk: "Two A4 pages or fewer", ae: "One or two pages is customary", us: "One page, two after a long career", au: "One to three A4 pages, often two" },
+  "dream-resume": { uk: "One A4 page to start, two at most", ae: "One page or two", us: "One page for a first resume", au: "One page to start, usually two" },
 };
-const PLAN_PHOTO = { resumedone: "photo", "cv-lite": "headshot", "cv-elevator": "photo", "elegant-cv": "portrait" };
+const PLAN_PHOTO = { resumedone: "photo", "cv-lite": "headshot", "cv-elevator": "photo", "elegant-cv": "portrait", "dream-resume": "photo" };
 
 // Where the advice comes from. The copy names a source by its key.
 const SRC = {
@@ -182,7 +188,7 @@ const layoutMock = {
 };
 
 // The page for all countries has another address per brand, so it is listed once per address.
-const HUBS = [["/resume-templates", ["resumedone", "cv-lite"]], ["/cv-templates", ["cv-elevator", "elegant-cv"]]];
+const HUBS = [["/resume-templates", ["resumedone", "cv-lite", "dream-resume"]], ["/cv-templates", ["cv-elevator", "elegant-cv"]]];
 // The live address is brand.hub. The file has another name here, because "resume-templates" is the page with the US section, which goes live as /resume-templates-us.
 const overviewPages = [["/resume-templates-global", ["resumedone", "cv-lite", "dream-resume"]], ["/cv-templates-global", ["cv-elevator", "elegant-cv"]]].map(([route, brands]) => ({ id: OVERVIEW.id, route, label: "Global", og: `${route.slice(1)}.jpg`, brands }));
 export const pages = [...overviewPages, ...GEOS.flatMap((geo) => (PAGES[geo].route ? [[PAGES[geo].route, Object.keys(LOOK)]] : HUBS).flatMap(([route, group]) => [
@@ -340,6 +346,13 @@ export function render(id, brand) {
     art[k] = `<div class="el-hang">${list.map((n) => pic(img(n))).join("")}${k === "word" ? `<b>DOCX</b><b>PDF</b>` : ""}</div>`;
   }
 
+  // Dream Resume: one template of the category on a leaf of the mark.
+  const petals = brand.slug === "dream-resume";
+  if (petals) for (const [k, n] of Object.entries({ ats: "Tokyo", simple: "Prague", modern: "Berlin", creative: "Kiev", word: "Budapest" })) {
+    art[k] = `<div class="dr-leaf">${pic(img(n))}${k === "word" ? "<b>DOCX</b>" : ""}</div>`;
+    stage[k] = ` data-kind="${k}"`;
+  }
+
   const useUrl = ({ builder, photo }) => esc(`${SITE}/resume-options?template=${builder[0]}&color=${builder[1]}&uploadPhotoConfirmation=${photo && askPhoto ? "addPhotoNow" : "skipForNow"}`);
   const card = (n, i) => {
     const t = bySlug[n], best = g.rec.includes(n) && !filter;
@@ -493,6 +506,16 @@ ${each(x.items, (item) => `          <li><label><input type="checkbox" autocompl
         </ol>
       </div>`;
   };
+  const firsts = () => {
+    const x = blocks.firsts[geo], [have, write] = blocks.firsts.heads;
+    return `<div class="rd-block">
+        <div class="rd-headline">${head(2, x.h, "rd-firsts")}<p>${esc(x.p)}</p></div>
+        <ul class="dr-firsts">
+${each(x.items, ([h, pic, before, after]) => `          <li data-play><div class="dr-have">${sectionIcon(pic)}<h3>${esc(h)}</h3><p><span class="rd-sr">${have}: </span>${esc(before)}</p></div><p class="dr-write"><span>${write}</span>${esc(after)}</p></li>`)}
+        </ul>
+        <p class="rd-note">${esc(blocks.firsts.note)}</p>
+      </div>`;
+  };
   const guide = () => {
     if (geo !== "ae") {
       const x = blocks.layout[geo];
@@ -524,7 +547,7 @@ ${each(x.cards, ([field, pic, ...values]) => `          <li>${portrait(pic)}<div
             ${ctas(g, brand, "footer")}
           </div>
         </div>
-        <div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>
+        ${petals ? `<div class="dr-foot" data-enter aria-hidden="true">${foot.slice(0, 4).map((n) => `<span><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>` : `<div class="rd-foot" data-enter aria-hidden="true">${foot.slice(0, 5).map((n) => `<span class="rd-page"><img src="${img(n)}" alt="" ${SIZE} loading="lazy" decoding="async"></span>`).join("")}</div>`}
       </div>`;
   const SECTIONS = {
     choose: () => ["rd-choose", choose(2)],
@@ -535,6 +558,7 @@ ${each(x.cards, ([field, pic, ...values]) => `          <li>${portrait(pic)}<div
     licences: () => (own || geo !== "ae" ? null : ["rd-licences", licences()]),
     lines: () => ["rd-lines", lines()],
     checks: () => ["rd-checks", checks()],
+    firsts: () => ["rd-firsts", firsts()],
     steps: () => ["rd-steps", `<div class="rd-steps-head">
         <h2 id="rd-steps">${g.stepsH}</h2>
         <p>${esc(g.stepsP)}</p>
@@ -617,7 +641,22 @@ ${each(g.faq, faqItem)}
           </div>`).join("")}</div>`, `<svg class="ce-rise" viewBox="0 0 162 171" aria-hidden="true"><path d="M6.0525 170.154C10.0947 169.467 14.1368 168.991 18.1265 168.093C50.0964 160.798 77.0267 145.363 97.3425 118.987C107.579 105.719 112.409 90.2842 114.456 73.8979C115.086 68.8234 115.296 63.749 115.559 58.6216C115.768 54.8686 114.036 53.1243 110.256 52.9657C107.999 52.86 105.689 53.0186 103.432 52.86C99.9673 52.7014 98.6024 50.0056 100.65 47.2041C109.574 35.0994 118.498 23.0475 127.528 10.9956C129.522 8.29981 131.99 8.35267 134.037 11.0485C143.119 22.8889 152.2 34.7822 161.125 46.7284C161.912 47.7855 162.28 49.847 161.755 51.0099C161.335 51.9614 159.445 52.5957 158.08 52.8071C156.4 53.1243 154.615 52.86 152.83 52.9129C148.001 53.0186 146.216 54.9744 146.268 59.7845C146.478 73.6865 144.064 87.1127 138.814 100.01C130.94 119.304 118.446 134.739 100.965 146.103C90.0456 153.187 78.969 159.9 66.6325 164.181C54.0861 168.516 41.1196 170.26 27.9432 170.736C21.5387 170.947 15.1868 170.947 8.78228 171C7.83736 171 6.94492 170.841 6 170.736C6.0525 170.577 6.0525 170.366 6.0525 170.154Z"/></svg>`],
     "elegant-cv": () => [""],
   };
+  // Dream Resume: a page that fills up section by section. Every section has a leaf of the mark, and the last leaf completes the mark behind the page.
+  // It is text, so it stays sharp and needs no picture. dream-resume.css fills it once, dream-resume.js opens a section on a click.
+  const guided = () => {
+    const x = blocks.guided[geo], last = x.parts.length;
+    return `<div class="rd-hero-art">
+        <div class="dr-guide" data-guide>
+          <span class="dr-mark" aria-hidden="true">${"<i></i>".repeat(last)}</span>
+          <ol class="dr-page" aria-label="${esc(blocks.guided.label.replace("{doc}", doc))}">
+${each(x.parts, ([name, lines], i) => `            <li class="dr-part" style="--n:${i}"><button type="button" class="dr-step" aria-pressed="false"><span class="rd-sr">${esc(name)}</span><span aria-hidden="true">${i + 1}</span></button><div class="dr-text" aria-hidden="true">${i ? `<p class="dr-title">${esc(name)}</p>` : `<p class="dr-name">${esc(x.name)}</p><p class="dr-contact">${x.contact.map((c) => `<span>${esc(c)}</span>`).join("")}</p>`}${(lines || []).map((l) => `<p${/^<b>/.test(l) || i !== 2 ? "" : ` class="dr-dot"`}>${l}</p>`).join("")}</div><span class="dr-bars" aria-hidden="true">${"<i></i>".repeat(i === 2 ? 5 : 2)}</span></li>`)}
+          </ol>
+          <div class="dr-tips" aria-live="polite">${x.parts.map(([, , tip], i) => `<p style="--n:${i}" hidden>${esc(tip)}</p>`).join("")}<p class="is-on is-done">${icon("check", 18)}${esc(x.done)}</p></div>
+        </div>
+      </div>`;
+  };
   const heroArt = () => {
+    if (petals) return guided();
     const [above, below = ""] = idea[brand.slug]();
     return `<div class="rd-hero-art"${lite ? ` style="--tone:#${colors.templates[hero[0]][first(hero[0])][0]}"` : ""}>
         <div class="rd-tbx rd-loop" data-hero-tabs${row ? `="row"` : lifts ? `="lift"` : ""}>
@@ -679,7 +718,7 @@ ${alternates(geo, brand, filter, overall)}
 <meta property="og:image:alt" content="${esc(overall ? `A collection of ${doc} templates from ${brand.name}` : `A ${brand.name} ${doc} template${isUS ? "" : ` for jobs in ${geo === "au" ? "Australia" : `the ${p.short}`}`}`)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${SITE}${p.og}">
-${filter || overall ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
+${filter || overall || petals ? "" : `<link rel="preload" as="image" href="${paint(hero[0], first(hero[0]))}" fetchpriority="high">`}
 <link rel="preload" as="font" type="font/otf" href="/shared/fonts/gilroy-700.otf" crossorigin>
 <link rel="stylesheet" href="/shared/fonts/gilroy.css">
 <link rel="stylesheet" href="/shared/tokens.css">
@@ -688,7 +727,7 @@ ${filter || overall ? "" : `<link rel="preload" as="image" href="${paint(hero[0]
 <link rel="stylesheet" href="${ASSETS}/motion.css">
 ${own ? `<link rel="stylesheet" href="${ASSETS}/${brand.slug}.css">
 ` : ""}${overall ? `<link rel="stylesheet" href="${ASSETS}/global.css">
-` : ""}${lite || lifts ? `<script src="${ASSETS}/${brand.slug}.js" defer></script>
+` : ""}${lite || lifts || (petals && !filter && !overall) ? `<script src="${ASSETS}/${brand.slug}.js" defer></script>
 ` : ""}<script src="${ASSETS}/main.js" defer></script>
 <noscript><style>.rd-cards [hidden]{display:block!important}</style></noscript>
 <script type="application/ld+json">

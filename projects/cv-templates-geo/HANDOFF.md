@@ -1,6 +1,6 @@
 # Handoff - CV templates by country
 
-Four brands with four countries, and a page for all countries on five brands. Each country has one main page and one page per filter. Same HTML at every width; CSS does the rest.
+Five brands with four countries, and a page for all countries. Each country has one main page and one page per filter. Same HTML at every width; CSS does the rest.
 
 ## Get this project
 
@@ -15,27 +15,31 @@ node serve.mjs   # http://localhost:4810/preview/cv-templates-geo
 
 **Review preview**: https://claude.ai/artifact/U4FQSPRX36R7hDhLdbYPqf holds all five brands. It is the only preview; the older ones, "Resume Geo UK US UAE" and one per brand, were deleted on 26 Dec 2026. `node artifact.mjs cv-templates-geo` writes that older kind, with the pages in a frame, so do not publish its output here. In this preview the page changes in place, without loading everything again. A small bar switches brand and country, and the filter bar on the page switches filters. Every page is a file of its own and there are no iframes, so a comment stays on its element and on its page.
 
-| Country | Resumedone, CV Lite | CV Elevator, Elegant CV |
+| Country | Resumedone, CV Lite, Dream Resume | CV Elevator, Elegant CV |
 | --- | --- | --- |
 | United Kingdom | `cv-templates-uk` | same |
 | United Arab Emirates | `cv-templates-uae` | same |
 | Australia | `resume-templates-australia` | same |
 | Every country, with a section for the US | `resume-templates` | `cv-templates` |
 
-The last row is the page with the live text of Resumedone, CV Elevator and Elegant CV plus "Applying in the US?". It is meant for `/resume-templates-us`. CV Lite has no template page online yet (checked 28 Dec 2026).
+The last row is the page with the live text of Resumedone, CV Elevator and Elegant CV plus "Applying in the US?". On CV Lite and Dream Resume it is a plain US page. It is meant for `/resume-templates-us`. CV Lite has no template page online yet (checked 28 Dec 2026).
 
-**Page for all countries** (28 Dec 2026), "Global" in the preview. One per brand:
+**Page for all countries** (28 Dec 2026), "Global" in the preview.
+
+> **Only CV Lite's page for all countries is new work** (decided 30 Dec 2026). The pages of Resumedone, Dream Resume, CV Elevator and Elegant CV that are online stay as they are, do not rebuild them. The preview shows still copies of those live pages under "Global". The files below for these four brands are an alternative that is not in use.
+
+One per brand:
 
 | Brand | Prototype file | Live address | Online today |
 | --- | --- | --- | --- |
-| Resumedone | `resume-templates-global` | `resumedone.co/resume-templates` | yes |
-| Dream Resume | `resume-templates-global` | `dreamresume.app/resume-templates` | yes |
+| Resumedone | `resume-templates-global` | `resumedone.co/resume-templates` | yes, keep the live page |
+| Dream Resume | `resume-templates-global` | `dreamresume.app/resume-templates` | yes, keep the live page |
 | CV Lite | `resume-templates-global` | `cv-lite.com/resume-templates` | no, build this one first |
-| CV Elevator | `cv-templates-global` | `cvelevator.app/cv-templates` | yes |
-| Elegant CV | `cv-templates-global` | `elegantcv.app/cv-templates` | yes |
+| CV Elevator | `cv-templates-global` | `cvelevator.app/cv-templates` | yes, keep the live page |
+| Elegant CV | `cv-templates-global` | `elegantcv.app/cv-templates` | yes, keep the live page |
 
 - All five follow the section order of [resumedone.co/resume-templates](https://resumedone.co/resume-templates): hero, filters, all 24 templates, categories, three cards each for ATS, Word and photo, article with a comparison table and a side card, FAQ, last call. The look is that of each live page.
-- New next to the live pages: links to the country pages before the FAQ (not on Dream Resume, which has none), the filter "With photo" and corrected facts: four ATS templates instead of a list with Budapest, and Sydney has two columns. Leave out a country link until its page is online.
+- New next to the live pages: links to the country pages before the FAQ, the filter "With photo" and corrected facts: four ATS templates instead of a list with Budapest, and Sydney has two columns. Leave out a country link until its page is online.
 - Put this page and the one with the US section at two addresses, never at the same one. Both files still carry the hub address as canonical: change the one of the US page when it moves.
 - CV Lite opens with all 24 templates as a tilted wall that runs off the page, so it does not look like Resumedone. The wall is decoration, hidden from screen readers and not clickable: the gallery right below is for choosing. Its pictures are 400px copies in `assets/wall`, about 390 KB together, made by `tools/wall.py`. Run that again when a template picture changes. Tried and not chosen: a list of names with one large preview, a row to swipe through, a hero in the color of the resume.
 - CV Lite's copy on this page has no number of templates, so a new template needs no new text. The numbers next to the filters are counted by the build. The other four brands still write 24, 20 and 16 in their copy.
@@ -68,6 +72,7 @@ Simple, Modern and Creative come from `style` in `content.json`. Each template h
 | Resumedone | What large employers ask for, a table with a source link per employer and a FAQ item | all |
 | Resumedone | Licences and certificates | UAE |
 | CV Elevator | Four lines before and after, `[brackets]` get the marker | all |
+| Dream Resume | First experience: what you have, and the line it becomes | all |
 | CV Lite | Checks before you send, plain checkboxes. Nothing is stored | all |
 | Elegant CV | Portrait guide with three drawings | UAE |
 | Elegant CV | Layout guide with small drawings | UK, US, Australia |
@@ -84,7 +89,7 @@ Prototype URL: `/cv-templates-geo/<brand>/<page>`. On the live site the page sit
 | CV Lite | Design ready, open points below |
 | CV Elevator | Ready for review |
 | Elegant CV | Ready for review |
-| Dream Resume | Page for all countries only, ready for review |
+| Dream Resume | Country pages ready for review. An earlier plan listed four brands and no Dream Resume country pages, so confirm the scope before you publish them |
 
 All brands use the same sections from `page.mjs`, `styles.css` and `motion.css`. CV Lite adds `cv-lite.css` for the look and `cv-lite.js` for the colors:
 
@@ -107,7 +112,16 @@ All brands use the same sections from `page.mjs`, `styles.css` and `motion.css`.
 
 **Elegant CV** (`elegant-cv.css`): SemiBold titles, thin lines, pale blue sections, corners of 5px. In the hero the sheets hang side by side and slide to the front, `data-hero-tabs="row"` in `main.js`. The tabs are the same as on the other brands.
 
-**Dream Resume** (`dream-resume.css`): blue and orange on white, soft uneven corners, template cards on warm and pale blue frames. The blue is `--bg-brand-solid`, as on dreamresume.app, not the blue of its slots in `brands.css`. White on the orange buttons is about 2:1, as on the live site, and fails contrast. The orange word in the headline is about 2:1 as well.
+**Dream Resume** (`dream-resume.css`, `dream-resume.js`): made for somebody who writes a first CV, one section after another. The four leaves of the mark carry the idea:
+
+- Hero: a page that fills up section by section, once, in about three seconds. Each section has a numbered leaf, and the last one completes the mark behind the page. A click on a leaf opens that section and says what goes in it, a second click closes it. It is text, not a picture. Copy: `guided` in `blocks.json`. Only opacity and transform move. With reduced motion or without scripts the full page is there from the start.
+- First experience: the leaf holds what you have, the paper on it what you write.
+- The three steps rise like stairs, the five tips are a numbered list next to a sticky heading, in the example only the good half lies on paper, and the last call has a template on every leaf, like the live page.
+- Leaf colors come from the logo tokens. Text on orange, pink and coral is dark, on purple white.
+- Share images: three templates that open in front of the mark.
+- The four templates without a photo have people of this brand. The samples with a photo show the same people as Resumedone, because the portrait pictures are not in this repo.
+
+Blue and orange on white, soft uneven corners, template cards on warm and pale blue frames. The blue is `--bg-brand-solid`, as on dreamresume.app, not the blue of its slots in `brands.css`. White on the orange buttons is about 2:1, as on the live site, and fails contrast. The orange word in the headline is about 2:1 as well.
 
 "English" in the headers is a label here, also on Resumedone. Connect the live language list ("Choose a language and region").
 

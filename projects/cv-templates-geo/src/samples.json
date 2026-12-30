@@ -30,11 +30,18 @@
       "ae": {"Tokyo": "Carla Nassif", "Gibraltar": "Mahnoor Sheikh", "Oslo": "Farida Ezzat", "Lima": "Haya Zoubi", "Vienna": "Latifa Al Mansoori", "Napoli": "Yara Daher", "Budapest": "Ghada Tannous", "Riga": "Nayla Frem"},
       "us": {"Tokyo": "Caroline Reeve", "Prague": "Julia Bennet", "Chicago": "Vivian Marsh", "Sydney": "Elise Tan", "Vienna": "Audrey Collins", "Napoli": "Margaret Lowe", "Budapest": "Vanessa Rowe", "Riga": "Celeste Harding", "Gibraltar": "Elena Marquez"},
       "au": {"Tokyo": "Claudia Renn", "Prague": "Eleanor Voss", "Chicago": "Harriet Doyle", "Sydney": "Mina Okada", "Vienna": "Isabelle Tate", "Napoli": "Lucia Ferraro", "Budapest": "Genevieve Hall", "Riga": "Annika Berg"}
+    },
+    "dream-resume": {
+      "uk": {"Tokyo": "Ellie Marsden", "Prague": "Priya Nair", "Chicago": "Megan Hollis", "Sydney": "Zoe Whitlock"},
+      "ae": {"Tokyo": "Lina Haddad", "Prague": "Reem Saleh", "Chicago": "Carine Azar", "Sydney": "Anita Menon"},
+      "us": {"Tokyo": "Jasmine Cole", "Prague": "Erica Nolan", "Chicago": "Dana Whitfield", "Sydney": "Kayla Simmons"},
+      "au": {"Tokyo": "Ruby Callahan", "Prague": "Leila Nasser", "Chicago": "Georgia Lane", "Sydney": "Hana Suzuki"}
     }
   },
   "portraits": {
     "cv-lite": {"Gibraltar": "shanghai", "Oslo": "cali", "Lima": "kiev", "Budapest": "napoli", "Vienna": "perth", "Riga": "boston"},
     "cv-elevator": {"Gibraltar": "budapest", "Oslo": "san-francisco", "Lima": "cannes", "Madrid": "monte-carlo", "Budapest": "gibraltar"},
-    "elegant-cv": {"Gibraltar": "riga", "Oslo": "vienna", "Lima": "rotterdam", "Vienna": "san-francisco", "Napoli": "kiev", "Budapest": "boston", "Riga": "gibraltar"}
+    "elegant-cv": {"Gibraltar": "riga", "Oslo": "vienna", "Lima": "rotterdam", "Vienna": "san-francisco", "Napoli": "kiev", "Budapest": "boston", "Riga": "gibraltar"},
+    "dream-resume": {}
   }
 }

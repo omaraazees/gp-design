@@ -66,5 +66,22 @@
    "visaNote": "Visa conditions are amended now and then. Home Affairs publishes the current ones.",
    "parse": "Headers, text boxes, columns and photographs can confuse a parser, as {src} explains. Read the bare text of every page before you apply."
   }
+ },
+ "dream-resume": {
+  "uk": {
+   "follow": "The job ad has the last word. If it asks for more, add it.",
+   "visaNote": "Visa rules change a lot. Look at GOV.UK before you decide anything.",
+   "parse": "Photos, columns, text boxes and headers can make a parser stumble, {src} writes. Copy your CV into an empty document and read it once."
+  },
+  "ae": {
+   "follow": "The job ad has the last word. Add a photo or a document if it asks for one.",
+   "visaNote": "Visa rules change a lot. Look at the UAE government site before you book a flight.",
+   "parse": "{src} lists photos, headers, text boxes and columns as reasons for parsing errors. Copy your CV into an empty document and look for your visa line."
+  },
+  "au": {
+   "follow": "The job ad has the last word. Some ask for a cover letter or for answers to questions.",
+   "visaNote": "Visa rules change a lot. Look at the Home Affairs site before you accept work.",
+   "parse": "A parser may get lost in columns, headers, photos and text boxes, {src} explains. Copy your resume into an empty document and check that your referees come last."
+  }
  }
 }

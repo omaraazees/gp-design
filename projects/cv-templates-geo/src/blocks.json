@@ -157,5 +157,222 @@
     ["Tickets in a short list.", "Name, number if needed, end date.", "tickets"]
    ]
   }
- }
+ },
+ "firsts": {
+  "heads": ["You have", "You write"],
+  "note": "These people are made up. Use your own story, and only numbers you can explain.",
+  "uk": {
+   "h": "No job yet? You still have something to put on a UK CV",
+   "p": "Look for the times when somebody counted on you.",
+   "items": [
+    ["A school project", "study", "You planned a charity day with your class.", "Organised a charity day with 12 classmates and raised £640 for a hospice."],
+    ["A Saturday at the market", "work", "You helped on a stall now and then.", "Served customers on a market stall every Saturday for a year and cashed up at the end."],
+    ["Someone you look after", "id", "You care for a grandparent after college.", "Young carer for a grandparent: shopping, meals and appointments, five days a week."],
+    ["A club or a team", "chat", "You coach the under-tens.", "Coached 14 children at a local football club and planned the weekly training."]
+   ]
+  },
+  "ae": {
+   "h": "No Gulf experience yet? Use what you did at home",
+   "p": "A recruiter in Dubai can work with any job, as long as the line is clear.",
+   "items": [
+    ["A family restaurant", "work", "You helped your aunt at weekends.", "Took orders and payments in a 60-seat restaurant in Cebu, Friday to Sunday."],
+    ["Training at a hotel school", "study", "You did a placement of a few weeks.", "Completed an eight-week front desk placement at a 120-room hotel in Kochi."],
+    ["More than one language", "chat", "You translate for your family.", "Speaks Hindi, Malayalam and English, and switches between them with guests."],
+    ["A driving licence", "seal", "You drive, but never wrote it down.", "Indian driving licence since 2022. Will apply for a UAE licence after arrival."]
+   ]
+  },
+  "us": {
+   "h": "No job yet? You still have something to put on a resume",
+   "p": "Think of times when other people relied on you.",
+   "items": [
+    ["Babysitting", "id", "You watch the neighbors' kids.", "Cared for two children, ages 4 and 7, three evenings a week for two years."],
+    ["A class project", "study", "You built a website for a grade.", "Built a five-page website for a local bakery in a team of three."],
+    ["Volunteering", "chat", "You help at the food pantry.", "Packed 80 food boxes every Saturday and showed new volunteers the routine."],
+    ["Something you sell online", "result", "You resell sneakers.", "Sold 45 pairs of sneakers online in 2026 and handled photos, shipping and returns."]
+   ]
+  },
+  "au": {
+   "h": "No job yet? You still have something to put on a resume",
+   "p": "Employers here like people who turn up. Show them that you do.",
+   "items": [
+    ["Surf club or footy", "chat", "You do patrols in summer.", "Volunteer patrol member at a surf club: 20 Sundays over two summers."],
+    ["Work experience at school", "work", "You spent a week in a workshop.", "One week in a car workshop in Year 10: changed tyres and kept the tool wall in order."],
+    ["A ticket you already have", "seal", "You did a course, but nobody knows.", "White Card, issued in Queensland in 2026. Ready to start on site."],
+    ["Helping on the farm", "id", "You work with your family every holiday.", "Fed and moved 200 head of cattle on the family farm during school holidays."]
+   ]
+  }
+ },
+  "guided": {
+    "label": "How a {doc} fills up, section by section",
+    "uk": {
+      "name": "Ellie Marsden",
+      "contact": [
+        "Leeds",
+        "07700 900416",
+        "ellie@example.com"
+      ],
+      "parts": [
+        [
+          "Name and contact",
+          "",
+          "Name, town, phone and email. Your photo and birthday stay at home."
+        ],
+        [
+          "Profile",
+          [
+            "Care assistant with two years in a home for 40 residents. Looking for a senior role in Leeds."
+          ],
+          "Three short lines: what you do, one thing you are proud of, the job you want."
+        ],
+        [
+          "Work experience",
+          [
+            "<b>Care Assistant</b>, Rosebank House | 2024 to now",
+            "Help 12 residents with meals, washing and walks",
+            "Write the evening notes for the night team",
+            "<b>Shop Assistant</b>, Saturday job | 2022 to 2024",
+            "Served customers and closed the till"
+          ],
+          "The newest job goes on top. A Saturday job counts too."
+        ],
+        [
+          "Education",
+          [
+            "<b>Level 2 Diploma in Care</b> | 2024",
+            "GCSEs, including English (6) and Maths (5)"
+          ],
+          "Never had a job? Then this part moves above work."
+        ]
+      ],
+      "done": "That is the whole CV. Save it as an A4 PDF."
+    },
+    "ae": {
+      "name": "Lina Haddad",
+      "contact": [
+        "Sharjah, UAE",
+        "+971 50 000 8616",
+        "lina@example.com"
+      ],
+      "parts": [
+        [
+          "Name and contact",
+          [
+            "Visa status: Visit visa until 12 June 2027",
+            "Available from: June 2027"
+          ],
+          "Add your visa status and the day you can start. Recruiters look for both."
+        ],
+        [
+          "Profile",
+          [
+            "Guest service agent with three years at a hotel front desk. Calm on busy nights."
+          ],
+          "Three short lines about the job you do and the hotel, shop or site you know."
+        ],
+        [
+          "Work experience",
+          [
+            "<b>Guest Service Agent</b>, Cedar Bay Hotel, Beirut | 2023 to 2026",
+            "Checked in up to 80 guests on a busy day",
+            "Answered calls in Arabic and English",
+            "<b>Waitress</b>, family restaurant | 2021 to 2023",
+            "Served 14 tables on weekend evenings"
+          ],
+          "Write the city and country next to each employer. Your home country counts."
+        ],
+        [
+          "Languages",
+          [
+            "Arabic (native), English (good), Hindi (basic)"
+          ],
+          "Give each language an honest level. Someone may switch to it in the interview."
+        ]
+      ],
+      "done": "That is the whole CV. Save it as a PDF and send it."
+    },
+    "us": {
+      "name": "Jasmine Cole",
+      "contact": [
+        "Tucson, AZ",
+        "(520) 555-0108",
+        "jasmine@example.com"
+      ],
+      "parts": [
+        [
+          "Name and contact",
+          "",
+          "Name, city, state, phone and email. Leave out your street address and your photo."
+        ],
+        [
+          "Summary",
+          [
+            "Dental assistant who prepares rooms for 25 patients a day. Speaks Spanish."
+          ],
+          "Two lines about you. Skip what you hope to get, say what you can do."
+        ],
+        [
+          "Work experience",
+          [
+            "<b>Dental Assistant</b>, Saguaro Family Dental | 2024 to now",
+            "Prepare rooms and tools for 25 patients a day",
+            "Take X-rays and update digital records",
+            "<b>Front Desk</b>, summer job | 2023",
+            "Booked visits and called patients back"
+          ],
+          "Start each line with what you did: prepared, booked, sold, fixed."
+        ],
+        [
+          "Education",
+          [
+            "<b>Dental Assisting Certificate</b>, community college | 2024",
+            "High school diploma | 2022"
+          ],
+          "Still in school? Put this part above work."
+        ]
+      ],
+      "done": "That is the whole resume. One page, ready to save as a PDF."
+    },
+    "au": {
+      "name": "Ruby Callahan",
+      "contact": [
+        "Cairns QLD",
+        "0491 570 157",
+        "ruby@example.com"
+      ],
+      "parts": [
+        [
+          "Name and contact",
+          "",
+          "Name, suburb or city, mobile and email. No photo and no birthday."
+        ],
+        [
+          "Summary",
+          [
+            "Kitchen hand with 14 months in a busy hotel restaurant. Can work nights and weekends."
+          ],
+          "Say what you do and when you can work. Rosters matter here."
+        ],
+        [
+          "Work experience",
+          [
+            "<b>Kitchen Hand</b>, Trinity Reef Hotel | 2025 to now",
+            "Prep salads and cold plates for 150 covers",
+            "Clean down the kitchen after dinner service",
+            "<b>Canteen Helper</b>, sports club | 2024",
+            "Sold snacks and drinks on match days"
+          ],
+          "The newest job goes on top. Weekend shifts and club work count."
+        ],
+        [
+          "Training and referees",
+          [
+            "<b>Food safety certificate</b> | 2025",
+            "Referees available on request"
+          ],
+          "List your tickets here, and ask your referees before you name them."
+        ]
+      ],
+      "done": "That is the whole resume. Save it as a PDF and send it."
+    }
+  }
 }

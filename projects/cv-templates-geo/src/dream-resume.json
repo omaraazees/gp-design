@@ -1,0 +1,648 @@
+{
+ "templates": {
+  "Budapest": "Skills on the dark side, jobs on the light side. Works for almost any job.",
+  "Vienna": "A dark strip with your name, and a photo if you want to add one.",
+  "Riga": "Your name in gold on dark gray. Looks grown up right away.",
+  "Sydney": "Airy and light, so a short work history does not look short.",
+  "Lima": "A round photo and a pale column. Friendly, for jobs with people.",
+  "Tokyo": "One column and clear bands. The safe one for online forms.",
+  "Cali": "One solid color on the left for phone, skills and languages.",
+  "Prague": "All text and no frills, for when you have a lot to say.",
+  "Cannes": "Your name fills the top, your story fills the rest.",
+  "Madrid": "The blue side sits on the right, with a row of dots for each language.",
+  "Kiev": "Soft pink and white, a nice match for beauty and childcare.",
+  "Monte Carlo": "Every heading has its own little icon. Quick to scan.",
+  "Oslo": "A dark top with a photo space, then straight down in one column.",
+  "Chicago": "Your initials in a circle and lots of air between the letters.",
+  "Perth": "Bold name on the left, a long line that links your jobs.",
+  "San Francisco": "Dark banner on top, jobs and skills next to each other below.",
+  "Brunei": "Two touches of blue on a clear page.",
+  "Vladivostok": "A tall black column. Not shy at all.",
+  "Shanghai": "A slim left column where small signs mark each part.",
+  "Rotterdam": "A name nobody can miss, and personal details on the side.",
+  "Gibraltar": "Your name, a thin line and plain text. Done quickly.",
+  "Napoli": "Everything starts from the middle, like an old book cover.",
+  "Berlin": "A blue header with a hint of gold, and skills on the right.",
+  "Boston": "A slim column for the facts and a wide one for your work."
+ },
+ "countries": {
+  "uk": {
+   "lang": "en-GB",
+   "country": "United Kingdom",
+   "hub": "Resume templates",
+   "doc": "CV",
+   "ctaUpload": "Upload my CV",
+   "title": "UK CV Templates, One Step at a Time",
+   "description": "Never written a UK CV before? Pick a template, follow the steps and finish two tidy A4 pages, without a photo. Download your CV as PDF or Word.",
+   "h1a": "UK CV templates",
+   "h1b": "that show you what comes next",
+   "lead": "First job, new job or a fresh start: open a template and fill in one section after another. You end up with a CV that British employers know how to read.",
+   "proof": ["One section at a time", "Switch template whenever you like", "PDF and Word"],
+   "rec": ["Tokyo", "Prague", "Chicago", "Sydney"],
+   "recLabel": "Good first pick",
+   "galH": "Which UK CV feels like you?",
+   "galP": "See a face on a sample? Leave that part empty for the UK. The first templates in the list have no photo at all.",
+   "stepsH": "From blank page to finished CV",
+   "stepsP": "You only ever have to think about the section in front of you.",
+   "steps": [
+    ["Pick a look", "Go with your gut. If you regret it tomorrow, your text moves to another template."],
+    ["Answer section by section", "Name, profile, jobs, school. Got an old CV somewhere? Upload it and correct what has changed."],
+    ["Send it off", "Save an A4 PDF for the employer. Some templates give you a Word file too. You need a subscription to download."]
+   ],
+   "kindsH": "Not sure? Start from the job",
+   "glanceH": "What goes on a UK CV, top to bottom",
+   "glanceP": "Start with your name, then a phone number, an email and your town. Below that comes a profile of a few lines. After that your jobs, with the latest one on top, then school and skills. Two A4 pages is the limit for most people, and one is fine for a first job. Your photo, age and marital status stay at home.",
+   "source": ["We checked this with the", "ncs"],
+   "choose": {
+    "h": "A UK template for where you are now",
+    "answer": "Can't decide? Take Tokyo. It has one column, no photo space, and it saves as both PDF and Word.",
+    "rows": [
+     ["Tokyo", "You are applying on job sites this week"],
+     ["Prague", "You have several jobs to fit in"],
+     ["Chicago", "You want your initials at the top instead of a face"],
+     ["Sydney", "You have little to list so far and want it to look full"]
+    ]
+   },
+   "start": {
+    "h": "Fix the first three lines and the rest gets easier",
+    "p": "This is the part people get stuck on, so here it is with an example.",
+    "good": [
+     "<b>Ellie Marsden</b>, Care Assistant",
+     "Leeds, 07700 900416, ellie@example.com",
+     "“Care assistant with two years in a home for 40 residents. Holds a Level 2 Diploma in Care. Looking for a senior role in Leeds.”"
+    ],
+    "weak": [
+     "<b>My CV</b>, with the name on the second line",
+     "Full address, age and a selfie",
+     "“I am a friendly, hard-working person who loves a challenge.”"
+    ]
+   },
+   "five": {
+    "h": "Five things to get right on your first UK CV",
+    "items": [
+     ["Say who you are in three lines", "Expected", "What you do, one thing you are proud of, and the job you want next.", "Barista for 18 months. Opened the shop alone at weekends. Want to train as a manager.", "write", "ncs"],
+     ["Keep private things private", "Leave out", "No photo, birthday, nationality or marital status. An employer here does not need them.", "Leeds, 07700 900416, ellie@example.com", "nophoto", "york"],
+     ["Show school if work is short", "Expected for school leavers", "With one job or none, put education above work. List grades for the subjects that matter.", "GCSEs: nine, including English (6) and Maths (5)", "study", "prospects"],
+     ["Stop at page two", "Expected", "Older jobs shrink to one line. A Saturday job from ten years ago can go.", "2014 to 2016: shop and café jobs in Hull.", "pages", "ncs"],
+     ["Drop the reference line", "Leave out", "Nobody expects names at this stage. Use the space for something you did.", "Raised £850 for a local food bank with two friends.", "erase", "york"]
+    ]
+   },
+   "moving": {
+    "h": "New to the UK? Add these lines",
+    "abroad": [
+     ["Need a visa for work? Say it in one short line at the top, so nobody has to guess.", "Living in Lisbon. I would need Skilled Worker sponsorship."],
+     ["Look the company up in the public list of licensed sponsors before you spend an evening on the application.", null, "sponsors"],
+     ["Say what your school certificate is worth here, next to its own name.", "Bacharelato in Nursing, similar to a UK bachelor's degree.", "york"]
+    ],
+    "arrived": [
+     ["Already allowed to work? That line answers the first question.", "Can work in the UK: pre-settled status."],
+     ["Your employer will ask for a share code later. It has no place on a CV.", null, "rtw"],
+     ["Take off the photo and the birthday if your CV from home has them."]
+    ]
+   },
+   "compare": {"h": "Got a CV from another country? See what to change"},
+   "faqH": "First UK CV? Start with these answers",
+   "faq": [
+    ["What do I write if I have never had a job?", "Put school first, then anything you did for other people: volunteering, a club, helping in a family shop. Give each one a date and one line about what you did."],
+    ["Is one page enough for a UK CV?", "For a first or second job, yes. Two pages is where most people should stop."],
+    ["Should I add a photo to my UK CV?", "No. Leave it out, and leave your age out with it."],
+    ["Can I start now and finish later?", "Yes. Fill in what you know today and come back for the rest."],
+    ["Do I pay for the download?", "PDF and Word files come with a subscription. You see the price before you pay."],
+    ["What if I already have an old CV?", "Upload it. We copy your details over, and you check each section."]
+   ],
+   "ctaH": "Your UK CV starts with one line",
+   "ctaP": "Type your name and take it from there, or upload an old CV and let it fill the first draft.",
+   "linksH": "Where to next?"
+  },
+  "ae": {
+   "lang": "en-AE",
+   "country": "United Arab Emirates",
+   "hub": "Resume templates",
+   "doc": "CV",
+   "ctaUpload": "Upload my CV",
+   "title": "UAE CV Templates for a First Job in the Gulf",
+   "description": "Templates for a UAE CV with a place for your visa status, start date and languages. Add a photo or skip it. Download your CV as PDF or Word.",
+   "h1a": "UAE CV templates",
+   "h1b": "for your start in the Gulf",
+   "lead": "Recruiters in Dubai and Abu Dhabi look for a few details that your old CV may not have. Pick a template, add them one by one, and you are ready to apply.",
+   "proof": ["Room for visa and start date", "Photo if you want one", "PDF and Word"],
+   "rec": ["Gibraltar", "Oslo", "Lima", "Tokyo"],
+   "recLabel": "Good first pick",
+   "galH": "Which UAE CV feels like you?",
+   "galP": "Most samples show a photo and a nationality, because many people here add them. You decide for yourself.",
+   "stepsH": "From old CV to UAE CV",
+   "stepsP": "Most of your text can stay. You mainly add a few lines at the top.",
+   "steps": [
+    ["Pick a look", "First question: photo or no photo? The filter above the templates sorts them for you."],
+    ["Add what the Gulf asks", "Visa status, start date, languages. Then your jobs. Upload the CV from home to save typing."],
+    ["Send it off", "Save an A4 PDF, or Word if an agency asks and your template has it. You need a subscription to download."]
+   ],
+   "kindsH": "Not sure? Start from the job",
+   "glanceH": "What goes on a UAE CV, top to bottom",
+   "glanceP": "There is no single format for a UAE CV. What you see everywhere is habit. One or two pages. At the top your name, a phone number with country code, your city, your visa status and the day you can start. Then jobs, school and languages. A photo and your nationality are common, and leaving them out is fine.",
+   "source": ["We read about these habits at", "bayt"],
+   "choose": {
+    "h": "A UAE template for where you are now",
+    "answer": "Going for a hotel, shop or airline? Take Gibraltar and add a photo. For an office job at a global company, take Tokyo and skip it.",
+    "rows": [
+     ["Gibraltar", "You want a small photo and a simple page"],
+     ["Oslo", "You want your photo to stand out in a dark header"],
+     ["Lima", "An agency may ask you for a Word file"],
+     ["Tokyo", "You would rather not send a photo"]
+    ]
+   },
+   "start": {
+    "h": "The first lines a UAE recruiter looks for",
+    "p": "Left out, these lead to an extra phone call. Written down, they get you to the next step.",
+    "good": [
+     "<b>Lina Haddad</b>, Guest Service Agent",
+     "Sharjah, UAE, phone with country code, email",
+     "Visa status: Visit visa until 12 June 2027",
+     "Available from: June 2027",
+     "Arabic (native), English (good), Hindi (basic)",
+     "Up to you: photo, nationality"
+    ],
+    "weak": [
+     "<b>Curriculum of Lina</b>",
+     "Phone number without a country code",
+     "“Visa: will explain”",
+     "“Can start immediately!!!”",
+     "“Languages: many”",
+     "A scan of your passport"
+    ]
+   },
+   "five": {
+    "h": "Five things to get right on your first UAE CV",
+    "items": [
+     ["Say where you are and which visa you have", "Common", "Two short facts. Still at home? Write your country and the month you can fly.", "Sharjah, UAE. Visa status: Visit visa.", "stamp", "bayt"],
+     ["Give a start date", "Common", "A month is enough. Do not promise a date you cannot keep.", "Available from: June 2027.", "send"],
+     ["Think about the photo", "Common", "Hotels, shops and airlines are used to one. Plain wall, daylight, tidy shirt.", "Ask a friend to take it. No selfie.", "image", "gulftalent"],
+     ["Be honest about languages", "Expected with customers", "Write each one with a level a guest would agree with.", "English (good), Tagalog (native), Arabic (a few phrases)", "chat"],
+     ["Nationality is your call", "Common", "Local employers often look for it. A global company will not miss it.", "Nationality: Filipino", "id", "bayt"]
+    ]
+   },
+   "moving": {
+    "h": "New to the UAE? Add these lines",
+    "abroad": [
+     ["Tell them which country you are in and how soon you can come.", "Living in Manila. Can move to Dubai in July 2027."],
+     ["Start your phone number with a plus and your country code, so a recruiter can call or message you."],
+     ["Never pay somebody for a job offer. In the UAE the employer covers the cost of hiring you.", null, "uae"]
+    ],
+    "arrived": [
+     ["Already here? Mention it, because you can come to an interview.", "In Dubai now, on a visit visa until 12 June 2027."],
+     ["A visit visa does not let you work. Wait for the work permit before your first day.", null, "uae"],
+     ["Nobody here may know your last employer, so add three or four words about it.", "Kusina ni Ate, family restaurant with 60 seats, Cebu."]
+    ]
+   },
+   "compare": {"h": "Got a CV from home? See what to change for the UAE"},
+   "faqH": "First UAE CV? Start with these answers",
+   "faq": [
+    ["Do I need a photo on my UAE CV?", "It depends on the job. Hotels, shops and airlines are used to seeing one. Many global companies are not. We found no law that asks for it."],
+    ["What do I write under visa status?", "The type of visa you have now, such as visit visa, employment visa or golden visa, and its end date if it is close."],
+    ["I have no experience in the Gulf. Does that matter?", "Some ads ask for it. If yours does not, show the closest thing you have done, with numbers, and say when you can start."],
+    ["Should my CV be in Arabic or English?", "Use the language of the job ad. Most private companies advertise in English."],
+    ["Do I write the salary I want?", "Only when the ad asks. Otherwise wait for the interview."],
+    ["Do I pay for the download?", "Yes, PDF and Word files are part of a subscription. The price is on the screen before you agree to it."]
+   ],
+   "ctaH": "Ready for your first application in the UAE?",
+   "ctaP": "Upload the CV you brought from home and add your visa status, or start a new one here.",
+   "linksH": "Where to next?"
+  },
+  "us": {
+   "lang": "en",
+   "country": "United States",
+   "hub": "Resume templates",
+   "doc": "resume",
+   "ctaUpload": "Upload my resume",
+   "title": "US Resume Templates for First-Time Writers",
+   "description": "Writing a US resume for the first time? Pick a template, fill in one section at a time and keep it to one page. Download it as PDF or Word.",
+   "h1a": "US resume templates",
+   "h1b": "with the hard part done",
+   "lead": "Margins, fonts and headings are ready. You bring the jobs, the classes and the side projects, and the template turns them into one clear page.",
+   "proof": ["One section at a time", "US Letter or A4", "PDF and Word"],
+   "rec": [],
+   "recLabel": "Good first pick",
+   "galH": "Which resume feels like you?",
+   "galP": "Scroll until one makes you think “that could be mine”. The photo you see on some samples is optional.",
+   "stepsH": "From blank page to finished resume",
+   "stepsP": "You only ever have to think about the section in front of you.",
+   "steps": [
+    ["Pick a look", "Follow your first impression. Change your mind later and your text comes along."],
+    ["Answer section by section", "Work, school, skills. If you have an older resume, upload it and fix what is out of date."],
+    ["Send it off", "Choose US Letter in the builder and save a PDF. Need Word? Look for it on the template card. You need a subscription to download."]
+   ],
+   "kindsH": "Not sure? Start from the job",
+   "applyH": "Your first US resume",
+   "glanceP": "One page is plenty until you have many years of work behind you. Put your name on top with your city, state, phone and email. Then two lines about you, your jobs from newest to oldest, and school. Leave your photo, your birthday and your street address off the page.",
+   "source": ["We checked this with the career center of", "ucdavis"],
+   "choose": {
+    "h": "A US template for where you are now",
+    "answer": "Can't decide? Take Tokyo. It has one column, no photo space, and it saves as both PDF and Word.",
+    "rows": [
+     ["Tokyo", "You are filling in online applications tonight"],
+     ["Prague", "You have three jobs or more to show"],
+     ["Chicago", "You like your initials in a circle at the top"],
+     ["Sydney", "You just finished school and the page looks empty"]
+    ]
+   },
+   "start": {
+    "h": "Fix the first three lines and the rest gets easier",
+    "p": "Same person, same week of work. Only the words are different.",
+    "good": [
+     "<b>Jasmine Cole</b>, Dental Assistant",
+     "Tucson, AZ, phone, email",
+     "“Dental assistant who prepares rooms for 25 patients a day. Trained in X-ray and digital records. Speaks Spanish.”"
+    ],
+    "weak": [
+     "<b>Resume of J. Cole</b>",
+     "Street address, birthday and a photo",
+     "“Objective: to get a job where I can learn and grow.”"
+    ]
+   },
+   "five": {
+    "h": "Five things to get right on your first US resume",
+    "items": [
+     ["Start each line with what you did", "Expected", "Pick a verb, then say how much or how many. Only use numbers you can explain.", "“Was at the register” becomes “Rang up 200 customers on a Saturday shift”.", "result"],
+     ["Stay on one page", "Expected early on", "Running over? Cut the oldest job first, then the longest sentence.", "Summer jobs, 2016 to 2018: lifeguard and camp counselor.", "pages", "ucdavis"],
+     ["Leave your private life out", "Expected", "No age, religion, marital status or photo. City and state are enough.", "Tucson, AZ", "nophoto", "osu"],
+     ["Borrow words from the job ad", "Expected", "If the ad says it one way and you say it another way, use theirs, as long as it is true.", "Ad: “patient intake”. Yours: “signing people in”. Write “patient intake”.", "read"],
+     ["Keep references for later", "Leave out", "Have two or three people ready, on a separate page. Send it when somebody asks.", "Name, job title, how you know each other, phone.", "chat", "ucdavis"]
+    ]
+   },
+   "moving": {
+    "h": "New to the US? Read this first",
+    "abroad": [
+     ["Most application forms ask if you need visa sponsorship. Answer it there, and keep it off the resume.", null, "eeoc"],
+     ["You can look up which companies filed for H-1B workers before. It is history, so it does not promise anything.", null, "uscis"]
+    ],
+    "arrived": [
+     ["Already allowed to work for any employer? One short line helps if your past jobs are all abroad.", "Authorized to work in the US for any employer."],
+     ["Cut a long CV down to one page, two at most, and remove the photo."],
+     ["Say in a few words what your old company or school is, because the reader may not know it."]
+    ]
+   },
+   "compare": {"h": "Got a resume from another country? See what to change"},
+   "faq": [
+    ["How do I write a resume when I have no experience?", "Start with school. Then add volunteer work, class projects, babysitting or anything else where people counted on you, each with a date and one line about what you did."],
+    ["How long should my first resume be?", "One page. You can move to a second one when you have many years of work that matter for the job."],
+    ["Do I list every job I have had?", "No. Keep the ones that help with this application, and shorten the rest to a single line."],
+    ["Should I put my GPA on it?", "If you are in school or just out, and you are happy with it. Many career offices mention 3.0 as a rough guide."],
+    ["Can I use the same resume for every job?", "You can keep one base version. Before each application, change the two lines at the top and move the most useful job details up."],
+    ["Do I pay for the download?", "PDF and Word files come with a subscription. You see the price before you pay."],
+    ["What if I already have an old resume?", "Upload it. We copy your details over, and you check each section."]
+   ],
+   "article": {
+    "takeaways": [
+     "Write a rough version first and make it pretty later.",
+     "A first resume fits on one page.",
+     "School, volunteering and small jobs all count.",
+     "For online forms, take a template with one column.",
+     "No photo for jobs in the US."
+    ],
+    "blocks": [
+     ["h2", "How to write your first resume in one evening"],
+     ["p", "Do it in this order. The easy parts come first, so you already have half a page when you reach the hard one."],
+     ["ol", ["Type your name, city, phone and email. That takes two minutes and the page is no longer empty.", "Add school: the name, the place and the year you finished or will finish.", "List every job, internship and volunteer role you remember, newest first, with months and years.", "Write two or three lines under each one. What did you do on a normal day? How many people, orders or hours?", "Now write the two lines at the top. They are much easier once the rest is there."]],
+     ["h2", "What if the page still looks empty?"],
+     ["p", "Take a template with wide margins and larger headings, such as Sydney, and add a skills section with the tools, machines and languages you really use. Do not fill the gap with adjectives. A short page with facts reads better than a full one without them."],
+     ["h2", "What if it does not fit?"],
+     ["p", "Shorten the oldest job to one line. Then look for sentences that say the same thing twice. If you are only a few lines over, try your text in a two-column template before you cut more."],
+     ["h2", "Does the template matter for the job?"],
+     ["p", "A little. For an online form, one column is the easiest for the software to read. For a shop, a studio or a small business, a person opens your file first, so choose the one you would like to hand over yourself."]
+    ],
+    "tableH": "See every template in one list"
+   },
+   "ctaH": "Your resume starts with one line",
+   "ctaP": "Type your name and take it from there, or upload an old resume and let it fill the first draft.",
+   "linksH": "Where to next?",
+   "faqH": "First resume? Start with these answers"
+  },
+  "au": {
+   "lang": "en-AU",
+   "country": "Australia",
+   "hub": "Resume templates",
+   "doc": "resume",
+   "ctaUpload": "Upload my resume",
+   "title": "Australian Resume Templates, Step by Step",
+   "description": "Write your first Australian resume with a template that has space for referees and work rights. No photo needed. Download it as PDF or Word.",
+   "h1a": "Australian resume templates",
+   "h1b": "for a first go at it",
+   "lead": "Referees, work rights, a second page: an Australian resume has a few surprises if it is your first. Pick a template and add each part as you go.",
+   "proof": ["A place for your referees", "Switch template whenever you like", "PDF and Word"],
+   "rec": ["Tokyo", "Prague", "Sydney", "Chicago"],
+   "recLabel": "Good first pick",
+   "galH": "Which resume feels like you?",
+   "galP": "Skip the photo for jobs in Australia, even where a sample has one. The first templates in the list leave no gap for it.",
+   "stepsH": "From blank page to finished resume",
+   "stepsP": "Australian resumes can run long, so take it one part at a time.",
+   "steps": [
+    ["Pick a look", "Any of them works for more than one page. Go with the one you like to look at."],
+    ["Answer section by section", "Summary, jobs, tickets, school, then referees at the end. An old resume can be uploaded to start you off."],
+    ["Send it off", "Save an A4 PDF, and a Word file if your template has one. You need a subscription to download."]
+   ],
+   "kindsH": "Not sure? Start from the job",
+   "glanceH": "What goes on an Australian resume, top to bottom",
+   "glanceP": "Your name, mobile, email and suburb or city come first. Then a short summary, your jobs with the newest on top, and your training. The last lines are for two or three referees, or a note that you will send them. Two pages is usual, one is fine when you are starting out, three is the limit. No photo, no birthday.",
+   "source": ["We checked this with the careers team of the", "sydney"],
+   "choose": {
+    "h": "An Australian template for where you are now",
+    "answer": "Can't decide? Take Tokyo. It has one column, no photo space, and it saves as both PDF and Word.",
+    "rows": [
+     ["Tokyo", "You apply on job boards and need a second page"],
+     ["Prague", "You have worked in a few places already"],
+     ["Sydney", "You are fresh out of school or TAFE"],
+     ["Chicago", "You want something personal without a photo"]
+    ]
+   },
+   "start": {
+    "h": "Fix the first three lines and the rest gets easier",
+    "p": "Swap the nice words for facts. It is quicker to write, too.",
+    "good": [
+     "<b>Ruby Callahan</b>, Kitchen Hand",
+     "Cairns QLD, 0491 570 157, ruby@example.com",
+     "“Kitchen hand with 14 months in a busy hotel restaurant. Food safety certificate. Can work nights and weekends.”"
+    ],
+    "weak": [
+     "<b>Ruby's Resume</b> with a holiday photo",
+     "Birthday, nationality and street number",
+     "“Bubbly all-rounder who is keen for anything.”"
+    ]
+   },
+   "five": {
+    "h": "Five things to get right on your first Australian resume",
+    "items": [
+     ["Open with a short summary", "Expected", "Your work, your best result, your next step. Three sentences at most.", "Retail assistant with one busy Christmas season behind me. Best add-on sales in the team. After a full-time role.", "write", "uq"],
+     ["Ask your referees first", "Expected", "Two or three people who saw you work. Call them before you write their names down.", "Tom Reid, Head Chef, Reef View Hotel, 0491 570 158", "chat", "anu"],
+     ["List your tickets", "Expected in many trades", "White Card, RSA, forklift, first aid. Add the end date when there is one.", "RSA certificate, Queensland. First aid, valid until May 2028.", "seal"],
+     ["Keep it professional up top", "Leave out", "Photo, birthday and nationality are not needed. Neither is your full address.", "Cairns QLD, 0491 570 157, ruby@example.com", "nophoto", "sydney"],
+     ["Mention your visa if you have one", "Optional", "Only helpful if you are not a citizen or resident. Add the hours you can work.", "Student visa, up to 48 hours every two weeks in term", "stamp", "study"]
+    ]
+   },
+   "moving": {
+    "h": "New to Australia? Add these lines",
+    "abroad": [
+     ["Say which country you live in and whether you need a sponsor.", "Living in Dublin. Need sponsorship, can start in September 2027."],
+     ["An employer may not ask you to pay for your own sponsorship. If somebody does, walk away.", null, "migrant"],
+     ["Give foreign workplaces a short label, so a reader here can picture them.", "Murphy's, a family bakery with three shops in Cork."]
+    ],
+    "arrived": [
+     ["Write down your visa and until when it runs. If there is a limit on your hours, add that.", "Working holiday visa until March 2028.", "study"],
+     ["Employers can check your work rights online. You can also send them your visa details from VEVO.", null, "vevo"],
+     ["No referee in Australia yet? Someone from home is fine. Give an email address and the time difference."]
+    ]
+   },
+   "compare": {"h": "Got a resume from another country? See what to change"},
+   "faqH": "First Australian resume? Start with these answers",
+   "faq": [
+    ["Who can be my referee if I never had a job?", "A teacher, a coach or someone you volunteered for. Friends and family are not the right choice."],
+    ["How many pages should I aim for?", "One is fine for a first job. Two is what most people send, and three is for long careers."],
+    ["Is a resume the same as a CV in Australia?", "In a job ad, yes. Both words mean the same document. Universities may use CV for a longer academic one."],
+    ["Do I add my visa to my resume?", "If you are not a citizen or permanent resident, one line about your visa and hours saves a phone call."],
+    ["Do I pay for the download?", "PDF and Word files come with a subscription. You see the price before you pay."],
+    ["Can I bring in my old resume?", "Yes, upload it. Then check the referees, because their numbers change."]
+   ],
+   "ctaH": "Have a go at the first line",
+   "ctaP": "Type your name and keep going, or upload an old resume and tidy it up here.",
+   "linksH": "Where to next?"
+  }
+ },
+ "compareRows": [
+  ["What people call it", {"uk": "CV", "ae": "CV", "us": "Resume", "au": "Resume or CV"}],
+  ["How many pages", {"uk": "One or two", "ae": "One or two", "us": "One, or two with many years of work", "au": "Two is usual, three at most"}],
+  ["Your photo", {"uk": "Leave it off", "ae": "Common, you choose", "us": "Leave it off", "au": "Leave it off"}],
+  ["Your nationality", {"uk": "Leave it off", "ae": "Common, you choose", "us": "Leave it off", "au": "Leave it off"}],
+  ["Visa or work rights", {"uk": "One line if you moved there", "ae": "One line at the top", "us": "One line if you moved there", "au": "One line if you moved there"}],
+  ["People who vouch for you", {"uk": "Keep them for later", "ae": "Only if they ask", "us": "Keep them for later", "au": "Two or three names, or say you will send them"}],
+  ["Paper size", {"uk": "A4", "ae": "A4", "us": "US Letter", "au": "A4"}]
+ ],
+ "filters": {
+  "with-photo": {"ae": {"hint": "These have a space for your photo. You can still leave it empty."}},
+  "ats": {
+   "rows": [
+    ["Tokyo", "You want the easy answer, with Word included"],
+    ["Oslo", "You want a dark header and a photo"],
+    ["Gibraltar", "You want a small photo and nothing fancy"],
+    ["Napoli", "You want a classic look with your name in the middle"]
+   ],
+   "uk": {
+    "card": ["You apply through a website", "One column and normal headings, so a UK job site can read every line."],
+    "title": "ATS CV Templates for UK Job Sites",
+    "description": "First time applying online in the UK? These one-column CV templates are simple for the software to read. See how to check yours in a minute.",
+    "h1a": "ATS CV templates",
+    "h1b": "for your first UK online application",
+    "lead": "ATS is the software many UK employers use to collect applications. It copies the words out of your CV. Give it one column and plain headings, and it gets them right.",
+    "hint": "Every template here has a single column.",
+    "chooseH": "Which one for a UK job site?",
+    "answer": "Tokyo. It is the simplest, it has no photo space and it is the one that also saves as Word.",
+    "tip": "Filled in a form and attached a CV? Compare the two before you press send. Job titles and dates should match.",
+    "guideH": "What happens after you press apply",
+    "guide": [
+     ["The site copies your CV", "It looks for your name, your jobs and your dates. Unusual headings slow it down, so write Work experience, not My journey.", "read"],
+     ["Or it does not want a CV", "On NHS Jobs you type everything into a form. Keep your CV open next to it and copy from there.", "write", "nhs"],
+     ["Some hide your name", "The Home Office wants your name and age left out. Save a copy without them.", "id", "homeoffice"]
+    ],
+    "faq": [
+     ["What does ATS mean?", "Applicant tracking system. It is the program behind the apply button that stores all applications."],
+     ["Can a computer reject my CV?", "Often it only stores and sorts. Some employers add questions with a yes or no answer, and those can stop an application."],
+     ["Why not a template with two columns?", "Some software reads straight across the page and mixes the two. With one column that cannot happen."],
+     ["What should I call my file?", "Your name and the word CV, for example Ellie-Marsden-CV.pdf."]
+    ],
+    "rows": [
+     ["Tokyo", "You have no idea and want to apply today"],
+     ["Napoli", "You apply to a school, a bank or a law firm"],
+     ["Gibraltar", "You like a page with almost nothing on it"],
+     ["Oslo", "You want a bit of contrast at the top"]
+    ]
+   },
+   "ae": {
+    "card": ["You apply on a job portal", "One column, with your visa status as normal text that a portal can find."],
+    "title": "ATS CV Templates for UAE Job Portals",
+    "description": "Applying on job portals in Dubai or Abu Dhabi for the first time? Use a one-column CV template and keep visa status and languages as text.",
+    "h1a": "ATS CV templates",
+    "h1b": "for your first UAE job portal",
+    "lead": "Job portals here copy the words from your CV into a profile. They cannot read pictures. So your visa status, start date and languages belong in the text, and these templates keep them there.",
+    "hint": "One column each. All but Tokyo have a photo space.",
+    "chooseH": "Which one for a UAE portal?",
+    "answer": "Tokyo without a photo, Gibraltar with one. Tokyo is also the one to take if you need Word.",
+    "tip": "After you upload, open your profile on the portal. Check that the phone number still has its country code.",
+    "guideH": "Three things a portal can miss",
+    "guide": [
+     ["Words inside a picture", "A flag or a logo tells the software nothing. Write Nationality: Indian if you want it known.", "image"],
+     ["A visa line with no label", "Put the words Visa status in front, so a search can find it.", "stamp"],
+     ["Languages as stars or dots", "Five dots mean nothing to a program. Write native, good or basic.", "chat"]
+    ],
+    "faq": [
+     ["Does a photo confuse the software?", "It jumps over it and carries on with the text. Just do not put words on top of the picture."],
+     ["Do small companies use an ATS too?", "Some only read emails. A simple CV works for both, so you do not need two."],
+     ["Can I use Arabic and English in one CV?", "Better make two files. Mixed directions on one page are hard to read for software and for people."],
+     ["Which one can I send in Word?", "Tokyo. The other one-column templates save as PDF only."]
+    ],
+    "rows": [
+     ["Gibraltar", "You want to show a photo without fuss"],
+     ["Tokyo", "You want no photo, or an agency asks for Word"],
+     ["Oslo", "You work with guests and like a strong header"],
+     ["Napoli", "You want your photo and name in the middle"]
+    ]
+   },
+   "us": {
+    "card": ["You apply on a website", "One column and normal headings, so the software gets every line."],
+    "title": "ATS Resume Templates for First-Time Applicants",
+    "description": "What is an ATS, and will it read your resume? Pick a one-column template, check your file in a minute and apply with a clear head.",
+    "h1a": "ATS resume templates",
+    "h1b": "for your first online application",
+    "lead": "Behind most apply buttons sits a program that reads your resume before a person does. It is not out to get you. It only needs plain headings and one column, and that is what these have.",
+    "hint": "Every template here has a single column.",
+    "chooseH": "Which one should a beginner take?",
+    "answer": "Tokyo. It is the simplest of them and the only one here that also saves as Word.",
+    "tip": "Do you have the skill the job ad asks for? Then use the same word for it that the ad uses.",
+    "guideH": "ATS, explained without the scary parts",
+    "guide": [
+     ["It is a filing cabinet", "An applicant tracking system stores resumes and lets a recruiter search them. A person still makes the choice.", "file"],
+     ["It likes boring headings", "Work experience, Education, Skills. Save the creative names for your portfolio.", "read"],
+     ["You can test it yourself", "Copy the text of your PDF into an empty document. If you can follow it, the software probably can too.", "write"]
+    ],
+    "faq": [
+     ["What is an ATS?", "An applicant tracking system: the software a company uses to collect, store and search applications."],
+     ["Will the software reject me?", "It mostly sorts. Yes or no questions in the form are different, because a wrong answer there can end your application."],
+     ["Do I need special keywords?", "You need the right words, not many of them. Read the job ad and use its terms for things you have really done."],
+     ["Is color a problem?", "No, as long as the words are text and not part of an image."],
+     ["Which of these can I edit in Word?", "Tokyo. Oslo, Gibraltar and Napoli save as PDF."]
+    ]
+   },
+   "au": {
+    "card": ["You apply on a job board", "One column that keeps going on page two, with your referees at the end."],
+    "title": "ATS Resume Templates for Australian Job Boards",
+    "description": "Sending your first resume through an Australian job board? Start with a one-column template and keep tickets, dates and referees easy to find.",
+    "h1a": "ATS resume templates",
+    "h1b": "for your first Australian job board",
+    "lead": "A job board reads your file and fills in a profile for you. That works best when everything sits in one column. Then your tickets, your dates and your referees end up in the right box.",
+    "hint": "Every template here has a single column.",
+    "chooseH": "Which one for an Australian job board?",
+    "answer": "Tokyo. A second page looks just like the first, and it saves as Word as well.",
+    "tip": "Applying for a council or government job? Look for the selection criteria in the ad and use the same terms for what you have done.",
+    "guideH": "Help the job board to get it right",
+    "guide": [
+     ["Write tickets out once", "Responsible Service of Alcohol (RSA). Now both the long and the short name can be found.", "seal"],
+     ["Months, not just years", "June 2025 to August 2026 is clear. A bare 2025 leaves people guessing.", "write"],
+     ["Give referees a heading", "Otherwise the software may take their phone number for yours.", "chat"]
+    ],
+    "faq": [
+     ["Is it a problem if my resume has two pages?", "Not for the software. It reads on until the text stops."],
+     ["Do I need a new resume for each board?", "No. Check the profile each site makes from it, and correct that instead."],
+     ["Do Australian employers use an ATS?", "Many large ones do, and job boards have their own version. A small café may just read your email."],
+     ["Can I get one of these in Word?", "Tokyo, yes. The rest of the one-column templates are PDF only."]
+    ],
+    "rows": [
+     ["Tokyo", "You need two pages, or a Word file"],
+     ["Gibraltar", "You want it short and plain"],
+     ["Oslo", "You want the top of page one to stand out"],
+     ["Napoli", "You apply to a school, a clinic or a council"]
+    ]
+   }
+  },
+  "simple": {
+   "uk": {"card": ["You want it plain", "White pages for schools, councils and offices. Hard to get wrong."]},
+   "ae": {"card": ["You want it plain", "White pages for banks, schools and government jobs, with or without a photo."]},
+   "us": {"card": ["You want it plain", "White pages that suit any office, clinic or school."]},
+   "au": {"card": ["You want it plain", "White pages for care, schools and public jobs, easy to continue on page two."]}
+  },
+  "modern": {
+   "uk": {"card": ["You want some colour", "A coloured header or side for shops, sales and start-ups."]},
+   "ae": {"card": ["You want your photo to pop", "A coloured header or side with room for a photo, for hotels and shops."]},
+   "us": {"card": ["You want some color", "A bold header or side column for sales, tech and retail."]},
+   "au": {"card": ["You want some colour", "A strong header or side for hospitality, trades and sales."]}
+  },
+  "creative": {
+   "uk": {"card": ["You make things", "Unusual pages for design, music, hair and beauty."]},
+   "ae": {"card": ["You make things", "Unusual pages for salons, events, media and design."]},
+   "us": {"card": ["You make things", "Unusual pages for design, film, food and beauty."]},
+   "au": {"card": ["You make things", "Unusual pages for studios, salons, music and markets."]}
+  },
+  "word": {
+   "uk": {"card": ["Somebody asked for Word", "Save a DOCX that an agency or a teacher can edit with you."]},
+   "ae": {"card": ["The agency asked for Word", "Save a DOCX, so a recruiter can put your CV in their own format."]},
+   "us": {"card": ["Somebody asked for Word", "Save a DOCX that a career center or a friend can mark up."]},
+   "au": {"card": ["Somebody asked for Word", "Save a DOCX to change a line or two for the next job."]}
+  }
+ },
+ "templatesByCountry": {
+  "uk": {
+   "Prague": "Lots of room for text, so three or four jobs fit without squeezing.",
+   "Budapest": "Your profile and skills go in the dark part, your jobs in the light part.",
+   "Sydney": "Looks finished even when you only have one job to list.",
+   "Shanghai": "Little signs in front of each part, so you never lose your place.",
+   "Rotterdam": "Your name in big white letters. Everything else stays quiet.",
+   "Berlin": "Blue on top and a list of skills down the right side.",
+   "Boston": "Short facts on the left, longer stories about your jobs on the right.",
+   "Perth": "A loud surname and light text, for people who are not shy.",
+   "Madrid": "A blue strip on the right for the skills you are proud of.",
+   "Cannes": "Big name, soft side column and simple paragraphs.",
+   "Napoli": "Name in the middle, lines above and below. Teachers like this one.",
+   "Vienna": "A band of colour with your name and the job you do.",
+   "Riga": "Gold on dark grey, when the job is a serious step up.",
+   "Lima": "A light side column that tells people who you are and how to reach you.",
+   "Tokyo": "Start here if you have never made a CV. One column, nothing to break.",
+   "Cali": "A block of colour on the left holds all your short lists.",
+   "Kiev": "Soft colours for work with children, hair or flowers.",
+   "Monte Carlo": "A small icon for each heading, handy for quick readers.",
+   "Oslo": "Dark top, white page. Good when you want one strong detail.",
+   "Chicago": "Your initials in a circle where a photo would be elsewhere.",
+   "San Francisco": "Dark strip with your name, then two equal halves.",
+   "Brunei": "A little blue at the top and the side, for creative jobs.",
+   "Vladivostok": "Black and bold. Try it for music, film or the stage.",
+   "Gibraltar": "Name, line, text. You can finish this one in an evening."
+  },
+  "ae": {
+   "Prague": "No photo. Visa and languages on the left, your jobs on the right.",
+   "Budapest": "Photo, visa status and languages together in one dark column.",
+   "Sydney": "No photo and a light page, good for a first office job.",
+   "Shanghai": "Round photo on the left, with your visa status under it.",
+   "Rotterdam": "Large name next to a round photo, for front desk and sales.",
+   "Berlin": "Small photo in a blue header, languages listed on the side.",
+   "Boston": "A narrow column for photo and visa, a wide one for your work.",
+   "Perth": "Name on the left, round photo on the right.",
+   "Madrid": "Your languages get their own spot in a blue column.",
+   "Cannes": "Photo first, then a big name and your visa status.",
+   "Napoli": "Photo and name in the middle, visa status in the line at the top.",
+   "Vienna": "Your photo sits below a coloured band with your name.",
+   "Riga": "Dark with gold, a good match for hotels and jewellery shops.",
+   "Lima": "Friendly round photo, with visa and languages right below.",
+   "Tokyo": "No photo space. Take this for global companies and online forms.",
+   "Cali": "Photo and languages on a full strip of colour.",
+   "Kiev": "Pale pink and photo, for salons, spas and beauty counters.",
+   "Monte Carlo": "Framed photo at the top and an icon for every part.",
+   "Oslo": "Your photo on a dark header. People will remember your face.",
+   "Chicago": "Initials instead of a photo, if you want to keep it private.",
+   "San Francisco": "Photo on a dark strip, visa and work side by side below.",
+   "Brunei": "Blue band, photo and a clear list of what you can do.",
+   "Vladivostok": "Tall photo on black, for modelling, music and events.",
+   "Gibraltar": "Small photo beside your name. The easiest one with a photo."
+  },
+  "au": {
+   "Prague": "Holds a lot of text, so a second page rarely turns into a third.",
+   "Budapest": "Put your referee and tickets in the dark column, jobs in the other.",
+   "Sydney": "Plenty of white space, great when you just left school.",
+   "Shanghai": "Small signs lead you from your summary down to your referees.",
+   "Rotterdam": "Big name, and your referees sit neatly in the dark side.",
+   "Berlin": "Blue header, with skills and links on the right.",
+   "Boston": "Contact details on the left, jobs and short courses on the right.",
+   "Perth": "Bold name and one long line that connects your jobs.",
+   "Madrid": "Skills in a blue column, and when you can start at the end.",
+   "Cannes": "Pale column for your details, big space for your stories.",
+   "Napoli": "Name in the middle. A calm choice for a council or a clinic.",
+   "Vienna": "Colour across the top and a long tidy list of jobs.",
+   "Riga": "Gold on dark grey, for your first job as a team leader.",
+   "Lima": "Skills in a light column, so the big one is all about work.",
+   "Tokyo": "The same on page one, two and three. The easiest to start with.",
+   "Cali": "One strip of colour that keeps two pages looking like a pair.",
+   "Kiev": "Soft colours for childcare, beauty and craft.",
+   "Monte Carlo": "Icons point to your jobs, your training and your referees.",
+   "Oslo": "Strong dark top, then one simple column to the end.",
+   "Chicago": "Your initials at the top, so no one misses the photo.",
+   "San Francisco": "Dark strip, then jobs on one side and skills on the other.",
+   "Brunei": "Touches of blue for cafés, studios and small shops.",
+   "Vladivostok": "Black column with attitude, for bands, bars and tattoo studios.",
+   "Gibraltar": "Short and plain. Fill it in, add referees, done."
+  }
+ }
+}

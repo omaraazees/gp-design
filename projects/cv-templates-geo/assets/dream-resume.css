@@ -1,4 +1,4 @@
-/* Dream Resume only, loaded after styles.css and motion.css. Blue and orange on white with soft, uneven corners, as on dreamresume.app. This brand has the page for all countries and no country pages yet. */
+/* Dream Resume only, loaded after styles.css and motion.css. Blue and orange on white with soft, uneven corners, as on dreamresume.app. The page for all countries has its own part in global.css. */
 /* The live blue is the brand blue of the system. The brand slots still hold the blue of the template picker, so the landing sets its own. White on orange copies the live buttons. */
 body {
   --cta-bg: var(--bg-brand-solid);
@@ -57,5 +57,807 @@ body {
 @media (max-width: 767.98px) {
   .rd-account :is(.rd-login, .rd-lang) {
     display: none;
+  }
+}
+
+/* Country pages. Corners are 28px with one of 6px, like a leaf of the mark. */
+body {
+  --leaf: 28px 28px 28px 6px;
+  --line: color-mix(in oklab, var(--wordmark) 10%, transparent);
+}
+.rd-tint {
+  background: var(--cool);
+}
+.rd-hero:not(.lg-hero) {
+  background:
+    radial-gradient(42% 75% at 4% 45%, color-mix(in oklab, var(--dreamresume-accent) 16%, transparent), transparent 72%),
+    linear-gradient(var(--cool), var(--bg-primary));
+}
+.rd-prev {
+  border-radius: var(--leaf);
+  background: var(--warm);
+}
+.rd-cards li:nth-child(even) .rd-prev {
+  background: var(--cool);
+}
+:is(.rd-steps li, .rd-order li, .rd-place, .rd-edit, .rd-answer-stage, .rd-tip, .rd-takeaways, .rd-pick-stage) {
+  border-radius: var(--leaf);
+}
+.rd-swap {
+  --swap-r: 16px;
+  --swap-r-in: 10px;
+}
+
+/* Every step has the color of one leaf of the mark, clockwise from the orange one. */
+.dr-part:nth-child(1),
+.dr-mark i:nth-child(1),
+.rd-steps li:nth-child(1),
+.rd-five li:nth-child(4n + 1),
+.dr-firsts li:nth-child(1),
+.dr-foot span:nth-child(1) {
+  --tone: var(--dreamresume-accent);
+  --on-tone: var(--wordmark);
+  --petal: 45% 45% 8% 45%;
+}
+.dr-part:nth-child(2),
+.dr-mark i:nth-child(2),
+.rd-steps li:nth-child(2),
+.rd-five li:nth-child(4n + 2),
+.dr-firsts li:nth-child(2),
+.dr-foot span:nth-child(2) {
+  --tone: var(--logo-pink);
+  --on-tone: var(--wordmark);
+  --petal: 45% 45% 45% 8%;
+}
+.dr-part:nth-child(3),
+.dr-mark i:nth-child(3),
+.rd-five li:nth-child(4n),
+.dr-firsts li:nth-child(4),
+.dr-foot span:nth-child(3) {
+  --tone: var(--logo-coral);
+  --on-tone: var(--wordmark);
+  --petal: 8% 45% 45% 45%;
+}
+.dr-part:nth-child(4),
+.dr-mark i:nth-child(4),
+.rd-steps li:nth-child(3),
+.rd-five li:nth-child(4n + 3),
+.dr-firsts li:nth-child(3),
+.dr-foot span:nth-child(4) {
+  --tone: var(--logo-purple);
+  --on-tone: var(--text-white);
+  --petal: 45% 8% 45% 45%;
+}
+
+/* Hero: a page that fills up section by section. With the last section the mark behind it is complete.
+   It runs once, only opacity and transform move, and the full page is what stays (also without scripts or with less motion). */
+.dr-guide {
+  --w: 408px;
+  --em: 12.5px;
+  --step: 48px;
+  --pad: 28px;
+  position: relative;
+  width: calc(var(--w) + var(--step) / 2);
+  margin-inline: auto;
+  padding-inline-start: calc(var(--step) / 2);
+}
+.dr-mark {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + var(--step) / 4);
+  z-index: -1;
+  width: calc(var(--w) * 1.3);
+  aspect-ratio: 1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  transform: translate(-50%, -53%) rotate(-10deg);
+  pointer-events: none;
+}
+.dr-mark i {
+  border-radius: var(--petal);
+  background: var(--tone);
+  transition:
+    transform 500ms var(--ease-out),
+    opacity 250ms ease-out;
+}
+.dr-mark i:nth-child(1) {
+  transform-origin: 100% 100%;
+}
+.dr-mark i:nth-child(2) {
+  transform-origin: 0 100%;
+}
+.dr-mark i:nth-child(3) {
+  grid-area: 2 / 2;
+  transform-origin: 0 0;
+}
+.dr-mark i:nth-child(4) {
+  grid-area: 2 / 1;
+  transform-origin: 100% 0;
+}
+.dr-page {
+  width: var(--w);
+  padding: 28px var(--pad) 40px;
+  border-radius: 12px 12px 12px 4px;
+  background: var(--bg-primary);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--wordmark) 8%, transparent),
+    0 32px 64px -28px color-mix(in oklab, var(--wordmark) 46%, transparent);
+  font-size: var(--em);
+  line-height: 1.55;
+  font-weight: 500;
+  color: var(--wordmark);
+}
+.dr-part {
+  position: relative;
+  padding-block: 0.7em;
+}
+.dr-part::before {
+  content: "";
+  position: absolute;
+  inset: 0 -13px;
+  border-radius: 13px 13px 13px 4px;
+  background: color-mix(in oklab, var(--tone) 18%, var(--bg-primary));
+  opacity: 0;
+  transform: scale(0.98);
+  transition:
+    transform 220ms var(--ease-out),
+    opacity 160ms ease-out;
+}
+.dr-text {
+  position: relative;
+  transition: opacity 180ms ease-out;
+}
+.dr-text p {
+  text-wrap: pretty;
+}
+.dr-text b {
+  font-weight: 700;
+}
+.dr-text .dr-name {
+  font-size: 2.1em;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.dr-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1.2em;
+  text-align: center;
+}
+.dr-part:first-child p {
+  text-align: center;
+}
+.dr-text .dr-title {
+  margin-bottom: 0.5em;
+  padding: 0.2em;
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--bg-brand-solid) 10%, var(--bg-primary));
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.dr-text .dr-dot {
+  padding-inline-start: 1.1em;
+}
+.dr-dot::before {
+  content: "";
+  position: absolute;
+  width: 0.32em;
+  height: 0.32em;
+  margin: 0.62em 0 0 -0.95em;
+  border-radius: 50%;
+  background: currentColor;
+}
+.dr-dot + p:not(.dr-dot) {
+  margin-top: 0.5em;
+}
+.dr-bars {
+  position: absolute;
+  inset: 0.7em 0;
+  display: grid;
+  align-content: space-evenly;
+  opacity: 0;
+  pointer-events: none;
+}
+.dr-bars i {
+  height: 0.7em;
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--wordmark) 9%, var(--bg-primary));
+}
+.dr-bars i:last-child {
+  width: 62%;
+}
+.dr-part:first-child .dr-bars {
+  justify-items: center;
+}
+.dr-part:first-child .dr-bars i:first-child {
+  width: 56%;
+  height: 1.7em;
+}
+.dr-step {
+  position: absolute;
+  z-index: 1;
+  top: 0.2em;
+  left: calc(var(--pad) * -1 - var(--step) / 2);
+  width: var(--step);
+  height: var(--step);
+  border: 0;
+  border-radius: var(--petal);
+  background: var(--tone);
+  box-shadow: 0 0 0 4px var(--bg-primary);
+  color: var(--on-tone);
+  font: 700 18px/1 var(--font-sans, inherit);
+  font-family: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 160ms var(--ease-out);
+}
+.dr-step:active {
+  transform: scale(0.95);
+}
+.dr-tips {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-items: start;
+  width: 312px;
+  min-height: 72px;
+  margin: -24px -20px 0 auto;
+}
+.dr-tips p {
+  grid-area: 1 / 1;
+  display: flex;
+  gap: 8px;
+  padding: 13px 18px;
+  border-radius: 20px 6px 20px 20px;
+  background: var(--link-hover);
+  color: var(--text-white);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 600;
+  text-align: start;
+  text-wrap: pretty;
+}
+.dr-tips p[hidden] {
+  display: none;
+}
+.dr-tips svg {
+  flex: none;
+  margin-top: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .dr-step:hover {
+    transform: scale(1.06) rotate(-6deg);
+  }
+  .dr-step:active {
+    transform: scale(0.95);
+  }
+}
+
+/* A click on a leaf: its section and its leaf of the mark stay, the rest steps back. */
+.is-open .dr-part:not(.is-on) .dr-text {
+  opacity: 0.38;
+}
+.is-open .dr-part.is-on::before {
+  opacity: 1;
+  transform: none;
+}
+.is-open .dr-mark i {
+  opacity: 0.3;
+  transform: scale(0.86);
+}
+.is-open:has(.dr-part:nth-child(1).is-on) .dr-mark i:nth-child(1),
+.is-open:has(.dr-part:nth-child(2).is-on) .dr-mark i:nth-child(2),
+.is-open:has(.dr-part:nth-child(3).is-on) .dr-mark i:nth-child(3),
+.is-open:has(.dr-part:nth-child(4).is-on) .dr-mark i:nth-child(4) {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .dr-guide:not(.is-used) {
+    & .dr-mark i {
+      animation: dr-leaf 700ms var(--spring-soft) calc(420ms + var(--k) * 620ms) backwards;
+    }
+    & .dr-mark i:nth-child(1) {
+      --k: 0;
+    }
+    & .dr-mark i:nth-child(2) {
+      --k: 1;
+    }
+    & .dr-mark i:nth-child(3) {
+      --k: 2;
+    }
+    & .dr-mark i:nth-child(4) {
+      --k: 3;
+    }
+    & .dr-step {
+      animation: dr-step 420ms var(--ease-out) calc(420ms + var(--n) * 620ms) backwards;
+    }
+    & .dr-text {
+      animation: dr-write 360ms var(--ease-out) calc(520ms + var(--n) * 620ms) backwards;
+    }
+    & .dr-bars {
+      animation: dr-bars 200ms ease-out calc(420ms + var(--n) * 620ms) backwards;
+    }
+    & .dr-tips p {
+      animation: dr-tip 320ms var(--ease-out) 3000ms backwards;
+    }
+  }
+  .is-used .dr-tips .is-on {
+    animation: dr-tip 220ms var(--ease-out);
+  }
+}
+@keyframes dr-leaf {
+  from {
+    opacity: 0;
+    transform: scale(0.5) rotate(-24deg);
+  }
+}
+@keyframes dr-step {
+  from {
+    opacity: 0.25;
+    transform: scale(0.72);
+  }
+}
+@keyframes dr-write {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes dr-bars {
+  from {
+    opacity: 1;
+  }
+}
+@keyframes dr-tip {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+}
+
+/* Categories: one template on a leaf. */
+.dr-leaf {
+  position: absolute;
+  inset: 0;
+}
+.dr-leaf::before {
+  content: "";
+  position: absolute;
+  top: 32px;
+  left: 50%;
+  width: 248px;
+  aspect-ratio: 1;
+  margin-left: -124px;
+  border-radius: 45% 45% 8% 45%;
+  background: var(--tone, var(--dreamresume-accent));
+  transition: transform 420ms var(--ease-out);
+}
+[data-kind="simple"] .dr-leaf {
+  --tone: var(--bg-brand-solid);
+}
+[data-kind="modern"] .dr-leaf {
+  --tone: var(--logo-purple);
+}
+[data-kind="creative"] .dr-leaf {
+  --tone: var(--logo-pink);
+}
+[data-kind="word"] .dr-leaf {
+  --tone: var(--logo-coral);
+}
+.dr-leaf img {
+  position: absolute;
+  top: 56px;
+  left: 50%;
+  width: 188px;
+  height: auto;
+  margin-left: -94px;
+  border-radius: 6px;
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 14px 28px -14px color-mix(in oklab, var(--wordmark) 50%, transparent);
+  transition: transform 420ms var(--ease-out);
+}
+.dr-leaf b {
+  position: absolute;
+  top: 96px;
+  left: calc(50% + 60px);
+  padding: 6px 13px;
+  border-radius: 13px 13px 13px 4px;
+  background: var(--link-hover);
+  color: var(--text-white);
+  font-size: 14px;
+  line-height: 20px;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .rd-kind:hover .dr-leaf img {
+    transform: translateY(-8px);
+  }
+  .rd-kind:hover .dr-leaf::before {
+    transform: scale(1.04);
+  }
+}
+
+/* First experience: the leaf holds what you have, the paper on it what you write. */
+.dr-firsts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+.dr-firsts li {
+  display: flex;
+  flex-direction: column;
+}
+.dr-have {
+  flex: 1;
+  padding: 28px 24px 72px;
+  border-radius: 64px 64px 64px 12px;
+  background: color-mix(in oklab, var(--tone) 24%, var(--bg-primary));
+}
+.dr-firsts li:nth-child(even) .dr-have {
+  border-radius: 64px 64px 12px 64px;
+}
+.dr-have .rd-si {
+  margin-inline-start: 13px;
+  stroke: var(--wordmark);
+}
+.dr-have .rd-si .tint {
+  fill: var(--tone);
+}
+.dr-have h3 {
+  font-size: 20px;
+  line-height: 28px;
+}
+.dr-have p {
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  color: var(--wordmark);
+}
+.dr-write {
+  position: relative;
+  min-height: 176px;
+  margin: -48px 13px 0;
+  padding: 18px 20px 20px;
+  border-radius: 16px 16px 16px 4px;
+  background: var(--bg-primary);
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 20px 32px -20px color-mix(in oklab, var(--wordmark) 42%, transparent);
+  font-size: 17px;
+  line-height: 26px;
+  font-weight: 600;
+  text-wrap: pretty;
+  transition:
+    transform 420ms var(--ease-out),
+    opacity 240ms ease-out;
+}
+.dr-firsts li:nth-child(even) .dr-write {
+  border-radius: 16px 16px 4px 16px;
+}
+.dr-write span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--link-hover);
+}
+.dr-firsts .rd-wait .dr-write {
+  opacity: 0;
+  transform: translateY(24px);
+}
+.dr-firsts + .rd-note {
+  margin-top: 0;
+}
+
+/* Three steps, and each one is a step up. */
+.rd-steps li {
+  border-radius: var(--leaf);
+  background: color-mix(in oklab, var(--tone) 16%, var(--bg-primary));
+}
+.rd-step-head {
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: flex-end;
+}
+.rd-step-head .rd-tnum {
+  padding: 8px 13px;
+  border-radius: 16px 16px 16px 4px;
+  background: var(--tone);
+  color: var(--on-tone);
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* The five tips are a list to work through, not a wall of cards. The heading stays next to it. */
+.rd-five {
+  counter-reset: tip;
+}
+.rd-order .rd-five li {
+  counter-increment: tip;
+  position: relative;
+  display: grid;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.rd-order .rd-five li::before {
+  content: counter(tip);
+  grid-area: num;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--petal);
+  background: var(--tone);
+  color: var(--on-tone);
+  font-size: 18px;
+  font-weight: 700;
+}
+.rd-five .rd-si {
+  display: none;
+}
+.rd-five .rd-five-head {
+  grid-area: head;
+}
+.rd-five .rd-level:not(.rd-level-expected, .rd-level-out) {
+  background: var(--bg-primary);
+}
+.rd-five li > p:not([class]) {
+  grid-area: text;
+}
+.rd-five .rd-src {
+  grid-area: src;
+}
+.rd-order .rd-five .rd-eg {
+  grid-area: eg;
+  margin: 0;
+  padding: 16px 20px;
+  border-radius: 16px 16px 16px 4px;
+  background: var(--bg-primary);
+  box-shadow: 0 0 0 1px var(--line);
+  font-weight: 600;
+}
+.rd-order .rd-five li {
+  grid-template: "num head" auto "num text" auto "num src" auto "num eg" auto / 48px minmax(0, 1fr);
+  gap: 6px 20px;
+  align-items: start;
+}
+.rd-order .rd-five {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+.rd-order .rd-five > li:nth-child(n) {
+  grid-column: 1;
+}
+@media (min-width: 768px) {
+  .rd-order .rd-five li {
+    grid-template: "num head eg" auto "num text eg" auto "num src eg" 1fr / 48px minmax(0, 1fr) minmax(0, 0.9fr);
+    column-gap: 28px;
+  }
+  .rd-order .rd-five li + li {
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+  }
+}
+@media (min-width: 1100px) {
+  .rd-order:has(.rd-five) {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 20px 64px;
+  }
+  .rd-order:has(.rd-five) > :is(h2, h3) {
+    position: sticky;
+    top: 96px;
+    align-self: start;
+  }
+  .rd-order .rd-five {
+    grid-area: 1 / 2 / span 2;
+  }
+  .rd-order:has(.rd-five) > .rd-follow {
+    grid-area: 2 / 1;
+    align-self: end;
+  }
+  .rd-steps ol {
+    align-items: stretch;
+  }
+  .rd-steps li:nth-child(1) {
+    margin-top: 96px;
+  }
+  .rd-steps li:nth-child(2) {
+    margin-top: 48px;
+  }
+}
+
+/* Before and after: only the good half lies on paper. */
+@media (min-width: 768px) {
+  .rd-edit {
+    position: relative;
+    isolation: isolate;
+    padding: 20px 48px 20px 0;
+    background: none;
+    box-shadow: none;
+  }
+  .rd-edit::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset-block: 0;
+    inset-inline-end: 0;
+    width: calc((100% - 96px) * 2.2 / 3.2 + 84px);
+    border-radius: 40px 40px 40px 8px;
+    background: var(--bg-primary);
+    box-shadow:
+      0 0 0 1px var(--line),
+      0 32px 48px -32px color-mix(in oklab, var(--wordmark) 40%, transparent);
+  }
+}
+
+/* Last call: deep blue with a template on every leaf, like on the page for all countries. */
+.rd-band {
+  padding-bottom: 56px;
+  border-radius: 40px 40px 40px 12px;
+  background: var(--link-hover);
+}
+.rd-band :is(.rd-band-title,
+.rd-band-text) {
+  color: var(--text-white);
+}
+.rd-band .rd-cta {
+  background: var(--bg-primary);
+  color: var(--link-hover);
+}
+.dr-foot {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+}
+.dr-foot span {
+  width: 176px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: var(--petal);
+  background: var(--tone);
+  transition:
+    transform 700ms var(--spring-soft),
+    opacity 300ms ease-out;
+}
+.dr-foot span:nth-child(1),
+.dr-foot span:nth-child(4) {
+  border-radius: 45% 45% 8% 45%;
+}
+.dr-foot span:nth-child(2),
+.dr-foot span:nth-child(3) {
+  border-radius: 45% 45% 45% 8%;
+}
+.dr-foot img {
+  width: 88px;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 13px 20px -11px color-mix(in oklab, var(--wordmark) 60%, transparent);
+}
+.dr-foot.rd-wait span {
+  opacity: 0;
+  transform: translateY(32px) scale(0.8);
+}
+.dr-foot span:nth-child(2) {
+  transition-delay: 60ms;
+}
+.dr-foot span:nth-child(3) {
+  transition-delay: 120ms;
+}
+.dr-foot span:nth-child(4) {
+  transition-delay: 180ms;
+}
+
+@media (max-width: 1099.98px) {
+  .dr-guide {
+    margin-top: 24px;
+  }
+  .dr-firsts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+  .dr-write {
+    min-height: 0;
+  }
+  .dr-foot span {
+    width: 144px;
+  }
+  .dr-foot img {
+    width: 72px;
+  }
+}
+@media (max-width: 767.98px) {
+  .dr-guide {
+    --w: 312px;
+    --em: 11px;
+    --step: 44px;
+    --pad: 26px;
+    margin-top: 8px;
+  }
+  .dr-mark {
+    width: calc(var(--w) * 1.24);
+  }
+  .dr-page {
+    padding-block: 20px 32px;
+  }
+  .dr-tips {
+    width: 280px;
+    margin-inline-end: 0;
+  }
+  .dr-firsts {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .dr-have {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 16px;
+    padding: 24px 24px 56px;
+    border-radius: 48px 48px 48px 8px;
+  }
+  .dr-have .rd-si {
+    grid-row: 1 / span 2;
+    margin-inline-start: 0;
+  }
+  .dr-firsts li:nth-child(even) .dr-have {
+    border-radius: 48px 48px 8px 48px;
+  }
+  .dr-write {
+    margin-top: -36px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .rd-order .rd-five li::before {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+  .rd-order .rd-five li {
+    grid-template-columns: 40px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+  .rd-order .rd-five .rd-five-head {
+    display: flex;
+  }
+  .rd-order .rd-five li > p {
+    grid-column: 2;
+  }
+  .rd-band {
+    padding-bottom: 32px;
+    border-radius: 28px 28px 28px 8px;
+  }
+  .dr-foot {
+    gap: 8px;
+  }
+  .dr-foot span {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+  .dr-foot img {
+    width: 50%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dr-mark i, .dr-foot span, .dr-write, .dr-part::before {
+    transition: opacity 180ms ease-out;
+  }
+  .is-open .dr-mark i {
+    transform: none;
   }
 }
